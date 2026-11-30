@@ -66,7 +66,7 @@ author_bio: 电商业务专家团队
 
 ### 域名验证、企业验证与EV验证的区别
 
-SSL证书按认证等级可分为三类。域名验证（DV）仅确认域名的所有权，是最简易的方式，多数情况下可免费获取，因此被大多数中小型电商网站采用。企业验证（OV）需要审核企业作为法人的真实存在性，年费大致在5万至10万日元左右。EV验证的审核最为严格，需要提交纸质文件确认企业的法律实体资格，年费通常在10万日元以上，但能在浏览器上呈现更强的信任标识，因此常被大型电商网站及金融相关服务采用。
+SSL证书按认证等级可分为三类。域名验证（DV）仅确认域名的所有权，是最简易的方式，多数情况下可免费获取，因此被大多数中小型电商网站采用。企业验证（OV）需要审核企业作为法人的真实存在性，年费大致在5万至10万日元左右。EV验证的审核最为严格，需要提交纸质文件确认企业的法律实体资格，年费通常在10万日元以上，常被大型电商网站及金融相关服务采用。不过，Chrome自77版起，EV证书的标识已从地址栏移至页面信息中显示（截至2026年11月）。
 
 ### 个体经营者与法人企业该如何选择
 
@@ -81,13 +81,32 @@ SSL设置完成后，经常会出现"混合内容（Mixed Content）"报错。�
 
 ### Shopify、BASE、STORES在设置上的区别
 
-与Xserver这类自建服务器运营模式不同，Shopify、BASE、STORES等云端电商平台通常只需连接独立域名，SSL便会自动签发，这已成为行业标准做法。在Shopify中，只需在管理后台的"域名"设置里添加独立域名，最长约48小时后SSL即可自动生效。BASE与STORES同样如此，只要在付费套餐中连接独立域名，证书的获取与更新都无需用户手动操作。由GMO Pepabo运营的Coloreme电商平台，也已将全店铺常态化SSL作为标准功能提供，这说明整个行业正朝着让电商负责人从SSL的技术管理中解放出来的方向发展。无论选择哪个平台，只要完成独立域名的连接，后续几乎不需要在SSL本身的管理上投入太多时间。
+与Xserver这类自建服务器运营模式不同，Shopify、BASE、STORES等云端电商平台通常只需连接独立域名，SSL便会自动签发，这已成为行业标准做法。在Shopify中，只需在管理后台的"域名"设置里添加独立域名，最长约48小时后SSL即可自动生效。BASE与STORES同样如此，BASE可通过免费的"独立域名App"（截至2026年11月，域名需另行购买），STORES则在付费套餐中连接独立域名，证书的获取与更新都无需用户手动操作。由GMO Pepabo运营的Coloreme电商平台，也已将全店铺常态化SSL作为标准功能提供，这说明整个行业正朝着让电商负责人从SSL的技术管理中解放出来的方向发展。无论选择哪个平台，只要完成独立域名的连接，后续几乎不需要在SSL本身的管理上投入太多时间。
 
 
 ## 域名与SSL设置是"起点"，而非"终点"
 
 以上介绍了从域名注册到SSL设置启用的完整流程，但这些终究只是让电商网站安全上线所需的初始设置。要真正做出电商业务的成果，之后还需要持续开展商品上架、SEO优化、广告投放、客户服务、渠道拓展等一系列运营工作。近年来，越来越多企业开始通过与AI对话的方式推进这一整套业务——不仅是域名、SSL这类技术设置，就连后续的商品文案撰写、SEO关键词筛选，AI辅助电商负责人处理日常工作也正逐渐成为现实的选择。技术设置完成之后如何运营，才是真正决定电商网站成果的分水岭。
 
+
+## 同时面向海外销售时的独立域名与SSL
+
+面向海外销售时，比较容易起步的做法是先注册一个".com"等gTLD（不与特定地区绑定的域名），再用子目录区分国家或语言。在Google列出的URL结构中，除不推荐的URL参数外，有以下三种（以下信息截至2026年11月）。
+
+| URL结构 | 示例 | 优点 | 缺点 |
+|---|---|---|---|
+| 国别域名（ccTLD） | example.de | 目标国家明确 | 价格较高；只能面向一个国家 |
+| 子域名 | de.example.com | 容易设置 | 仅凭URL可能看不出目标国家 |
+| 子目录 | example.com/de/ | 容易设置和管理 | 难以拆分网站 |
+
+子目录可以沿用现有域名的搜索权重，而国别域名需要各自积累。准备工作按以下顺序进行：
+
+1. **选择域名**：".jp"是日本的国别域名。各国国别域名的注册条件不同，".de"在德国境外也可注册，而外国组织要注册".us"，则须在美国有正当的利益关系或经营场所。
+2. **确认电商工具的支持情况**：Shopify的国际域名需Basic及以上套餐，也可使用子目录。BASE只支持子域名，不支持根域名和子目录。
+3. **启用SSL**：Shopify会为添加的所有域名免费签发SSL证书（域名费用另计）。使用Let's Encrypt时，一张证书可以包含多个域名。
+4. **设置hreflang**：在各语言页面中相互注明对应关系，Shopify会自动生成。避免根据对用户语言的推测自动跳转，并放置其他语言版本的链接。
+
+如果想一并推进多语言网站搭建和海外获客，也可以考虑连获客都能交给AI的跨境电商工具Leap。
 
 ## 常见问题（FAQ）
 
@@ -103,23 +122,34 @@ A. SSL本身确实是Google公开表示会纳入考量的排名因素之一，�
 
 A. 如果未来计划开展海外销售，建议提前确认目标国家的商标注册情况。同时，选择".com"这类国际通用度较高的域名后缀，也便于日后灵活拓展海外专属站点。不少企业会在正式推进多语言适配或本地化运营阶段，再决定是采用子域名还是独立域名来拓展海外市场。
 
+**Q. 面向海外的电商网站，选择".com"还是国别域名更好？**
+
+A. 在刚开始面向多个国家销售的阶段，更适合选择".com"等gTLD，因为一个域名就能区分不同国家和语言。国别域名能明确传达目标国家，但只能面向一个国家，而且像".us"这样，部分域名设有注册条件（截至2026年11月）。也可以在确定重点销售的国家之后，再追加国别域名。
 
 ## 总结与思考
 
-域名与SSL设置，是电商网站搭建过程中最先遇到的一道门槛，也是许多负责人因"感觉很难"而容易拖延的环节。但只要将流程逐步拆解，就会发现它其实只是"对齐DNS服务器、开启SSL"这样几个并不复杂的步骤的叠加。这里容易被忽视的一点是：完成这些设置，并不意味着电商网站已经"完工"，而只是意味着"已经具备了上线的条件"。域名与SSL终究只是基础，在这个基础之上如何展示商品、如何引流获客、如何与顾客沟通，才是真正决定电商业务成果的关键。搭建电商网站与做大电商业务，看似相似，实则是两件完全不同的事情——这一认知，将决定你接下来的运营方向。Leap希望通过与AI的对话，将域名与SSL等基础搭建，到商品上架、SEO优化、广告投放、客户服务、渠道拓展在内的全流程都纳入支持范围，作为一款AI电商助手（AI E-Commerce Agent），让电商负责人能把更多时间投入到真正驱动业务增长的工作中。
+域名与SSL设置，是电商网站搭建过程中最先遇到的一道门槛，也是许多负责人因"感觉很难"而容易拖延的环节。但只要将流程逐步拆解，就会发现它其实只是"对齐DNS服务器、开启SSL"这样几个并不复杂的步骤的叠加。这里容易被忽视的一点是：完成这些设置，并不意味着电商网站已经"完工"，而只是意味着"已经具备了上线的条件"。域名与SSL终究只是基础，在这个基础之上如何展示商品、如何引流获客、如何与顾客沟通，才是真正决定电商业务成果的关键。搭建电商网站与做大电商业务，看似相似，实则是两件完全不同的事情——这一认知，将决定你接下来的运营方向。
 
-我们持续分享电商运营、跨境电商与网站搭建方面的实用指南，欢迎浏览更多文章。
-
-[Leap海外商业博客](https://www.leap.site/zh-hans/blog)  
-[预约演示或咨询](https://www.leap.site/zh-hans/about/#contact)
-
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
-- [域名设置手册 - Xserver](https://ssl-xserver.jp/manual/man_domain_setting.php)
 - [免费独立SSL设置手册 - Xserver](https://www.xserver.ne.jp/manual/man_server_ssl.php)
 - [网站搭建指南（服务器、域名与SSL篇） - ImaginePocket](https://imaginepocket.com/create/construction/server/server01/)
 - [电商网站SSL的重要性与设置方法 - Epsilon](https://www.epsilon.jp/uriagekoujoiinkai/sellfield/ssl.html)
 - [关于WordPress SSL证书 - Kinsta](https://kinsta.com/jp/docs/wordpress-hosting/wordpress-domains/wordpress-ssl-certificates/)
 - [域名与SSL基础知识 - myajo](https://myajo.net/tips/2798/)
 - [关于域名与SSL - CommunityServer](https://communityserver.org/contents/4612/)
+- [管理多区域网站和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [术语辞典（日语） - JPRS](https://jprs.jp/glossary/index.php?ID=0084)
+- [.de域名（英语） - DENIC](https://www.denic.de/en/domains/de-domains)
+- [FAQs（英语） - About.US](https://about.us/faqs)
+- [国际域名 - Shopify帮助中心](https://help.shopify.com/zh-CN/manual/markets/international-domains)
+- [适用于市场的国际SEO - Shopify帮助中心](https://help.shopify.com/zh-CN/manual/markets/seo)
+- [为您的Shopify商店启用安全连接 - Shopify帮助中心](https://help.shopify.com/zh-CN/manual/domains/ssl)
+- [常见问题 - Let's Encrypt](https://letsencrypt.org/zh-cn/docs/faq/)
+- [独立域名App（日语） - BASE Apps](https://apps.thebase.com/detail/6)
+- [将BASE店铺URL改为自有域名的方法（日语） - BASE帮助中心](https://help.thebase.in/hc/ja/articles/206341002)
+- [功能一览（日语） - STORES](https://stores.fun/ec/functions)
+- [EV UI Moving to Page Info（英语） - Chromium](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md)

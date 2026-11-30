@@ -47,7 +47,7 @@ author_bio: Expert team for global business
   Spain and most of Latin America operate open internet environments. Key regional considerations:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common issues for Spanish-language websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Spanish-language websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Using Spain-specific vocabulary for Latin American audiences (or vice versa) — immediately signals cheap localization</li>
     <li style="margin-bottom:8px;">· Missing GDPR cookie banner for Spain (EU member state)</li>
@@ -117,10 +117,10 @@ author_bio: Expert team for global business
   Color associations vary across the Spanish-speaking world, reflecting distinct national and cultural identities:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Passion, energy, and power — universally associated with Spain (bullfighting, flamenco, the Spanish flag). Widely used for CTAs across Latin America as well. The default "action" color in Spanish-language web design.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow/gold:</strong> The Spanish flag's yellow; also associated with wealth and celebration across Latin America. Used with red for culturally Spanish-identified design contexts.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> Trust and professionalism — the universal B2B and finance color also applies in Spanish-speaking markets. Safe and broadly effective.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Nature, health, and growth — positive across all Spanish-speaking markets. Mexico: associated with the flag's green. Argentina: associated with the flag and national identity. Broadly safe.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Passion, energy, and power — universally associated with Spain (bullfighting, flamenco, the Spanish flag). Widely used for CTAs across Latin America as well. The default "action" color in Spanish-language web design.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow/gold:</strong> The Spanish flag's yellow; also associated with wealth and celebration across Latin America. Used with red for culturally Spanish-identified design contexts.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust and professionalism — the universal B2B and finance color also applies in Spanish-speaking markets. Safe and broadly effective.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Nature, health, and growth — positive across all Spanish-speaking markets. Mexico: associated with the flag's green. Argentina: associated with the flag and national identity. Broadly safe.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -176,36 +176,70 @@ author_bio: Expert team for global business
   <li><strong>Page performance:</strong> Spain and major Latin American cities (Mexico City, Bogotá, Buenos Aires) have fast connections. Smaller cities and rural areas have slower mobile connections — target sub-3 second load times on simulated mid-range mobile connections.</li>
 </ul>
 
+## How to Take a Spanish Website International and Multilingual
+
+To take a Spanish website international and multilingual, build it in the Spanish of your main market, then add dedicated pages only for countries where prices, shipping or taxes differ (details as of November 2026).
+
+1. **Choose your country and the pages to translate.** Pick the wording used in your main market, and start with your product, cart, checkout, shipping and returns pages. On pages shared by several countries, avoid country-specific expressions.
+2. **Don't group Latin America in hreflang.** `es-419`, for Latin American Spanish, is a valid language tag, but Google doesn't support it as an hreflang value. Use values such as `es-ES` or `es-MX` for country pages and `es` for a page not tied to a region.
+3. **Match each country's price format.** In Unicode's locale data (CLDR), Spain writes "12.345,67 €" and Mexico "$12,345.67," so the decimal and grouping marks are reversed. Since "$" is also the symbol for the Argentine, Chilean and Colombian pesos, add a currency code such as MXN.
+4. **Check which payment methods you can offer.** On Stripe, Japan isn't among the account countries eligible for OXXO, Mexico's convenience store payment, or Spain's Bizum. Make cards your base and check which countries your payment provider supports.
+5. **Give separate tax and returns information for Spain.** EU VAT rules don't apply to the Canary Islands, Ceuta and Melilla. EU consumers can also withdraw from an online purchase within 14 days of delivery without giving a reason, with exceptions such as perishable food and made-to-order goods. If buyers are to pay for return shipping, tell them before they buy.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, includes Spain and Mexico among its main supported countries and lets you set which products are sold in each.
+
+## FAQ
+
+**Q. When I ship from Japan to consumers in Spain, at what value does customs duty apply?**
+
+A. There's no minimum: parcels worth €150 or less are subject to duty too. The EU ended its exemption for consignments up to €150 on July 1, 2026, and online sales to consumers now carry a temporary duty of €3 per item until July 1, 2028. Goods that share the same tariff classification and other particulars count as one item, whatever the quantity. Goods that qualify for preferential treatment, such as under the EU-Japan Economic Partnership Agreement, are excluded if IOSS (an EU VAT scheme) isn't used and they're declared in the required form (H1). On top of this, a handling fee taking effect on November 1, 2026 adds €2 per item, whatever the parcel's value (as of November 2026).
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Spanish Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you chosen the correct Spanish variant (es-ES, es-MX, es-AR, neutral Latin American) and been consistent throughout?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>If serving multiple Spanish-speaking countries, have you implemented hreflang tags correctly for each country/variant combination?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>For Spain: is your GDPR/AEPD-compliant cookie consent banner in place?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>For Latin America: is WhatsApp Business integrated as a primary contact channel?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you conducted keyword research specific to your target Spanish market — not just translated English keywords?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you tested all UI components with Spanish text, which is typically 15–25% longer than English?</span>
   </li>
 </ul>
 <p>
-  The variant management complexity, hreflang implementation across 21 countries, and the Latin American-specific platform ecosystem make Spanish-language websites more demanding than their European-market equivalents. Leap handles the localization infrastructure and hreflang setup — so your Spanish website serves each market correctly from launch.
+  The variant management complexity, hreflang implementation across 21 countries, and the Latin American-specific platform ecosystem make Spanish-language websites more demanding than their European-market equivalents.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Language tags in HTML and XML - W3C](https://www.w3.org/International/articles/language-tags/)
+- [Locale Data Summary for Spanish [es] - Unicode CLDR Charts](https://www.unicode.org/cldr/charts/48/summary/es.html)
+- [OXXO payments - Stripe Documentation](https://docs.stripe.com/payments/oxxo?locale=en-US)
+- [Bizum payments - Stripe Documentation](https://docs.stripe.com/payments/bizum?locale=en-US)
+- [Cross-border VAT rates in Europe - Your Europe](https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm)
+- [Returns - Your Europe](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm)
+- [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [The temporary EUR 3 customs duty and the Union handling fee (PDF) - European Commission](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)
+- [Guidance and legal text on temporary flat fee on low-value imports - European Commission](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)
+- [EU-Japan agreement - European Commission](https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/japan/eu-japan-agreement_en)

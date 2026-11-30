@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   Bangladesh and West Bengal operate largely open internet environments, but with some specific technical considerations:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common technical issues for Bengali websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common technical issues for Bengali websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Incorrect Bengali font rendering — many generic font stacks don't include Bengali, causing the browser to fall back to system fonts with inconsistent results</li>
     <li style="margin-bottom:8px;">· Heavy pages that perform poorly on affordable Android smartphones (the dominant device in Bangladesh)</li>
@@ -62,8 +62,8 @@ author_bio: Expert team for global business
   Bangladesh and India have different legal frameworks applicable to Bengali-language digital services:
 </p>
 <ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Bangladesh — Digital Security Act (DSA) and ICT Act:</strong> Bangladesh has active digital content regulations. The Digital Security Act (2018) — now being replaced by the Cyber Security Act (2023) — has provisions that can affect online content. Foreign businesses targeting Bangladeshi audiences should be aware that content deemed offensive or defamatory under Bangladeshi law carries legal risk.</li>
-  <li><strong>Bangladesh — Data protection:</strong> Bangladesh does not yet have a comprehensive data protection law equivalent to GDPR, though draft legislation has been under consideration. The ICT Act includes some privacy provisions. Standard data protection best practices (clear privacy policy, minimal data collection, user consent) are advisable.</li>
+  <li><strong>Bangladesh — Cyber Security Act and ICT Act:</strong> Bangladesh has active digital content regulations. The Digital Security Act (2018) was replaced by the Cyber Security Act (2023), then by a 2025 ordinance, and the law in place as of November 2026 is the Cyber Security Act, 2026 (সাইবার সুরক্ষা আইন), which has provisions that can affect online content. Foreign businesses targeting Bangladeshi audiences should be aware that content deemed offensive or defamatory under Bangladeshi law carries legal risk.</li>
+  <li><strong>Bangladesh — Data protection:</strong> Bangladesh enacted the Personal Data Protection Act in April 2026. Except for some sections, it is deemed to have been in force since November 6, 2025 (as of November 2026). The ICT Act includes some privacy provisions. Standard data protection best practices (clear privacy policy, minimal data collection, user consent) are advisable.</li>
   <li><strong>India (West Bengal) — DPDPA 2023:</strong> Same as Hindi market considerations — India's Digital Personal Data Protection Act applies to Bengali-language services targeting Indian users.</li>
 </ul>
 
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Bengali color aesthetics draw from both Islamic tradition (for Bangladesh) and Hindu-influenced Bengali cultural heritage (for West Bengal):
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> The national color of Bangladesh — the flag is red and green. Green carries strong positive, patriotic, and Islamic associations for Bangladeshi audiences. A universally safe and trusted color.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> The second color of the Bangladeshi flag — also the dominant color in West Bengal's political culture (the left political tradition). Used for emphasis, energy, and CTAs across both markets.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White:</strong> Purity, cleanliness, and simplicity. Effective as a background color in modern Bengali digital design.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow/saffron (West Bengal):</strong> Carries cultural and spiritual significance in Hindu Bengali tradition — the color of turmeric, Durga Puja, and festive celebration in West Bengal.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> The national color of Bangladesh — the flag is red and green. Green carries strong positive, patriotic, and Islamic associations for Bangladeshi audiences. A universally safe and trusted color.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> The second color of the Bangladeshi flag — also the dominant color in West Bengal's political culture (the left political tradition). Used for emphasis, energy, and CTAs across both markets.</li>
+  <li style="margin-bottom: 12px;"><strong>White:</strong> Purity, cleanliness, and simplicity. Effective as a background color in modern Bengali digital design.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow/saffron (West Bengal):</strong> Carries cultural and spiritual significance in Hindu Bengali tradition — the color of turmeric, Durga Puja, and festive celebration in West Bengal.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,36 +173,66 @@ author_bio: Expert team for global business
   <li><strong>Page weight:</strong> Under 1MB is the target for Bangladesh, where data costs matter and networks can be slow outside Dhaka.</li>
 </ul>
 
+## How to Take a Bengali Website International and Multilingual
+
+To take a Bengali website international, keep a shared `bn` version and handle currency, payments, shipping, and personal data separately for Bangladesh and India (as of November 2026).
+
+1. **Separate URLs and hreflang:** Use hreflang, the annotation that tells search engines which page serves which language or region, to mark Bangladesh pages as `bn-BD` and India pages as `bn-IN`. Google also recommends a general page (`bn`) for users whose region can't be determined.
+2. **Check how numbers and currency display:** When we formatted 1234567 in Node.js 24, both `bn-BD` and `bn-IN` displayed "১২,৩৪,৫৬৭" in Bengali digits. However, CLDR, the locale data behind this behavior, switched the default for `bn-IN` to Western digits in version 49. To get the same result in every environment, specify the digits explicitly, as in `bn-IN-u-nu-latn` (12,34,567). The currency is the taka (BDT) in Bangladesh and the rupee (INR) in India.
+3. **Settle on payment methods first:** The U.S. Department of Commerce cites the lack of a viable online transaction system and capital controls that prevent most outward flows of foreign currency for consumer purposes as obstacles to cross-border ecommerce in Bangladesh. If you want to offer bKash or similar methods, ask the payment provider whether a company registered in your country can sign up.
+4. **State your shipping terms:** If you ship from Japan, Japan Post accepts EMS and airmail parcels to Bangladesh, but not surface mail or SAL.
+5. **Review how you handle personal data:** Bangladesh's Personal Data Protection Act (2026) also covers processing outside the country connected with offering goods or services to people in Bangladesh.
+
+If you want site building and overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. Note that Leap's store features support India but not Bangladesh.
+
+## FAQ
+
+**Q. If I sell products on a Bengali website, do I need separate pages for Bangladesh and India?**
+
+A. Yes for product pages where prices, currency, payment methods, or shipping terms differ. Pages without such differences, such as your company profile, can stay as a single `bn` page that targets no specific country. Have the country versions reference each other with hreflang. If your ecommerce tool or payment service supports only one of the two countries, state clearly on the page where you can sell.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Bengali Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using a Bengali-optimized font (Noto Sans Bengali or Hind Siliguri) with appropriate line-height (1.8–2.0)?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is your server and CMS configured for UTF-8 encoding to handle Bengali Unicode characters correctly?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>For Bangladesh: is Facebook Messenger and/or bKash integrated as primary contact/payment channels?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the site render correctly in Facebook's in-app browser (the dominant entry point for Bangladeshi web traffic)?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the page load in under 3 seconds on a low-end Android device on a mobile connection?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set the correct <code>lang</code> attribute — <code>bn-BD</code> for Bangladesh or <code>bn-IN</code> for Indian Bengali?</span>
   </li>
 </ul>
 <p>
-  Bengali script rendering, Facebook-first digital culture in Bangladesh, and the Dhaka/Kolkata variant split are the key localization factors. Leap handles Bengali script configuration automatically — so your website displays correctly without manual font and encoding setup.
+  Bengali script rendering, Facebook-first digital culture in Bangladesh, and the Dhaka/Kolkata variant split are the key localization factors.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Bangladesh - eCommerce - International Trade Administration](https://www.trade.gov/country-commercial-guides/bangladesh-ecommerce)
+- [Bangladesh: International Mail Conditions (Japanese) - Japan Post](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=22)
+- [ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬ (Personal Data Protection Act, 2026) - Laws of Bangladesh](https://bdlaws.minlaw.gov.bd/act-details-1692.html)
+- [cldr-json: numbers and currencyData - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json)
+- [BKash payment gateway: options for online businesses - Antom](https://knowledge.antom.com/bkash-payment-guide-psp)
+- [সাইবার সুরক্ষা আইন, ২০২৬ (Cyber Security Act, 2026) - Laws of Bangladesh](https://bdlaws.minlaw.gov.bd/act-1710.html)

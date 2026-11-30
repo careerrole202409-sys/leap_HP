@@ -43,7 +43,7 @@ author_bio: HP业务专家团队
   印尼互联网环境相对开放，Google、Meta 产品和 WhatsApp 均可正常使用，但有若干重要的本地平台和技术考量：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 印尼市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">印尼市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 未集成 QRIS（QR 码统一标准）或本地流行的支付方式（GoPay、OVO、Dana）</li>
     <li style="margin-bottom:8px;">· 未针对移动端和中低端安卓设备优化性能 —— 印尼大量用户通过价格亲民的安卓手机上网</li>
@@ -114,10 +114,10 @@ author_bio: HP业务专家团队
   印尼设计美学受到多元文化的影响 —— 传统爪哇与巴厘岛艺术中的丰富色彩，以及现代数字品牌的全球极简趋势，共同构成印尼视觉文化的底色：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>印尼国旗色，广泛使用于品牌中传递国家认同和活力。Tokopedia（橙绿）和 Gojek（绿色）等头部本土品牌使用鲜明的颜色，推动了印尼数字品牌对大胆颜色的接受度。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>Gojek、Grab 等出行和服务平台使用绿色，建立了绿色与"便捷、可靠服务"的联想，同时绿色在印尼穆斯林文化中也有正面含义。</li>
-  <li style="margin-bottom: 12px;">🟠 <strong>橙色：</strong>Shopee 在印尼的橙色品牌几乎与"电商大促"划上等号，橙色能有效传递价值感和购买冲动。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和专业，在银行（BCA、Mandiri）和 B2B 服务中主导。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>印尼国旗色，广泛使用于品牌中传递国家认同和活力。Tokopedia（橙绿）和 Gojek（绿色）等头部本土品牌使用鲜明的颜色，推动了印尼数字品牌对大胆颜色的接受度。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>Gojek、Grab 等出行和服务平台使用绿色，建立了绿色与"便捷、可靠服务"的联想，同时绿色在印尼穆斯林文化中也有正面含义。</li>
+  <li style="margin-bottom: 12px;"><strong>橙色：</strong>Shopee 在印尼的橙色品牌几乎与"电商大促"划上等号，橙色能有效传递价值感和购买冲动。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和专业，在银行（BCA、Mandiri）和 B2B 服务中主导。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -173,36 +173,72 @@ author_bio: HP业务专家团队
   <li><strong>App 深链（Deep Link）：</strong>印尼用户高度依赖移动 App（Shopee、Tokopedia、Gojek）。若有对应的移动应用，在网站的移动端提供 App 下载入口和 App-to-Web 深链，能改善整体用户旅程。</li>
 </ul>
 
+## 如何让印尼语网站面向海外并支持多语言
+
+要让印尼语网站面向海外并支持多语言，应为每种语言设置独立网址，为马来语读者另建页面，并按照印尼的线上销售规定和关税来制作商品页面（截至2026年11月）。
+
+1. **另建马来语版：** 两种语言虽然相近，写法却有差异。例如三月，印尼语是“Maret”，马来语是“Mac”。hreflang（向Google说明各语言版本的标注）所用的语言代码也不同，印尼语为 `id`，马来语为 `ms`。
+2. **调整金额格式和支付方式：** 印尼语用点号作千位分隔符、逗号作小数点，马来语则相反。印尼电商常用电子钱包（GoPay、DANA等）和银行转账，支付方式也应一并调整。
+3. **确认上架条件：** 根据2026年6月8日起施行的2026年第19号贸易部长条例，在印尼平台上架的海外卖家必须使用通俗易懂的印尼语撰写商品说明，并标明发货国。此外，还须提交经认证的本国营业许可，以及强制性国家标准（SNI）、清真认证等证明。另外，搜索和推荐会优先展示印尼国产商品。
+4. **确认商品许可和关税：** 进口化妆品或直接销售给消费者的加工食品，须取得印尼国家药品食品监督管理局（BPOM）的流通许可。通过国际邮件或国际快递寄送的小件货物，完税价格不超过3美元免征关税，超过3美元至1,500美元原则上税率为7.5%。部分品类另有税率，如箱包、服装和鞋类为25%。
+
+如果希望从网站制作一路推进到海外获客，也可以使用连获客都能交给AI的跨境电商工具Leap。Leap的电商功能支持印尼，但支持的货币为美元、欧元和日元，不包括印尼盾，一般的支付方式为银行卡。
+
+## 常见问题（FAQ）
+
+**Q. 可以从海外向印尼消费者在线销售100美元以下的商品吗？**
+
+A. 在跨境电商平台上，除部长批准的商品外，原则上不可以。2026年第19号贸易部长条例规定，直接向印尼销售的境外成品，每件最低价格为FOB（离岸价）100美元（截至2026年11月）。该条例的适用对象还包括通过自有网站销售的“Retail Online（线上零售）”，因此通过自有网站销售时，也请向当地专业人士确认是否适用。
+
 ## 5. 总结
 
 ### 打造成功的印尼语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否使用了正确的语言代码 <code>lang="id"</code>（而非已过时的 <code>in</code>）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已了解 PSE 注册要求，并评估是否需要向 Kominfo 申请私人电子系统运营商注册？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否集成了 QRIS 或其他主流印尼本地支付方式（GoPay、OVO、Dana）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在网站显眼位置集成了 WhatsApp Business 联系入口？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在安卓中低端设备（3G/4G 移动网络）上完成了性能测试？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>若涉及食品、饮料或化妆品，是否已了解并规划清真（Halal）认证的获取流程？</span>
   </li>
 </ul>
 <p>
-  印尼市场的复杂性来自 PSE 合规要求、本地支付生态的碎片化和极度移动化的用户习惯。Leap 处理本地化基础设施，让你专注于真正重要的事 —— 赢得印尼用户的信任。
+  印尼市场的复杂性来自 PSE 合规要求、本地支付生态的碎片化和极度移动化的用户习惯。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [ind - ISO 639-3](https://iso639-3.sil.org/code/ind)
+- [msa - ISO 639-3](https://iso639-3.sil.org/code/msa)
+- [cldr-dates-full: id/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/id/ca-gregorian.json)
+- [cldr-dates-full: ms/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/ms/ca-gregorian.json)
+- [cldr-numbers-full: id/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/id/numbers.json)
+- [cldr-numbers-full: ms/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/ms/numbers.json)
+- [Perkuat Legalitas dan Daya Saing di Perniagaan Elektronik - Kementerian Perdagangan](https://www.kemendag.go.id/berita/siaran-pers/perkuat-legalitas-dan-daya-saing-di-perniagaan-elektronik-mendag-busan-ajak-pelaku-usaha-segera-miliki-nib)
+- [Peraturan Menteri Perdagangan Nomor 19 Tahun 2026 - DDTC](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-menteri-perdagangan-19-tahun-2026)
+- [インドネシア 関税制度「その他」詳細（PDF） - ジェトロ](https://www.jetro.go.jp/ext_images/jfile/country/idn/trade_03/pdfs/idn3K010_kanzeisonota.pdf)
+- [化粧品の現地輸入規則および留意点：インドネシア向け輸出 - ジェトロ](https://www.jetro.go.jp/world/qa/04A-030106.html)
+- [インドネシア医薬品食品監督庁（BPOM）、加工食品の輸入規制を解説 - ジェトロ](https://www.jetro.go.jp/biznews/2025/01/46059bd3eed82e4c.html)
+- [Payment methods in Indonesia - Antom](https://www.antom.com/markets/indonesia)

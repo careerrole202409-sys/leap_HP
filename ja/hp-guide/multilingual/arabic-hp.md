@@ -47,7 +47,7 @@ RTL対応で反転させるべき要素：
 - サイドバーの位置（左から右へ）
 - 「進む」「戻る」などの方向性を持つアイコン（矢印など）
 
-HTMLタグに `<html dir="rtl" lang="ar">` を指定し、CSSでRTL専用のスタイルを適用することが不可欠です。これを怠ると、ユーザーは「読み書きができない人が作ったサイト」という印象を抱いてしまいます。
+HTMLタグに `<html dir="rtl" lang="ar">` を指定し、CSSでは余白や位置を左右ではなく `start`・`end` で書いて、向きに合わせて反転できるようにしておくことが大切です（2026年11月時点）。これを怠ると、ユーザーは「読み書きができない人が作ったサイト」という印象を抱いてしまいます。
 
 ### 1-3. 法律とライセンス：公開前に確認すべき現地の決まり
 
@@ -133,14 +133,49 @@ font-family: "Tajawal", "Cairo", "Noto Sans Arabic", sans-serif;
 
 ---
 
+## アラビア語ホームページを海外向け・多言語にするには
+
+アラビア語ホームページを海外向け・多言語にするには、言語ごとにURLを分け、左右どちらから書く言語も同じCSSで表示できる作りにし、数字の表記を国ごとに決めます（2026年11月時点）。
+
+1. **言語ごとにURLを分ける**：Googleは、言語のバージョンごとに異なるURLを使い、hreflang（言語別のページを検索エンジンに伝える指定）で示すことを勧めています。言語を推測した自動リダイレクトは避け、ほかの言語版へのリンクを置きます。
+2. **レイアウトを1つのCSSで共用する**：W3C（Webの標準化団体）は、文字の向きをCSSではなくHTMLの `dir` 属性で指定し、余白や位置は左右ではなく `start`・`end` で書くことを勧めています。向きを変えても、CSSを書き直さずに済みます。
+3. **混在する文字を囲む**：アラビア語の文中に英語のブランド名・型番・URLが入ると、並び順が崩れることがあります。プログラムで差し込む文字は、`<bdi>` か `dir="auto"` を付けた要素で囲みます。
+4. **数字の表記を国別に決める**：本記事でNode.js 24の `Intl.NumberFormat` に1234を渡して試すと、`ar-SA`（サウジアラビア）と `ar-EG`（エジプト）は「١٬٢٣٤」、`ar-AE`（UAE）は「1,234」と表示されました。既定の表記が国で違うため、対象国に合わせてサイト内でそろえます。
+5. **言語の切り替えに国旗を使わない**：国旗は国を表し、言語を表しません。同じ言語を使う国は多いため、「العربية」のようにその言語の名前で示します。
+
+サイト制作と海外集客をまとめて進める方法の1つに、集客までAIに任せられる越境ECツールのLeapがあります。ただし、LeapのEC機能の対応国（主要22カ国）にアラブ諸国は含まれていません。
+
+---
+
+## よくある質問
+
+**Q. アラビア語圏で商品を販売する場合、ページは国ごとに分けるべきですか？**
+
+A. 価格・配送・販売条件が国によって違う場合は分け、同じなら国を指定しないアラビア語（hreflangは `ar`）の1ページで始めるのが現実的です。国別に分けるときは、`ar-SA`（サウジアラビア）や `ar-AE`（UAE）のように言語・国の順で指定し、ページ同士を相互に参照させます。Googleは、地域を特定できない人のために、国を指定しない `ar` のページも用意するよう勧めています。販売を始める前に、使うECツールがその国への販売に対応しているかも確かめてください。
+
+---
+
 ## 5. まとめ
 
 ### アラビア語ホームページ制作で成功するためのチェックリスト
 
-- ✔ htmlタグに `dir="rtl"` を設定し、レイアウト全体を左右反転させたか？
-- ✔ アラビア語はMSA（現代標準アラビア語）で正しく翻訳されているか？
-- ✔ 画像や表現に文化的・宗教的なタブー（露出、アルコール等）が含まれていないか？
-- ✔ アラビア語に適したWebフォントを使用し、文字サイズを十分に大きくしたか？
-- ✔ 問い合わせ手段として、現地で主流のWhatsAppへの導線を確保したか？
+- htmlタグに `dir="rtl"` を設定し、レイアウト全体を左右反転させたか？
+- アラビア語はMSA（現代標準アラビア語）で正しく翻訳されているか？
+- 画像や表現に文化的・宗教的なタブー（露出、アルコール等）が含まれていないか？
+- アラビア語に適したWebフォントを使用し、文字サイズを十分に大きくしたか？
+- 問い合わせ手段として、現地で主流のWhatsAppへの導線を確保したか？
 
-アラビア語のRTL対応は、既存のサイトを修正しようとすると膨大な工数がかかります。しかし、Leapの多言語エンジンを利用すれば、ボタン一つでRTLレイアウトへの切り替えと、最適なアラビア語タイポグラフィの適用が可能です。
+アラビア語のRTL対応は、既存のサイトを修正しようとすると膨大な工数がかかります。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [Arabic & Persian Layout Requirements - W3C](https://www.w3.org/TR/alreq/)
+- [cldr-numbers-full - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)

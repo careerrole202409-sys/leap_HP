@@ -27,11 +27,11 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 ## 1. ネット環境と現地のルールを把握する
 
-### 1-1. 直訳の罠とMarathish文化 — 日常語で書く
+### 1-1. 直訳の落とし穴とMarathish文化 — 日常語で書く
 
 マラーティー語はヒンディー語と同じ**「デーヴァナーガリー文字（Devanagari）」**を使用して表記されます。
 
-- **直訳の罠（サンスクリット化）：** 翻訳ツールを使うと、日常では使われない硬すぎるサンスクリット語由来の単語に変換されることが多く、現地のユーザーには「不自然で機械的」な印象を与えます。必ず現地のネイティブによる「日常的に使われる自然な表現」への調整が必要です。
+- **直訳の落とし穴（サンスクリット化）：** 翻訳ツールを使うと、日常では使われない硬すぎるサンスクリット語由来の単語に変換されることが多く、現地のユーザーには「不自然で機械的」な印象を与えます。必ず現地のネイティブによる「日常的に使われる自然な表現」への調整が必要です。
 - **英語との併記（Hinglish/Marathish）：** インドのWebサイトでは、技術用語やブランド名を無理にマラーティー語に翻訳せず、英語（アルファベット）のまま残すか、英語ベースの造語を使うのが一般的なカルチャーです。
 
 ### 1-2. 規制なし・チャンスあり — ただし言語切り替えボタンを忘れずに
@@ -73,7 +73,7 @@ GoogleやSNSの埋め込みは全く問題ありません。むしろ、YouTube�
 
 インド人は動画コンテンツやリッチな画像を好みますが、ムンバイなどの大都市を一歩出ると、ネットワーク環境（特に4G/5Gの安定性）にばらつきが出ます。
 
-リッチな表現を取り入れつつも、Core Web Vitals（LCP, FID, CLS）の指標を満たすよう、画像のWebP化、ブラウザキャッシュの活用、不要なJavaScriptの遅延読み込みなど、Googleの推奨する表示速度最適化を徹底してください。
+リッチな表現を取り入れつつも、Core Web Vitals（LCP, INP, CLS。2026年11月時点）の指標を満たすよう、画像のWebP化、ブラウザキャッシュの活用、不要なJavaScriptの遅延読み込みなど、Googleの推奨する表示速度最適化を徹底してください。
 
 ---
 
@@ -125,6 +125,28 @@ UIデザインは完全にスマートフォン画面（特にAndroid端末）�
 
 ---
 
+## マラーティー語ホームページを海外向け・多言語にするには
+
+マラーティー語ホームページを海外向け・多言語にするには、同じ文字を使うヒンディー語版や英語版とURLを分け、価格の表記・決済・通関・商品表示をインド向けに整えます（2026年11月時点）。
+
+1. **言語ごとにURLを分ける**：マラーティー語は `mr`、ヒンディー語は `hi`、インド向けの英語は `en-IN` とし、hreflang（言語別ページの指定）で相互に参照させます。Googleはlang属性ではなく表示内容から言語を判断するため、メニューだけでなく本文も翻訳します。題名も本文と同じ言語・文字で書きます。
+2. **価格の数字をそろえる**：本記事でNode.js 24に1234567ルピーを渡すと、`hi-IN` は「₹12,34,567.00」、`mr-IN` は「₹१,२३४,५६७.००」で、数字も桁区切りも変わりました。Googleのインド向け資料は、英語の数字とラーク（10万）の桁区切りを勧めています。
+3. **決済手段を確かめる**：UPIの可否は決済会社に確かめます。StripeのUPIの対応国に日本はありません。
+4. **購入者の通関手続きを案内する**：インド税関によると、個人の宅配便での輸入にも関税などがかかり、Aadhaarやパスポートなどの本人確認書類が必要です。商用ならIEC（輸出入業者コード）も必須です。
+5. **輸入品の表示を用意する**：ジェトロによると、輸入品の小売包装には輸入業者名、正味数量、最大小売価格（MRP）などの表示義務があります。2026年7月からは、EC事業者に、輸入品を原産国で検索・並べ替えできる機能も義務付けられました。対象かは専門家に確かめます。
+
+制作と集客をまとめて進めるなら、集客までAIに任せられる越境ECツールのLeapがあります。インドは販売の対応国ですが、決済はクレジットカード、通貨は米ドル・ユーロ・日本円です。
+
+---
+
+## よくある質問
+
+**Q. インドに販売するなら、マラーティー語と英語のどちらのサイトを先に作るべきですか？**
+
+A. インド全体に販売するなら英語版を先に作り、マハラシュトラ州の顧客を増やしたい段階でマラーティー語版を足すのがおすすめです。英語版は、インド以外の国の読者にも使えます。マラーティー語版は、よく見られる商品ページ、配送と返品の案内、決済画面の文言から始めると、翻訳の量を抑えられます。
+
+---
+
 ## 5. まとめ
 
 ### マラーティー語ホームページ制作で成功するためのチェックリスト
@@ -135,4 +157,19 @@ UIデザインは完全にスマートフォン画面（特にAndroid端末）�
 - 問い合わせのハードルを下げる「WhatsAppボタン」や「電話発信リンク」を設置しているか？
 - 決済にUPIが含まれているか、またはローカルな信頼材料（住所など）が明記されているか？
 
-これらを一から構築・調整するには、インド特有の技術的・文化的な専門知識が必要です。しかし、Leapを使えば、デーヴァナーガリー文字に最適化されたフォント設定や、モバイルファーストな多言語Webサイトを最初からスムーズに作成できます。
+これらを一から構築・調整するには、インド特有の技術的・文化的な専門知識が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Google 検索結果のタイトルリンクの変更 - Google 検索セントラル](https://developers.google.com/search/docs/appearance/title-link?hl=ja)
+- [App and website localization for Indian users (PDF) - Think with Google](https://thinkwithgoogle.com/_qs/documents/13326/App_and_website_localization_for_Indian_users.pdf)
+- [cldr-json: Marathi and Hindi numbers - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [UPI 支払い - Stripe ドキュメント](https://docs.stripe.com/payments/upi)
+- [FAQ – Import of Gifts and Personal Imports through Courier (PDF) - Chennai Customs](https://chennaicustoms.gov.in/wp-content/uploads/2025/10/Faq.pdf)
+- [貿易管理制度 | インド - ジェトロ](https://www.jetro.go.jp/world/asia/in/trade_02.html)
+- [Legal Metrology (Packaged Commodities) Amendment Rules, 2026, The Gazette of India (PDF) - Fox Mandal](https://foxmandal.in/wp-content/uploads/2026/02/Legal-Metrology-Packaged-Commodities-Amendment-Rules-2026.pdf)
+- [Web Vitals - web.dev](https://web.dev/articles/vitals)

@@ -63,7 +63,22 @@ One important caveat from the same freee support page: this integration does not
 
 For inventory tracking, freee's individual plan includes an inventory count feature under the "Tax Filing" menu, where you enter your closing inventory value. The following year's opening inventory is then carried forward automatically from the prior year's closing figure — once you get the process right once, the annual bookkeeping burden gets lighter from there.
 
-Day-to-day tasks like product registration, inventory updates, and fee bookkeeping are less glamorous than building the store itself — and they're easy to put off. But getting this operational groundwork right is exactly what it takes to keep an e-commerce business running over the long term. Leap's AI E-Commerce Agent is built around the idea that AI can support everything from building a store to the ongoing operational work that follows, including the kind of day-to-day bookkeeping and operational efficiency work that every store has to deal with eventually.
+Day-to-day tasks like product registration, inventory updates, and fee bookkeeping are less glamorous than building the store itself — and they're easy to put off. But getting this operational groundwork right is exactly what it takes to keep an e-commerce business running over the long term. With Leap, a cross-border ecommerce tool that lets AI handle marketing too, you can add and edit products and manage inventory through chat and forms.
+
+## Tax Filing and Consumption Tax When You Also Sell Overseas
+
+When you sell overseas with BASE, the consumption tax treatment depends on whether you use Easy Overseas Sales (かんたん海外販売) or ship directly to buyers abroad (all details as of November 2026). For income tax, include both kinds of sales in your revenue and deduct fees and other necessary expenses.
+
+1. **Treat Easy Overseas Sales as domestic sales.** The buyer on the order is want.jp, an agency in Japan, and the order is handled the same way as a domestic one. Your purchase costs and so on therefore aren't eligible for a consumption tax refund.
+2. **Book the 5% usage fee.** 5% of the order total (product price plus domestic shipping) is deducted from your sales along with the payment processing and service fees. Check the amount on the お金 (Money) page of your dashboard.
+3. **Direct shipments qualify for the export exemption.** When a taxable business sells goods by exporting them from Japan, consumption tax is exempted.
+4. **Keep proof of export for seven years.** For postal items worth more than ¥200,000 each, you need the export permit. For parcels and EMS worth ¥200,000 or less, you need Japan Post's proof of acceptance and a copy of the shipping label or similar document. For non-postal cargo that requires an export permit, keep the permit.
+5. **Deduct the consumption tax on your purchases.** Even for exports, you can deduct the tax included in purchases and expenses on your return. As a rule, you need to keep your books and qualified invoices or equivalent documents.
+6. **Count export sales toward the ¥10 million threshold.** If taxable sales for the year before last were ¥10 million or less, you are, as a rule, a tax-exempt business. Those taxable sales include tax-exempt sales such as exports. You can file a notification to become a taxable business, but as a rule you can't switch back for two years.
+
+Even if you display foreign currencies with the English and foreign currency app (英語・外貨対応 App), buyers pay in Japanese yen. Stock meant for overseas buyers also belongs in your inventory if you're holding it on December 31. Recording domestic sales, agency sales, and direct shipments separately makes year-end totals easier to work out.
+
+If you want to handle the overseas site and marketing in one place, another option is Leap, a cross-border ecommerce tool that lets AI handle marketing too.
 
 ## FAQ
 
@@ -79,17 +94,33 @@ A. Filing without taking a physical inventory count isn't advisable. You need to
 
 A. Without a filing, the last purchase cost method is applied automatically. If you want to use a different method, such as FIFO or weighted average, you need to file a "Notification of Inventory Valuation Method" with the tax office, generally by the filing deadline for the year your business started.
 
+**Q. Can I get a consumption tax refund on overseas sales through BASE?**
+
+A. Not for Easy Overseas Sales orders. These are domestic sales contracts in which an agency in Japan places the order, so your purchase costs and so on aren't eligible for a consumption tax refund. If you ship directly overseas and are a taxable business, the tax on your purchases that can't be fully offset against the tax on your sales is refunded through your tax return (as of November 2026). The simplified tax system and the 20% special rule set the deduction based on the tax on your sales, so you can't get a refund based on the actual tax on your purchases. Tax-exempt businesses can't get a refund either. A refund return must include the "Statement Regarding Consumption Tax Refund Returns" (消費税の還付申告に関する明細書), and the deadline for sole proprietors is, as a rule, March 31 of the following year. If you're unsure, check with a tax accountant or the tax office.
+
 ## Summary and Key Takeaway
 
 The question of how to book BASE's fees comes down to a fairly simple rule: record them as a payment handling expense, and record sales at the gross amount rather than netting it against fees. But the part of tax filing that actually trips up product sellers is the year-end inventory count — how you handle unsold stock. Focus too much on fee bookkeeping, and it's easy to overlook the inventory count, which actually has a bigger effect on your overall income calculation. Running a store and generating sales is one thing; putting that income into a state where it can be correctly reported as taxable income is a separate task. The unglamorous work of monthly bookkeeping and a careful year-end count is what gives a business the footing to keep running long-term.
 
 For more on this, see our guide on when to switch to BASE's Growth plan from an inventory strategy perspective.
 
-[Leap E-Commerce Guide Blog](https://www.leap.site/en/blog)  
-[Request a Demo or Consultation](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
 - [BASE Pricing Plans - BASE official](https://thebase.com/price)
 - [Individual: Recording Your Remaining Inventory Balance - freee Accounting Help](https://support.freee.co.jp/hc/ja/articles/202849130)
 - [About the BASE Integration - freee Support](https://support.freee.co.jp/hc/ja/articles/203274964)
+- [No. 6551 Tax Exemption for Export Transactions (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6551.htm)
+- [No. 6501 Exemption from Consumption Tax Liability (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm)
+- [No. 6613 Tax-Exempt Businesses and Refunds of Input Tax (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6613.htm)
+- [No. 6505 Simplified Tax System (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6505.htm)
+- [Overview of the 20% Special Rule (Japanese) - National Tax Agency](https://www.nta.go.jp/publication/pamph/shohi/kaisei/202304/01.htm)
+- [No. 6601 Filing and Payment (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6601.htm)
+- [Taxable Sales in the Base Period (Japanese) - National Tax Agency](https://www.keisan.nta.go.jp/r7yokuaru_sp/socat4/scid1963.html)
+- [Closing Inventory of Merchandise (Japanese) - National Tax Agency](https://www.keisan.nta.go.jp/r7yokuaru/aoiroshinkoku/uriagegenka/uriagegenka/kimatsushohin.html)
+- [No. 1350 How Business Income Is Taxed (Japanese) - National Tax Agency](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1350.htm)
+- [About Easy Overseas Sales (Japanese) - BASE Help](https://help.thebase.in/hc/ja/articles/52804478331929)
+- [Checking and shipping Easy Overseas Sales orders (Japanese) - BASE Help](https://help.thebase.in/hc/ja/articles/52804505173657)
+- [Can I ship products overseas? (Japanese) - BASE Help](https://help.thebase.in/hc/ja/articles/206418881)
+- [English and foreign currency app (Japanese) - BASE Help](https://help.thebase.in/hc/ja/articles/206417601)

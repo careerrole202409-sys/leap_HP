@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   Brazil and Portugal operate open internet environments with standard platform access. Brazil-specific technical considerations:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common technical issues for Portuguese-language websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common technical issues for Portuguese-language websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Accepting only international cards — the majority of Brazilian online purchases use Pix or Boleto Bancário, not credit/debit cards</li>
     <li style="margin-bottom:8px;">· Servers in Europe serving Brazilian users without a CDN — Brazil-to-Europe latency is high (120–180ms), creating noticeably slow experiences</li>
@@ -100,7 +100,7 @@ author_bio: Expert team for global business
 </p>
 <ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
   <li><strong>Brazil:</strong> AWS São Paulo (sa-east-1) is the standard choice for Brazil-focused deployments. It's AWS's only South American region and delivers sub-10ms latency to São Paulo and Rio users. A CDN with Brazil PoPs (Cloudflare has São Paulo and Rio de Janeiro) is important for reaching Northern and Northeastern Brazil users efficiently. Google Cloud also has a São Paulo region.</li>
-  <li><strong>Portugal (EU):</strong> AWS Lisbon (eu-south-1) — AWS opened a Lisbon region in 2023, making it the natural choice for Portugal-focused sites. Paris (eu-west-3) or Ireland (eu-west-1) are viable fallbacks. GDPR data residency expectations make EU-hosted servers strongly preferred.</li>
+  <li><strong>Portugal (EU):</strong> AWS has no region in Portugal (as of November 2026; eu-south-1 is Milan). Spain (eu-south-2), Paris (eu-west-3) or Ireland (eu-west-1) are the practical options. GDPR data residency expectations make EU-hosted servers strongly preferred.</li>
 </ul>
 <p>
   Domain choice: <code>.com.br</code> is strongly preferred for Brazil-focused businesses — it signals local presence and boosts SEO for Brazilian searches. <code>.pt</code> is the equivalent for Portugal (requires EU/EEA presence). <code>.com</code> is universally accepted for international positioning.
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Color preferences differ meaningfully between Brazil and Portugal:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow and green (Brazil):</strong> The Brazilian flag's yellow and green are strongly associated with national identity — used extensively in marketing during World Cup and national holidays. Vibrant, warm colors resonate with Brazilian audiences.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue (Portugal):</strong> The Portuguese flag's blue and white give blue a strong cultural resonance. Portuguese digital design trends toward more measured, European palette conventions — similar to Spain and other Western European markets.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red (both):</strong> Energy, urgency, and action. Effective for CTAs in both markets. Associated with passion (in Brazilian culture) and the Portuguese flag's red.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Nature and growth broadly. In Brazil, green carries strong national flag associations alongside yellow.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow and green (Brazil):</strong> The Brazilian flag's yellow and green are strongly associated with national identity — used extensively in marketing during World Cup and national holidays. Vibrant, warm colors resonate with Brazilian audiences.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue (Portugal):</strong> Portuguese digital design trends toward more measured, European palette conventions — similar to Spain and other Western European markets.</li>
+  <li style="margin-bottom: 12px;"><strong>Red (both):</strong> Energy, urgency, and action. Effective for CTAs in both markets. Associated with passion (in Brazilian culture) and the Portuguese flag's red.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Nature and growth broadly. In Brazil, green carries strong national flag associations alongside yellow.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,36 +173,75 @@ author_bio: Expert team for global business
   <li><strong>Performance:</strong> São Paulo and Rio users have fast connections; Northern/Northeastern Brazil has slower mobile networks. Target sub-3 second load times across the Brazilian mobile range.</li>
 </ul>
 
+## How to Take a Portuguese Website International and Multilingual
+
+To take a Portuguese website international and multilingual, separate your Brazil and Portugal versions and adapt formats, payments and tax information to each country (all details below are as of November 2026).
+
+1. **Choose a generic page too.** Google recommends also providing a generic URL for users whose region can't be identified. Tag it `pt` in hreflang.
+2. **Label the switcher in words.** Write "Português (Brasil)" and so on. The W3C notes that flags do not represent languages.
+3. **Adapt prices and layout width.** Show prices in reais and euros. In CLDR (Unicode's locale format data), they look like "R$ 1.234,56" and "1234,56 €". Portuguese text tends to run longer than English, so leave extra room in buttons.
+4. **Choose payment methods.** With a Stripe account in Japan, you can accept Portugal's MB WAY, but not Pix or Multibanco. Installment payments are also common in Brazil.
+5. **Check form fields and import conditions.** For Brazilian addresses, include fields such as CEP (postal code) and bairro (neighborhood). Shipping labels must show the recipient's CPF (individual taxpayer number, or a passport number for foreign nationals without one), and some products need prior authorization.
+6. **Brazil's taxes.** For purchases up to US$3,000, import tax is 60% of the total of product, shipping and insurance. On sites certified under Remessa Conforme, a program run by Brazil's Receita Federal, it is 0% up to US$50, and 60% minus US$30 above that. ICMS (state tax on goods and services) applies as well.
+7. **Portugal's taxes.** For consumer distance sales in consignments of up to €150, the EU in principle charges a €3 customs duty per item, such as goods sharing the same tariff classification (until July 1, 2028). Since November 1, a handling fee of €2 per item has also applied, whatever the value. VAT is due on top.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, includes Brazil among its main supported countries, but not Portugal. Its currencies are USD, EUR and JPY.
+
+## FAQ
+
+**Q. Can one Portuguese website sell to both Brazil and Portugal?**
+
+A. Yes, but we recommend separate pages. Besides the wording, the currency (reais and euros), payment methods and tax information all differ. Build the page for your main market first, then add one for the other country with its own wording, prices, shipping and tax information.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Portuguese Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you chosen Brazilian Portuguese (pt-BR) or European Portuguese (pt-PT) consistently, and set up hreflang if serving both?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>For Brazil: have you integrated Pix (and optionally Boleto) as primary payment methods alongside WhatsApp Business?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you implemented LGPD-compliant data processing consent and a Portuguese-language privacy policy?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>For Portugal: is your cookie consent banner GDPR-compliant?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
-    <span>Are you hosted in AWS São Paulo for Brazil or AWS Lisbon for Portugal — with a CDN for consistent delivery?</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
+    <span>Are you hosted in AWS São Paulo for Brazil or a nearby EU region for Portugal — with a CDN for consistent delivery?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the site render correctly and load quickly in WhatsApp's in-app browser (for Brazil)?</span>
   </li>
 </ul>
 <p>
-  The pt-BR / pt-PT split, Brazil's unique payment ecosystem (Pix, Boleto), and LGPD compliance requirements make Portuguese websites significantly more complex than they appear. Leap handles the localization infrastructure and payment integration — so your Portuguese website works correctly from the start in both Brazil and Portugal.
+  The pt-BR / pt-PT split, Brazil's unique payment ecosystem (Pix, Boleto), and LGPD compliance requirements make Portuguese websites significantly more complex than they appear.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [CLDR numbers (Portuguese, Brazil) - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt/numbers.json)
+- [CLDR numbers (Portuguese, Portugal) - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt-PT/numbers.json)
+- [Pix payments - Stripe Documentation](https://docs.stripe.com/payments/pix)
+- [Multibanco payments - Stripe Documentation](https://docs.stripe.com/payments/multibanco)
+- [MB WAY payments - Stripe Documentation](https://docs.stripe.com/payments/mb-way)
+- [Cross-border e-commerce in Brazil - JETRO (Japanese)](https://www.jetro.go.jp/world/qa/SP-241201.html)
+- [Quanto vou pagar de impostos? - Receita Federal (Brazil, Portuguese)](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quanto-pagarei-de-imposto)
+- [Fim da 'taxa das blusinhas' para compras até US$ 50 agora é lei - Câmara dos Deputados (Brazil, Portuguese)](https://camara.leg.br/noticias/1304183-fim-da-taxa-das-blusinhas-para-compras-ate-us-50-agora-e-lei)
+- [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [Ensuring fairness and safety: €3 customs duty for low-value parcels - European Commission](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- [The temporary EUR 3 customs duty and the Union handling fee: Guidance for Member States and Trade - European Commission (PDF)](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)
+- [AWS Regions - AWS Documentation](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html)

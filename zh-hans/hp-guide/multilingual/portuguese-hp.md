@@ -45,9 +45,9 @@ author_bio: HP业务专家团队
   巴西及葡萄牙语市场均处于开放的互联网环境，主要技术考量集中在<strong>移动端性能</strong>和<strong>本地支付集成</strong>上：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 巴西市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">巴西市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
-    <li style="margin-bottom:8px;">· 未集成 Pix —— 巴西主流即时支付系统，2021 年上线后已成为最常用支付方式之一</li>
+    <li style="margin-bottom:8px;">· 未集成 Pix —— 巴西主流即时支付系统，2020 年上线，现（截至2026年11月）已成为最常用支付方式之一</li>
     <li style="margin-bottom:8px;">· 未集成分期付款选项（parcelamento）—— 巴西消费者习惯于分多期（通常 6–12 期）完成大额购买</li>
     <li>· 页面在安卓中端机+移动网络下加载缓慢 —— 巴西大量用户通过价格亲民的安卓设备上网</li>
   </ul>
@@ -116,10 +116,10 @@ author_bio: HP业务专家团队
   巴西设计美学充满活力，偏向鲜明、对比强烈的配色，这与巴西文化中对表达和庆典的热情一脉相承：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色与黄色：</strong>巴西国旗色，在国内品牌中广泛使用，传递真实性和国家认同。这两种颜色在巴西节日和促销活动中几乎无处不在。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和专业，是巴西金融服务、科技和 B2B 品牌的主导色。努班克（Nubank）的紫色成为巴西金融科技的代表色，表明巴西市场欢迎突破传统的品牌颜色。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>热情与紧迫感，常用于促销 CTA 和零售。在巴西文化中，红色同时具有喜庆联想。</li>
-  <li style="margin-bottom: 12px;">🌈 <strong>大胆的对比色方案：</strong>巴西市场对视觉大胆、对比鲜明的配色方案接受度很高，这在更保守的欧洲市场可能显得过于强烈。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色与黄色：</strong>巴西国旗色，在国内品牌中广泛使用，传递真实性和国家认同。这两种颜色在巴西节日和促销活动中几乎无处不在。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和专业，是巴西金融服务、科技和 B2B 品牌的主导色。努班克（Nubank）的紫色成为巴西金融科技的代表色，表明巴西市场欢迎突破传统的品牌颜色。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>热情与紧迫感，常用于促销 CTA 和零售。在巴西文化中，红色同时具有喜庆联想。</li>
+  <li style="margin-bottom: 12px;"><strong>大胆的对比色方案：</strong>巴西市场对视觉大胆、对比鲜明的配色方案接受度很高，这在更保守的欧洲市场可能显得过于强烈。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -175,36 +175,74 @@ author_bio: HP业务专家团队
   <li><strong>Pix 支付集成：</strong>Pix 是巴西中央银行推出的即时支付系统，现在是巴西最常用的支付方式，全天候即时到账、免手续费，对电商结账流程的移动端实现至关重要。</li>
 </ul>
 
+## 葡萄牙语网站如何面向海外并实现多语言
+
+要让葡萄牙语网站面向海外并实现多语言，需要把巴西版和葡萄牙版分开，让价格写法、支付方式和税费说明符合各国情况（以下内容截至2026年11月）。
+
+1. **另外确定一个通用页面**：Google建议同时为无法确定地区的用户提供通用URL。其hreflang设为`pt`。
+2. **切换菜单用文字标明**：写成“Português (Brasil)”等。W3C指出，国旗并不代表语言。
+3. **调整价格和版面宽度**：价格分别用雷亚尔和欧元标示。根据CLDR（Unicode的各地区格式数据），写法是“R$ 1.234,56”和“1234,56 €”。葡萄牙语译文往往比英语长，按钮宽度要留有余地。
+4. **选择支付方式**：日本的Stripe账户可以使用葡萄牙的MB WAY，但不支持Pix和Multibanco。在巴西，分期付款也很普遍。
+5. **确认输入栏和进口条件**：巴西的地址栏要设置CEP（邮政编码）和bairro（街区）等项目。运单必须填写收件人的CPF（个人纳税人号码；没有CPF的外国人填写护照号码），部分商品还需事先获得许可。
+6. **巴西的税费**：购买金额在3,000美元以内时，进口税为商品、运费和保险费合计的60%。在巴西联邦税务局Remessa Conforme制度的认证网站上购买时，50美元以内为0%，超过50美元为60%再减去30美元。此外还需缴纳ICMS（商品流通服务税）。
+7. **葡萄牙的税费**：在欧盟，面向个人的远程销售中，150欧元以下的包裹原则上按品目（税则分类相同的商品等）每个征收3欧元关税（至2028年7月1日）。自11月1日起，无论金额多少，每个品目还要收取2欧元手续费。另外还需缴纳增值税。
+
+连获客都能交给AI的跨境电商工具Leap的主要支持国家包含巴西，但不包含葡萄牙。支持的货币为美元、欧元和日元。
+
+## 常见问题（FAQ）
+
+**Q. 一个葡萄牙语网站，可以同时向巴西和葡萄牙销售吗？**
+
+A. 可以，但建议把页面分开。除了用词，货币（雷亚尔和欧元）、支付方式和税费说明也各不相同。请先做好主力国家的页面，再为另一个国家增加用词、价格、运费和税费说明都与之相符的页面。
+
 ## 5. 总结
 
 ### 打造成功的葡萄牙语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否为目标市场选择了正确的变体（巴西用 pt-BR，葡萄牙用 pt-PT）并设置了正确的 <code>lang</code> 属性？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>面向巴西受众，是否在网站醒目位置集成了 WhatsApp Business 联系按钮？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>面向巴西消费者销售时，是否已集成 Pix 支付，并在产品页展示分期付款（parcelamento）选项？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>巴西隐私政策是否符合 LGPD 要求，且以 pt-BR 呈现？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在安卓中端设备和移动网络环境下完成了性能测试？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>若同时服务巴西和葡萄牙受众，是否已配置 hreflang 标签？</span>
   </li>
 </ul>
 <p>
-  巴西市场的技术复杂性 —— Pix 集成、LGPD 合规、WhatsApp Business 配置和移动端性能优化 —— 叠加在一起需要相当的前期工作量。Leap 处理本地化基础设施，让你从第一天起就能正确服务巴西受众。
+  巴西市场的技术复杂性 —— Pix 集成、LGPD 合规、WhatsApp Business 配置和移动端性能优化 —— 叠加在一起需要相当的前期工作量。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-CN)
+- [Indicating the language of a link destination - W3C（英语）](https://www.w3.org/International/questions/qa-link-lang)
+- [CLDR numbers（葡萄牙语·巴西） - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt/numbers.json)
+- [CLDR numbers（葡萄牙语·葡萄牙） - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt-PT/numbers.json)
+- [Pix 支付 - Stripe 文档](https://docs.stripe.com/payments/pix?locale=zh-CN)
+- [Multibanco payments - Stripe 文档](https://docs.stripe.com/payments/multibanco?locale=zh-CN)
+- [MB WAY payments - Stripe 文档](https://docs.stripe.com/payments/mb-way?locale=zh-CN)
+- [巴西跨境电商概要 - 日本贸易振兴机构（JETRO，日语）](https://www.jetro.go.jp/world/qa/SP-241201.html)
+- [Quanto vou pagar de impostos? - Receita Federal（巴西联邦税务局，葡萄牙语）](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quanto-pagarei-de-imposto)
+- [Fim da 'taxa das blusinhas' para compras até US$ 50 agora é lei - Câmara dos Deputados（巴西众议院，葡萄牙语）](https://camara.leg.br/noticias/1304183-fim-da-taxa-das-blusinhas-para-compras-ate-us-50-agora-e-lei)
+- [EU Customs Reform - European Commission（英语）](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [Ensuring fairness and safety: €3 customs duty for low-value parcels - European Commission（英语）](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- [The temporary EUR 3 customs duty and the Union handling fee: Guidance for Member States and Trade - European Commission (PDF)（英语）](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)

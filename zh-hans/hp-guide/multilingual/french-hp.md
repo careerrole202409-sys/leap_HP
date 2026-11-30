@@ -46,7 +46,7 @@ author_bio: HP业务专家团队
   法国及法语欧盟市场是开放的互联网环境，但有若干特定技术和法规注意事项：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 法语市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">法语市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Cookie 同意横幅缺失或不合规 —— 法国 CNIL 执法积极，罚款力度大</li>
     <li style="margin-bottom:8px;">· 法语特有的排版错误：! ? ; : « » 前缺少不间断空格（法语排版规则要求这些标点前有空格）</li>
@@ -117,10 +117,10 @@ author_bio: HP业务专家团队
   法国设计美学强调精致、克制和质感，而非视觉过载：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色、白色与中性色系：</strong>优雅与极简是法国核心设计价值。香奈儿、爱马仕、路易威登等奢侈品牌塑造了一种推崇克制的设计文化。干净的背景配以极少的色彩，比浓烈鲜艳的方案更被认为是高品质的体现。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>深蓝与海军蓝：</strong>信任、传统与机构公信力。三色旗（蓝白红）的联想使蓝色在法国特别有共鸣，常见于金融、政府和专业服务领域。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>金色点缀：</strong>优质品质与历史传承，在奢侈品、酒店和工匠产品语境中效果良好。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>热情与活力，同时承载法国国家认同（三色旗），在零售、食品和促销语境中广泛使用。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色、白色与中性色系：</strong>优雅与极简是法国核心设计价值。香奈儿、爱马仕、路易威登等奢侈品牌塑造了一种推崇克制的设计文化。干净的背景配以极少的色彩，比浓烈鲜艳的方案更被认为是高品质的体现。</li>
+  <li style="margin-bottom: 12px;"><strong>深蓝与海军蓝：</strong>信任、传统与机构公信力。三色旗（蓝白红）的联想使蓝色在法国特别有共鸣，常见于金融、政府和专业服务领域。</li>
+  <li style="margin-bottom: 12px;"><strong>金色点缀：</strong>优质品质与历史传承，在奢侈品、酒店和工匠产品语境中效果良好。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>热情与活力，同时承载法国国家认同（三色旗），在零售、食品和促销语境中广泛使用。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -177,36 +177,70 @@ author_bio: HP业务专家团队
   <li><strong>法语非洲移动端：</strong>在法语非洲，移动端绝对主导（往往是唯一的上网方式），移动网速较慢，轻量化页面是服务塞内加尔、科特迪瓦等市场受众的必要条件。</li>
 </ul>
 
+## 法语网站如何面向海外并实现多语言
+
+要让法语网站面向海外并实现多语言，不要笼统地按“法语区”来考虑，而要按“国家＋语言”的组合规划页面（以下内容截至2026年11月）。
+
+1. **确认各国使用的语言**：比利时的国家语言是荷兰语、法语和德语，瑞士是德语、法语、意大利语和罗曼什语，加拿大的官方语言是英语和法语。
+2. **只为价格或配送条件不同的国家单独建页面**：Google还建议为其他地区的法语读者提供一个通用的`fr`页面。
+3. **hreflang先写语言，并相互指定**：面向比利时的法语应写`fr-BE`。如果只写`be`，指定的就是白俄罗斯语。如果页面没有互相引用，Google会忽略这些标签。
+4. **不要自动切换语言**：Google建议避免根据推测的语言自动重定向，而是放置指向其他语言版本的链接。
+5. **使货币、金额写法和支付方式符合当地习惯**：法国和比利时使用欧元，瑞士使用瑞士法郎，加拿大使用加元。在Unicode的地区数据中，金额在法国写作“1 234,56”，在瑞士法语中写作“1'234.56”。比利时消费者最喜欢的支付方式是Bancontact。
+6. **分别说明税费**：法国和比利时是欧盟成员国，瑞士和加拿大不是。欧盟已于2026年7月1日取消150欧元以下包裹的关税豁免。
+7. **确认魁北克省的规定**：魁北克省要求在省内经营的企业提供法语版的商品目录和网站。如果从海外销售，是否适用请向专业人士确认。
+
+连获客都能交给AI的跨境电商工具Leap的主要支持国家包含法国和加拿大，但不包含比利时和瑞士。支持的货币为美元、欧元和日元。
+
+## 常见问题（FAQ）
+
+**Q. 面向法国和加拿大，可以共用一个法语网站吗？**
+
+A. 起步时可以共用，但如果要在加拿大认真开展销售，分开更稳妥。同样是法语，法国和加拿大的词汇和表达有所不同，货币也分别是欧元和加元。分开后的页面，请将hreflang设置为`fr-FR`和`fr-CA`。
+
 ## 5. 总结
 
 ### 打造成功的法语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>法语文案的语气是否正确（法国 B2B 用 <em>vous</em>，魁北克使用适当变体），并经过母语人士审校？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已部署符合 CNIL 要求的 Cookie 横幅，"全部拒绝"选项与"全部接受"同等便捷（单击可完成）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>URL 中的重音字符（é、è、à 等）是否已正确编码，避免链接失效？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>若同时服务法国法语和魁北克法语受众，是否已配置 hreflang 标签？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>向法国消费者销售时，是否已确认符合 14 天退货权和合同前信息披露的要求？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否使用了 <code>.fr</code> 域名或欧盟托管服务器，以获得法国 SEO 和合规优势？</span>
   </li>
 </ul>
 <p>
-  CNIL 执法严格、法语排版规范独特、地区变体管理复杂 —— 这些都使法语网站的正确实施比表面看起来更有挑战性。Leap 自动处理本地化和合规基础设施，让你的法语网站从一开始就正确且合规。
+  CNIL 执法严格、法语排版规范独特、地区变体管理复杂 —— 这些都使法语网站的正确实施比表面看起来更有挑战性。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [E-commerce in Belgium - KVK](https://www.kvk.nl/en/international/e-commerce-in-belgium)
+- [Language - About Switzerland](https://www.eda.admin.ch/aboutswitzerland/en/home/gesellschaft/sprachen/die-sprachen---fakten-und-zahlen.html)
+- [Official Languages Act - Justice Laws Website (Canada)](https://laws-lois.justice.gc.ca/eng/acts/O-3.01/page-1.html)
+- [EU countries - European Union](https://european-union.europa.eu/principles-countries-history/eu-countries_en)
+- [CLDR numbers data - Unicode](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [Obligations des commerces, des entreprises, des ordres professionnels et de l’Administration en matière de langue française - Gouvernement du Québec](https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations)

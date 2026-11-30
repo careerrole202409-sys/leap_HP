@@ -148,6 +148,18 @@ B2B 营销工具平台 HubSpot 针对首屏主视觉进行了三路 A/B 测试�
 
 近年来，根据访问用户的属性和行为历史动态调整首屏内容的"AI 个性化"应用正在快速普及。Optimizely 等海外 A/B 测试工具提供了基于用户流量来源（Google 搜索、社交广告、电子邮件）、设备类型及历史浏览记录，实时优化主标题和 CTA 文案的功能。向首次访问用户展示"免费试用"诉求、向有历史浏览记录的用户切换为"从上次浏览的地方继续"诉求，这类玩法已在电商和 SaaS 企业中得到实际应用。
 
+## 首屏如何面向海外并实现多语言
+
+要让首屏面向海外并支持多语言，要先确定目标国家和客户，再重新调整文案、留白、图片与表述格式、语言切换和购买条件的说明（以下为截至2026年11月的信息）。
+
+1. **用一句话说明公司是做什么的**：从事用户体验培训与研究的Nielsen Norman Group建议，尤其是知名度不高的公司，应在页面开头用一句话概括公司的业务。
+2. **为文字变长预留空间**：W3C（网络标准化组织）引用的IBM参考值显示，英语译成欧洲语言后，10个字符以内的文字平均长度为原来的200%～300%，超过70个字符的为130%。CTA等元素应避免使用狭小的固定宽度，并逐一确认每种语言是否都能完整显示在首屏。
+3. **让图片和格式贴合当地**：W3C建议把图片中的文字放在单独的图层，并请当地人确认图片是否合适。主标题应尽量使用文本，译文也请当地人确认。各国的日期顺序不同，可以用文字写出月份等方式避免误解，价格则以当地货币显示。
+4. **让语言切换容易找到**：W3C建议在每个页面都放上其他语言版本的链接，并用目标语言自身的名称标示（如“English”“Français”）。Google则建议避免根据推测的语言自动重定向。
+5. **打消对购买条件的顾虑**：Baymard Institute在美国的调查显示，排除“只是随便看看”之后，放弃购物车的原因包括运费、税费等额外费用过高（40%）、配送太慢（20%）以及对退货政策不满意（13%）。如果是电商网站，应在首屏加入运费、配送时间和退货条件的指引。
+
+上线之后，用GA4按国家比较跳出率（没有产生互动的会话所占的比例）。如果想把网站制作到获客都交出去，连获客都能交给AI的跨境电商工具Leap也是一个选择。
+
 ## 常见问题（FAQ）
 
 **Q. 主标题写多少字合适？**
@@ -161,6 +173,10 @@ A. Google Chrome 内置的开发者工具（F12 键）提供了设备模拟器�
 **Q. 首屏塞入太多元素，反而会适得其反吗？**
 
 A. 是的。信息过于密集会分散用户的注意力，让他们陷入"不知道该看哪里"的困惑。首屏设计的基本原则是"一屏只传递一件事"。围绕你最终希望用户采取的行动（点击 CTA），将主标题、副标题、视觉素材、CTA 四大要素精简到位，并充分利用留白，打造简洁的构图——这类设计往往能取得最高的转化率。
+
+**Q. 面向海外的首屏，可以用国旗图标来切换语言吗？**
+
+A. 如果只是切换到翻译页面，最好不要使用国旗。W3C解释说，国旗代表国家，而使用同一种语言的国家和拥有多种官方语言的国家都很多，因此国旗与语言无法很好地对应。请用“English”“中文”等目标语言自身的名称，以文字显示。如果切换的是按国家或地区划分的网站，国旗有时也适用（截至2026年11月）。
 
 ## 总结：首屏优化，改变整个网站的成效
 
@@ -195,3 +211,16 @@ Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话�
 * [WordPress 手机端显示错乱的原因与解决方法](https://kamarudo.co.jp/column/wordpress-sumaho-kuzureru/)
 * [响应式适配检测便捷工具"Responsivize"](https://coliss.com/articles/build-websites/operation/work/responsivize-for-develop-responsive-websites.html)
 * [Largest Contentful Paint (LCP) - web.dev](https://web.dev/articles/lcp)
+* [Text size in translation - W3C](https://www.w3.org/International/articles/article-text-size)
+* [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+* [Guiding users to translated pages - W3C](https://www.w3.org/International/questions/qa-site-conneg)
+* [Internationalization Quick Tips for the Web - W3C](https://www.w3.org/International/quicktips/)
+* [Understanding Success Criterion 1.4.5: Images of Text - W3C](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)
+* [Top 10 Guidelines for Homepage Usability - Nielsen Norman Group](https://www.nngroup.com/articles/top-ten-guidelines-for-homepage-usability/)
+* [Cart Abandonment Rate Statistics - Baymard Institute](https://baymard.com/lists/cart-abandonment-rate)
+* [Modify Your Design for Global Audiences: Crosscultural UX Design - Nielsen Norman Group](https://www.nngroup.com/articles/crosscultural-design/)
+* [Date formats - W3C](https://www.w3.org/International/questions/qa-date-format)
+* [支持的语言和货币 - Google Merchant Center帮助](https://support.google.com/merchants/answer/160637?hl=zh-cn)
+* [管理多区域网站和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+* [感兴趣的会话占比和跳出率 - Google Analytics帮助](https://support.google.com/analytics/answer/12195621?hl=zh-cn)
+* [“受众特征详情”报告 - Google Analytics帮助](https://support.google.com/analytics/answer/12948931?hl=zh-cn)

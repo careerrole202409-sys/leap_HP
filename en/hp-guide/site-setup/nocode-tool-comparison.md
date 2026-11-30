@@ -71,15 +71,15 @@ One caveat: switching to a different template after your site is live requires r
 
 Squarespace has earned a devoted following among creatives, photographers, and brand-driven businesses. Every template is designed by professional designers, and the end result is often described as "the design is already done the moment you pick a template."
 
-Plans start at $25/month (Personal plan). For e-commerce, the Basic Commerce plan (around $36/month) is the standard choice. The interface is primarily in English, and official Japanese-language support is thinner than with other tools — worth keeping in mind.
+With annual billing, plans cost ¥1,180/month for Basic, ¥2,080/month for Core and ¥3,040/month for Advanced when priced in Japanese yen, and you can sell products on every plan (as of November 2026). The interface is primarily in English, and official Japanese-language support is thinner than with other tools — worth keeping in mind.
 
 On SEO, Squarespace provides clean HTML output, auto-generated sitemaps, and mobile optimization. That said, it falls short of Webflow when it comes to fine-grained SEO customization. Its market share in Japan is smaller than Wix or STUDIO, which means fewer Japanese-language community resources and tutorials.
 
 ### STUDIO: Japan's Design-First No-Code Tool
 
-STUDIO is developed and operated by the Japanese company STUDIO Inc. As a domestic tool, it comes with native Japanese-language support, full Japanese font compatibility, and templates tailored to Japanese business norms.
+STUDIO is developed and operated by the Japanese company Studio, Inc. (as of November 2026). As a domestic tool, it comes with native Japanese-language support, full Japanese font compatibility, and templates tailored to Japanese business norms.
 
-Plans start for free (on a STUDIO subdomain). The Starter plan with a custom domain costs a few thousand yen per month, with higher-tier plans available for CMS and advanced business needs.
+Plans start for free (on a STUDIO subdomain). Among plans that support a custom domain, Mini (2 pages plus a 404 page) costs ¥590 per month and Personal (150 pages) ¥1,190 per month, with higher-tier plans available for business use (all with annual billing, as of November 2026).
 
 STUDIO's design freedom significantly exceeds Wix's. You can position elements to the pixel, allowing designers to reproduce exactly the visual they have in mind. It's widely used by professional web designers in Japan for corporate sites, brand sites, and creative portfolios.
 
@@ -115,7 +115,7 @@ For a corporate site that needs to convey trust through its visuals and informat
 
 **Recommended: Wix or Squarespace**
 
-For a full-featured online store with product pages, a shopping cart, checkout, and inventory management in one place, Wix's e-commerce plans or Squarespace's Commerce plan are both battle-tested options. STUDIO's e-commerce features are currently limited and not suitable for serious online retail.
+For a full-featured online store with product pages, a shopping cart, checkout, and inventory management in one place, Wix's e-commerce plans and Squarespace (where every plan lets you sell products as of November 2026) are both battle-tested options. STUDIO's e-commerce features are currently limited and not suitable for serious online retail.
 
 ### International or Multilingual Site
 
@@ -155,19 +155,44 @@ On the enterprise end, Webflow has earned serious credentials. **Dell Technologi
 
 ---
 
-## FAQ: Common Questions About No-Code Website Builders
+## How to Take a No-Code Website Multilingual and International
 
-**Q1. Can no-code tools handle SEO properly?**
+To take a no-code website multilingual, use the tool's own multilingual feature or connected service if it has one; otherwise, build separate language pages or add an external translation service. Here is how the four tools compare as of November 2026.
 
-For the fundamentals — page titles, meta descriptions, alt tags, and sitemaps — all four tools (Wix, Squarespace, STUDIO, Webflow) have you covered. Webflow, in particular, supports advanced SEO controls including structured data and 301 redirects. That said, regardless of which tool you use, the foundation of strong SEO is content quality and how well it matches search intent. The difference between tools matters far less than the ongoing effort to create genuinely useful content for your visitors.
+| Tool | How multilingual works | What to check |
+|---|---|---|
+| Wix | Wix Multilingual translates manually or automatically into over 180 languages | 3,000 free words of machine translation; can't show a different currency for each language |
+| Squarespace | Translation through the connected service Weglot | Version 7.1 only; free for one language and up to 2,000 words |
+| STUDIO | No dedicated feature; use separate pages or projects per language, or an external translation service | Every approach needs advanced setup or complex ongoing management |
+| Webflow | AI or manual translation with the Webflow Localize add-on | From $9 a month billed yearly, on top of the site plan; products can't be localized when used with Ecommerce features |
 
-**Q2. Can I switch tools later if I change my mind?**
+Here is how to proceed.
 
-Realistically, migrating between no-code platforms is not easy. There's no "one-click migration" from Wix to STUDIO or Webflow — in most cases, you'll need to rebuild from scratch. That's why your initial tool selection should account not just for immediate usability, but also whether you can sustain operations on the same platform three to five years from now. Vendor lock-in risk is real, and checking for export options (Webflow can export static HTML/CSS) is worth adding to your evaluation checklist.
+1. **Choose a country and language.** In Wix, you can't change the main language once you've selected it.
+2. **Narrow down the pages to translate.** Free word allowances and page counts are limited, so start with pages such as your company profile and products.
+3. **Separate URLs by language.** Google recommends language-specific URLs and hreflang, which tells it how the language versions relate. Webflow adds hreflang automatically; with Squarespace and Weglot, it's added when you set up language subdomains, but check the pages in your original language.
+4. **Review before publishing.** With the three tools other than STUDIO, a person can edit the machine-translated text. Check the links that switch languages, too.
+5. **Keep it updated and expand.** When you edit the original, review the translations as well, and add languages based on the response.
 
-**Q3. Which tool is best for a multilingual website?**
+If you want to fine-tune typography for each language, consider Webflow; if you want to handle everything from selling products to multilingual blogs and email newsletters together, consider Leap, a cross-border ecommerce tool that lets AI handle marketing too.
 
-Wix Multilingual and Webflow's multilingual CMS are the two leading options. However, it's important to understand that a tool's multilingual feature simply switches the language being displayed — it doesn't do the deeper work of localization. Building a site that truly resonates with local users requires redesigning content around local culture, consumer behavior, and search keywords, not just translating text. Relying on translation alone for international expansion rarely produces meaningful improvements in local search traffic or inquiries.
+## FAQ
+
+**Q. Can no-code tools handle SEO properly?**
+
+A. For the fundamentals — page titles, meta descriptions, alt tags, and sitemaps — all four tools (Wix, Squarespace, STUDIO, Webflow) have you covered. Webflow, in particular, supports advanced SEO controls including structured data and 301 redirects. That said, regardless of which tool you use, the foundation of strong SEO is content quality and how well it matches search intent. The difference between tools matters far less than the ongoing effort to create genuinely useful content for your visitors.
+
+**Q. Can I switch tools later if I change my mind?**
+
+A. Realistically, migrating between no-code platforms is not easy. There's no "one-click migration" from Wix to STUDIO or Webflow — in most cases, you'll need to rebuild from scratch. That's why your initial tool selection should account not just for immediate usability, but also whether you can sustain operations on the same platform three to five years from now. Vendor lock-in risk is real, and checking for export options (Webflow can export static HTML/CSS) is worth adding to your evaluation checklist.
+
+**Q. Which tool is best for a multilingual website?**
+
+A. Wix Multilingual and Webflow's multilingual CMS are the two leading options. However, it's important to understand that a tool's multilingual feature simply switches the language being displayed — it doesn't do the deeper work of localization. Building a site that truly resonates with local users requires redesigning content around local culture, consumer behavior, and search keywords, not just translating text. Relying on translation alone for international expansion rarely produces meaningful improvements in local search traffic or inquiries.
+
+**Q. Can I sell to overseas buyers from a site built with Wix?**
+
+A. Yes. In Wix Stores, add the countries you want to sell to as a shipping region and set the delivery methods and rates. The Domestic and International regions that come with your store both offer free shipping by default, so review them before you launch. On the Business and Business Elite plans, a currency converter can change the display currency of your prices, but it doesn't change the transaction currency (as of November 2026; not available in the Wix Harmony Editor).
 
 ---
 
@@ -182,18 +207,29 @@ When choosing a no-code website builder, the question isn't "which one is best o
 
 Choosing a tool and launching your site is only the starting point. What matters after that is continuous improvement, stronger SEO, and refining your content strategy — being clear on who you're speaking to and what you want to say.
 
-If you've established your domestic website and are now thinking about international expansion, explore the multilingual website creation tools offered by Leap. Rather than simply translating your existing content, we help you design and build locally localized pages from the ground up — creating web marketing that genuinely connects with local audiences and their search intent.
-
-- [Website Creation Manual: Browse Articles in the Site Setup Category](/en/hp-guide/site-setup/)
-- [Website Creation Manual: Multilingual and International Expansion Guide](/en/hp-guide/multilingual/)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ---
 
 **References**
 
 - https://techgym.jp/column/no-kode/
-- https://note.com/anyakudesign/n/ndc9554ed4918
 - https://atsoho.com/blog/nocode-web-design-tools-comparison-studio-webflow-wix
-- https://sk-t.com/media/seo/20250425-1730/
 - https://wix-media.creative-raja.com/4620
 - https://nocode.plumsa.co.jp/?p=1339
+- [Wix Multilingual: An Overview - Wix Help Center](https://support.wix.com/en/article/wix-multilingual-an-overview)
+- [Adding and Setting Up Wix Multilingual - Wix Help Center](https://support.wix.com/en/article/wix-multilingual-adding-and-setting-up-wix-multilingual)
+- [Wix Stores: Creating Shipping and Delivery Regions - Wix Help Center](https://support.wix.com/en/article/wix-stores-creating-shipping-and-delivery-regions)
+- [Wix Stores: Adding and Setting Up a Currency Converter - Wix Help Center](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-a-currency-converter)
+- [Creating a multilingual site with Weglot - Squarespace Help Center](https://support.squarespace.com/hc/en-us/articles/205809778)
+- [Choose the right Squarespace plan - Squarespace Help Center](https://support.squarespace.com/hc/en-us/articles/206536797)
+- [Pricing - Squarespace](https://www.squarespace.com/pricing)
+- [Building a multilingual site with Studio - Studio Help (Japanese)](https://help.studio.design/ja/articles/9317101)
+- [Pricing - Studio (Japanese)](https://studio.design/ja/pricing)
+- [Studio, Inc. (Japanese)](https://studio.inc/)
+- [Webflow Localize - Webflow](https://webflow.com/localization)
+- [Plans & pricing - Webflow](https://webflow.com/pricing)
+- [Integrate Phrase with Webflow - Webflow](https://webflow.com/integrations/phrase)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [I have some errors with the hreflang tags - Weglot Help Center](https://support.weglot.com/article/304-i-have-some-errors-with-the-hreflang-tags)
+- [How to Build a Multilingual Website - Wix Blog](https://www.wix.com/blog/how-to-build-multilingual-website)

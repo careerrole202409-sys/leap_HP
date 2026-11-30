@@ -126,6 +126,27 @@ ECサイト、有料サービス、ユーザーの個人情報を収集・管理
 
 ---
 
+## インドネシア語ホームページを海外向け・多言語にするには
+
+インドネシア語ホームページを海外向け・多言語にするには、言語ごとにURLを分け、マレー語圏には別のページを用意したうえで、インドネシアの販売規則と関税に合わせて商品ページを作ります（2026年11月時点）。
+
+1. **マレー語版を別に作る**：似た言語ですが、3月はインドネシア語で「Maret」、マレー語で「Mac」のように表記が異なります。hreflang（言語別のページをGoogleに伝える指定）に使う言語コードも、インドネシア語は `id`、マレー語は `ms` です。
+2. **金額の表示と決済を合わせる**：インドネシア語は桁区切りが点、小数点がコンマで、マレー語は逆です。インドネシアのECでは電子ウォレット（GoPayやDANAなど）と銀行振込が多く使われるため、決済手段も見直します。
+3. **出品の条件を確かめる**：2026年6月8日に施行された商業大臣規則2026年第19号により、現地のプラットフォームに出品する海外の販売者は、分かりやすいインドネシア語の商品説明と、発送国の表示が必要です。認証を受けた自国の営業許可や、義務づけられた国家規格（SNI）・ハラール認証などの証明も求められます。なお、検索や推薦では国産品が優先されます。
+4. **商品の許可と関税を確かめる**：化粧品や、消費者に直接販売する加工食品の輸入には、国家食品医薬品監督庁（BPOM）の流通許可が必要です。国際郵便・国際宅配便の小口貨物は、通関価額3米ドルまでが無税、3米ドル超1,500米ドルまでは原則7.5%です。かばん・衣料・履物は25%など、品目別の税率もあります。
+
+サイト制作と海外集客には、集客までAIに任せられる越境ECツールのLeapを使う方法もあります。LeapのECはインドネシアに対応しますが、通貨は米ドル・ユーロ・日本円で、ルピアは含まれず、通常の決済はカードです。
+
+---
+
+## よくある質問
+
+**Q. 100米ドル未満の商品を、海外からインドネシアの消費者にネットで販売できますか？**
+
+A. 越境のECプラットフォームでは、大臣が認めた商品を除き、原則として販売できません。商業大臣規則2026年第19号が、海外の完成品を直接販売する場合の最低価格を、1点あたりFOB（輸出港での本船渡し）価格100米ドルと定めているためです（2026年11月時点）。規則の対象には、自社のサイトで販売する「Retail Online（オンライン小売）」も含まれるため、自社サイトで販売する場合も、適用の有無を現地の専門家に確かめてください。
+
+---
+
 ## 5. まとめ
 
 ### インドネシアホームページ制作で成功するためのチェックリスト
@@ -136,4 +157,23 @@ ECサイト、有料サービス、ユーザーの個人情報を収集・管理
 - モバイルファーストを徹底し、低速回線でも素早く表示される軽量化を行っているか？
 - 自社のビジネスがPSE登録の対象になるか、事前に確認しているか？
 
-これらを全て自社で一から調査・対応するには手間と時間がかかります。しかし、Leapを使えば、インドネシアの通信環境や文化特性に最適化されたWebサイトを最初からスムーズに作成できます。
+これらを全て自社で一から調査・対応するには手間と時間がかかります。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [ind - ISO 639-3](https://iso639-3.sil.org/code/ind)
+- [msa - ISO 639-3](https://iso639-3.sil.org/code/msa)
+- [cldr-dates-full: id/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/id/ca-gregorian.json)
+- [cldr-dates-full: ms/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/ms/ca-gregorian.json)
+- [cldr-numbers-full: id/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/id/numbers.json)
+- [cldr-numbers-full: ms/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/ms/numbers.json)
+- [Perkuat Legalitas dan Daya Saing di Perniagaan Elektronik - Kementerian Perdagangan](https://www.kemendag.go.id/berita/siaran-pers/perkuat-legalitas-dan-daya-saing-di-perniagaan-elektronik-mendag-busan-ajak-pelaku-usaha-segera-miliki-nib)
+- [Peraturan Menteri Perdagangan Nomor 19 Tahun 2026 - DDTC](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-menteri-perdagangan-19-tahun-2026)
+- [インドネシア 関税制度「その他」詳細（PDF） - ジェトロ](https://www.jetro.go.jp/ext_images/jfile/country/idn/trade_03/pdfs/idn3K010_kanzeisonota.pdf)
+- [化粧品の現地輸入規則および留意点：インドネシア向け輸出 - ジェトロ](https://www.jetro.go.jp/world/qa/04A-030106.html)
+- [インドネシア医薬品食品監督庁（BPOM）、加工食品の輸入規制を解説 - ジェトロ](https://www.jetro.go.jp/biznews/2025/01/46059bd3eed82e4c.html)
+- [Payment methods in Indonesia - Antom](https://www.antom.com/markets/indonesia)

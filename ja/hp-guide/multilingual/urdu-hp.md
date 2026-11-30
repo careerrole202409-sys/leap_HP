@@ -49,7 +49,7 @@ author_bio: 海外ビジネスのエキスパートチーム
 - アイコンや矢印（→）がLTR向きのまま使われており、RTLでは意味が逆になっている
 - フォームの入力欄が左寄りのままで、ウルドゥー文字入力時に文字が右端から溢れる
 
-CSSでは、`html` 要素に `direction: rtl;` と `text-align: right;` を設定し、padding・marginの左右も入れ替えます。より効率的な方法として、CSSの論理的プロパティ（`margin-inline-start` など）や、自動でLTR/RTLを切り替える**RTLCSSライブラリ**の活用も推奨されます。また、電話番号や数字はRTLページ内でも左から右の順序で表示されるため、特別な処理は不要です。
+文字の向きは、CSSではなく `html` 要素の `dir="rtl"` で指定し、padding・marginの左右も入れ替えます（2026年11月時点）。より効率的な方法として、CSSの論理的プロパティ（`margin-inline-start` など）や、自動でLTR/RTLを切り替える**RTLCSSライブラリ**の活用も推奨されます。また、電話番号のように左から右に読む文字列は、RTLの文中で並びが崩れることがあるため、`dir="ltr"` を付けた要素で囲みます（2026年11月時点）。
 
 ### 1-3. PTA規制と回線速度対策 — インターネット普及率46%の市場
 
@@ -135,6 +135,28 @@ font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Mehr Nastaliq Web"
 
 ---
 
+## ウルドゥー語ホームページを海外向け・多言語にするには
+
+ウルドゥー語ホームページを海外向け・多言語にするには、英語版などとURLを分け、文字の向き・数字の表記・通関の案内を国に合わせて整えます（2026年11月時点）。
+
+1. **英語版とURLを分ける**：パキスタン憲法は国語をウルドゥー語と定め、切り替えの準備が整うまで英語の公的使用も認めています。Googleは、言語ごとにURLを分け、hreflang（言語別ページの指定）で示すよう勧めています。タイトルも本文と同じ言語と文字で書きます。
+2. **国別のページを決める**：ウルドゥー語は、インド憲法の第8附則にも載ります。国で内容を変えるなら、パキスタンは `ur-PK`、インドは `ur-IN` とし、地域を特定できない人向けの `ur` も用意します。
+3. **向きはHTMLで指定する**：W3C（Web標準の団体）は、向きをCSSではなく `dir` 属性で指定し、余白や文字揃えを `start`・`end` で書くよう勧めています。英語の商品名や電話番号は、`dir="ltr"` の要素で囲み、ロゴや写真は反転しません。テーマやプラグインのRTL（右から左）対応も確かめます。
+4. **数字を国別に確かめる**：本記事でNode.js 24に1234567インド・ルピーを表示させると、`ur-PK` は「₹1,234,567.00」、`ur-IN` は「₹ ۱۲٬۳۴٬۵۶۷٫۰۰」で、数字の形も桁区切りも変わりました。日付の数字も変わります。
+5. **購入者に通関を案内する**：DHLパキスタンによると、個人の受取人には身分証（CNIC）の写しなどが必要で、名前は送り状と一致させます。ジェトロによると、関税のほか売上税などがかかり、輸入禁止・規制品目もあります。
+
+サイト制作と海外集客をまとめるなら、集客までAIに任せられる越境ECツールのLeapがあります。ただし、パキスタンは販売の対応国ではありません。
+
+---
+
+## よくある質問
+
+**Q. パキスタンに販売するなら、ウルドゥー語と英語のどちらのサイトを用意すべきですか？**
+
+A. 企業の取引先を探すなら英語から始め、一般の消費者に売るならウルドゥー語と英語の両方を用意するのがおすすめです。両方を用意するときは、1つのページに原文と訳文を並べず、URLを分けて本文まで翻訳します。Googleは、lang属性やURLではなく、ページの表示内容から言語を判断するためです。販売を始める前に、使うECツールがパキスタンへの販売に対応しているかも確かめてください。
+
+---
+
 ## 5. まとめ
 
 ### ウルドゥー語ホームページ制作で成功するためのチェックリスト
@@ -146,4 +168,22 @@ font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Mehr Nastaliq Web"
 - hreflangタグ（`hreflang="ur"`）とGoogle Search Consoleの設定を行っているか？
 - WhatsApp Businessへの直接リンクボタンを目立つ場所に設置しているか？
 
-RTLレイアウトの実装は、LTRサイトとは根本的に異なる設計が必要であり、高度な技術知識が求められます。しかし、Leapを使えば、これらの「ウルドゥー語・RTL特有の壁」を最初からクリアした状態でWebサイトを作成できます。
+RTLレイアウトの実装は、LTRサイトとは根本的に異なる設計が必要であり、高度な技術知識が求められます。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [Constitution of Pakistan（第251条） - Constitute](https://www.constituteproject.org/constitution/Pakistan_2018?lang=en)
+- [Constitution of India（第8附則） - Constitute](https://www.constituteproject.org/constitution/India_2016?lang=en)
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Google 検索結果のタイトルリンクの変更 - Google 検索セントラル](https://developers.google.com/search/docs/appearance/title-link?hl=ja)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [RTL Guidelines - Firefox Source Docs（Mozilla）](https://firefox-source-docs.mozilla.org/code-quality/coding-style/rtl_guidelines.html)
+- [Bidirectionality - Codex（Wikimedia）](https://doc.wikimedia.org/codex/main/style-guide/bidirectionality.html)
+- [cldr-json: Urdu (India) numbers, version 47 - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/ur-IN)
+- [Importing a Parcel in Pakistan? - DHL Pakistan](https://www.dhl.com/discover/en-pk/logistics-advice/import-export-advice/importing-a-parcel-in-pakistan-)
+- [貿易管理制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_02.html)
+- [関税制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_03.html)

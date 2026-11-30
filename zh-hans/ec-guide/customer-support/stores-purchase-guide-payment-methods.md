@@ -31,13 +31,37 @@ author_bio: 电商业务专家团队
 
 ## 可使用的主要支付方式
 
-根据STORES官方网站介绍，STORES的结算服务"STORES决济"支持广泛的支付方式。信用卡方面，支持Visa、Mastercard、JCB、American Express、Diners Club、Discover，并支持闪付（触碰式）结算。电子货币方面，支持交通卡（如Suica、PASMO等）、QUICPay+、iD。二维码结算方面，据介绍支持PayPay、d払い、乐天支付、SmartCode、au PAY、Merpay、FamiPay、银行Pay、Alipay+、微信支付（WeChat Pay）等多种服务。实际能使用哪些支付方式，取决于该店铺具体开通了哪些结算手段，请在购买时确认该店铺实际可选的支付方式。
+根据STORES官方网站的功能一览，STORES网店可使用信用卡（Visa、Mastercard、JCB、American Express、Diners Club、Discover）、便利店支付、运营商代扣、银行转账、PayPal、先买后付（Paidy）、atone、乐天支付、PayPay余额和Amazon Pay（截至2026年11月，货到付款仅限标准方案）。电子货币、微信支付、Alipay+等，则是面对面收款时使用的"STORES决济"的支付方式。实际能使用哪些支付方式，取决于该店铺具体开通了哪些结算手段，请在购买时确认该店铺实际可选的支付方式。
 
 ## 购买确认邮件未收到时的处理方法
 
 完成购买手续后，有时确认邮件会迟迟未收到。常见原因包括下单时填写的邮箱地址有误，或邮件被误判进入垃圾邮件文件夹。如果找不到确认邮件，请先检查垃圾邮件文件夹，若仍未找到，请回顾一下下单时填写的邮箱地址是否有误。如果上述方法仍无法解决，可以直接联系购买的店铺，由店铺帮忙核实订单内容。需要说明的是，关于STORES是否提供重新发送确认邮件的具体功能和操作方法，截至本文撰写时，我们尚未能通过官方信息充分确认。该功能是否存在，建议直接向购买的店铺或STORES官方帮助中心确认。
 
-从卖家的角度来看，逐一应对这类购买方法相关的问询，是一项负担较重的工作。将本文这样的购买指南以链接形式放在自家网站的FAQ页面中，可以让顾客在购买前自行解决疑问，从而减轻客服应对的负担。这类日常客服工作，相比搭建网店本身显得十分琐碎，但正是这些积累，决定了顾客对店铺的信任程度。Leap提供的AI电商代理，正是基于"通过与AI对话支持电商运营各类日常事务"这一理念开发的，也将这类客服应对的效率提升纳入了视野。
+从卖家的角度来看，逐一应对这类购买方法相关的问询，是一项负担较重的工作。将本文这样的购买指南以链接形式放在自家网站的FAQ页面中，可以让顾客在购买前自行解决疑问，从而减轻客服应对的负担。这类日常客服工作，相比搭建网店本身显得十分琐碎，但正是这些积累，决定了顾客对店铺的信任程度。借助连获客都能交给AI的跨境电商工具Leap，可以让AI聊天代为撰写咨询的回复内容。
+
+## 面向海外销售时STORES的购买方法与支付
+
+想让海外顾客购买STORES网店的商品，可以通过"海外销售对接"（海外販売連携）接入代购服务WorldShopping，让顾客从专用购物车下单（以下信息均截至2026年11月）。从海外访问时会显示专用购物车，支持英语、繁体中文、简体中文、韩语和日语，也可以填写海外地址。
+
+店铺只需把商品寄到日本国内的指定仓库。可销往228个国家和地区，海外结算、国际配送、通关和防欺诈均由对方代办。对接的初始费用和月费免费（STORES网店的使用费另计）。
+
+顾客的付款分为以下两次。
+
+| 付款 | 内容 |
+|---|---|
+| 第一次（下单时） | 商品价格、日本国内运费、代购手续费（商品价格与日本国内运费合计的10%） |
+| 第二次（发货前） | 国际运费、500日元的海外配送手续费、保险费（选择投保时），部分收货国家还需支付GST、VAT等税费 |
+
+建议在FAQ页面也用英语等语言说明以下几点。
+
+- **支付方式**：可使用VISA、Mastercard、Amex、JCB、PayPal、支付宝等。可用方式因国家而异，以日元结算。
+- **国际运费**：下单前可以查询大致金额。第二次付款须在首次收到"可以发货"通知后的40天内完成。
+- **关税**：原则上由顾客承担。寄往美国时，有时可以在结算时一并支付，其他情况则支付给配送公司。
+- **取消与退货**：WorldShopping向商家说明，会按照店铺的规定处理。也请顾客在下单前确认WorldShopping关于退货和退款的规定。
+
+收到海外顾客的咨询时，请引导其联系支持日语、英语、中文和韩语的WorldShopping客服窗口。官方也提供回复模板。
+
+如果不想通过代购，而是在自己的跨境电商网站上直接销售，也可以使用连获客都能交给AI的跨境电商工具Leap。
 
 ## 常见问题（FAQ）
 
@@ -47,11 +71,15 @@ A. 视店铺而定，有些店铺支持不注册会员即可购买。具体机�
 
 **Q. 所有店铺都能使用相同的支付方式吗？**
 
-A. 不是。STORES决济支持信用卡、电子货币、二维码结算等多种支付方式，但实际能使用哪些，取决于该店铺具体开通了哪些结算手段。请在购买时确认该店铺实际可选的支付方式。
+A. 不是。STORES网店支持信用卡、便利店支付、运营商代扣、PayPal等多种支付方式，但实际能使用哪些，取决于该店铺具体开通了哪些结算手段。请在购买时确认该店铺实际可选的支付方式。
 
 **Q. 如果没有收到购买确认邮件，应该先做什么？**
 
 A. 请先检查垃圾邮件文件夹，若仍未找到，请确认下单时填写的邮箱地址是否有误。如果上述方法仍无法解决，建议直接联系购买的店铺进行核实。
+
+**Q. 可以从海外购买STORES的商品吗？**
+
+A. 可以。只要店铺设置了"海外销售对接"，海外顾客也能通过WorldShopping的专用购物车购买。不过，受法律或配送公司规定的限制，有些商品无法寄往海外。另外，STORES网店的银行转账不支持来自海外的汇款（截至2026年11月）。
 
 ## 总结与思考
 
@@ -59,10 +87,22 @@ A. 请先检查垃圾邮件文件夹，若仍未找到，请确认下单时填�
 
 如果想进一步了解，也可以参考我们解析STORES登录页面与买家问询应对的文章。
 
-[前往Leap电商指南博客](https://www.leap.site/zh-hans/blog)  
-[预约演示或咨询](https://www.leap.site/zh-hans/about/#contact)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
 - [STORES决济介绍 - STORES官方](https://stores.fun/payments)
 - [STORES的网店功能介绍 - STORES官方](https://stores.fun/ec)
+- [功能一览 - STORES网店（日语）](https://stores.fun/ec/functions)
+- [STORES各项服务可使用的支付方式 - STORES官方杂志（日语）](https://stores.fun/magazine/articles/stores-service-payment-summary)
+- [STORES网店推出"海外销售对接" - PR TIMES（日语）](https://prtimes.jp/main/html/rd/p/000000277.000031375.html)
+- [WorldShopping使用指南 - WorldShopping（日语）](https://www.worldshopping.global/ja/how-it-works/)
+- [费用说明 - WorldShopping BIZ（日语）](https://www.worldshopping.biz/price/)
+- [海外顾客承担的费用 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff3281b3880fed48c7ca302f)
+- [海外用户的付款流程 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff328162b313c46c1c0ac099)
+- [海外顾客可使用的支付方式 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff32817bb5ced651956c331d)
+- [关税的承担方与支付方式 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff3281f594a7d32221871a39)
+- [退货与取消 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff3281b78ba7e0ea97a68d1a)
+- [整个网店都会被翻译吗 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff32813fa732d7a180e77121)
+- [收到海外用户咨询时 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff32813e8493f1aebbbb1509)
+- [海外用户咨询的应对 - WorldShopping BIZ常见问题（日语）](https://faq.worldshopping.biz/199c9760ff328142be07db177bd22758)

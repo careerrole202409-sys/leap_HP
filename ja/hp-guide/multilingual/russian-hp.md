@@ -54,7 +54,7 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 ロシアでは、通信監督庁「ロスコムナゾール（Roskomnadzor）」がインターネット上のコンテンツを厳格に監視しています。外国企業のWebサイトであっても、政治的に問題があるとみなされたコンテンツはブロック対象となりえます。
 
-また、ロシア国内にサーバーを置く場合は、ロシアのデータローカライゼーション法（ロシア市民の個人データはロシア国内サーバーに保存する義務）への対応が必要となります。
+また、ロシア市民の個人データを収集する場合は、サーバーを置く国にかかわらず、ロシアのデータローカライゼーションの規定（収集時に国外のデータベースで記録・保存することを、一部の例外を除き認めない規定。2026年11月時点）に当てはまるかの確認が必要となります。
 
 **現実的な選択肢：** 日本企業の場合、ロシア国外（日本や欧州のサーバー）でWebサイトを運用しながら、コンテンツ配信ネットワーク（CDN）を活用してロシアからのアクセス速度を確保するのが一般的です。ただし、2025年以降はCloudflare経由のサイトがスロットリング（帯域制限）を受けるケースも報告されているため、CDN選定は慎重に行う必要があります。
 
@@ -66,8 +66,8 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 ロシアのユーザーはWebサイトに対して「信頼性」と「権威性」を重視します。詐欺への警戒心が高いため、企業の実在を証明する情報を明示することが重要です。
 
-- **企業情報の充実：** 住所、電話番号（できればロシア国内の連絡先）、設立年、代表者名などを詳細に記載する。
-- **実績・受賞歴の明示：** 認証ロゴや業界団体への加盟、受賞歴などをトップページに掲載する。
+- **企業情報の充実：** 住所、電話番号（できればロシア国内の連絡先）、設立年、代表者名などを詳細に記載します。
+- **実績・受賞歴の明示：** 認証ロゴや業界団体への加盟、受賞歴などをトップページに掲載します。
 - **プライバシーポリシーの整備：** ロシア語のプライバシーポリシーページを用意することで、信頼性が大きく向上します。
 
 ### 2-2. Yandex SEO — Google対策との共通点と固有の対策
@@ -134,6 +134,31 @@ font-family: "PT Sans", "PT Serif", "Arial", "Helvetica Neue", sans-serif;
 
 ---
 
+## ロシア語ホームページを海外向け・多言語にするには
+
+ロシア語ホームページを海外向け・多言語にするには、ロシアとロシア国外の読者を分け、国ごとに言語・検索エンジン・販売の可否を決めます（2026年11月時点）。
+
+1. **読者のいる国を選ぶ**：CLDR（Unicodeの地域データ）の概算では、ロシア語を読み書きできる人は、カザフスタンで72%、キルギスで36%、ドイツで6%です。
+2. **現地の言語版も用意する**：カザフスタン向けはカザフ語、ウズベキスタン向けはウズベク語も検討します。ウクライナ語はロシア語と別の言語です。
+3. **国外の検索エンジンを確かめる**：StatCounterの2026年10月のデータで、Googleの割合はカザフスタン68.25%（Yandexは29.61%）、キルギス83.3%、ドイツ88.47%です。
+4. **hreflangはHTMLに書く**：汎用のロシア語版は`ru`、カザフ語版は`kk`です。Yandexはサイトマップでの指定に対応しません。
+5. **言語を自動で切り替えない**：Googleは、推測による自動転送を避け、ほかの言語版へのリンクを置くことをすすめています。
+6. **決済・SNSを国ごとに選ぶ**：よく使われる決済手段・通貨・SNSは国ごとに違います。
+7. **ロシア市民の個人データを確かめる**：ロシアの法律では、収集時の国外データベースでの記録・保存が、一部を除き認められていません。国外の会社も対象になり得ます。
+8. **ロシアへの輸出規制と配送を確かめる**：輸出貿易管理令の別表第二の三に掲げる貨物の輸出は、一部を除き、経済産業大臣の承認が必要です。日本郵便は、通常郵便物・小包・EMSを「差出不可」としています。
+
+集客までAIに任せられる越境ECツールのLeapは、主要な対応国にドイツを含みますが、ロシア・カザフスタン・キルギスは含みません。対応通貨は米ドル・ユーロ・日本円です。
+
+---
+
+## よくある質問
+
+**Q. カザフスタン向けのサイトは、ロシア語だけでよいですか？**
+
+A. ロシア語だけで始めることはできますが、カザフ語版も用意するほうが確実です。2026年11月時点の憲法では、ロシア語は国の機関や地方自治機関でカザフ語とともに公式に使われる言語です。カザフ語版を作る場合は、カザフスタン向けのロシア語版に`ru-KZ`、カザフ語版に`kk`のhreflangを設定します。
+
+---
+
 ## 5. まとめ
 
 ### ロシア語ホームページ制作で成功するためのチェックリスト
@@ -145,4 +170,21 @@ font-family: "PT Sans", "PT Serif", "Arial", "Helvetica Neue", sans-serif;
 - キリル文字対応フォント（PT Sansなど）をセルフホストで指定しているか？
 - 問い合わせ手段としてTelegramのリンクやVKの公式ページを設置したか？
 
-これらを全て自社で対応するには、専門的な技術と最新の情報が必要です。しかし、Leapを使えば、これらの「ロシア特有の壁」を最初からクリアした状態でWebサイトを作成できます。
+これらを全て自社で対応するには、専門的な技術と最新の情報が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Indexing localized pages - Yandex Webmaster](https://yandex.com/support/webmaster/en/yandex-indexing/locale-pages.html)
+- [Territory-Language Information - Unicode CLDR](https://www.unicode.org/cldr/charts/49/supplemental/territory_language_information.html)
+- [Search Engine Market Share Kazakhstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kazakhstan)
+- [Search Engine Market Share Kyrgyzstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kyrgyzstan)
+- [Search Engine Market Share Germany - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/germany)
+- [The new Constitution of the Republic of Kazakhstan - Constitutional Court (gov.kz)](https://www.gov.kz/org/ksrk/press/news/details/1262585?lang=en)
+- [Федеральный закон N 152-ФЗ, Статья 18 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/)
+- [Федеральный закон N 152-ФЗ, Статья 1 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/d44bdb356e6a691d0c72fef05ed16f68af0af9eb/)
+- [輸出貿易管理令 - e-Gov法令検索](https://laws.e-gov.go.jp/law/324CO0000000378)
+- [国・地域別情報（ロシア） - 日本郵便](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=169)

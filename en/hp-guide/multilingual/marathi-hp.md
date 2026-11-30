@@ -46,7 +46,7 @@ author_bio: Expert team for global business
   Maharashtra operates within India's open internet environment, with the same platform ecosystem as other Indian states:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common issues for Marathi-language websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Marathi-language websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Incorrect Devanagari font rendering — Marathi requires fonts that support Marathi-specific conjuncts and vowel marks, not just Hindi-optimized Devanagari</li>
     <li style="margin-bottom:8px;">· Performance issues on affordable Android devices — despite Mumbai and Pune having fast connectivity, significant segments of the Marathi audience are in secondary cities and rural Maharashtra</li>
@@ -91,7 +91,7 @@ author_bio: Expert team for global business
   <li><strong>Marathi keyword research:</strong> Marathi search queries use Devanagari script — use Google Keyword Planner filtered to India with Marathi language for accurate local search volume data. Note that search volume for Marathi queries is lower than Hindi equivalents — this means less competition and higher opportunity per ranking position.</li>
   <li><strong>Roman-script Marathi queries:</strong> Many urban Marathi users type in Roman script ("Ganpati mahiti" for "गणपती माहिती" = information about Ganesh). Targeting both Devanagari and Roman-script variants improves coverage.</li>
   <li><strong>Content gap opportunity:</strong> Quality Marathi web content is significantly underrepresented relative to the population size. Well-optimized Marathi content ranks more easily than equivalent Hindi or English content in Maharashtra-specific searches.</li>
-  <li><strong>Local SEO:</strong> For businesses with Maharashtra physical presence, Google My Business profiles in Marathi with local Pune/Mumbai/Nashik targeting improve local search visibility.</li>
+  <li><strong>Local SEO:</strong> For businesses with Maharashtra physical presence, Google Business Profiles in Marathi with local Pune/Mumbai/Nashik targeting improve local search visibility.</li>
 </ul>
 
 ### 2-3. Choosing a Domain and Server: How Infrastructure Affects Your Rankings
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Marathi color symbolism reflects Maharashtra's blend of Hindu tradition, Maratha heritage, and contemporary urban aesthetics:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟠 <strong>Saffron (भगवा / Bhagwa):</strong> Sacred and politically significant in Maharashtra — the color of the Maratha flag, Hindu tradition, and Shiv Sena. Deeply culturally resonant for Maharashtrian audiences in religious and heritage contexts.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow/turmeric:</strong> Auspicious in Maharashtrian Hindu tradition — used in puja rituals, marriage ceremonies, and festive contexts. Warm and celebratory.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Auspicious, energetic, and celebratory. The vermilion mark (kumkum) is an important symbol in Maharashtrian Hindu tradition. Strong and positive for CTAs.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Nature, growth, and prosperity. The green of the Indian flag. Universally safe and positive.</li>
+  <li style="margin-bottom: 12px;"><strong>Saffron (भगवा / Bhagwa):</strong> Sacred and politically significant in Maharashtra — the color of the Maratha flag, Hindu tradition, and Shiv Sena. Deeply culturally resonant for Maharashtrian audiences in religious and heritage contexts.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow/turmeric:</strong> Auspicious in Maharashtrian Hindu tradition — used in puja rituals, marriage ceremonies, and festive contexts. Warm and celebratory.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Auspicious, energetic, and celebratory. The vermilion mark (kumkum) is an important symbol in Maharashtrian Hindu tradition. Strong and positive for CTAs.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Nature, growth, and prosperity. The green of the Indian flag. Universally safe and positive.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,36 +173,68 @@ author_bio: Expert team for global business
   <li><strong>WhatsApp-first mobile web traffic:</strong> A significant proportion of Maharashtra web traffic arrives via WhatsApp shares. Ensure your pages are optimized for the WhatsApp in-app browser.</li>
 </ul>
 
+## How to Take a Marathi Website International and Multilingual
+
+To take a Marathi website international, give it a separate URL from the Hindi version that shares its script and from the English version, then adapt price formatting, payments, customs guidance, and product labeling for India (as of November 2026).
+
+1. **Use a separate URL for each language:** Use `mr` for Marathi, `hi` for Hindi, and `en-IN` for English in India, and have the pages reference one another with hreflang, the annotation that identifies language and regional versions. Google determines a page's language from its visible content rather than the lang attribute, so translate the body text, not just the menus. Google also recommends writing the title element in the same language and script as the page content.
+2. **Keep price formats consistent:** When we formatted 1234567 rupees in Node.js 24, `hi-IN` gave "₹12,34,567.00" while `mr-IN` gave "₹१,२३४,५६७.००": both the digits and the grouping changed. Google's localization guide for Indian users recommends English numerals and lakh (100,000) grouping.
+3. **Check which payment methods you can offer:** Ask your payment provider whether you can accept UPI. Stripe, for example, does not include Japan in its list of countries whose accounts can accept UPI.
+4. **Explain customs to buyers:** According to Indian Customs, individuals importing by courier must pay duties and taxes and provide an identity document such as an Aadhaar card or passport. Commercial imports also require an Importer Exporter Code (IEC).
+5. **Prepare labeling for imported goods:** According to JETRO, retail packages of imported goods must show details such as the importer's name, net quantity, and maximum retail price (MRP). Since July 2026, ecommerce entities selling imported products must also let shoppers search and sort them by country of origin. Ask a specialist whether the rule applies to you.
+
+If you want site building and overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. India is a supported sales destination, but payment is by credit card and currencies are limited to USD, EUR, and JPY.
+
+## FAQ
+
+**Q. Should I build a Marathi or an English site first to sell in India?**
+
+A. If you sell across India, we recommend starting with English and adding Marathi when you want more customers in Maharashtra. The English version also works for readers outside India. To keep translation manageable, begin the Marathi version with your most-viewed product pages, shipping and return information, and checkout text.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Marathi Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using a Marathi-compatible Devanagari font (Noto Sans Devanagari or Mukta) that correctly renders Marathi-specific characters like ळ and ऱ?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is content written in Standard Pune Marathi — distinct from Hindi — and reviewed by a native Marathi speaker?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you aligned your content and campaign calendar with Ganesh Chaturthi, Gudi Padwa, and other major Maharashtra festivals?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are WhatsApp Business and UPI payment integrated as primary contact and payment channels?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is your site hosted in AWS Mumbai (ap-south-1) for optimal Maharashtra performance?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you reviewed DPDPA 2023 compliance requirements for your data collection practices?</span>
   </li>
 </ul>
 <p>
-  Marathi is distinct from Hindi — a mistake that brands frequently make and that immediately signals to Marathi audiences that you don't understand or respect their identity. Leap handles Marathi Devanagari rendering and the correct cultural and technical localization — so your Maharashtra-focused website makes the right impression from the start.
+  Marathi is distinct from Hindi — a mistake that brands frequently make and that immediately signals to Marathi audiences that you don't understand or respect their identity.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Influencing Title Links in Google Search - Google Search Central](https://developers.google.com/search/docs/appearance/title-link?hl=en)
+- [App and website localization for Indian users (PDF) - Think with Google](https://thinkwithgoogle.com/_qs/documents/13326/App_and_website_localization_for_Indian_users.pdf)
+- [cldr-json: Marathi and Hindi numbers - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [UPI payments - Stripe Documentation](https://docs.stripe.com/payments/upi)
+- [FAQ – Import of Gifts and Personal Imports through Courier (PDF) - Chennai Customs](https://chennaicustoms.gov.in/wp-content/uploads/2025/10/Faq.pdf)
+- [貿易管理制度 | インド - ジェトロ](https://www.jetro.go.jp/world/asia/in/trade_02.html)
+- [Legal Metrology (Packaged Commodities) Amendment Rules, 2026, The Gazette of India (PDF) - Fox Mandal](https://foxmandal.in/wp-content/uploads/2026/02/Legal-Metrology-Packaged-Commodities-Amendment-Rules-2026.pdf)

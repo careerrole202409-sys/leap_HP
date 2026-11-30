@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   孟加拉国互联网环境基本开放，但有若干重要的技术和市场特征须了解：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 孟加拉国市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">孟加拉国市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 孟加拉文字体未加载 —— 浏览器回退到操作系统默认字体，在低端安卓设备上渲染质量差</li>
     <li style="margin-bottom:8px;">· 未集成 bKash 或 Nagad —— 孟加拉国最主流的移动支付方式，不集成意味着放弃大多数本地支付场景</li>
@@ -66,8 +66,8 @@ author_bio: HP业务专家团队
   孟加拉国的数字法规体系仍在发展阶段，以下是最重要的合规考量：
 </p>
 <ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>《数字安全法》（DSA，2018，现修订为《网络安全法》）：</strong>孟加拉国的《数字安全法》范围宽泛，包含对"负面影响国家统一"或"损害宗教感情"内容的定义模糊的条款，已被用于起诉新闻记者和批评者。商业网站通常不会触碰这些边界，但须确保内容不含任何政治批评或宗教敏感内容。</li>
-  <li><strong>数据保护（无综合性立法）：</strong>孟加拉国目前没有类似 GDPR 的综合数据保护法，但政府正在起草相关立法。建议现在就建立基本的隐私政策，说明数据收集方式和使用目的。</li>
+  <li><strong>《数字安全法》（DSA，2018）与现行的《网络安全法》（2026）：</strong>《数字安全法》已先后被2023年的《网络安全法》、2025年的条例和2026年的《网络安全法》取代（截至2026年11月）。《数字安全法》当年范围宽泛，包含对"负面影响国家统一"或"损害宗教感情"内容的定义模糊的条款，已被用于起诉新闻记者和批评者。商业网站通常不会触碰这些边界，但须确保内容不含任何政治批评或宗教敏感内容。</li>
+  <li><strong>数据保护（《个人数据保护法》）：</strong>孟加拉国于2026年4月颁布了《个人数据保护法》，除部分条款外，视为自2025年11月6日起生效（截至2026年11月）。建议现在就建立基本的隐私政策，说明数据收集方式和使用目的。</li>
   <li><strong>孟加拉国银行监管（支付）：</strong>向孟加拉国消费者提供在线支付须使用在孟加拉银行（Bangladesh Bank）授权下运营的支付网关。bKash、Nagad 和 Rocket 是主要的移动金融服务（MFS）提供商，是孟加拉国电商的必备支付集成。</li>
   <li><strong>西孟加拉邦（印度）：</strong>适用印度数字法律（见印地语/马拉地语指南），包括 DPDP 2023 和 RBI 的支付规定，与孟加拉国完全独立。</li>
 </ul>
@@ -120,10 +120,10 @@ author_bio: HP业务专家团队
   孟加拉国视觉设计受到南亚文化传统和快速崛起的本土数字品牌的双重影响：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>孟加拉国国旗色，具有强烈的国家认同联想。绿色在孟加拉国商业品牌中广泛使用，尤其在金融、农业和消费品领域。bKash（移动支付）的粉色是鲜明例外，体现了孟加拉国数字品牌也接受大胆的颜色创新。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>孟加拉国国旗的太阳红色，在民族节庆（独立日、语言烈士纪念日）场景中有强烈的文化共鸣。红色也常用于促销和紧迫感 CTA。</li>
-  <li style="margin-bottom: 12px;">🟠 <strong>橙色与暖色系：</strong>活力和亲和力，在孟加拉国的零售、电商和消费品牌中广泛使用。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和可靠性，在孟加拉国银行（如孟加拉国银行官方蓝色）和 B2B 服务中常见。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>孟加拉国国旗色，具有强烈的国家认同联想。绿色在孟加拉国商业品牌中广泛使用，尤其在金融、农业和消费品领域。bKash（移动支付）的粉色是鲜明例外，体现了孟加拉国数字品牌也接受大胆的颜色创新。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>孟加拉国国旗的太阳红色，在民族节庆（独立日、语言烈士纪念日）场景中有强烈的文化共鸣。红色也常用于促销和紧迫感 CTA。</li>
+  <li style="margin-bottom: 12px;"><strong>橙色与暖色系：</strong>活力和亲和力，在孟加拉国的零售、电商和消费品牌中广泛使用。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和可靠性，在孟加拉国银行（如孟加拉国银行官方蓝色）和 B2B 服务中常见。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -181,36 +181,66 @@ author_bio: HP业务专家团队
   <li><strong>SMS 在部分场景依然有效：</strong>在孟加拉国，订单确认和物流通知通过 SMS 发送仍是标准做法，尤其面向非智能手机用户或网络不稳定地区的用户。</li>
 </ul>
 
+## 如何让孟加拉语网站面向海外并支持多语言
+
+要让孟加拉语网站面向海外并支持多语言，应先准备共用的 `bn` 页面，再针对孟加拉国和印度分别处理货币、支付、配送和个人数据（截至2026年11月）。
+
+1. **分开设置网址和hreflang：** 用hreflang（向搜索引擎说明各语言、各地区页面的标注）把面向孟加拉国的页面标为 `bn-BD`，面向印度的页面标为 `bn-IN`。Google还建议为无法确定所在地区的用户准备一个通用页面（`bn`）。
+2. **确认数字和货币的显示：** 我们用Node.js 24显示1234567，`bn-BD` 和 `bn-IN` 都以孟加拉数字显示为“১২,৩৪,৫৬৭”。不过，作为其数据来源的CLDR从第49版起，`bn-IN` 的默认值已改为阿拉伯数字。为了避免因环境而异，应像 `bn-IN-u-nu-latn`（12,34,567）这样明确指定数字的种类。孟加拉国的货币是塔卡（BDT），印度是卢比（INR）。
+3. **先确定支付方式：** 美国商务部的资料指出，孟加拉国跨境电商的障碍在于缺乏可行的在线交易体系，以及阻止大部分以消费为目的的外汇流出的资本管制。如果要使用bKash等方式，应向支付服务商确认本国注册的公司能否签约。
+4. **写明配送条件：** 如果从日本发货，日本邮政的EMS和航空包裹可以寄往孟加拉国，但海运和SAL不可以。
+5. **重新检查个人数据的处理：** 孟加拉国的《个人数据保护法》（2026年）也适用于为向该国境内人员提供商品或服务而在境外进行的数据处理。
+
+如果希望把多语言网站的搭建和海外获客一并推进，连获客都能交给AI的跨境电商工具Leap是选择之一。不过，Leap的电商功能支持印度，但不支持孟加拉国。
+
+## 常见问题（FAQ）
+
+**Q. 在孟加拉语网站上销售商品，需要为孟加拉国和印度分别制作页面吗？**
+
+A. 价格、货币、支付或配送条件不同的商品页面应当分开。公司介绍等没有此类差异的页面，可以统一为一个不指定国家的 `bn` 页面。各国页面之间应使用hreflang互相引用。如果所用的电商工具或支付服务只支持其中一国，应在页面上写明可销售的国家。
+
 ## 5. 总结
 
 ### 打造成功的孟加拉语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已加载支持孟加拉文的字体（如 Noto Sans Bengali 或 Hind Siliguri），并将行高设置为 1.8 或以上？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已集成 bKash 和/或 Nagad 作为移动支付方式（孟加拉国市场必须项）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在网站集成 Facebook Messenger 联系入口，以适应孟加拉国用户的主流沟通习惯？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在低端安卓设备（1–2GB RAM）+ 3G 网络环境下完成了性能测试，页面大小是否控制在 1MB 以内？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>内容是否经过审查，确保符合孟加拉国的伊斯兰文化背景，避免触犯宗教敏感性？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>关键词研究是否同时覆盖了孟加拉文字符和 Banglish（罗马字母拼写孟加拉语）两种搜索形式？</span>
   </li>
 </ul>
 <p>
-  孟加拉国市场的孟加拉文字体管理、bKash 支付集成、Facebook 中心化的数字生态和极度移动化的用户习惯，构成了一套对外国品牌而言陌生但可攻克的挑战。Leap 处理本地化基础设施，让你专注于真正打动孟加拉国受众。
+  孟加拉国市场的孟加拉文字体管理、bKash 支付集成、Facebook 中心化的数字生态和极度移动化的用户习惯，构成了一套对外国品牌而言陌生但可攻克的挑战。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [Bangladesh - eCommerce - International Trade Administration](https://www.trade.gov/country-commercial-guides/bangladesh-ecommerce)
+- [孟加拉国：国际邮件条件表（日语） - 日本邮政](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=22)
+- [ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬ (Personal Data Protection Act, 2026) - Laws of Bangladesh](https://bdlaws.minlaw.gov.bd/act-details-1692.html)
+- [cldr-json: numbers and currencyData - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json)
+- [BKash payment gateway: options for online businesses - Antom](https://knowledge.antom.com/bkash-payment-guide-psp)
+- [সাইবার সুরক্ষা আইন, ২০২৬ (Cyber Security Act, 2026) - Laws of Bangladesh](https://bdlaws.minlaw.gov.bd/act-1710.html)

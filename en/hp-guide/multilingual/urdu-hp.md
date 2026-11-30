@@ -46,7 +46,7 @@ author_bio: Expert team for global business
   Pakistan's internet environment has some significant platform-specific restrictions:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Platform and access issues in Pakistan</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Platform and access issues in Pakistan</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· TikTok has been repeatedly banned and reinstated in Pakistan — social media strategy should not depend on TikTok stability</li>
     <li style="margin-bottom:8px;">· VPN usage is widespread in Pakistan — some users access content through VPNs, which can affect geo-targeting</li>
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Pakistani color symbolism reflects Islamic tradition, national identity, and South Asian cultural heritage:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> The national color of Pakistan — the flag's green represents Islam. Deeply positive, patriotic, and auspicious. Green is the default "safe" and "positive" color choice for Pakistani audiences.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White:</strong> The second flag color. Purity, peace, and simplicity. A clean, trustworthy base color.</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>Black:</strong> Dignity and authority in Islamic tradition. Black and gold together signal premium positioning.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Energy and urgency — effective for CTAs and limited-time offers. Used more cautiously than in Hindu-influenced cultures.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> The national color of Pakistan — the flag's green represents Islam. Deeply positive, patriotic, and auspicious. Green is the default "safe" and "positive" color choice for Pakistani audiences.</li>
+  <li style="margin-bottom: 12px;"><strong>White:</strong> The second flag color. Purity, peace, and simplicity. A clean, trustworthy base color.</li>
+  <li style="margin-bottom: 12px;"><strong>Black:</strong> Dignity and authority in Islamic tradition. Black and gold together signal premium positioning.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Energy and urgency — effective for CTAs and limited-time offers. Used more cautiously than in Hindu-influenced cultures.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -132,7 +132,7 @@ author_bio: Expert team for global business
   "Noto Nastaliq Urdu" is Google's comprehensive Urdu Nastaliq font — the most widely available free option with good Unicode coverage. "Jameel Noori Nastaleeq" is the most beloved Urdu Nastaliq font among native Urdu readers — it closely resembles traditional calligraphy and is widely used in Pakistani publishing. Available via Font Squirrel and other sources. For web performance, self-host Nastaliq fonts rather than loading from external CDNs — Nastaliq font files are large and require subsetting for web performance.
 </p>
 <p>
-  Nastaliq is a flowing, diagonal script — it requires significantly more vertical space than equivalent Latin text. Set body text at <strong>18–22px</strong> minimum, line-height <strong>2.0–2.5</strong>. These larger values are not optional — Nastaliq is genuinely unreadable at line-heights designed for Latin fonts. Also set <code>text-align: right</code> as the global default for all Urdu content.
+  Nastaliq is a flowing, diagonal script — it requires significantly more vertical space than equivalent Latin text. Set body text at <strong>18–22px</strong> minimum, line-height <strong>2.0–2.5</strong>. These larger values are not optional — Nastaliq is genuinely unreadable at line-heights designed for Latin fonts. With <code>dir="rtl"</code> on the html element, Urdu paragraphs are right-aligned by default (as of November 2026).
 </p>
 
 ### 3-3. Layout and Information Density: Design Trends That Resonate
@@ -141,8 +141,8 @@ author_bio: Expert team for global business
   RTL layout is the most fundamental design consideration for Urdu websites — everything is mirrored:
 </p>
 <ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Complete RTL layout reversal:</strong> Navigation menus open from the right; text aligns right; content flows right-to-left; scroll indicators and progress bars move right-to-left; icons that indicate direction (arrows, chevrons) must point the opposite direction. Use CSS <code>direction: rtl</code> globally and test every component for RTL behavior.</li>
-  <li><strong>Mixed content handling:</strong> URLs, email addresses, phone numbers, and English technical terms within Urdu text are written LTR — CSS <code>unicode-bidi</code> and proper Unicode BiDi handling is required to correctly render mixed RTL/LTR content.</li>
+  <li><strong>Complete RTL layout reversal:</strong> Navigation menus open from the right; text aligns right; content flows right-to-left; scroll indicators and progress bars move right-to-left; icons that indicate direction (arrows, chevrons) must point the opposite direction. Set <code>dir="rtl"</code> on the html element rather than using CSS (as of November 2026), and test every component for RTL behavior.</li>
+  <li><strong>Mixed content handling:</strong> URLs, email addresses, phone numbers, and English technical terms within Urdu text are written LTR — wrap them in an element with <code>dir="ltr"</code> to correctly render mixed RTL/LTR content (as of November 2026).</li>
   <li><strong>Mobile card layouts:</strong> Mobile card layouts still work well for RTL — but all directional elements (read more arrows, swipe indicators, progress indicators) must point RTL. Test every interactive component in RTL mode.</li>
   <li><strong>Simplicity for slow connections:</strong> Many Pakistani users access the internet on affordable devices with slower connections. Prioritize fast-loading, content-first design over heavy visual experiences.</li>
 </ul>
@@ -173,36 +173,72 @@ author_bio: Expert team for global business
   <li><strong>WhatsApp entry point:</strong> A significant proportion of Pakistani web traffic arrives through WhatsApp shares. Test your site in WhatsApp's in-app browser — Nastaliq font rendering in the WhatsApp browser should be verified specifically.</li>
 </ul>
 
+## How to Take an Urdu Website International and Multilingual
+
+To take an Urdu website international, give it a separate URL from the English and other versions, then adapt text direction, number formats, and customs guidance to each reader's country (as of November 2026).
+
+1. **Keep Urdu and English at separate URLs:** Pakistan's Constitution names Urdu as the national language and allows English for official purposes until arrangements are made to replace it. Google recommends a different URL for each language version, identified with hreflang, the annotation for language and regional versions. Write page titles in the same language and script as the body text.
+2. **Decide whether you need country-specific pages:** Urdu is also listed in the Eighth Schedule of India's Constitution. If your content differs by country, use `ur-PK` for Pakistan and `ur-IN` for India, and keep a generic `ur` page for readers whose region can't be identified.
+3. **Switch text direction in HTML:** The W3C, the web standards body, advises setting direction with the `dir` attribute rather than CSS, and writing margins and alignment with `start` and `end`. Wrap English product names and phone numbers in an element with `dir="ltr"`, and don't mirror logos or photos. Check that your theme and plugins support right-to-left (RTL) layouts, too.
+4. **Check number formats by country:** When we formatted 1234567 Indian rupees in Node.js 24, `ur-PK` gave "₹1,234,567.00" while `ur-IN` gave "₹ ۱۲٬۳۴٬۵۶۷٫۰۰": both the digit shapes and the grouping changed. The digits in dates change as well.
+5. **Explain customs to buyers:** According to DHL Pakistan, individual recipients need paperwork including a copy of their national identity card (CNIC), and the name on the airway bill must match the CNIC. According to JETRO, imports are subject to sales tax and other taxes on top of customs duty, and some items are prohibited or restricted.
+
+If you want site building and overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. However, Pakistan is not among its supported sales destinations.
+
+## FAQ
+
+**Q. Should I build an Urdu or an English site to sell in Pakistan?**
+
+A. We recommend starting with English if you are looking for business partners, and offering both Urdu and English if you sell to consumers. When you offer both, don't show the original and the translation side by side on one page. Use separate URLs and translate the body text as well, because Google determines a page's language from its visible content, not from the lang attribute or the URL. Before you start selling, also confirm that your ecommerce tool supports sales to Pakistan.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Urdu Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set <code>dir="rtl"</code> on the HTML element and tested every UI component for correct RTL behavior?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using Noto Nastaliq Urdu or Jameel Noori Nastaleeq with a line-height of 2.0–2.5 for correct Nastaliq readability?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you integrated JazzCash or Easypaisa as primary Pakistani payment methods alongside WhatsApp Business?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is content appropriate for Islamic values and free of PECA-triggerable material?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the site load in under 3 seconds on a budget Android device on a mobile connection?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does Nastaliq font render correctly in WhatsApp's in-app browser and Android Chrome?</span>
   </li>
 </ul>
 <p>
-  Nastaliq RTL layout, Pakistan's mobile payment ecosystem, and PECA content restrictions make Urdu websites among the most technically demanding to implement correctly. Leap handles the RTL configuration, Nastaliq font setup, and localization infrastructure — so your Urdu website is technically correct and culturally appropriate from the first launch.
+  Nastaliq RTL layout, Pakistan's mobile payment ecosystem, and PECA content restrictions make Urdu websites among the most technically demanding to implement correctly.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Constitution of Pakistan (Article 251) - Constitute](https://www.constituteproject.org/constitution/Pakistan_2018?lang=en)
+- [Constitution of India (Eighth Schedule) - Constitute](https://www.constituteproject.org/constitution/India_2016?lang=en)
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Influencing Title Links in Google Search - Google Search Central](https://developers.google.com/search/docs/appearance/title-link?hl=en)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [RTL Guidelines - Firefox Source Docs (Mozilla)](https://firefox-source-docs.mozilla.org/code-quality/coding-style/rtl_guidelines.html)
+- [Bidirectionality - Codex (Wikimedia)](https://doc.wikimedia.org/codex/main/style-guide/bidirectionality.html)
+- [cldr-json: Urdu (India) numbers, version 47 - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/ur-IN)
+- [Importing a Parcel in Pakistan? - DHL Pakistan](https://www.dhl.com/discover/en-pk/logistics-advice/import-export-advice/importing-a-parcel-in-pakistan-)
+- [貿易管理制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_02.html)
+- [関税制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_03.html)

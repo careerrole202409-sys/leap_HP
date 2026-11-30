@@ -45,7 +45,7 @@ author_bio: HP业务专家团队
   德国处于欧盟开放互联网环境，但有若干特定技术和法规注意事项：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 德国市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">德国市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 缺少 <strong>Impressum（法律声明）</strong> —— 这在德国、奥地利和瑞士对任何商业网站都是法律要求</li>
     <li style="margin-bottom:8px;">· Cookie 横幅不合规 —— 德国数据保护机构出台了比 GDPR 基本要求更严格的具体指引</li>
@@ -53,7 +53,7 @@ author_bio: HP业务专家团队
   </ul>
 </div>
 <p>
-  <strong>Impressum（法律声明）</strong>是德国《远程服务法》（TMG）对所有商业网站的法律要求，包括针对德国客户的外国企业。必须包含：经营主体全称、实体地址、联系方式（邮件 + 电话）及增值税识别号（如适用）。缺少 Impressum 是被德国竞争对手发出"警告函"（Abmahnung）索赔的常见原因。
+  <strong>Impressum（法律声明）</strong>是德国《数字服务法》（DDG）第5条（截至2026年11月）对所有商业网站的法律要求，包括针对德国客户的外国企业。必须包含：经营主体全称、实体地址、联系方式（邮件 + 电话）及增值税识别号（如适用）。缺少 Impressum 是被德国竞争对手发出"警告函"（Abmahnung）索赔的常见原因。
 </p>
 
 ### 1-3. 法律与许可：上线前必须确认的当地规定
@@ -114,10 +114,10 @@ author_bio: HP业务专家团队
   德国设计美学高度强调功能性、清晰度和克制，而非装饰 —— 这与德国文化中的 <em>Sachlichkeit</em>（客观务实）价值观一脉相承：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色、白色与灰色：</strong>干净、功能性、精确。德国工程、汽车和专业服务品牌的主导色系，传递能力和严谨，而非个性。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>深蓝与企业蓝：</strong>信任、可靠与机构公信力，是德国银行、保险公司和 B2B 软件的主导色彩。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色点缀：</strong>用于紧迫感、CTA 和关键强调 —— 但需节制使用。德国设计在特定强调场景外避免过度使用红色。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>可持续发展、环保责任和健康。德国消费者是欧洲环保意识最强的群体之一 —— 绿色品牌在这个市场有特别强的共鸣。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色、白色与灰色：</strong>干净、功能性、精确。德国工程、汽车和专业服务品牌的主导色系，传递能力和严谨，而非个性。</li>
+  <li style="margin-bottom: 12px;"><strong>深蓝与企业蓝：</strong>信任、可靠与机构公信力，是德国银行、保险公司和 B2B 软件的主导色彩。</li>
+  <li style="margin-bottom: 12px;"><strong>红色点缀：</strong>用于紧迫感、CTA 和关键强调 —— 但需节制使用。德国设计在特定强调场景外避免过度使用红色。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>可持续发展、环保责任和健康。德国消费者是欧洲环保意识最强的群体之一 —— 绿色品牌在这个市场有特别强的共鸣。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -173,36 +173,80 @@ author_bio: HP业务专家团队
   <li><strong>网络性能：</strong>德国城市的移动网络快速（5G 覆盖进展良好），但农村地区仍可能较慢，标准性能优化实践均适用。</li>
 </ul>
 
+## 如何把德语网站用于海外销售和多语言拓展
+
+要用德语网站面向海外销售，应按照各国的配送、税费和消费者保护规则，调整页面和下单流程（截至2026年11月）。
+
+1. **区分通用页面和国别页面**：在hreflang中，不限地区的德语页面用 `de`，国别页面用 `de-DE`、`de-AT`、`de-CH`。
+2. **确定寄往德国的配送方式**：日本邮政自2026年11月9日起不再受理寄往德国的BtoC（网络销售）邮件，可考虑其国际快递UGX等方式。150欧元以下的网购商品按每件内件收取3欧元关税，11月起还要收取2欧元的手续费（UHF）。
+3. **价格以总额显示**：《价格标示条例》（PAngV）要求显示包含增值税（标准税率19%）等在内的总额。如另收运费，应予以说明，并标明可事先计算的金额。150欧元以下的商品，也可在销售时收取增值税，并通过IOSS制度缴纳。
+4. **登记包装**：在德国没有分支机构的公司如果直接向最终用户销售，须自行在包装登记系统“LUCID”登记，并指定授权代表（authorised representative）。自2026年8月12日起，指定授权代表成为义务。部分类型的包装还须加入回收体系。
+5. **选择支付方式**：EHI的2026年调查显示，在网络零售额中，PayPal占28.7%，账单付款占26.1%，银行卡占13.7%。
+6. **写明退货条件**：消费者撤回合同后，原则上须在14天内退款，并包括标准运费。如已事先告知，退货运费由消费者承担。
+7. **把瑞士单独考虑**：关税、增值税和承运商的清关费用会一并向收件人收取。
+
+连获客都能交给AI的跨境电商工具Leap，其跨境电商功能支持德国，但支持国家中不包括奥地利和瑞士。支付方式为信用卡（Visa、Mastercard）。
+
+## 常见问题（FAQ）
+
+**Q. 面向德国消费者销售的网站需要撤回按钮吗？**
+
+A. 如果网站通过在线界面订立享有撤回权的远程销售合同，则需要。《德国民法典》第356a条规定，经营者须提供清楚标明“Vertrag widerrufen”（撤回合同）等字样的撤回功能，放在醒目位置，并在整个撤回期内可用。撤回期原则上为14天。消费者按下标明“Widerruf bestätigen”（确认撤回）等字样的确认按钮后，须立即以邮件等可保存的形式发送注明撤回内容、受理日期和时间的确认。定制商品、易腐商品等部分合同不享有撤回权，自家商品是否适用请向专业人士确认（截至2026年11月）。
+
 ## 5. 总结
 
 ### 打造成功的德语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否包含完整的合规 <strong>Impressum</strong>，涵盖经营主体全名、实体地址、邮件、电话和增值税号？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Cookie 同意横幅是否符合 DSGVO 要求，"全部拒绝"与"全部接受"同等便捷可达？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已用德语文本测试所有 UI 组件？德语通常比英语长 20–35%。</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否全程使用 <em>Sie</em>（正式语体），或已明确做出使用 <em>du</em> 的风格决定？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>所有价格是否已含增值税显示，且无隐藏费用？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在欧盟（理想情况为法兰克福）进行托管，以满足德国企业客户的数据驻留期望？</span>
   </li>
 </ul>
 <p>
-  德国市场的进入需要充分准备 —— Impressum 要求、DSGVO 合规和精准的文案创作都需要在上线前完成。Leap 处理本地化基础设施，让你专注于内容质量和合规落实。
+  德国市场的进入需要充分准备 —— Impressum 要求、DSGVO 合规和精准的文案创作都需要在上线前完成。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [国际邮件条件表的变更（2026年11月4日，日语） - 日本邮政](https://www.post.japanpost.jp/service/send/oversea/information/2026/1104_01.html)
+- [各国信息（国际邮件条件表）德国（日语） - 日本邮政](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=6)
+- [欧盟取消150欧元以下免税措施等通知（续报5，2026年10月30日，日语） - 日本邮政](https://www.post.japanpost.jp/service/send/oversea/information/2026/1030_01.html)
+- [价格标示条例（PAngV）第2条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__2.html)
+- [价格标示条例（PAngV）第3条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__3.html)
+- [价格标示条例（PAngV）第6条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__6.html)
+- [关税制度 | 德国（日语） - JETRO](https://www.jetro.go.jp/world/europe/de/trade_03.html)
+- [包装法实施法（VerpackDG）第5条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__5.html)
+- [包装法实施法（VerpackDG）第6条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__6.html)
+- [包装法实施法（VerpackDG）第7条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__7.html)
+- [At a glance: appointing an authorised representative - Zentrale Stelle Verpackungsregister](https://www.verpackungsregister.org/en/ppwr/authorised-representative)
+- [Smartphone statt Portemonnaie: Mobile Payment boomt（德语） - EHI Retail Institute](https://www.ehi.org/presse/smartphone-statt-portemonnaie-mobile-payment-boomt/)
+- [网购及邮递、快递货件的一般信息（英语） - 瑞士联邦海关与边境安全局](https://www.bazg.admin.ch/en/online-purchases-mail-consignement-informations)
+- [德国民法典（BGB）第312g条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__312g.html)
+- [德国民法典（BGB）第355条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__355.html)
+- [德国民法典（BGB）第356a条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__356a.html)
+- [德国民法典（BGB）第357条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__357.html)
+- [数字服务法（DDG）第5条（德语） - Gesetze im Internet](https://www.gesetze-im-internet.de/ddg/__5.html)

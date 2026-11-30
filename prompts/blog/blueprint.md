@@ -54,6 +54,26 @@
 | N038 | 新規 | 越境EC | 知識 | 越境ec 必要書類 / 越境ec 許可 / 越境ec 法律 | 越境ECに必要な書類と許可｜始める前に確認すること | 越境ECを始める中小企業が、必要な書類・許可・法律の基本を知れる記事。税関・経済産業省などの一次情報で確かめ、判断が必要な部分は専門家への相談を勧める | /ja/ec-guide/cross-border/cross-border-ec-documents-permits/ | 公開済み | |
 | N039 | 新規 | 越境EC | トレンド | future Globalhop / フューチャーショップ 越境EC / ECカート 越境EC | フューチャーショップ「future Globalhop」とは？料金・対象モールとECカート各社の越境EC支援の最新動向（2026年11月） | 国内のEC事業者が、2026年11月2日に始まったfutureshopの越境EC支援サービスの対象モール・料金・注意点を公式情報で知れる記事。BASE・STORES・makeshopの越境支援との比較も入れる | /ja/ec-guide/cross-border/future-globalhop-cart-cross-border-news-2026/ | 公開済み | トレンド（競合の発表） |
 | N040 | 新規 | 越境EC | トレンド | amazon 手数料改定 2027 / amazon fba 手数料 値上げ 2027 | Amazon.comの2027年手数料改定｜FBA手数料は平均0.19ドル値上げ、日本から売る事業者が確認したいこと | Amazon.comにFBAで出品する日本の事業者が、2027年の手数料改定で何がいつ変わり、何を確認すべきかをAmazonの公式発表で知れる記事 | /ja/ec-guide/cross-border/amazon-us-fba-fee-changes-2027/ | 公開済み | トレンド（モール） |
+| N041 | 新規 | 越境EC | 競合 | buyee connect / buyeeとは | Buyee Connectとは｜導入の流れ・費用・越境ECでできること | 自社ECを海外に開きたい事業者が、Buyee Connectの仕組み・費用・向き不向きを知れる記事。購入者側の費用の流れを独自の情報として整理する | /ja/ec-guide/cross-border/what-is-buyee-connect/ | 確認待ち | 上位10本の全文・根拠268件を照合済み（2026-11-30） |
+| N042 | 新規 | 越境EC | 競合 | worldshopping biz / worldshopping bizとは | WorldShopping BIZとは｜料金・仕組み・越境ECへの使い方 | タグの設置で海外販売を始めたい事業者が、WorldShopping BIZの料金と代理購入の仕組みを知れる記事。購入者の負担額の試算を入れる | /ja/ec-guide/cross-border/what-is-worldshopping-biz/ | 確認待ち | 上位10本の全文・根拠236件を照合済み（2026-11-30） |
+| N043 | 新規 | 越境EC | 競合 | zenplus 出店 / zenplus とは / zenplus 売れない | ZenPlusとは｜出店方法・手数料・向いている事業者 | ZenPlusへの出店を検討する事業者が、手数料と出店の流れを知れる記事。「売れない」の疑問に、モール任せにしない集客の考え方で答える | /ja/ec-guide/cross-border/what-is-zenplus/ | 確認待ち | 上位10本の全文・根拠211件を照合済み（2026-11-30） |
+| N044 | 新規 | 越境EC | 競合 | temu 出店 / temu 出店 手数料 / temu 出店 日本 企業 | Temuに日本の企業は出店できる？出店方法・手数料・注意点 | Temuへの出店を検討する日本の事業者が、条件と注意点を知れる記事。国内販売と海外販売の違いを公式情報で確かめて書く | /ja/ec-guide/cross-border/temu-seller-japan-guide/ | 確認待ち | 上位10本の全文・根拠158件を照合済み（2026-11-30） |
+| N045 | 新規 | 越境EC | 競合 | tiktok shop 越境ec / tiktok shop 海外発送 | TikTok Shopは越境ECに使える？日本から海外へ売る方法と条件 | TikTok Shopで海外に売れるかを知りたい事業者が、出店できる国と条件を知れる記事。SNSから自社ECへ集客する選択肢も示す | /ja/ec-guide/cross-border/tiktok-shop-cross-border-ec/ | 確認待ち | 上位10本の全文・根拠158件を照合済み（2026-11-30） |
+| N046 | 新規 | 越境EC | 競合 | makeshop 越境ec | MakeShopで越境ECはできる？海外販売の方法と費用 | MakeShopで国内販売中の事業者が、海外販売の方法と費用を知れる記事。公式情報で対応範囲を確かめる | /ja/ec-guide/cross-border/makeshop-cross-border-ec/ | 確認待ち | 上位10本の全文・根拠284件を照合済み（2026-11-30） |
+| N047 | 新規 | 越境EC | 比較 | base 海外販売代行 / 海外発送 ecサイト / zenlink | 海外販売代行サービス比較｜WorldShopping BIZ・Buyee Connect・ZenLink | 自社ECに海外販売代行を入れたい事業者が、3サービスの費用・言語・仕組みを比べられる記事。各社の解説記事とは分け、選び方に絞る | /ja/ec-guide/cross-border/overseas-sales-agency-comparison/ | 確認待ち | 上位10本の全文・根拠373件を照合済み（2026-11-30） |
+| N048 | 新規 | 越境EC | 比較 | shopee ebay 比較 | ShopeeとeBayを比較｜手数料・販売先・始めやすさの違い | どちらのモールから始めるか迷う事業者が、2社の違いを知れる記事。同じ商品を売った場合の手数料の試算を入れる | /ja/ec-guide/cross-border/shopee-vs-ebay-comparison/ | 確認待ち | 上位10本の全文・根拠329件を照合済み（2026-11-30） |
+| N049 | 新規 | 越境EC | 比較 | ハンドメイド 海外販売 サイト / etsy ebay 比較 | ハンドメイドの海外販売サイト比較｜Etsy・eBay・Creema・自社EC | ハンドメイド作家が、海外に売るサイトを選べる記事。N033（Etsyの出店手順）とは分け、販路選びに絞る | /ja/ec-guide/cross-border/handmade-overseas-marketplace-comparison/ | 確認待ち | 上位10本の全文・根拠306件を照合済み（2026-11-30） |
+| N050 | 新規 | 越境EC | 比較 | ecforce shopify 比較 / ecforce 比較 | ecforceとShopifyを比較｜料金・機能・越境EC対応の違い | ecforceとShopifyで迷う事業者が、料金・機能・越境対応の違いを知れる記事。Leapも同じ項目で並べる | /ja/ec-guide/cross-border/ecforce-vs-shopify-comparison/ | 未着手 | 原稿あり（未コミット）。ecforceの料金（公式の料金ページ）を確かめられず、2026-11-30週から外した。料金を確かめてから出す |
+| N051 | 新規 | 越境EC | 比較 | payoneer 手数料 / wise ビジネス アカウント 手数料 | PayoneerとWiseを比較｜越境ECの売上を受け取る手数料と選び方 | 海外モールの売上を受け取りたい事業者が、2社の手数料と使い分けを知れる記事。N013（決済代行）とは分け、受け取り・両替に絞る | /ja/ec-guide/cross-border/payoneer-vs-wise-comparison/ | 確認待ち | 上位10本の全文・根拠230件を照合済み（2026-11-30） |
+| N052 | 新規 | 越境EC | 比較 | 越境ec 個人 おすすめ / 越境ec 個人事業主 | 個人事業主の越境ECにおすすめの始め方比較｜モール・カート・代行 | 個人事業主が、少ない費用と手間で始められる方法を比べられる記事。初年度の固定費の試算を入れる | /ja/ec-guide/cross-border/cross-border-ec-sole-proprietor-comparison/ | 確認待ち | 上位10本の全文・根拠290件を照合済み（2026-11-30） |
+| N053 | 新規 | 越境EC | 知識 | 越境ec 集客 / 越境ec seo / 越境ec 広告 | 越境ECの集客方法｜SEO・広告・SNS・メルマガの始め方 | 越境ECサイトを作ったが海外から客が来ない事業者が、集客方法と順番を知れる記事。Leapの集客機能を独自の情報に使う | /ja/ec-guide/cross-border/cross-border-ec-marketing-guide/ | 確認待ち | 上位10本・根拠102件を照合済み（2026-11-30） |
+| N054 | 新規 | 越境EC | 知識 | 越境ec 関税 負担 / 越境ec 関税 日本 | 越境ECの関税は誰が負担する？DDPとDAPの違いと決め方 | 関税を誰が払うか決めたい事業者が、DDPとDAPの違いを知れる記事。負担額の試算を入れ、国別の送料記事とは分ける | /ja/ec-guide/cross-border/cross-border-ec-duties-ddp-dap/ | 確認待ち | 上位10本の全文・根拠245件を照合済み（2026-11-30） |
+| N055 | 新規 | 越境EC | 知識 | 越境ec 商標 / 越境ec 商標権侵害 | 越境ECの商標対策｜海外での商標登録と権利侵害の防ぎ方 | 海外で売る事業者が、商標登録の方法と費用、侵害の防ぎ方を知れる記事。特許庁・WIPOの公式情報で書く | /ja/ec-guide/cross-border/cross-border-ec-trademark/ | 確認待ち | 上位10本の全文・根拠196件を照合済み（2026-11-30） |
+| N056 | 新規 | 越境EC | 知識 | 食品 海外販売 / 食品 越境ec | 食品を海外販売するには｜越境ECの規制・必要な手続き・送り方 | 食品を海外に売りたい事業者が、国別の規制と手続きを知れる記事。化粧品のN037と同じ形で、公的機関の情報で書く | /ja/ec-guide/cross-border/cross-border-ec-food-regulations/ | 確認待ち | 上位10本・根拠358件を照合済み（2026-11-30）。規制は変わりやすい。米国の郵便の変更（2027/1/20・5/1）と赤色3号（2027/1/15）の後に更新 |
+| N057 | 新規 | 越境EC | トレンド | アメリカ 関税 日本 現在 / アメリカ 関税 日本 いつから / 301条 関税 日本 | 米国の301条関税、日本は最大15%の案｜越境ECの負担はいくら変わる？（2026年11月） | 米国に売る中小企業が、USTRの最大15%案と今の12.5%との差、対象外の品目、今後の日程を公式文書で知れる記事。商品別の試算を独自の情報にし、国別の価格・販売国の設定でLeapに触れる | /ja/ec-guide/cross-border/us-section-301-15-percent-tariff-japan-2026/ | 確認待ち | 上位10本の全文・根拠185件を照合済み（2026-11-30） |
+| N058 | 新規 | 越境EC | トレンド | shopify チャージバック / shopify チャージバック 異議申し立て / shopify チャージバック対策 | Shopifyのチャージバック対応をAIが作成｜新機能の中身と越境ECの対策（2026年11月） | Shopifyで海外に売る事業者が、AI反論文・支払い証拠の自動追加と、自分で用意する証拠を知れる記事。1件あたりの損失の試算を入れ、問い合わせ返信でLeapに触れる | /ja/ec-guide/cross-border/shopify-ai-chargeback-response-2026/ | 確認待ち | 上位10本・根拠198件を照合済み（2026-11-30）。Shopifyヘルプは保存した全文とWebFetchで照合 |
+| N059 | 新規 | 越境EC | トレンド | ネクストエンジン shopee / shopee 在庫管理 / shopee 在庫 連携 / ネクストエンジン 越境EC | Shopeeがネクストエンジンとの連携に対応｜7市場の受注・在庫管理、費用と設定の注意点（2026年11月） | ネクストエンジン利用者が、Bynd経由のShopee連携の費用・反映時間・設定の注意点を知れる記事。月100件・300件の追加費用の試算と、Leapを含む比較表を入れる | /ja/ec-guide/cross-border/shopee-next-engine-integration-2026/ | 確認待ち | 上位10本の全文・根拠235件を照合済み（2026-11-30） |
+| N060 | 新規 | 越境EC | トレンド | amazon japan store / amazon japan storeプログラム / jetro amazon japan store | AmazonのJAPAN STOREが5年で累計750億円｜売れた商品・参加条件・費用と次の募集への準備（2026年11月） | 米英のAmazonに売りたい事業者が、5年の実績・参加条件・費用・次の募集への準備を、Amazonの発表とジェトロの募集要項で知れる記事。手数料の試算を独自の情報にし、自社ECとの使い分けでLeapに触れる | /ja/ec-guide/cross-border/amazon-japan-store-5-years-2026/ | 確認待ち | 上位10本の全文・根拠247件を照合済み（2026-11-30） |
 | P001 | リライト（PDCA） | EC運用 | 既存 | amboras / amboras ai / is amboras legit / amboras reviews | Amborasの実力を第三者レビューで検証！海外の評価から見える強みと注意点 | - | /en/ec-guide/store-setup/amboras-ai-ecommerce-review/ | 公開済み | 英語版が5位前後で表示がとても多いが、クリックが少ない。英語のタイトル・説明文を「Amborasとは／評判／安全か」に答える形に直し、「is amboras legit」に答える見出しを足す |
 | P002 | リライト（PDCA） | EC運用 | 既存 | amboras / is amboras free / amboras price | Amborasの料金プラン（Pricing）解説！無料版と課金の実態 | - | /en/ec-guide/store-setup/amboras-pricing-guide/ | 公開済み | 英語版が5位前後。「is amboras free」に冒頭で答える形にし、タイトル・説明文に無料かどうかを入れる |
 | P003 | リライト（PDCA） | 海外ビジネス | 既存 | 海外進出 補助金 / 海外展開 補助金 / 海外進出 助成金 | 【海外展開の味方】知らないと損！中小企業向け補助金・助成金を120%活用する秘訣 | - | /ja/blog/expansion/guide-to-overseas-expansion-subsidies/ | 公開済み | 10位前後で1ページ目の手前。上位記事と比べて足りない補助金・最新の公募情報を足す。タイトルに「2026年」と検索語「海外進出 補助金」を入れる。越境ECで使える補助金の章もここに足す（N024と重ならないよう、N024は越境EC専用の内容に絞る） |
@@ -144,46 +164,46 @@
 | R078 | リライト | EC運用 | 既存 | - | Instagram×ECで売上を伸ばす方法｜ショッピング機能の設定からインフルエンサー活用まで | - | /ja/ec-guide/ec-marketing/instagram-ec-marketing/ | 公開済み | ルール1〜5 |
 | R079 | リライト | EC運用 | 既存 | - | EC会員制度＆ポイントプログラムの設計｜LTVを高めるリテンション戦略と導入事例 | - | /ja/ec-guide/customer-support/ec-membership-loyalty-program-guide/ | 公開済み | ルール1〜5 |
 | R080 | リライト | EC運用 | 既存 | - | 4大カート比較（BASE/STORES/カラーミー/Shopify）｜越境EC対応力 | - | /ja/ec-guide/cross-border/four-carts-cross-border-comparison/ | 公開済み | ルール1〜5 |
-| R081 | リライト | EC運用 | 既存 | - | Readdyで越境EC決済を最適化する方法｜現地通貨対応と不正決済対策の設定ガイド | - | /ja/ec-guide/cross-border/cross-border-ec-payment-readdy/ | 未着手 | ルール1〜5 |
-| R082 | リライト | EC運用 | 既存 | - | BASEショップとは？初期設定から構築メリットまで完全網羅 | - | /ja/ec-guide/store-setup/base-what-is-store-building/ | 未着手 | ルール1〜5 |
-| R083 | リライト | EC運用 | 既存 | - | ECカスタマーサポートを効率化する方法｜よくある問い合わせ対応とチャットボット導入ガイド | - | /ja/ec-guide/customer-support/ec-customer-support-chatbot-guide/ | 未着手 | ルール1〜5 |
-| R084 | リライト | EC運用 | 既存 | - | STORESアプリの使い方｜スマホで完結する商品登録と在庫管理 | - | /ja/ec-guide/inventory/stores-app-mobile-inventory-management/ | 未着手 | ルール1〜5 |
-| R085 | リライト | EC運用 | 既存 | - | BASEからShopifyへ移行！越境ECへの挑戦とデータ引き継ぎ手順 | - | /ja/ec-guide/cross-border/base-to-shopify-migration-guide/ | 未着手 | ルール1〜5 |
-| R086 | リライト | EC運用 | 既存 | - | BASE出店者の確定申告｜商品在庫の棚卸しと手数料の経費計上 | - | /ja/ec-guide/inventory/base-tax-return-inventory-guide/ | 未着手 | ルール1〜5 |
-| R087 | リライト | EC運用 | 既存 | - | BASE・STORES・カラーミー比較｜集客ツールとSEO対策の違い | - | /ja/ec-guide/ec-marketing/base-stores-colorme-marketing-comparison/ | 未着手 | ルール1〜5 |
-| R088 | リライト | EC運用 | 既存 | - | 独自ドメイン取得＆SSL設定の手順｜ECサイトを安全に公開するための初期設定 | - | /ja/ec-guide/store-setup/domain-ssl-setup-guide/ | 未着手 | ルール1〜5 |
-| R089 | リライト | EC運用 | 既存 | - | BASEの料金プラン比較！ストア構築時に選ぶべきはどっち？ | - | /ja/ec-guide/store-setup/base-plan-comparison-standard-growth/ | 未着手 | ルール1〜5 |
-| R090 | リライト | EC運用 | 既存 | - | 日本の商品は、まだまだ中国・アジアで戦える──CrossLinkAsia Founder & CEO Emma Wangが語る、中国SNS・越境ECでチャンスをつかむための実践論 | - | /ja/ec-guide/cross-border/china-cross-border-ec-strategy/ | 未着手 | ルール1〜5 |
-| R091 | リライト | EC運用 | 既存 | - | STORESネットショップのメリット・デメリット｜無料でどこまで構築できる？ | - | /ja/ec-guide/store-setup/stores-free-standard-build-guide/ | 未着手 | ルール1〜5 |
-| R092 | リライト | EC運用 | 既存 | - | 【体験談】BASEで出店してみた！ストア構築のリアルな感想 | - | /ja/ec-guide/store-setup/base-store-opening-experience/ | 未着手 | ルール1〜5 |
-| R093 | リライト | EC運用 | 既存 | - | STORESでの購入方法まとめ｜顧客に案内できる支払い・会員登録ガイド | - | /ja/ec-guide/customer-support/stores-purchase-guide-payment-methods/ | 未着手 | ルール1〜5 |
-| R094 | リライト | EC運用 | 既存 | - | Shopifyで何を売る？売れるおすすめ商材と販売禁止のルール | - | /ja/ec-guide/store-setup/shopify-products-to-sell.mdshopify-products-to-sell.mdshopify-products-to-sell/ | 未着手 | ルール1〜5 |
-| R095 | リライト | EC運用 | 既存 | - | STORES決済端末の購入方法｜イベント出店や配達時のキャッシュレス決済 | - | /ja/ec-guide/logistics/stores-payment-terminal-purchase-guide/ | 未着手 | ルール1〜5 |
-| R096 | リライト | EC運用 | 既存 | - | STORES決済とは？インバウンド対応やキャッシュレス戦略のメリット | - | /ja/ec-guide/cross-border/stores-payment-inbound-cross-border/ | 未着手 | ルール1〜5 |
-| R097 | リライト | EC運用 | 既存 | - | STORESの検索対策とSEO｜商品が検索されない時に見直したいポイント | - | /ja/ec-guide/ec-marketing/stores-internal-search-seo-acquisition/ | 未着手 | ルール1〜5 |
-| R098 | リライト | EC運用 | 既存 | - | STORES導入ショップの集客戦略を分析｜Instagram活用と個性的な店づくり | - | /ja/ec-guide/ec-marketing/stores-shop-case-studies-acquisition/ | 未着手 | ルール1〜5 |
-| R099 | リライト | HP作成 | 既存 | - | ファーストビューで成果が変わる｜CVRを上げるトップページデザインの原則と改善チェックリスト | - | /ja/hp-guide/design-ux/first-view-cvr-optimization/ | 未着手 | ルール1〜5 |
-| R100 | リライト | HP作成 | 既存 | - | HPを自分で作るためのノーコードツール徹底比較｜Wix・Squarespace・STUDIO・Webflowの特徴と選び方 | - | /ja/hp-guide/site-setup/nocode-tool-comparison/ | 未着手 | ルール1〜5 |
-| R101 | リライト | HP作成 | 既存 | - | 上位表示を狙うキーワード選定の完全手順｜検索意図の分析からターゲットKW設計まで | - | /ja/hp-guide/seo-content/seo-keyword-selection/ | 未着手 | ルール1〜5 |
-| R102 | リライト | HP作成 | 既存 | - | ポルトガル語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/portuguese-hp/ | 未着手 | ルール1〜5 |
-| R103 | リライト | HP作成 | 既存 | - | スペイン語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/spanish-hp/ | 未着手 | ルール1〜5 |
-| R104 | リライト | HP作成 | 既存 | - | フランス語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/french-hp/ | 未着手 | ルール1〜5 |
-| R105 | リライト | HP作成 | 既存 | - | タイ語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/thailand-hp/ | 未着手 | ルール1〜5 |
-| R106 | リライト | HP作成 | 既存 | - | アラビア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/arabic-hp/ | 未着手 | ルール1〜5 |
-| R107 | リライト | HP作成 | 既存 | - | ロシア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/russian-hp/ | 未着手 | ルール1〜5 |
-| R108 | リライト | HP作成 | 既存 | - | ナイジェリア・ピジン語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/nigerian-pidgin-hp/ | 未着手 | ルール1〜5 |
-| R109 | リライト | HP作成 | 既存 | - | ベンガル語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/bengali-hp/ | 未着手 | ルール1〜5 |
-| R110 | リライト | HP作成 | 既存 | - | インドネシア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/indonesian-hp/ | 未着手 | ルール1〜5 |
-| R111 | リライト | HP作成 | 既存 | - | マラーティー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/marathi-hp/ | 未着手 | ルール1〜5 |
-| R112 | リライト | HP作成 | 既存 | - | 中国語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/chinese-hp/ | 未着手 | ルール1〜5 |
-| R113 | リライト | HP作成 | 既存 | - | 韓国語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/korean-hp/ | 未着手 | ルール1〜5 |
-| R114 | リライト | HP作成 | 既存 | - | ヒンディー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/hindi-hp/ | 未着手 | ルール1〜5 |
-| R115 | リライト | HP作成 | 既存 | - | ウルドゥー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/urdu-hp/ | 未着手 | ルール1〜5 |
-| R116 | リライト | HP作成 | 既存 | - | 英語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/english-hp/ | 未着手 | ルール1〜5 |
-| R117 | リライト | HP作成 | 既存 | - | ドイツ語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/german-hp/ | 未着手 | ルール1〜5 |
-| R118 | リライト | 海外ビジネス | 既存 | - | 【海外展開の味方】知らないと損！中小企業向け補助金・助成金を120%活用する秘訣 | - | /ja/blog/expansion/guide-to-overseas-expansion-subsidies/ | 未着手 | ルール1・5のみ |
-| R119 | リライト | 海外ビジネス | 既存 | - | WOVNの読み方はウォーブン！名前の由来・サービス概要をわかりやすく解説 | - | /ja/blog/marketing/how-to-read-wovn/ | 未着手 | ルール1・5のみ |
-| R120 | リライト | 海外ビジネス | 既存 | - | WOVN.ioの使い方を徹底解説！仕組み・導入手順・翻訳方法まで網羅 | - | /ja/blog/marketing/wovn-io-comprehensive-guide/ | 未着手 | ルール1・5のみ |
+| R081 | リライト | EC運用 | 既存 | - | Readdyで越境EC決済を最適化する方法｜現地通貨対応と不正決済対策の設定ガイド | - | /ja/ec-guide/cross-border/cross-border-ec-payment-readdy/ | 確認待ち | ルール1〜5。上位5本の全文・根拠57件を照合済み（2026-11-30） |
+| R082 | リライト | EC運用 | 既存 | - | BASEショップとは？初期設定から構築メリットまで完全網羅 | - | /ja/ec-guide/store-setup/base-what-is-store-building/ | 確認待ち | ルール1〜5。上位10本の全文・根拠58件を照合済み（2026-11-30） |
+| R083 | リライト | EC運用 | 既存 | - | ECカスタマーサポートを効率化する方法｜よくある問い合わせ対応とチャットボット導入ガイド | - | /ja/ec-guide/customer-support/ec-customer-support-chatbot-guide/ | 確認待ち | ルール1〜5。上位10本の全文・根拠45件を照合済み（2026-11-30） |
+| R084 | リライト | EC運用 | 既存 | - | STORESアプリの使い方｜スマホで完結する商品登録と在庫管理 | - | /ja/ec-guide/inventory/stores-app-mobile-inventory-management/ | 確認待ち | ルール1〜5。上位10本の全文・根拠67件を照合済み（2026-11-30） |
+| R085 | リライト | EC運用 | 既存 | - | BASEからShopifyへ移行！越境ECへの挑戦とデータ引き継ぎ手順 | - | /ja/ec-guide/cross-border/base-to-shopify-migration-guide/ | 確認待ち | ルール1〜5。上位10本の全文・根拠63件を照合済み（2026-11-30） |
+| R086 | リライト | EC運用 | 既存 | - | BASE出店者の確定申告｜商品在庫の棚卸しと手数料の経費計上 | - | /ja/ec-guide/inventory/base-tax-return-inventory-guide/ | 確認待ち | ルール1〜5。上位5本の全文・根拠42件を照合済み（2026-11-30） |
+| R087 | リライト | EC運用 | 既存 | - | BASE・STORES・カラーミー比較｜集客ツールとSEO対策の違い | - | /ja/ec-guide/ec-marketing/base-stores-colorme-marketing-comparison/ | 確認待ち | ルール1〜5。上位10本の全文・根拠77件を照合済み（2026-11-30） |
+| R088 | リライト | EC運用 | 既存 | - | 独自ドメイン取得＆SSL設定の手順｜ECサイトを安全に公開するための初期設定 | - | /ja/ec-guide/store-setup/domain-ssl-setup-guide/ | 確認待ち | ルール1〜5。上位5本の全文・根拠52件を照合済み（2026-11-30） |
+| R089 | リライト | EC運用 | 既存 | - | BASEの料金プラン比較！ストア構築時に選ぶべきはどっち？ | - | /ja/ec-guide/store-setup/base-plan-comparison-standard-growth/ | 確認待ち | ルール1〜5。上位10本の全文・根拠54件を照合済み（2026-11-30） |
+| R090 | リライト | EC運用 | 既存 | - | 日本の商品は、まだまだ中国・アジアで戦える──CrossLinkAsia Founder & CEO Emma Wangが語る、中国SNS・越境ECでチャンスをつかむための実践論 | - | /ja/ec-guide/cross-border/china-cross-border-ec-strategy/ | 確認待ち | ルール1〜5。上位5本の全文・根拠60件を照合済み（2026-11-30） |
+| R091 | リライト | EC運用 | 既存 | - | STORESネットショップのメリット・デメリット｜無料でどこまで構築できる？ | - | /ja/ec-guide/store-setup/stores-free-standard-build-guide/ | 確認待ち | ルール1〜5。上位10本の全文・根拠53件を照合済み（2026-11-30） |
+| R092 | リライト | EC運用 | 既存 | - | 【体験談】BASEで出店してみた！ストア構築のリアルな感想 | - | /ja/ec-guide/store-setup/base-store-opening-experience/ | 確認待ち | ルール1〜5。上位5本の全文・根拠45件を照合済み（2026-11-30） |
+| R093 | リライト | EC運用 | 既存 | - | STORESでの購入方法まとめ｜顧客に案内できる支払い・会員登録ガイド | - | /ja/ec-guide/customer-support/stores-purchase-guide-payment-methods/ | 確認待ち | ルール1〜5。上位10本の全文・根拠55件を照合済み（2026-11-30） |
+| R094 | リライト | EC運用 | 既存 | - | Shopifyで何を売る？売れるおすすめ商材と販売禁止のルール | - | /ja/ec-guide/store-setup/shopify-products-to-sell.mdshopify-products-to-sell.mdshopify-products-to-sell/ | 確認待ち | ルール1〜5。上位10本の全文・根拠57件を照合済み（2026-11-30） |
+| R095 | リライト | EC運用 | 既存 | - | STORES決済端末の購入方法｜イベント出店や配達時のキャッシュレス決済 | - | /ja/ec-guide/logistics/stores-payment-terminal-purchase-guide/ | 確認待ち | ルール1〜5。上位10本・根拠35件を照合済み（2026-11-30）。既存の本文にある20,000円分のキャンペーンは11/30まで（期間を明記した元の文のため残した） |
+| R096 | リライト | EC運用 | 既存 | - | STORES決済とは？インバウンド対応やキャッシュレス戦略のメリット | - | /ja/ec-guide/cross-border/stores-payment-inbound-cross-border/ | 確認待ち | ルール1〜5。上位10本の全文・根拠38件を照合済み（2026-11-30） |
+| R097 | リライト | EC運用 | 既存 | - | STORESの検索対策とSEO｜商品が検索されない時に見直したいポイント | - | /ja/ec-guide/ec-marketing/stores-internal-search-seo-acquisition/ | 確認待ち | ルール1〜5。上位10本の全文・根拠45件を照合済み（2026-11-30） |
+| R098 | リライト | EC運用 | 既存 | - | STORES導入ショップの集客戦略を分析｜Instagram活用と個性的な店づくり | - | /ja/ec-guide/ec-marketing/stores-shop-case-studies-acquisition/ | 確認待ち | ルール1〜5。上位10本の全文・根拠50件を照合済み（2026-11-30） |
+| R099 | リライト | HP作成 | 既存 | - | ファーストビューで成果が変わる｜CVRを上げるトップページデザインの原則と改善チェックリスト | - | /ja/hp-guide/design-ux/first-view-cvr-optimization/ | 確認待ち | ルール1〜5。上位10本の全文・根拠48件を照合済み（2026-11-30） |
+| R100 | リライト | HP作成 | 既存 | - | HPを自分で作るためのノーコードツール徹底比較｜Wix・Squarespace・STUDIO・Webflowの特徴と選び方 | - | /ja/hp-guide/site-setup/nocode-tool-comparison/ | 確認待ち | ルール1〜5。上位5本の全文・根拠58件を照合済み（2026-11-30） |
+| R101 | リライト | HP作成 | 既存 | - | 上位表示を狙うキーワード選定の完全手順｜検索意図の分析からターゲットKW設計まで | - | /ja/hp-guide/seo-content/seo-keyword-selection/ | 確認待ち | ルール1〜5。上位5本の全文・根拠40件を照合済み（2026-11-30） |
+| R102 | リライト | HP作成 | 既存 | - | ポルトガル語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/portuguese-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠57件を照合済み（2026-11-30） |
+| R103 | リライト | HP作成 | 既存 | - | スペイン語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/spanish-hp/ | 確認待ち | ルール1〜5。上位5本の全文・根拠38件を照合済み（2026-11-30） |
+| R104 | リライト | HP作成 | 既存 | - | フランス語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/french-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠44件を照合済み（2026-11-30） |
+| R105 | リライト | HP作成 | 既存 | - | タイ語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/thailand-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠36件を照合済み（2026-11-30） |
+| R106 | リライト | HP作成 | 既存 | - | アラビア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/arabic-hp/ | 確認待ち | ルール1〜5。上位5本の全文・根拠46件を照合済み（2026-11-30） |
+| R107 | リライト | HP作成 | 既存 | - | ロシア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/russian-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠55件を照合済み（2026-11-30） |
+| R108 | リライト | HP作成 | 既存 | - | ナイジェリア・ピジン語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/nigerian-pidgin-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠38件を照合済み（2026-11-30） |
+| R109 | リライト | HP作成 | 既存 | - | ベンガル語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/bengali-hp/ | 確認待ち | ルール1〜5。上位5本の全文・根拠41件を照合済み（2026-11-30） |
+| R110 | リライト | HP作成 | 既存 | - | インドネシア語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/indonesian-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠43件を照合済み（2026-11-30） |
+| R111 | リライト | HP作成 | 既存 | - | マラーティー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/marathi-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠44件を照合済み（2026-11-30） |
+| R112 | リライト | HP作成 | 既存 | - | 中国語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/chinese-hp/ | 確認待ち | ルール1〜5。上位5本の全文・根拠27件を照合済み（2026-11-30） |
+| R113 | リライト | HP作成 | 既存 | - | 韓国語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/korean-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠56件を照合済み（2026-11-30） |
+| R114 | リライト | HP作成 | 既存 | - | ヒンディー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/hindi-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠50件を照合済み（2026-11-30） |
+| R115 | リライト | HP作成 | 既存 | - | ウルドゥー語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/urdu-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠46件を照合済み（2026-11-30） |
+| R116 | リライト | HP作成 | 既存 | - | 英語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/english-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠43件を照合済み（2026-11-30） |
+| R117 | リライト | HP作成 | 既存 | - | ドイツ語ホームページ作成の注意点・完全ガイド | - | /ja/hp-guide/multilingual/german-hp/ | 確認待ち | ルール1〜5。上位10本の全文・根拠53件を照合済み（2026-11-30） |
+| R118 | リライト | 海外ビジネス | 既存 | - | 【海外展開の味方】知らないと損！中小企業向け補助金・助成金を120%活用する秘訣 | - | /ja/blog/expansion/guide-to-overseas-expansion-subsidies/ | 確認待ち | ルール1・5のみ。確認済み（変更なし。2026-11-30） |
+| R119 | リライト | 海外ビジネス | 既存 | - | WOVNの読み方はウォーブン！名前の由来・サービス概要をわかりやすく解説 | - | /ja/blog/marketing/how-to-read-wovn/ | 確認待ち | ルール1・5のみ。確認済み（2026-11-30） |
+| R120 | リライト | 海外ビジネス | 既存 | - | WOVN.ioの使い方を徹底解説！仕組み・導入手順・翻訳方法まで網羅 | - | /ja/blog/marketing/wovn-io-comprehensive-guide/ | 確認待ち | ルール1・5のみ。確認済み（2026-11-30） |
 | R121 | リライト | 海外ビジネス | 既存 | - | 東アジアのビジネスマナー完全ガイド：中国・韓国・台湾で成功する秘訣 | - | /ja/blog/sales/east-asia-business-manners-guide/ | 未着手 | ルール1・5のみ |
 | R122 | リライト | 海外ビジネス | 既存 | - | 中小企業必見！貿易条件FOB・CIFを解説。海外取引のリスクとコストを最適化するインコタームズ | - | /ja/blog/sales/incoterms-2020-guide-for-smes/ | 未着手 | ルール1・5のみ |
 | R123 | リライト | 海外ビジネス | 既存 | - | WOVN.ioの導入方法を図解！スクリプト・ライブラリ・プロキシの3方式を徹底比較 | - | /ja/blog/marketing/wovn-io-implementation-guide/ | 未着手 | ルール1・5のみ |

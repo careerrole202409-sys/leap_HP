@@ -45,7 +45,7 @@ author_bio: HP业务专家团队
   英语市场高度依赖 Google、YouTube、Facebook 和 Instagram，这意味着这些平台的算法变化会直接影响你的网站表现。
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 常见技术盲区</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">常见技术盲区</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 第三方脚本（聊天工具、统计代码）可能被英语市场普遍使用的广告拦截器屏蔽</li>
     <li style="margin-bottom:8px;">· Core Web Vitals 不达标（LCP、CLS、INP）会直接拉低 Google 搜索排名</li>
@@ -116,10 +116,10 @@ author_bio: HP业务专家团队
   英语市场的色彩规律存在一些通用认知，但因行业和地区而异：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>最受信赖的商业色彩，传递可靠、稳定和专业的感觉。科技、金融、医疗和 B2B 领域主导色（如 Facebook、Salesforce、Samsung）。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>代表自然、健康、成长和安全，广泛用于购买按钮和可持续品牌。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>传达紧迫感、促销和活力，适合 CTA 按钮和限时活动，但过度使用会显得过于激进。</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色：</strong>传递奢华与精致，常见于高端品牌。白底黑字是标准配色，并非设计风格声明。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>最受信赖的商业色彩，传递可靠、稳定和专业的感觉。科技、金融、医疗和 B2B 领域主导色（如 Facebook、Salesforce、Samsung）。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>代表自然、健康、成长和安全，广泛用于购买按钮和可持续品牌。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>传达紧迫感、促销和活力，适合 CTA 按钮和限时活动，但过度使用会显得过于激进。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色：</strong>传递奢华与精致，常见于高端品牌。白底黑字是标准配色，并非设计风格声明。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -177,36 +177,72 @@ author_bio: HP业务专家团队
   <li><strong>图片优化：</strong>使用 WebP 格式，并为 img 标签添加 <code>loading="lazy"</code>，提升移动网络下的加载速度。</li>
 </ul>
 
+## 如何把英语网站扩展到多个国家和多种语言
+
+要用英语网站向多个国家销售，应以一个通用的英语页面为基础，只为价格、税费、运费等条件不同的国家增加专用页面（截至2026年11月）。
+
+1. **分开设置网址，并保留通用的 `en` 页面**：即使用不同的网址制作了 `en-US` 和 `en-GB` 页面，Google也建议为其他地区的英语读者准备 `en` 页面。对于不匹配任何语言的读者，使用hreflang的 `x-default`。
+2. **放置国家和语言的选择链接**：Google要求不要根据IP地址分析来改变内容。
+3. **写明货币名称和月份**：本文用Node.js 24显示2026年12月5日和49美元时，`en-US` 为“12/5/2026”和“$49.00”，`en-GB` 为“05/12/2026”和“US$49.00”。用英文单词写月份，并标明货币为“USD”，可以避免误解。
+4. **其他语言从主要页面开始增加**：从已确认有需求的国家开始，优先翻译商品、购买流程和常见问题页面。
+5. **在购买前说明税费和运费**：同样是英语市场，从自有网站直接向个人销售的低价商品，各国的处理方式也不同。
+
+| 销售地 | 从日本寄送的低价商品的处理 |
+|---|---|
+| 美国 | 800美元及以下的免税措施已暂停，原则上须办理进口申报 |
+| 英国（不含北爱尔兰） | 135英镑及以下的货件，原则上由卖家在销售时收取并申报VAT（增值税） |
+| 新加坡 | 空运或邮寄400新加坡元及以下、无须缴纳关税的商品时，若从已登记GST（消费税）的商家购买，购买时须缴纳GST |
+
+在连获客都能交给AI的跨境电商工具Leap中，可以为每件商品设置销售国家。不过，支持的货币是美元、欧元和日元，不包括英镑。
+
+## 常见问题（FAQ）
+
+**Q. 用英语网站向美国和英国销售时，应该分开制作页面吗？**
+
+A. 如果价格、货币、税费、运费等销售条件不同，建议分开制作。分开时，用hreflang（告知搜索引擎各语言和地区版本页面的标注）指定 `en-US` 和 `en-GB`，并让这些页面互相引用，因为Google会忽略没有互相引用的标注。此外，正文几乎相同的页面可能被视为重复内容，因此除了价格，配送和退货的说明也要按国家分别撰写。如果只有拼写不同，可以先从一个通用的英语页面开始，并按主要销售地统一使用美式英语或英式英语。
+
 ## 5. 总结
 
 ### 打造成功的英语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已确认目标市场（美式/英式英语）并在 HTML 中设置了正确的 <code>lang</code> 属性？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已部署符合 GDPR/CCPA 要求的 Cookie 同意横幅和隐私政策？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Core Web Vitals 三项指标是否全部达到"良好"（绿色）标准？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>服务器或 CDN 节点是否在地理位置上靠近目标受众？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>首屏主标题是否能用 10 个单词以内说清楚你服务谁、如何帮助他们？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否配置了高意向联系渠道 —— 在线聊天、日历预约或清晰的联系表单？</span>
   </li>
 </ul>
 <p>
-  做好以上每一项需要同时具备市场认知和技术执行能力。使用 Leap，你可以直接构建针对英语本地 SEO、设计规范和转化优化的英文网站，无需单独管理每个环节。
+  做好以上每一项需要同时具备市场认知和技术执行能力。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [电子商务常见问题（英语）- 美国海关与边境保护局（CBP）](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs)
+- [直接销售给英国顾客的海外商品的VAT（英语）- GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk)
+- [进口低价值商品的GST（英语）- 新加坡国内税务局（IRAS）](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/consumers/gst-on-imported-low-value-goods)
+- [英语（en-GB）的货币数据（CLDR 47.0.0，英语）- Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/en-GB)
+- [英语（en-GB）的日期数据（CLDR 47.0.0，英语）- Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-dates-full/main/en-GB)

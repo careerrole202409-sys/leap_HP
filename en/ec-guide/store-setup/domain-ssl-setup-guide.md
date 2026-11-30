@@ -66,7 +66,7 @@ On Xserver, free SSL certificates are issued through Let's Encrypt. Just go to S
 
 ### Domain Validation vs. Organization Validation vs. Extended Validation
 
-SSL certificates come in three validation levels. Domain Validation (DV) only confirms domain ownership, is the simplest and often free, and is used by most small and mid-sized e-commerce sites. Organization Validation (OV) verifies that your business is a legitimate legal entity, typically costing around ¥50,000 to ¥100,000 per year. Extended Validation (EV) involves the strictest review, including physical documentation confirming your company's legal existence, and typically costs ¥100,000 or more per year — but it's often used by large e-commerce sites and financial services because of the stronger trust signals it displays in the browser.
+SSL certificates come in three validation levels. Domain Validation (DV) only confirms domain ownership, is the simplest and often free, and is used by most small and mid-sized e-commerce sites. Organization Validation (OV) verifies that your business is a legitimate legal entity, typically costing around ¥50,000 to ¥100,000 per year. Extended Validation (EV) involves the strictest review, including physical documentation confirming your company's legal existence, and typically costs ¥100,000 or more per year. It's often used by large e-commerce sites and financial services, although since Chrome 77 the EV certificate indicator appears in page info rather than the address bar (as of November 2026).
 
 ### Which Level Fits Sole Proprietors vs. Corporations
 
@@ -81,13 +81,32 @@ A common issue after completing SSL setup is a "mixed content" error. This happe
 
 ### How Setup Differs on Shopify, BASE, and STORES
 
-Unlike self-hosted setups like Xserver, cloud-based e-commerce platforms such as Shopify, BASE, and STORES issue SSL certificates automatically as soon as you connect a custom domain. On Shopify, adding a custom domain under Domains in your admin panel typically activates SSL automatically within about 48 hours. With BASE and STORES, connecting a custom domain on a paid plan means you don't need to handle certificate issuance or renewal yourself. Even Coloreme, the e-commerce platform operated by GMO Pepabo, now applies always-on SSL as a standard feature across all stores — a sign that the industry as a whole is moving toward freeing merchants from the technical burden of SSL management. Whichever platform you choose, once you've connected your custom domain, there's very little ongoing SSL management left to do.
+Unlike self-hosted setups like Xserver, cloud-based e-commerce platforms such as Shopify, BASE, and STORES issue SSL certificates automatically as soon as you connect a custom domain. On Shopify, adding a custom domain under Domains in your admin panel typically activates SSL automatically within about 48 hours. With BASE, connecting a custom domain through its free Custom Domain App (as of November 2026; the domain itself is purchased separately), or with STORES, connecting one on a paid plan, means you don't need to handle certificate issuance or renewal yourself. Even Coloreme, the e-commerce platform operated by GMO Pepabo, now applies always-on SSL as a standard feature across all stores — a sign that the industry as a whole is moving toward freeing merchants from the technical burden of SSL management. Whichever platform you choose, once you've connected your custom domain, there's very little ongoing SSL management left to do.
 
 
 ## Domain and SSL Setup Is a Starting Point, Not a Finish Line
 
 We've walked through the full process from registering a domain to activating SSL, but this is really just the initial setup required to safely launch your e-commerce site. Turning that launch into a functioning business requires ongoing work: product listings, SEO, advertising, customer support, and expanding your sales channels. Increasingly, businesses are handling this entire range of work through conversations with AI — not just technical setup like domains and SSL, but also product description writing and SEO keyword selection, with AI supporting the day-to-day work of e-commerce teams. What happens after the technical setup is done is really what determines how well your e-commerce site performs.
 
+
+## Custom Domains and SSL When You Also Sell Overseas
+
+When you also sell overseas, the easiest way to start is to register one gTLD such as ".com" (a domain not tied to a specific region) and use subdirectories for each country or language. Leaving aside URL parameters, which Google does not recommend, these are the three URL structures Google describes (information below is as of November 2026).
+
+| URL structure | Example | Pros | Cons |
+|---|---|---|---|
+| Country-specific domain (ccTLD) | example.de | Clear country targeting | Expensive; targets only one country |
+| Subdomain | de.example.com | Easy to set up | The target country may not be clear from the URL alone |
+| Subdirectory | example.com/de/ | Easy to set up and maintain | Harder to split the site |
+
+Subdirectories benefit from your existing domain's search authority, while each country domain has to build its own. Work through the setup in this order:
+
+1. **Choose the domain.** ".jp" is Japan's country domain. Eligibility for country domains varies: ".de" can be registered from outside Germany, while a foreign organization needs a bona fide interest or presence in the United States to register ".us".
+2. **Check what your platform supports.** Shopify's international domains require the Basic plan or higher and can use subdirectories. BASE supports only subdomains, not root domains or subdirectories.
+3. **Turn on SSL.** Shopify issues a free SSL certificate for every domain you add (the domain itself costs extra). With Let's Encrypt, one certificate can contain several domain names.
+4. **Set up hreflang.** Each language version of a page needs to reference the others. Shopify generates these tags automatically. Avoid redirecting visitors based on a guess at their language, and link to the other versions instead.
+
+If you want to handle a multilingual site and overseas marketing in one place, another option is Leap, a cross-border ecommerce tool that lets AI handle marketing too.
 
 ## FAQ
 
@@ -103,23 +122,34 @@ A. SSL is one of the ranking factors Google has publicly confirmed, but it won't
 
 A. If overseas sales are part of your future plans, it's worth checking trademark registration status in the countries you're targeting ahead of time. Choosing an internationally recognized domain extension like ".com" also gives you more flexibility when you eventually build out region-specific sites. Many companies wait until they're actively working on multilingual support or localization before deciding whether to use a subdomain or a separate domain for overseas markets.
 
+**Q. For an overseas e-commerce site, is ".com" or a country domain better?**
+
+A. When you're starting to sell to several countries, a gTLD such as ".com" is a better fit because one domain can be divided by country and language. A country domain makes the target clear, but it can target only one country, and some, such as ".us", have registration requirements (as of November 2026). You can also add a country domain later, once you know which market you want to focus on.
 
 ## Summary and Key Takeaway
 
-Domain and SSL setup is the first real hurdle in building an e-commerce site, and it's an area many people put off simply because it "sounds difficult." But once you break the process down, it turns out to be a series of manageable steps: aligning your nameservers, then switching SSL on. What's easy to overlook is that finishing this setup doesn't mean your e-commerce site is "done" — it means it's "ready to go live." Domain and SSL are the foundation; what you build on top of that foundation — how you present your products, how you attract customers, how you communicate with them — is what actually determines your results. Realizing that building an e-commerce site and growing an e-commerce business are two very different undertakings is the insight that shapes everything that follows. Leap aims to support that entire range of work — from foundational setup like domain and SSL configuration through product listings, SEO, advertising, customer support, and sales channel expansion — as an AI E-Commerce Agent that lets teams spend their time on what actually grows the business, all through conversation with AI.
+Domain and SSL setup is the first real hurdle in building an e-commerce site, and it's an area many people put off simply because it "sounds difficult." But once you break the process down, it turns out to be a series of manageable steps: aligning your nameservers, then switching SSL on. What's easy to overlook is that finishing this setup doesn't mean your e-commerce site is "done" — it means it's "ready to go live." Domain and SSL are the foundation; what you build on top of that foundation — how you present your products, how you attract customers, how you communicate with them — is what actually determines your results. Realizing that building an e-commerce site and growing an e-commerce business are two very different undertakings is the insight that shapes everything that follows.
 
-We publish a wide range of practical guides on e-commerce operations, cross-border expansion, and website building. Browse our other articles for more.
-
-[Leap E-Commerce Guide Blog](https://www.leap.site/en/blog)  
-[Request a Demo or Consultation](https://www.leap.site/en/about/#contact)
-
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
-- [Domain Setup Manual - Xserver](https://ssl-xserver.jp/manual/man_domain_setting.php)
 - [Free Custom SSL Setup Manual - Xserver](https://www.xserver.ne.jp/manual/man_server_ssl.php)
 - [How to Build a Website (Server, Domain, and SSL) - ImaginePocket](https://imaginepocket.com/create/construction/server/server01/)
 - [Why SSL Matters for E-Commerce Sites and How to Set It Up - Epsilon](https://www.epsilon.jp/uriagekoujoiinkai/sellfield/ssl.html)
 - [About WordPress SSL Certificates - Kinsta](https://kinsta.com/jp/docs/wordpress-hosting/wordpress-domains/wordpress-ssl-certificates/)
 - [Domain and SSL Basics - myajo](https://myajo.net/tips/2798/)
 - [About Domains and SSL - CommunityServer](https://communityserver.org/contents/4612/)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions)
+- [Glossary (Japanese) - JPRS](https://jprs.jp/glossary/index.php?ID=0084)
+- [.de Domains - DENIC](https://www.denic.de/en/domains/de-domains)
+- [FAQs - About.US](https://about.us/faqs)
+- [International Domains - Shopify Help Center](https://help.shopify.com/en/manual/markets/international-domains)
+- [International SEO for Markets - Shopify Help Center](https://help.shopify.com/en/manual/markets/seo)
+- [Enabling Secure Connections to Your Shopify Store - Shopify Help Center](https://help.shopify.com/en/manual/domains/ssl)
+- [FAQ - Let's Encrypt](https://letsencrypt.org/docs/faq/)
+- [Custom Domain App (Japanese) - BASE Apps](https://apps.thebase.com/detail/6)
+- [Changing your BASE shop URL to your own domain (Japanese) - BASE Help](https://help.thebase.in/hc/ja/articles/206341002)
+- [Features (Japanese) - STORES](https://stores.fun/ec/functions)
+- [EV UI Moving to Page Info - Chromium](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md)

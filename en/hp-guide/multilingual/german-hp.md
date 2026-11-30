@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   Germany operates within the EU's open internet environment, but has some specific technical and regulatory considerations:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common issues for German-market websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for German-market websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Missing Impressum — this is a legal requirement in Germany, Austria, and Switzerland for any commercial website</li>
     <li style="margin-bottom:8px;">· Non-compliant cookie banner — the German data protection authorities have issued specific guidance stricter than baseline GDPR</li>
@@ -53,7 +53,7 @@ author_bio: Expert team for global business
   </ul>
 </div>
 <p>
-  The <strong>Impressum</strong> (legal notice) is a legal requirement under German Telemediengesetz (TMG) for any commercial website — including foreign businesses targeting German customers. It must include: full legal name of the operator, physical address, contact information (email + phone), and VAT identification number if applicable. Failure to include an Impressum is a common source of costly legal warnings (Abmahnungen) from German competitors.
+  The <strong>Impressum</strong> (legal notice) is a legal requirement under Section 5 of the German Digitale-Dienste-Gesetz (DDG) (as of November 2026) for any commercial website — including foreign businesses targeting German customers. It must include: full legal name of the operator, physical address, contact information (email + phone), and VAT identification number if applicable. Failure to include an Impressum is a common source of costly legal warnings (Abmahnungen) from German competitors.
 </p>
 
 ### 1-3. Laws and Licensing: Local Requirements to Check Before Going Live
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   German design aesthetics strongly favor functionality, clarity, and restraint over decoration — reflecting the broader cultural value of <em>Sachlichkeit</em> (objectivity, matter-of-factness):
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">⚫ <strong>Black, white, and grey:</strong> Clean, functional, precise. The dominant palette for German engineering, automotive, and professional services brands. Signals competence and seriousness rather than personality.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Navy and corporate blue:</strong> Trust, reliability, and institutional credibility. The dominant color for German banks, insurance companies, and B2B software.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red accents:</strong> Used for urgency, CTAs, and key highlights — but sparingly. German design avoids overusing red outside of specific emphasis contexts.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Sustainability, environmental responsibility, and health. German consumers rank among Europe's most environmentally conscious — green branding resonates particularly well in this market.</li>
+  <li style="margin-bottom: 12px;"><strong>Black, white, and grey:</strong> Clean, functional, precise. The dominant palette for German engineering, automotive, and professional services brands. Signals competence and seriousness rather than personality.</li>
+  <li style="margin-bottom: 12px;"><strong>Navy and corporate blue:</strong> Trust, reliability, and institutional credibility. The dominant color for German banks, insurance companies, and B2B software.</li>
+  <li style="margin-bottom: 12px;"><strong>Red accents:</strong> Used for urgency, CTAs, and key highlights — but sparingly. German design avoids overusing red outside of specific emphasis contexts.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Sustainability, environmental responsibility, and health. German consumers rank among Europe's most environmentally conscious — green branding resonates particularly well in this market.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,36 +173,80 @@ author_bio: Expert team for global business
   <li><strong>Performance:</strong> German mobile networks are fast in cities (5G rollout is advanced) but can be slow in rural areas. Standard performance optimization applies.</li>
 </ul>
 
+## How to Use a German Website for Overseas Sales and Multilingual Expansion
+
+To sell overseas from a German website, adapt your pages and checkout to each country's rules on shipping, taxes, and consumer protection (as of November 2026).
+
+1. **Separate generic and country pages.** In hreflang, use `de` for a German page that isn't tied to a region, and `de-DE`, `de-AT`, and `de-CH` for country pages.
+2. **Choose how to ship to Germany.** Since November 9, 2026, Japan Post no longer accepts B2C (online sales) mail items to Germany. Consider its courier service UGX or other international couriers. Online orders worth 150 euros or less are charged 3 euros in customs duty per content item plus, since November, a 2-euro Union Handling Fee (UHF).
+3. **Show total prices.** The Price Indication Ordinance (PAngV) requires total prices that include VAT (standard rate: 19%). If shipping is extra, say so and state the amount where it can be calculated in advance. For goods worth 150 euros or less, you can also collect VAT at the time of sale and pay it through the Import One Stop Shop (IOSS).
+4. **Register your packaging.** A company with no branch in Germany that sells directly to end users there must register itself in the LUCID packaging register and appoint an authorised representative. The representative has been mandatory since August 12, 2026. Some types of packaging also require joining a take-back system.
+5. **Choose payment methods.** In EHI's 2026 study, PayPal accounted for 28.7% of online retail sales, purchase on invoice for 26.1%, and credit and debit cards for 13.7%.
+6. **State your return terms.** When a customer withdraws, refund the payment, including standard shipping, within 14 days as a rule. The customer bears the return shipping cost if you informed them in advance.
+7. **Treat Switzerland separately.** Customs duty, VAT, and the carrier's clearance costs are billed to the recipient together.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, supports online sales to Germany, but Austria and Switzerland are not among its supported countries. It accepts credit cards (Visa and Mastercard).
+
+## FAQ
+
+**Q. Does a website selling to German consumers need a withdrawal button?**
+
+A. Yes, if distance contracts that carry a right of withdrawal are concluded through its online interface. Section 356a of the German Civil Code requires a withdrawal function clearly labeled "Vertrag widerrufen" (withdraw from contract) or similar, prominently placed and available throughout the withdrawal period, which is 14 days as a rule. Once the consumer presses a confirmation button labeled "Widerruf bestätigen" (confirm withdrawal) or similar, you must immediately send a confirmation showing the contents of the withdrawal and the date and time of receipt in a form they can keep, such as email. Some contracts, such as those for made-to-order or perishable goods, carry no right of withdrawal, so ask a legal expert how the rules apply to your products (as of November 2026).
+
 ## 5. Summary
 
 ### Checklist for Building a Successful German Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does your website include a legally compliant <strong>Impressum</strong> with full legal name, physical address, email, phone, and VAT number?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is your cookie consent banner DSGVO-compliant, with "Refuse all" as accessible as "Accept all"?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you tested all UI components with German text — which is typically 20–35% longer than English?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using <em>Sie</em> (formal) throughout unless you've made a deliberate choice to use <em>du</em>?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is all pricing displayed with VAT included, with no hidden fees?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you hosted in the EU (ideally Frankfurt) to satisfy German enterprise data residency expectations?</span>
   </li>
 </ul>
 <p>
-  The German market rewards thorough preparation — the Impressum requirement, DSGVO compliance, and precise copywriting all require attention before launch. Leap handles the localization infrastructure so you can focus on getting the content and compliance right.
+  The German market rewards thorough preparation — the Impressum requirement, DSGVO compliance, and precise copywriting all require attention before launch.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Changes to International Mail Conditions, November 4, 2026 (Japanese) - Japan Post](https://www.post.japanpost.jp/service/send/oversea/information/2026/1104_01.html)
+- [Country Information: Germany (Japanese) - Japan Post](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=6)
+- [End of the EU 150-Euro Exemption, Update 5, October 30, 2026 (Japanese) - Japan Post](https://www.post.japanpost.jp/service/send/oversea/information/2026/1030_01.html)
+- [Price Indication Ordinance (PAngV), Section 2 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__2.html)
+- [Price Indication Ordinance (PAngV), Section 3 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__3.html)
+- [Price Indication Ordinance (PAngV), Section 6 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/pangv_2022/__6.html)
+- [Customs System: Germany (Japanese) - JETRO](https://www.jetro.go.jp/world/europe/de/trade_03.html)
+- [Packaging Law Implementation Act (VerpackDG), Section 5 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__5.html)
+- [Packaging Law Implementation Act (VerpackDG), Section 6 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__6.html)
+- [Packaging Law Implementation Act (VerpackDG), Section 7 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/verpackdg/__7.html)
+- [At a glance: appointing an authorised representative - Zentrale Stelle Verpackungsregister](https://www.verpackungsregister.org/en/ppwr/authorised-representative)
+- [Smartphone statt Portemonnaie: Mobile Payment boomt (German) - EHI Retail Institute](https://www.ehi.org/presse/smartphone-statt-portemonnaie-mobile-payment-boomt/)
+- [General information on online shopping, mail and courier consignments - Swiss Federal Office for Customs and Border Security](https://www.bazg.admin.ch/en/online-purchases-mail-consignement-informations)
+- [German Civil Code (BGB), Section 312g (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__312g.html)
+- [German Civil Code (BGB), Section 355 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__355.html)
+- [German Civil Code (BGB), Section 356a (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__356a.html)
+- [German Civil Code (BGB), Section 357 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/__357.html)
+- [Digital Services Act (DDG), Section 5 (German) - Gesetze im Internet](https://www.gesetze-im-internet.de/ddg/__5.html)

@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   South Korea has the world's fastest and most widely deployed internet infrastructure — fiber-to-the-home (FTTH) is the norm, and 5G is near-universal in cities. However, there are platform-specific considerations unique to the Korean market:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common issues for Korean-market websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Korean-market websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Optimizing only for Google — Naver requires a completely different SEO approach and accounts for ~50%+ of Korean searches</li>
     <li style="margin-bottom:8px;">· Missing KakaoTalk Channel — Korea's dominant messaging app is essential for B2C customer communication</li>
@@ -113,10 +113,10 @@ author_bio: Expert team for global business
   Korean color associations blend Confucian tradition, five-element philosophy (오행), and contemporary global design trends:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">⚪ <strong>White and clean neutrals:</strong> Purity, cleanliness, and modern minimalism. Korean design — particularly in K-beauty, tech, and premium products — often uses clean white-based palettes that communicate precision and quality. White also has positive connotations in contemporary Korean culture (unlike some other East Asian contexts).</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Passion, energy, and vitality. One of the Taegukgi flag colors. Used extensively in Korean consumer brands, sports, and sale/promotion indicators. Red is the default "action" color in Korean e-commerce.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> Trust, stability, and professionalism. Common in Korean financial, tech, and government sectors. KakaoTalk uses blue; Samsung is blue.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow/gold:</strong> The KakaoTalk brand color — highly recognizable and associated with the dominant messaging platform. Premium, warmth, and approachability in broader contexts.</li>
+  <li style="margin-bottom: 12px;"><strong>White and clean neutrals:</strong> Purity, cleanliness, and modern minimalism. Korean design — particularly in K-beauty, tech, and premium products — often uses clean white-based palettes that communicate precision and quality. White also has positive connotations in contemporary Korean culture (unlike some other East Asian contexts).</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Passion, energy, and vitality. One of the Taegukgi flag colors. Used extensively in Korean consumer brands, sports, and sale/promotion indicators. Red is the default "action" color in Korean e-commerce.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust, stability, and professionalism. Common in Korean financial, tech, and government sectors. Samsung is blue.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow/gold:</strong> The KakaoTalk brand color — highly recognizable and associated with the dominant messaging platform. Premium, warmth, and approachability in broader contexts.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -172,36 +172,71 @@ author_bio: Expert team for global business
   <li><strong>PIPA consent on mobile:</strong> Consent mechanisms required by PIPA must work correctly on mobile screens — this includes the personal information collection consent forms required before submitting contact forms.</li>
 </ul>
 
+## How to Make a Korean Website Multilingual and Ready for Overseas Sales
+
+To make a Korean website work as a multilingual site for overseas sales, give each language its own URL, offer the payment methods Korean shoppers use, and collect the information customs requires at checkout (as of November 2026).
+
+1. **Give each language its own URL.** In hreflang, use "ko" for Korean, or "ko-KR" to target readers in Korea, and have the Korean, Japanese, and English versions reference one another. "kr" is a country code and can't be used on its own. Avoid redirecting visitors automatically based on a guess at their language; link to each version instead.
+2. **Check local payment methods.** Credit cards are common in Korea, and wallets are growing in popularity. With Stripe, for example, businesses in Japan can also accept Korean cards and wallets such as Naver Pay, but transactions are in Korean won.
+3. **Collect customs information.** To deliver an individual's online order by international courier under list clearance, which skips the import declaration, you need the recipient's Personal Customs Clearance Code. The recipient's name and phone number are checked against the registered details, and so is the postal code if the code was newly obtained or changed on or after November 21, 2025. Anyone who has newly obtained, changed, or renewed a code since August 28, 2026 must, as a rule, also enter a one-time verification code for each transaction.
+4. **Explain the duty-free conditions.** Goods for personal use worth US$150 or less are exempt from customs duty and other import charges, but food, alcohol, medicines, and some other goods can't go through list clearance. If taxable goods bought from the same overseas supplier on the same day are sent in separate shipments, they may be taxed on their combined value.
+5. **Check the language of documents.** With Japan Post's EMS to Korea, the address can be written in Hangul, but the customs declaration must be in English (recommended) or French, and online orders need one commercial invoice.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, supports sales to Korea, but its currencies are US dollars, euros, and Japanese yen. It doesn't support Korean won.
+
+## FAQ
+
+**Q. If I sell to Korea from my own website in Japan, do I need to register with the Korea Customs Service?**
+
+A. Yes, if you want simplified clearance for ecommerce goods, meaning that steps such as import declarations and inspections are skipped or simplified. The amended Customs Act, in force since January 1, 2026, also covers ecommerce businesses with no address or office in Korea, and registration is valid for three years. Overseas businesses verify their email on the customs service's dedicated site and apply with proof of domain registration and a business registration certificate from the country where they operate. According to DHL's guidance for Taiwan, from January 1, 2027, B2C shipments sold through an unregistered platform will no longer qualify for simplified low-value clearance. Check with your carrier about the procedures it requires as well (as of November 2026).
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Korean Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you registered your site with Naver Webmaster Tools and created a Naver Blog to support Naver SEO?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set up a KakaoTalk Channel with a visible "Add Channel" button on your site?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does your privacy policy meet PIPA's mandatory disclosure requirements, including a visible "개인정보처리방침" link?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using Noto Sans KR with appropriate line-height (1.7–1.9) for Hangul readability?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you hosted in AWS Seoul (ap-northeast-2) for low-latency Korean user experience and Naver SEO benefit?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does your site render correctly in KakaoTalk's in-app browser and the Naver App's built-in browser?</span>
   </li>
 </ul>
 <p>
-  Naver's distinct SEO requirements, PIPA's strict compliance obligations, and KakaoTalk's central role in Korean digital life make Korean-language websites significantly more complex than simply translating content. Leap handles the Korean platform integrations and compliance infrastructure — so your Korean website is ready to perform from launch.
+  Naver's distinct SEO requirements, PIPA's strict compliance obligations, and KakaoTalk's central role in Korean digital life make Korean-language websites significantly more complex than simply translating content.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+- [South Korean payment methods - Stripe Documentation](https://docs.stripe.com/payments/countries/korea)
+- [Customs Clearance and Duties for Small Shipments: Korea, December 2025 (Japanese) - JETRO](https://www.jetro.go.jp/ext_images/_Reports/02/2025/705f86052879fae7/202512.pdf)
+- [International Mail Conditions: Korea (Japanese) - Japan Post](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=49)
+- [Notice on Import Clearance of Express Cargo (PDF, Korean) - Korean Law Information Center](https://www.law.go.kr/LSW/flDownload.do?flSeq=169816613)
+- [Stronger Verification of Personal Customs Clearance Codes (Korean) - Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148957974)
+- [Duty Exemption and List Clearance for Overseas Purchases (Korean) - Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148922451)
+- [Pilot of the E-Commerce Customs Clearance Platform (Korean) - Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148970524)
+- [Official Launch of the E-Commerce Customs Clearance Platform (Korean) - Korea Customs Service press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786528)
+- [Launch of the E-Commerce Business Registration System (Korean) - Korea Customs Service press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156764130)
+- [2027 Korea E-Commerce Clearance System (ECCS) (Chinese) - DHL](https://www.dhl.com/discover/zh-tw/ship-with-dhl/export-with-dhl/korea-eccs-2027)

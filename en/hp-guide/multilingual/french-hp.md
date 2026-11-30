@@ -46,7 +46,7 @@ author_bio: Expert team for global business
   France and the French-speaking EU market operate within the standard open Western internet environment — Google, Meta, and standard web platforms function normally. The key technical considerations are:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common technical issues in French markets</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common technical issues in French markets</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Missing or broken cookie consent banner — French CNIL enforcement is active and imposes significant fines</li>
     <li style="margin-bottom:8px;">· Typographic errors specific to French: missing non-breaking spaces before «», !, ?, ;, : (French typography rules require these)</li>
@@ -117,10 +117,10 @@ author_bio: Expert team for global business
   French design aesthetics lean toward sophistication, restraint, and quality over visual excess:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">⚫ <strong>Black, white, and neutral palettes:</strong> Elegance and minimalism are core French design values. Luxury brands like Chanel, Hermès, and Louis Vuitton have shaped a design culture that values restraint. Clean backgrounds with minimal color are considered more sophisticated than bold, saturated designs.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Navy and deep blues:</strong> Trust, tradition, and institutional credibility. The tricolor association (blue, white, red) makes blue particularly resonant in France. Common in finance, government, and professional services.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Gold accents:</strong> Premium quality and heritage. Effective in luxury, hospitality, and artisanal product contexts. Avoid cheap-looking metallics — the quality of the gold color execution signals the quality of the brand.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Passion and energy, but also associated with French identity (the tricolor). Used in retail, food, and promotional contexts. The balance of blue-white-red in French flag colors gives all three colors cultural resonance.</li>
+  <li style="margin-bottom: 12px;"><strong>Black, white, and neutral palettes:</strong> Elegance and minimalism are core French design values. Luxury brands like Chanel, Hermès, and Louis Vuitton have shaped a design culture that values restraint. Clean backgrounds with minimal color are considered more sophisticated than bold, saturated designs.</li>
+  <li style="margin-bottom: 12px;"><strong>Navy and deep blues:</strong> Trust, tradition, and institutional credibility. The tricolor association (blue, white, red) makes blue particularly resonant in France. Common in finance, government, and professional services.</li>
+  <li style="margin-bottom: 12px;"><strong>Gold accents:</strong> Premium quality and heritage. Effective in luxury, hospitality, and artisanal product contexts. Avoid cheap-looking metallics — the quality of the gold color execution signals the quality of the brand.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Passion and energy, but also associated with French identity (the tricolor). Used in retail, food, and promotional contexts. The balance of blue-white-red in French flag colors gives all three colors cultural resonance.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -180,36 +180,70 @@ author_bio: Expert team for global business
   <li><strong>African French mobile:</strong> In French-speaking Africa, mobile is overwhelmingly dominant (often the only internet access), and mobile networks are slower. Lightweight pages are essential for audiences in Senegal, Côte d'Ivoire, and similar markets.</li>
 </ul>
 
+## How to Take a French Website International and Multilingual
+
+To take a French website international and multilingual, don't lump countries together as "French-speaking markets." Plan pages for each combination of country and language (all details below are as of November 2026).
+
+1. **Check each country's languages.** Belgium's national languages are Dutch, French and German; Switzerland's are German, French, Italian and Romansh. Canada's official languages are English and French.
+2. **Split pages only where prices or delivery terms differ.** Google also recommends offering a generic `fr` page for French speakers your country-specific pages don't cover.
+3. **Put the language first in hreflang, and link both ways.** In Belgium, the code for French is `fr-BE`. On its own, `be` means Belarusian. Google ignores the tags if two pages don't both point to each other.
+4. **Don't switch languages automatically.** Google advises against redirecting visitors based on what you think their language is, and suggests linking to the other language versions instead.
+5. **Match the currency, number format and payment methods.** France and Belgium use the euro, Switzerland the Swiss franc and Canada the Canadian dollar. In Unicode's locale data, amounts are written as 1 234,56 in France and 1'234.56 in Swiss French. The favorite payment method among Belgian consumers is Bancontact.
+6. **Give separate tax information.** France and Belgium are in the EU; Switzerland and Canada aren't. On July 1, 2026, the EU abolished its customs duty exemption for consignments of up to €150.
+7. **Check Quebec's rules.** Quebec requires businesses operating in the province to make their catalogs and websites available in French. If you sell from abroad, ask a specialist whether this applies to you.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, counts France and Canada among its main supported countries, but not Belgium or Switzerland. It supports US dollars, euros and Japanese yen.
+
+## FAQ
+
+**Q. Can I use one French website for both France and Canada?**
+
+A. You can start with one, but separate versions are the safer choice if you're serious about selling in Canada. Vocabulary and phrasing differ between French in France and French in Canada, and so do the currencies: euros and Canadian dollars. If you do split them, set hreflang to `fr-FR` and `fr-CA`.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful French Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is the French copy written in the correct register for your audience (<em>vous</em> for B2B France, appropriate variant for Quebec), reviewed by a native speaker?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you implemented a CNIL-compliant cookie banner with a one-click "Refuse all" option that is equally prominent as "Accept all"?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Do URLs correctly encode accented characters (é, è, à, etc.) without breaking links?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set up hreflang if serving both France French and Quebec French audiences?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>If selling to French consumers, have you confirmed compliance with the 14-day withdrawal right and pre-contractual information requirements?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using a <code>.fr</code> domain or EU-hosted server for France-focused SEO and compliance benefits?</span>
   </li>
 </ul>
 <p>
-  CNIL enforcement, French typography conventions, and regional variant management make French-language websites more complex to execute correctly than they appear. Leap handles the localization and compliance infrastructure automatically — so your French site is correct and compliant from the start.
+  CNIL enforcement, French typography conventions, and regional variant management make French-language websites more complex to execute correctly than they appear.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [E-commerce in Belgium - KVK](https://www.kvk.nl/en/international/e-commerce-in-belgium)
+- [Language - About Switzerland](https://www.eda.admin.ch/aboutswitzerland/en/home/gesellschaft/sprachen/die-sprachen---fakten-und-zahlen.html)
+- [Official Languages Act - Justice Laws Website (Canada)](https://laws-lois.justice.gc.ca/eng/acts/O-3.01/page-1.html)
+- [EU countries - European Union](https://european-union.europa.eu/principles-countries-history/eu-countries_en)
+- [CLDR numbers data - Unicode](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [Obligations des commerces, des entreprises, des ordres professionnels et de l’Administration en matière de langue française - Gouvernement du Québec](https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations)

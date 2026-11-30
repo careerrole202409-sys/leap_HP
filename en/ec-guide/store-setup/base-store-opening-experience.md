@@ -47,6 +47,28 @@ A theme common across multiple accounts is the realization that "publishing the 
 
 What these accounts point to, taken together, is that BASE's usability and design flexibility make the build itself approachable — but how you bring people in after building is a challenge that BASE's own features can't solve for you. That part is on the seller.
 
+## How to Sell Internationally with BASE
+
+To sell overseas with BASE, use Easy Overseas Sales (かんたん海外販売), a standard feature (details below are as of November 2026). It shows a dedicated international cart to visitors from abroad. You ship the item to a warehouse in Japan, and the agent, want.jp Inc., sends it overseas. want.jp also prepares customs documents and handles inquiries and returns, while international shipping costs and whether an item can be sold are worked out automatically. The feature is available to shops that have credit card payments enabled in BASE's payment service (BASEかんたん決済) and do not use the Age Restriction App (年齢制限 App).
+
+There is no base fee. When an item sells, you pay 5% of the order total (product price plus domestic shipping) along with your plan's usual fees. Buyers pay domestic and international shipping, an agent fee, a payment fee, and any customs duties.
+
+In comments published by BASE, the three shops below say their shipping and payment headaches eased, while English descriptions and overseas promotion remain their own work.
+
+| Shop | What was holding them back | What changed | What they do themselves |
+|---|---|---|---|
+| HARUMURA | Complex shipping methods and high postage | Sells with the same steps as domestic shipping | Writes product pages in Japanese and English |
+| 成冨史絵のゼンタングル (a Zentangle shop) | Specialist tasks such as preparing shipping labels | More purchases once cards issued overseas were accepted | Simple English descriptions and social media posts |
+| LATUA STELLA (pre-launch tester) | Few payment options for overseas buyers | The path from ad to order now works | Overseas ads and an English information page |
+
+Three points to note:
+
+- You cannot sell preorders, lottery sales, subscriptions, or digital content
+- You cannot choose which products, countries, or regions to sell to
+- Avoid gift wrapping, and mark orders as shipped within 20 days of the order date, or they are canceled automatically
+
+If you don't have time to write in English and promote your shop abroad, Leap, a cross-border ecommerce tool that lets AI handle marketing too, lets you run multilingual blogs and email newsletters through chat.
+
 ## FAQ
 
 **Q. Can you really build a BASE shop with no programming knowledge?**
@@ -61,16 +83,15 @@ A. A recurring theme across accounts is the required legal disclosure (Specified
 
 A. Based on these accounts, no. Multiple sellers describe hitting the reality that "acquisition is on you" right after launch. It's worth thinking through your post-launch acquisition plan with the same seriousness as the build itself.
 
+**Q. Does BASE's Easy Overseas Sales translate product descriptions into English?**
+
+A. No, product names and descriptions are not translated automatically. Only the buttons and text related to the international cart appear in English. BASE's official site suggests having buyers use their browser's translation feature, or adding your own translation alongside the Japanese in the description field (as of November 2026).
+
 ## Summary and Key Takeaway
 
 What comes through in these first-hand accounts is that building a shop on BASE tends to feel easier than people expect — but there's a mundane, unavoidable wall in the legal disclosure page, and beyond that, a much bigger challenge waiting: acquisition is on you. Getting too comfortable with how easy the build is can make the post-launch gap feel jarring. Anyone considering opening a shop would do well to learn from these accounts and plan not just the build steps, but how to actually bring people in once the shop is live.
 
-That said, working through both the build and an acquisition plan on your own takes real time and effort. Leap offers an AI E-Commerce Agent that supports building and running an e-commerce site entirely through conversation with AI. If you want to get ahead of the sticking points earlier sellers ran into, take a look at what Leap offers.
-
-We publish a wide range of practical guides on running an e-commerce business.
-
-[Leap E-Commerce Guide Blog](https://www.leap.site/en/blog)  
-[Request a Demo or Consultation](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
@@ -78,3 +99,9 @@ We publish a wide range of practical guides on running an e-commerce business.
 - [On the Fit Between Blogging and Online Shops - Yossense](https://yossense.com/base/)
 - [What's BASE Really Like? I Built an Online Shop as an Individual to Find Out - Web Sae](https://websae.net/base-20150721/)
 - [Is There a Setup Manual for the Legal Disclosure (Individual)? - Help | BASE](https://help.thebase.in/hc/ja/articles/360000005601)
+- [BASE Makes Easy Overseas Sales a Standard Feature from March 18 - PR TIMES (in Japanese)](https://prtimes.jp/main/html/rd/p/000000288.000030814.html)
+- [About Easy Overseas Sales (かんたん海外販売) - BASE Help (in Japanese)](https://help.thebase.in/hc/ja/articles/52804478331929)
+- [Products You Cannot Sell with Easy Overseas Sales - BASE Help (in Japanese)](https://help.thebase.in/hc/ja/articles/52804551625881)
+- [LATUA STELLA on Easy Overseas Sales and Overseas Social Ads - BASE U (in Japanese)](https://baseu.jp/48089)
+- [Easy Overseas Sales - BASE (in Japanese)](https://thebase.com/global-selling/)
+- [Points to Note When Shipping with Easy Overseas Sales - BASE Help (in Japanese)](https://help.thebase.in/hc/ja/articles/52804547252121)

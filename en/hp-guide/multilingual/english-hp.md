@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   English-speaking markets rely heavily on Google, YouTube, Facebook, and Instagram — which means any changes to their policies or algorithms directly affect your site's performance and visibility.
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common pitfalls</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common pitfalls</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Third-party scripts (chat tools, analytics) may be blocked by ad blockers common in English-speaking markets</li>
     <li style="margin-bottom:8px;">· Failing Core Web Vitals (LCP, CLS, INP) directly impacts Google search rankings</li>
@@ -116,10 +116,10 @@ author_bio: Expert team for global business
   Color conventions in English-speaking markets share some universal associations, but differ by industry and region:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> The most universally trusted business color. Signals reliability, stability, and expertise. Dominant in tech, finance, healthcare, and B2B (e.g. Facebook, Salesforce, Samsung).</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Represents nature, health, growth, and safety. Widely used on purchase buttons and sustainability brands.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Communicates urgency, sales, and energy. Effective for CTAs and limited-time offers, but overuse can feel aggressive.</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>Black:</strong> Conveys luxury and sophistication. Common in high-end brands. White backgrounds with black text are simply standard — not a design statement.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> The most universally trusted business color. Signals reliability, stability, and expertise. Dominant in tech, finance, healthcare, and B2B (e.g. Facebook, Salesforce, Samsung).</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Represents nature, health, growth, and safety. Widely used on purchase buttons and sustainability brands.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Communicates urgency, sales, and energy. Effective for CTAs and limited-time offers, but overuse can feel aggressive.</li>
+  <li style="margin-bottom: 12px;"><strong>Black:</strong> Conveys luxury and sophistication. Common in high-end brands. White backgrounds with black text are simply standard — not a design statement.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -177,36 +177,72 @@ author_bio: Expert team for global business
   <li><strong>Image optimization:</strong> Use WebP format and add <code>loading="lazy"</code> to image tags for fast load times on mobile connections.</li>
 </ul>
 
+## How to Take an English Website to Multiple Countries and Languages
+
+To sell to several countries from an English website, build on one generic English page and add country-specific pages only where prices, taxes, shipping, or other terms differ (as of November 2026).
+
+1. **Separate your URLs and keep a generic `en` page.** Even if you create `en-US` and `en-GB` pages at their own URLs, Google recommends an `en` page for English readers everywhere else. Use the hreflang value `x-default` for readers who match none of your languages.
+2. **Add country and language links.** Google asks you not to adapt content based on IP address analysis.
+3. **Spell out currencies and months.** When we formatted December 5, 2026 and 49 US dollars in Node.js 24, `en-US` gave "12/5/2026" and "$49.00", while `en-GB` gave "05/12/2026" and "US$49.00". Write the month as a word and label the currency as "USD" to prevent misunderstandings.
+4. **Add other languages starting with key pages.** Begin with countries where you have confirmed demand, and translate product, checkout, and FAQ pages first.
+5. **Show taxes and shipping costs before purchase.** Even among English-speaking markets, rules differ for low-value goods sold directly to consumers from your own site.
+
+| Market | Low-value goods sent from Japan |
+|---|---|
+| United States | The exemption for shipments of $800 or less is suspended. Customs entry is generally required |
+| United Kingdom (excluding Northern Ireland) | For consignments of £135 or less, the seller generally charges and accounts for VAT at the point of sale |
+| Singapore | For non-dutiable goods of S$400 or less sent by air or post, GST applies at the point of purchase when bought from a GST-registered supplier |
+
+With Leap, a cross-border ecommerce tool that lets AI handle marketing too, you can set the countries where each product is sold. However, it supports US dollars, euros, and Japanese yen, not pounds.
+
+## FAQ
+
+**Q. Should I create separate pages to sell to the US and the UK from an English site?**
+
+A. We recommend separate pages if your terms of sale, such as prices, currency, taxes, or shipping, differ. When you split them, specify `en-US` and `en-GB` with hreflang, the annotation that tells search engines about language and regional versions, and have the pages reference each other. Google ignores the annotations if two pages don't point to each other. Pages with nearly identical content can also be treated as duplicates, so tailor the shipping and returns information to each country, not just the prices. If spelling is the only difference, you can start with one generic page written consistently in American or British English, whichever suits your main market.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful English Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you chosen American or British English consistently for your target market, and set the correct <code>lang</code> attribute?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you implemented a GDPR/CCPA-compliant cookie banner and privacy policy?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are all three Core Web Vitals in the "Good" (green) range?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you using a server or CDN geographically close to your target audience?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does your above-the-fold headline communicate what you do and who you help in 10 words or fewer?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set up a high-intent contact option — live chat, calendar booking, or a clear contact form?</span>
   </li>
 </ul>
 <p>
-  Covering all of these requires both market knowledge and technical execution. With Leap, you can build an English-language website optimized for local SEO, design conventions, and conversion best practices — without needing to manage each element separately.
+  Covering all of these requires both market knowledge and technical execution.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+- [E-Commerce Frequently Asked Questions - U.S. Customs and Border Protection](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs)
+- [VAT and overseas goods sold directly to customers in the UK - GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk)
+- [GST on Imported Low-Value Goods - IRAS](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/consumers/gst-on-imported-low-value-goods)
+- [CLDR 47.0.0 currency data for en-GB - Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/en-GB)
+- [CLDR 47.0.0 date data for en-GB - Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-dates-full/main/en-GB)

@@ -148,6 +148,18 @@ Uniqlo varies its above-the-fold visuals and copy by market — seasonal campaig
 
 An emerging practice is using AI to dynamically serve different above-the-fold content based on visitor attributes and behavior. Tools like Optimizely and similar platforms can now optimize headlines and CTA text in real time based on traffic source (Google Search, social ads, email), device type, and browsing history. Showing first-time visitors a "Start your free trial" message while returning visitors see "Pick up where you left off" is a tactic actively deployed by e-commerce and SaaS companies today.
 
+## How to Make Your Above-the-Fold Section Work Overseas and in Multiple Languages
+
+To adapt your above-the-fold section for overseas visitors, decide which country and customers you're targeting, then rework the headline, spacing, images and formats, language switcher and purchase information (details as of November 2026).
+
+1. **Say what you do in one sentence.** Nielsen Norman Group, a UX training, consulting and research firm, recommends starting the page with a one-sentence tagline that sums up what the company does, especially if you're not well known.
+2. **Leave room for text to grow.** IBM guidelines cited by the W3C, the web standards body, put the average length of English text translated into European languages at 200–300% for up to 10 characters and 130% for more than 70. Avoid small fixed-width containers for CTAs and similar elements, and check in every language that everything still fits on the first screen.
+3. **Adapt images and formats to the market.** The W3C recommends putting any text in graphics on a separate layer and asking people in the target country whether your images suit them. Wherever you can, set the headline as real text, and have local people check the translation too. Date order varies by country, so use formats such as a spelled-out month, and show prices in the local currency.
+4. **Make the language switcher easy to find.** The W3C recommends linking to the other language versions on every page and naming each in its own language, such as "English" or "Français". Google advises against automatic redirects based on a guess at the visitor's language.
+5. **Answer worries about buying.** In Baymard Institute's US research, leaving aside shoppers who were just browsing, the reasons for abandoning a cart included extra costs such as shipping and tax (40%), slow delivery (20%) and an unsatisfactory returns policy (13%). If you sell online, point to shipping costs, delivery times and return terms on the first screen.
+
+After launch, compare bounce rate (the share of sessions without engagement) by country in GA4. If you'd rather hand over everything from site building to marketing, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option.
+
 ## FAQ
 
 **Q. How long should the headline be?**
@@ -161,6 +173,10 @@ A. Google Chrome's built-in DevTools (F12) include a device simulator where you 
 **Q. Is it possible to include too many elements above the fold?**
 
 A. Yes. Crowding too many elements above the fold scatters the visitor's attention and creates confusion about where to look. The guiding principle is: commit to one action you want visitors to take, then build everything above the fold — headline, sub-headline, visual, CTA — in service of that single goal. Generous use of whitespace and strict limitation to four or five elements consistently produces the highest conversion results.
+
+**Q. Can I use flag icons for language switching above the fold?**
+
+A. It's safer not to when the links lead to pages that are simply translations. The W3C explains that flags represent countries, and that because numerous countries share a language or have more than one official language, flags don't map well onto languages. Show each language's own name in text, such as "English" or "中文". Flags can suit a switcher between sites divided by country or region (as of November 2026).
 
 ## Summary: Optimizing Above the Fold Changes Everything Below It
 
@@ -195,3 +211,16 @@ Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just ch
 * [Fixing Broken Smartphone Layouts in WordPress](https://kamarudo.co.jp/column/wordpress-sumaho-kuzureru/)
 * [Responsivize: A Tool for Checking Responsive Layouts](https://coliss.com/articles/build-websites/operation/work/responsivize-for-develop-responsive-websites.html)
 * [Largest Contentful Paint (LCP) - web.dev](https://web.dev/articles/lcp)
+* [Text size in translation - W3C](https://www.w3.org/International/articles/article-text-size)
+* [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+* [Guiding users to translated pages - W3C](https://www.w3.org/International/questions/qa-site-conneg)
+* [Internationalization Quick Tips for the Web - W3C](https://www.w3.org/International/quicktips/)
+* [Understanding Success Criterion 1.4.5: Images of Text - W3C](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)
+* [Top 10 Guidelines for Homepage Usability - Nielsen Norman Group](https://www.nngroup.com/articles/top-ten-guidelines-for-homepage-usability/)
+* [Cart Abandonment Rate Statistics - Baymard Institute](https://baymard.com/lists/cart-abandonment-rate)
+* [Modify Your Design for Global Audiences: Crosscultural UX Design - Nielsen Norman Group](https://www.nngroup.com/articles/crosscultural-design/)
+* [Date formats - W3C](https://www.w3.org/International/questions/qa-date-format)
+* [Supported languages and currencies - Google Merchant Center Help](https://support.google.com/merchants/answer/160637?hl=en)
+* [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+* [Engagement rate and bounce rate - Analytics Help](https://support.google.com/analytics/answer/12195621?hl=en)
+* [Demographic details report - Analytics Help](https://support.google.com/analytics/answer/12948931?hl=en)

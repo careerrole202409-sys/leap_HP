@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   巴基斯坦互联网环境有若干重要的访问限制和速度考量：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 巴基斯坦市场常见障碍</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">巴基斯坦市场常见障碍</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· TikTok 在巴基斯坦曾多次遭到临时封禁（2020–2022），内容政策激进的平台存在被限制风险</li>
     <li style="margin-bottom:8px;">· 网速和网络稳定性参差不齐 —— 城乡差距显著，农村地区仍以 3G 为主</li>
@@ -122,10 +122,10 @@ author_bio: HP业务专家团队
   巴基斯坦的视觉文化受伊斯兰传统美学和南亚传统影响：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>巴基斯坦国旗的主色调，在巴基斯坦文化中具有强烈的国家认同感和吉祥象征。绿色在商业品牌中广泛使用，传递信任、成长和伊斯兰传统。</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>白色：</strong>纯洁和清洁的象征，在包装、医疗和个人护理品牌中常见。巴基斯坦国旗的白色代表少数民族，在正式场合寓意中立。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和专业，在金融、科技和企业品牌中普遍使用。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>金色 / 暖黄：</strong>财富、喜庆和节日庆典的色彩，在节日营销（开斋节、古尔邦节）和婚庆品牌中常见。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>巴基斯坦国旗的主色调，在巴基斯坦文化中具有强烈的国家认同感和吉祥象征。绿色在商业品牌中广泛使用，传递信任、成长和伊斯兰传统。</li>
+  <li style="margin-bottom: 12px;"><strong>白色：</strong>纯洁和清洁的象征，在包装、医疗和个人护理品牌中常见。巴基斯坦国旗的白色代表少数民族，在正式场合寓意中立。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和专业，在金融、科技和企业品牌中普遍使用。</li>
+  <li style="margin-bottom: 12px;"><strong>金色 / 暖黄：</strong>财富、喜庆和节日庆典的色彩，在节日营销（开斋节、古尔邦节）和婚庆品牌中常见。</li>
 </ul>
 <p>
   须避免使用鲜明的情色或暗示性图像，以及可能被解读为不尊重伊斯兰信仰的色彩组合或图案。猪、酒精等伊斯兰教义明确禁止的元素不应出现在任何视觉内容中。
@@ -137,8 +137,8 @@ author_bio: HP业务专家团队
   乌尔都语 Nastaliq 字体是所有乌尔都语 Web 字体中技术复杂度最高的，须特别关注以下排版要求：
 </p>
 <div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  /* RTL 基础设置 */<br>
-  html { direction: rtl; }<br><br>
+  /* RTL 基础设置：在HTML中指定，不用CSS（截至2026年11月） */<br>
+  &lt;html lang="ur" dir="rtl"&gt;<br><br>
   /* Nastaliq 字体及行高 */<br>
   font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;<br>
   font-size: 18px;<br>
@@ -194,36 +194,72 @@ author_bio: HP业务专家团队
   <li><strong>货到付款（COD）：</strong>在巴基斯坦电商中，货到付款依然是重要的支付方式，尤其是首次购买的用户对在线支付信任度较低。电商业务须考虑提供 COD 选项。</li>
 </ul>
 
+## 如何让乌尔都语网站面向海外并支持多语言
+
+要让乌尔都语网站面向海外并支持多语言，应与英语版等其他语言版本分开设置网址，并根据读者所在国家调整文字方向、数字格式和清关说明（截至2026年11月）。
+
+1. **与英语版分开设置网址：** 巴基斯坦宪法规定国语为乌尔都语，并允许在完成替换准备之前将英语用于官方用途。Google建议每种语言使用不同的网址，并用hreflang（标明语言和地区版本的标注）加以说明。页面标题也应使用与正文相同的语言和文字。
+2. **判断是否需要按国家分页：** 乌尔都语也列入印度宪法第八附表。如果各国内容不同，面向巴基斯坦用 `ur-PK`，面向印度用 `ur-IN`，并为无法确定地区的读者准备通用的 `ur` 页面。
+3. **在HTML中切换文字方向：** W3C（网络标准化组织）建议用 `dir` 属性而非CSS指定方向，并用 `start`、`end` 书写边距和对齐。英文商品名和电话号码应放在带 `dir="ltr"` 的元素中，徽标和照片则不要翻转。还要确认主题和插件是否支持RTL（从右到左）布局。
+4. **按国家确认数字格式：** 我们用Node.js 24显示1234567印度卢比，`ur-PK` 的结果是“₹1,234,567.00”，`ur-IN` 则是“₹ ۱۲٬۳۴٬۵۶۷٫۰۰”，数字字形和分位方式都不同。日期中的数字也会变化。
+5. **向买家说明清关手续：** 据DHL巴基斯坦介绍，个人收件人需要提供身份证（CNIC）复印件等文件，运单上的姓名须与CNIC一致。据日本贸易振兴机构（JETRO）介绍，进口商品除关税外还要缴纳销售税等税费，并有禁止或限制进口的品类。
+
+如果希望把网站搭建和海外获客一并推进，连获客都能交给AI的跨境电商工具Leap是选择之一。但巴基斯坦不在其可销售的国家之列。
+
+## 常见问题（FAQ）
+
+**Q. 面向巴基斯坦销售，应该准备乌尔都语网站还是英语网站？**
+
+A. 如果是寻找企业客户，建议从英语开始；如果面向普通消费者销售，建议同时准备乌尔都语和英语。两种语言都准备时，不要在同一页面并列原文和译文，应分开设置网址，正文也要翻译。因为Google是根据页面显示的内容，而不是lang属性或网址来判断语言的。开始销售之前，还请确认所用的电商工具是否支持向巴基斯坦销售。
+
 ## 5. 总结
 
 ### 打造成功的乌尔都语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在 <code>&lt;html&gt;</code> 元素上正确设置 <code>lang="ur" dir="rtl"</code>，并使用 CSS 逻辑属性处理方向相关的间距和布局？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已加载 Noto Nastaliq Urdu 或同等质量的 Nastaliq 字体，并将行高设置为 2.0 或以上？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在网站显眼位置展示 WhatsApp Business 联系入口？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>电商结账流程是否集成了 Easypaisa 和 JazzCash 本地移动支付选项？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>所有内容是否经过审查，确保符合巴基斯坦对宗教内容和公共道德的法律要求？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>RTL 布局在导航、轮播图、表单和图标等所有交互元素上是否经过完整测试？</span>
   </li>
 </ul>
 <p>
-  RTL 布局的系统性影响、Nastaliq 字体的技术复杂性和巴基斯坦本地支付生态，共同构成乌尔都语网站实施中最具挑战性的部分。Leap 处理本地化技术基础，让你专注于内容策略和市场开拓，而非排版细节。
+  RTL 布局的系统性影响、Nastaliq 字体的技术复杂性和巴基斯坦本地支付生态，共同构成乌尔都语网站实施中最具挑战性的部分。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [巴基斯坦宪法（第251条，英语） - Constitute](https://www.constituteproject.org/constitution/Pakistan_2018?lang=en)
+- [印度宪法（第八附表，英语） - Constitute](https://www.constituteproject.org/constitution/India_2016?lang=en)
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [影响 Google 搜索中的标题链接 - Google 搜索中心](https://developers.google.com/search/docs/appearance/title-link?hl=zh-cn)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [RTL Guidelines - Firefox Source Docs（Mozilla）](https://firefox-source-docs.mozilla.org/code-quality/coding-style/rtl_guidelines.html)
+- [Bidirectionality - Codex（Wikimedia）](https://doc.wikimedia.org/codex/main/style-guide/bidirectionality.html)
+- [cldr-json: Urdu (India) numbers, version 47 - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/ur-IN)
+- [Importing a Parcel in Pakistan? - DHL Pakistan](https://www.dhl.com/discover/en-pk/logistics-advice/import-export-advice/importing-a-parcel-in-pakistan-)
+- [貿易管理制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_02.html)
+- [関税制度 | パキスタン - ジェトロ](https://www.jetro.go.jp/world/asia/pk/trade_03.html)

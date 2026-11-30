@@ -76,7 +76,7 @@ Shopify的销售可能性远不止于实体商品。平台完整支持数字产�
 ### 绝对禁止销售的商品（主要类目）
 
 **成人及色情内容**
-成人内容与商品被Shopify基础使用条款明令禁止。即便设置了年龄验证机制，仍违反平台政策，不可销售。
+色情等成人内容及成人服务，属于为日本的Shopify Payments处理付款的Stripe所列的禁止行业，因此不能使用Shopify Payments（截至2026年11月）。
 
 **仿冒品·山寨商品**
 销售侵犯版权或商标权的仿冒品及山寨商品，既是严重的平台违规行为，也构成法律风险。Shopify有权在收到有效侵权举报后，立即下架相关商品。
@@ -102,7 +102,7 @@ Shopify的销售可能性远不止于实体商品。平台完整支持数字产�
 自2023年起，部分关于CBD的监管规定已有所放宽，但在日本销售仍须严格遵守《药机法》及相关地方法规，需谨慎确认后再行销售。
 
 **高风险业务类别**
-Shopify将部分业务类型列为"高风险业务"，其中不乏表面看似无害的类别，例如：占卜服务、旅行社业务、物流配送中介、手机终端销售等。如果您的业务模式与上述类别有所重叠，强烈建议在正式开店前向Shopify客服确认。
+Shopify将部分业务类型列为"高风险业务"，其中不乏表面看似无害的类别，例如：占卜服务（在日本的Shopify Payments中属于禁止行业，截至2026年11月）、旅行社业务、物流配送中介、手机终端销售等。如果您的业务模式与上述类别有所重叠，强烈建议在正式开店前向Shopify客服确认。
 
 ### 违规后的处理流程
 
@@ -129,19 +129,45 @@ Shopify会对潜在违规商品实施定期自动扫描。一旦检测到违规�
 
 日本全国连锁药妆店Sundrug将Shopify在线商店与实体门店的POS系统及会员数据深度融合，推进全渠道融合（Unified Commerce）战略。其在实现线上线下一致性体验的同时，对健康相关商品的合规性把关极为严格——这一兼顾运营效率与平台合规的经营思路，值得在受监管商品领域运营的商家借鉴。
 
-## FAQ：关于Shopify选品的常见问题
+## 用Shopify也面向海外销售时的选品方法
 
-### Q1. 食品·饮料可以在Shopify上销售吗？
+用Shopify也面向海外销售时，除了Shopify的规定，还要确认商品"能否寄往海外"以及"能否进口到目的国"，再决定卖什么（以下均截至2026年11月）。
+
+日本邮政的国际邮件不能寄送以下物品：
+
+| 商品类别 | 寄往所有国家均禁止 | 寄往部分国家禁止 |
+|---|---|---|
+| 美妆 | 香水、指甲油，以及酒精浓度超过24%的防晒产品和生发水 | 按国家查询 |
+| 酒类、食品 | 酒精浓度超过24%的酒精饮料 | 酒类、肉类、蔬菜、水果。在禁止牛肉的国家，还包括杯面、咖喱、清汤料等 |
+| 电子产品 | 移动电源、电子烟 | 装有锂电池的设备（仅限满足一定条件，且寄往部分国家和地区） |
+
+在Shopify中，可以按以下顺序进行：
+
+1. **缩小国家和商品范围**：在日本卖得好的商品，在海外不一定也好卖。可以从访问量较多的国家等入手，调查需求、运费和规定。
+2. **确认进出口规定**：查询各国的违禁品和当地的进口规定。食品、化妆品等类别的规定有时较为严格。古董等商品还要确认是否需要出口许可。能寄送的物品也因物流公司而异。
+3. **排除不销售的商品**：在管理后台的"市场"（Markets）>"目录"（Catalogs）中创建目录，选中商品后点击"从目录中排除"（Exclude from catalog）。将状态设为启用（Active），分配给对应市场并保存。
+4. **登记HS编码和原产国**：用于计算关税和进口税。为避免顾客拒收，应在购买前说明费用。
+5. **确认显示效果**：在商品管理页面通过"View as"，确认被排除的商品是否标记为未发布（Unpublished）。
+
+如果还想推进海外获客，也可以使用连获客都能交给AI的跨境电商工具Leap。它可以为每件商品设定销售国家，在其他国家不会显示该商品。
+
+## 常见问题（FAQ）
+
+**Q. 食品·饮料可以在Shopify上销售吗？**
 
 A. 一般食品和饮料在Shopify上是可以销售的。但酒类商品须依法取得酒类销售许可证，并就Shopify Payments的相关要求另行确认。此外，主打健康功效的功能性食品或可能被认定为准药品的商品，在Shopify Payments政策下可能受到限制。切勿认为"能吃的东西就没问题"——健康食品和保健品类目务必仔细查阅平台使用条款原文，或直接向Shopify客服咨询确认。
 
-### Q2. 如何在Shopify上销售数字内容（PDF或视频课程）？
+**Q. 如何在Shopify上销售数字内容（PDF或视频课程）？**
 
 A. Shopify支持通过Digital Downloads等应用销售数字商品，顾客购买后系统将自动生成下载链接。无需库存管理，也无需处理发货，成本结构与实体商品有本质差异。需要特别注意的是：未经授权将他人版权内容商业化销售，构成著作权侵权。请务必仅销售自主创作或持有合法授权的内容。
 
-### Q3. 占卜·咨询类服务可以在Shopify上销售吗？
+**Q. 占卜·咨询类服务可以在Shopify上销售吗？**
 
-A. 占卜及类似服务被归类为Shopify Payments政策中的"高风险业务"，受到一定限制。通过预约功能开展的咨询服务或课程销售，在某些情况下可能被允许；但占卜、心理咨询等类别在支付方式的选择上会受到较大制约。一种变通方案是将Shopify与Stripe等外部支付服务商结合使用，但强烈建议在正式开店前向Shopify官方确认，以免事后陷入被动。
+A. 为日本的Shopify Payments处理付款的Stripe，已将占卜列入日本的禁止行业，因此不能使用Shopify Payments（截至2026年11月）。通过预约功能开展的咨询服务或课程销售，在某些情况下可能被允许；但占卜、心理咨询等类别在支付方式的选择上会受到较大制约。直接使用Stripe同样属于禁止行业。如果考虑其他外部支付服务商，强烈建议事先向该服务商和Shopify确认。
+
+**Q. 可以通过Shopify的市场设置，让某件商品不在特定国家销售吗？**
+
+A. 可以。为该市场分配一个排除了这件商品的目录即可。默认情况下，所有商品都会在各个市场出售。被排除的商品不会出现在该市场的在线商店商品列表和搜索结果中。不过，同类型的上级市场和子市场的目录会合并，顾客可以购买两个目录中的商品，因此需要在两个目录中都排除。另外，草稿订单不受市场限制，可以添加任何商品（截至2026年11月）。
 
 ## 总结：选品成功，从读懂规则开始
 
@@ -151,16 +177,25 @@ Shopify是自由度极高的电商平台，但"自由度高"并不等于"什么�
 
 此外，从早期阶段就将跨境电商纳入战略视野，同样不可忽视。海外市场对日本商品的需求依然旺盛，尤其是服饰、美妆、生活杂货和食品类目，在亚洲及欧美市场均有充足的拓展空间。
 
-Leap提供从多语言Shopify建站到海外网络营销的全链路跨境电商出海支持。如果您正在考虑借助Shopify拓展海外市场，欢迎参阅以下相关文章。
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
-* [Shopify官方博客：开网店卖什么？热门商品发现指南](https://www.shopify.com/blog/what-to-sell-online)
 * [Shopify官方博客：代发货热门商品精选](https://www.shopify.com/blog/best-dropshipping-products)
 * [Shopify官方博客：2025年热门商品趋势预测](https://www.shopify.com/blog/trending-products)
-* [Shopify官方博客：Shopify成功案例集](https://www.shopify.com/blog/shopify-success-stories)
 * [Shopify帮助中心：Shop渠道违禁商品一览](https://help.shopify.com/zh-CN/manual/online-sales-channels/shop/eligibility/prohibited-products)
 * [Shopify帮助中心：违反使用条款的处理方式](https://help.shopify.com/zh-CN/manual/compliance/legal/terms-violations)
 * [Shopify帮助中心：确认店铺符合Shopify政策要求](https://help.shopify.com/zh-CN/manual/your-account/legal)
 * [Shopify Payments使用条款](https://www.shopify.com/legal/terms-payments)
 * [GO RIDE：Shopify违禁商品详解](https://goriderep.com/en/blogs/news/prohibited-goods-shopify)
+* [国际邮件不能寄送的物品 - 日本邮政（日语）](https://www.post.japanpost.jp/service/send/oversea/attention/restriction/)
+* [为市场创建产品目录 - Shopify帮助中心（英语）](https://help.shopify.com/en/manual/markets/customizations/catalogs)
+* [在结账时收取国际关税和进口税 - Shopify帮助中心（英语）](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties)
+* [什么是跨境电商？ - Shopify（日语）](https://www.shopify.com/jp/blog/what-is-ekkyoec)
+* [跨境电商的课题与应对要点 - JETRO（日语）](https://www.jetro.go.jp/biz/areareports/2025/c13613e3ff11e482.html)
+* [Payment Processors for Shopify Payments - Shopify（英语）](https://www.shopify.com/legal/processor-list)
+* [禁止行业及限制行业 - Stripe（日语）](https://stripe.com/jp/legal/restricted-businesses)
+* [跨境电商不止于销售 - JETRO（日语）](https://www.jetro.go.jp/biz/areareports/2026/8c39a2db23c31a25.html)
+* [开展跨境电商时的关税注意事项 - J-Net21（日语）](https://j-net21.smrj.go.jp/qa/development/Q1441.html)
+* [国际配送的禁运品与限运品（2026年） - DHL（日语）](https://www.dhl.com/discover/ja-jp/logistics-advice/import-export-advice/restricted-items-shipping-guide)
+* [企业的全球电商战略 - Shopify（日语）](https://www.shopify.com/jp/blog/global-commerce-b-ja)

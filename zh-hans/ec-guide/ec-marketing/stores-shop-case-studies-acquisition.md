@@ -23,7 +23,7 @@ author_bio: 电商业务专家团队
 
 ## 官方调查揭示的"真正有效的SNS"
 
-根据STORES运营方——Bracket株式会社实施的调查，被认为对网店宣传与集客最有效的SNS中，被提及最多的是Instagram，占比达41.4%。作为以图片和视频为核心的视觉型平台，Instagram能够更直观地传递商品魅力，这或许正是它受到网店经营者青睐的原因。对于不知该优先发力哪个SNS平台的经营者而言，这是一个具体且有参考价值的判断依据。
+根据当时运营STORES.jp（现STORES）的Bracket株式会社实施的调查（2016年12月报道；截至2026年11月，公司名称为STORES株式会社），被认为对网店宣传与集客最有效的SNS中，被提及最多的是Instagram，占比达41.4%。作为以图片和视频为核心的视觉型平台，Instagram能够更直观地传递商品魅力，这或许正是它受到网店经营者青睐的原因。对于不知该优先发力哪个SNS平台的经营者而言，这是一个具体且有参考价值的判断依据。
 
 ## STORES官方推动的Instagram集客举措
 
@@ -37,7 +37,19 @@ STORES推出了名为"STORES ASSIST PROGRAM"的扶持计划，旨在支持个人
 
 综合以上内容，可以总结出设计STORES集客路径时值得关注的几点。首先，以Instagram为核心的集客方式，是有调查数据支撑的现实首选——持续发布能够传递商品魅力的图片和视频，并将流量导向店铺页面，是基本功。其次，如果难以独立积累SNS运营经验，可以善用STORES官方提供的研讨会和SNS咨询合作服务。第三，在寻找设计或集客灵感时，不妨多关注个人或小团队经营的个性化店铺，而不仅仅局限于大型企业的案例。
 
-完善商品页面设计，与建立能够持续吸引顾客回访的机制，是两件不同的事情。店铺上线之后，如何利用这段时间去提升知名度、培养回购客户，正是Leap所提供的AI电商代理所关注的领域——其核心理念正是通过与AI对话，支持电商运营的全流程工作。
+完善商品页面设计，与建立能够持续吸引顾客回访的机制，是两件不同的事情。店铺上线之后，如何利用这段时间去提升知名度、培养回购客户，正是连获客都能交给AI的跨境电商工具Leap所关注的领域——其核心理念正是通过与AI对话，支持电商运营的全流程工作。
+
+## STORES店铺如何向海外销售
+
+STORES店铺要向海外销售，需要先开通“海外销售对接”以接收海外订单，再针对海外买家调整Instagram的帖子（以下内容截至2026年11月）。
+
+1. **先具备接单能力**：“海外销售对接”可接入代购服务WorldShopping BIZ，向228个国家和地区销售。提交申请后，将收到的令牌（用于对接的字符串）设置到管理后台，并把订单商品寄往日本国内的指定仓库后，信用卡、PayPal等海外支付以及国际配送、咨询应对均可交由对方代办。对接的初期费用和月费全免（STORES的使用费另计）。海外买家需承担商品价格与日本国内运费合计10%的代购手续费，以及国际运费、关税等费用。访日游客回国后，也可以由此购买商品。
+2. **不要在帖子中推广无法销售的商品**：易燃品、生鲜食品、定制商品等无法受理。
+3. **将帖子与商品页面连接起来**：使用“Instagram销售对接”，可以在帖子中添加商品标签。需要设置Instagram和Facebook账号，对接后还要经过Instagram的审核。
+4. **用对方的语言传达**：Instagram可以用AI将Reels视频的语音翻译成英语、韩语等语言，但不支持中文。WorldShopping BIZ翻译的也仅限购物车和支付页面，因此个人简介、商品名称和尺寸应使用对方的语言书写，并用照片展示使用场景。
+5. **按国家查看反响**：在WorldShopping BIZ的报告中，可以按月查看热销商品、热销国家和地区，以及UTM广告系列（添加在链接中的追踪名称）。在Instagram的链接中加上这一名称，再选择下一步重点开拓的国家。
+
+除社交平台之外，如果还想通过多语言博客和邮件营销获客，也可以使用连获客都能交给AI的跨境电商工具Leap。
 
 ## 常见问题（FAQ）
 
@@ -53,17 +65,33 @@ A. 可以。STORES与SNS咨询公司FinT达成业务合作，为STORES用户提�
 
 A. 正如"STORES ASSIST PROGRAM"的入围名单所显示的那样，没有雄厚资本的个人或小团队，确实能够在STORES上经营出独具特色的成功店铺。比起规模大小，更重要的是如何有效传递商品与品牌的独特气质。
 
+**Q. STORES店铺可以卖给海外的Instagram用户吗？**
+
+A. 可以。设置“海外销售对接”后，从海外访问店铺的用户会看到专用购物车，由WorldShopping BIZ代为办理购买手续。即使在帖子中添加了商品标签，购买时也需要跳转到店铺。买家先支付商品价格、日本国内运费和代购手续费，之后再支付国际运费和500日元的国际配送手续费等费用。如产生关税，除发往美国并在下单时支付的情况外，需向配送公司支付。不过，目前无法发往俄罗斯、叙利亚、白俄罗斯和伊朗，购物车也不会在这些国家显示（截至2026年11月）。
+
 ## 总结与思考
 
 深入分析STORES上真正可行的集客战略，会发现其核心并非什么隐藏技巧，而是"持续运营Instagram"与"善用官方提供的支持举措"这类相对朴实的积累。完善店铺设计只是起点，真正重要的，是如何建立起能够持续为店铺带来访客的机制。与其止步于浏览他店的设计，不如将这种集客机制真正落实到自己的店铺运营中，这才是通往实际成效的捷径。
 
 如果想进一步了解，也可以参考我们解析STORES基本机制的文章。
 
-[前往Leap电商指南博客](https://www.leap.site/zh-hans/blog)  
-[预约演示或咨询](https://www.leap.site/zh-hans/about/#contact)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
 - [STORES与SNS咨询公司FinT达成合作，为电商店铺提供专属价格的SNS运营支持 - EC no Mikata](https://ecnomikata.com/ecnews/ecconsulting/25876/)
 - [支持优秀个人与小团队的STORES ASSIST PROGRAM公布最终入围名单 - Impress Netshop](https://netshop.impress.co.jp/r/prtimes/items/000000041.000023357)
 - [STORES的网店功能介绍 - STORES官方](https://stores.fun/ec)
+- [电商宣传与集客最有效的SNS“Instagram”运用实例 - EC no Mikata（日语）](https://ecnomikata.com/ecnews/12779/)
+- [公司信息 - STORES株式会社（日语）](https://www.st.inc/company)
+- [STORES网店推出“海外销售对接”，可免初期费用和月费向228个国家和地区销售 - PR TIMES（STORES株式会社，日语）](https://prtimes.jp/main/html/rd/p/000000277.000031375.html)
+- [Instagram销售对接 - STORES网店（日语）](https://stores.fun/ec/functions/instagram)
+- [Instagram的Reels视频AI翻译支持日语 - Meta（日语）](https://about.fb.com/ja/news/2026/07/meta-ai-translation/)
+- [WorldShopping BIZ官方网站 - 株式会社ZIGZAG（日语）](https://www.worldshopping.biz/)
+- [海外顾客承担的费用 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff3281b3880fed48c7ca302f)
+- [无法受理的商品与服务 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/19ac9760ff3280229387c2a5d107150f)
+- [是否会翻译整个网店 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff32813fa732d7a180e77121)
+- [店铺仪表板的报告功能 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff3281cb9073ed5edd71cb04)
+- [可销售的228个国家和地区 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff3281a38d95dc5abc904c37)
+- [关税的承担者与支付方式 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff3281f594a7d32221871a39)
+- [海外顾客可使用的支付方式 - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff32817bb5ced651956c331d)

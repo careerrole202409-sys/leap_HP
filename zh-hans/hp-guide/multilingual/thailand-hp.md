@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   泰国互联网环境相对开放，Google、Meta 产品和 Line 均可正常使用，但有若干重要的文化和法律边界须了解：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 泰国市场常见错误</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">泰国市场常见错误</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 泰文文字溢出或换行异常 —— 无词间空格的泰文在常规 CSS 设置下容易出现布局错乱</li>
     <li style="margin-bottom:8px;">· 使用 WhatsApp 作为主要联系渠道 —— 泰国的主流即时通信工具是 Line，而非 WhatsApp</li>
@@ -120,10 +120,10 @@ author_bio: HP业务专家团队
   泰国视觉审美充满活力，融合了传统文化元素与现代消费设计趋势：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟡 <strong>金色与黄色：</strong>在泰国文化中与佛教、王室和神圣性高度关联，金色是泰国传统艺术和建筑的主色调。在商业品牌中，金色传递奢华感和高端定位。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>活力、庆典和传统节日的主色调，在泰国消费品牌和零售促销中广泛使用。泰国节日（如宋干节）的设计常以红色和橙色为主。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>自然、新鲜和健康，在农业、食品和健康品类中广泛使用，与泰国自然资源丰富的形象联系紧密。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和专业，泰国主要银行和金融机构的主色调。</li>
+  <li style="margin-bottom: 12px;"><strong>金色与黄色：</strong>在泰国文化中与佛教、王室和神圣性高度关联，金色是泰国传统艺术和建筑的主色调。在商业品牌中，金色传递奢华感和高端定位。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>活力、庆典和传统节日的主色调，在泰国消费品牌和零售促销中广泛使用。泰国节日（如宋干节）的设计常以红色和橙色为主。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>自然、新鲜和健康，在农业、食品和健康品类中广泛使用，与泰国自然资源丰富的形象联系紧密。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和专业，泰国主要银行和金融机构的主色调。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -181,36 +181,62 @@ author_bio: HP业务专家团队
   <li><strong>性能对移动用户的重要性：</strong>泰国城市地区（曼谷）移动网络良好，但泰国北部和东北部地区（依善）的网络质量差异较大，轻量化页面设计有助于覆盖更广泛的泰国受众。</li>
 </ul>
 
+## 如何让泰语网站面向海外并支持多语言
+
+要让泰语网站面向海外并支持多语言，应为每种语言设置独立的URL并用hreflang相互关联，同时让日期、换行和支付方式适应泰国（以下信息截至2026年11月）。
+
+1. **分开设置URL：** Google建议为每种语言使用不同的URL。hreflang的值，泰语版为`th`，日语版为`ja`。面向没有对应语言的读者的页面，使用`x-default`。
+2. **考虑增加英文版：** 泰国的搜索以泰语为主，但在旅游和商务领域也会使用英语。不要把泰语和英语并排放在同一页面。
+3. **确定域名：** `.co.th`这类国家域名与特定国家绑定。如果还要增加其他语言，`example.com/th/`这样的子目录更便于管理。
+4. **统一日期的历法：** 在CLDR（Unicode的地区数据）中，泰国的首选历法是佛历。在Node.js 24中实测，`Intl.DateTimeFormat`使用`th-TH`时，2026年显示为“2569”，使用`th-TH-u-ca-gregory`时则显示为公历。
+5. **检查换行：** 泰语的空格用来分隔短语而不是单词，换行在单词边界处进行。要确认商品名没有在单词中间被截断。
+6. **确认可用的支付方式：** 泰国消费者使用PromptPay（扫码转账）、TrueMoney（电子钱包）、银行卡等支付方式。Stripe的PromptPay面向泰国账户，不支持跨境支付（美国账户仅限部分开放）。
+7. **同时比较电商平台：** 在泰国，Shopee和Lazada是主要的电商平台。
+
+连获客都能交给AI的跨境电商工具Leap，其主要支持的22个国家和地区中不包括泰国。如果还要拓展其他海外市场，可以将其作为一种选择。
+
+## 常见问题（FAQ）
+
+**Q. 从泰语网站向泰国销售商品，小额包裹也要缴纳关税吗？**
+
+A. 是的，小额包裹也属于关税征收对象。泰国自2026年1月1日起取消了空运和邮寄的小额免税制度，完税价格在1泰铢以上的所有进口商品都会被征收关税。此外还会征收VAT（增值税），酒精饮料、电器等部分商品还要加征消费税（截至2026年11月）。关税税率因商品种类而异，销售前应先确认，并用泰语说明由买家承担的费用。
+
 ## 5. 总结
 
 ### 打造成功的泰语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>是否已加载支持泰文的字体（如 Sarabun 或 Noto Sans Thai），并将正文行高设置为 1.8 或以上以容纳泰文声调符号？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>是否已设置 <code>lang="th"</code> 属性以确保浏览器启用正确的泰文换行算法？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>是否已在网站显眼位置集成 Line OA 联系入口（二维码或"加 Line"按钮）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>所有内容是否已经过仔细审查，确保不包含任何可能违反泰国冒犯君主法（第 112 条）的表述？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>是否已部署符合泰国 PDPA 要求的 Cookie 同意横幅和泰语隐私政策？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>泰国电商结账流程是否集成了 PromptPay 支付选项？</span>
   </li>
 </ul>
 <p>
-  泰文排版的技术复杂性（无词间空格、声调符号行高）、Line OA 生态的重要性和泰国独特的文化敏感性，共同构成泰语网站的独特挑战。Leap 处理本地化基础设施，让你从技术细节中解放出来，专注于真正赢得泰国市场。
+  泰文排版的技术复杂性（无词间空格、声调符号行高）、Line OA 生态的重要性和泰国独特的文化敏感性，共同构成泰语网站的独特挑战。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Thai Script Resources - W3C](https://www.w3.org/International/sealreq/thai/)
+- [CSS3 and International Text - W3C](https://www.w3.org/International/articles/css3-text/)
+- [Calendar preference data (CLDR) - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-core/supplemental/calendarPreferenceData.json)
+- [PromptPay 支付 - Stripe 文档](https://docs.stripe.com/payments/promptpay)
+- [小口货物通关制度：泰国（日语） - JETRO](https://www.jetro.go.jp/world/qa/04A-051025.html)
