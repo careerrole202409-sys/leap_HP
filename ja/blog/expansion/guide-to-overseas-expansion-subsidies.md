@@ -216,3 +216,4 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 ### あわせて読みたい
 
 - [海外展開の補助金・支援策｜JETRO・中小機構・新規輸出1万者支援プログラム・販路開拓を解説（行政書士法人Tree）](https://office-tree.jp/blog/subsidy/overseas-expansion-subsidy/)：補助金・支援策の全体像をさらに詳しく知りたい方へ
+- [松山／英会話・ビジネス英会話・企業研修は｜CROSSROADS(クロスローズ) L. S.](https://crossroadsco.com/)：海外展開に向けて、社員の英語力や海外取引の体制づくりを進めたい方へ
