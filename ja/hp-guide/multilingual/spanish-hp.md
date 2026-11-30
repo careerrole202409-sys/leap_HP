@@ -40,7 +40,7 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 スペイン語圏では中国のような検閲システムは存在せず、GoogleやYouTube、Instagram、WhatsAppなど主要サービスは問題なく利用できます。しかし、技術面でも重要な落とし穴が存在します。
 
-⚠️ 気をつけたいポイント
+気をつけたいポイント
 
 - スペイン語は日本語より文字数・単語数が長くなりやすいため、**固定幅レイアウトでテキストがはみ出す**トラブルが頻発します。
 - 特殊文字（ñ, á, é等）が正しく表示されないと、ユーザーの信頼を大きく損ないます。必ず`<meta charset="UTF-8">`を設定してください。
@@ -98,10 +98,10 @@ GDPRに違反した場合、最大で年間売上高の4%または2,000万ユー
 
 色は文化的なメッセージを持ちます。スペイン語圏のデザインでは、以下の色の意味を理解しておきましょう。
 
-- 🔴 **赤（Rojo）：** スペインの国旗や闘牛にも使われる、情熱・活力・強さを象徴する色。インパクトのあるCTAボタンやキャンペーンバナーに効果的です。ただし欧米的な文脈では「危険・警告」の意味も持つため、使い方に注意が必要です。
-- 🟡 **黄・オレンジ（Amarillo / Naranja）：** 太陽・温かさ・明るさを連想させ、ラテン文化の陽気さと親和性が高い色です。食品・観光・ライフスタイル系のサイトと相性が良いです。
-- 🟢 **緑（Verde）：** 自然・安全・環境を連想させ、好意的に受け入れられます。決済・信頼・エコ関連のコンテンツに適しています。
-- ⚫ **黒（Negro）：** 高級感・洗練さを表し、プレミアムブランドのサイトで効果的に使われます。
+- **赤（Rojo）：** スペインの国旗や闘牛にも使われる、情熱・活力・強さを象徴する色。インパクトのあるCTAボタンやキャンペーンバナーに効果的です。ただし欧米的な文脈では「危険・警告」の意味も持つため、使い方に注意が必要です。
+- **黄・オレンジ（Amarillo / Naranja）：** 太陽・温かさ・明るさを連想させ、ラテン文化の陽気さと親和性が高い色です。食品・観光・ライフスタイル系のサイトと相性が良いです。
+- **緑（Verde）：** 自然・安全・環境を連想させ、好意的に受け入れられます。決済・信頼・エコ関連のコンテンツに適しています。
+- **黒（Negro）：** 高級感・洗練さを表し、プレミアムブランドのサイトで効果的に使われます。
 
 ### 3-2. おすすめのフォントと文字サイズ：特殊文字対応と余裕のある設計
 
@@ -141,15 +141,51 @@ font-family: "Open Sans", "Lato", "Roboto", "Noto Sans", sans-serif;
 
 ---
 
+## スペイン語ホームページを海外向け・多言語にするには
+
+スペイン語ホームページを海外向け・多言語にするには、主に売る国のスペイン語で作り、価格・配送・税金が変わる国だけ専用ページを足します（以下、2026年11月時点）。
+
+1. **国と訳すページを決める**：主に売る国の言い回しを選び、商品・カート・決済・配送と返品のページから訳します。複数の国で共用するページは、国特有の言い回しを避けます。
+2. **「中南米向け」をhreflangでまとめない**：中南米スペイン語を表す`es-419`は言語タグとしては正しいものの、Googleはhreflangの値としてサポートしていません。国別のページには`es-ES`や`es-MX`、地域を特定しないページには`es`を使います。
+3. **金額の表記を国に合わせる**：Unicodeの地域データ（CLDR）の書式では、スペインは「12.345,67 €」、メキシコは「$12,345.67」で、小数点と桁区切りの記号が逆です。「$」はアルゼンチン・チリ・コロンビアのペソの記号でもあるため、「MXN」などの通貨コードを添えます。
+4. **使える決済手段を確かめる**：決済サービスのStripeでは、メキシコのコンビニ払い「OXXO」とスペインの「Bizum」を使えるアカウントの国に、日本は含まれません。カードを軸に、使う決済サービスの対応国を確かめます。
+5. **スペインは税金と返品の案内を分ける**：カナリア諸島・セウタ・メリリャは、EUの付加価値税の規則が適用されません。また、EUの消費者は、ネット通販の商品を受け取りから14日以内なら理由なしに契約を撤回できます（傷みやすい食品や特注品などは対象外）。返送料を購入者の負担にするなら、購入前に知らせます。
+
+集客までAIに任せられる越境ECツールのLeapは、主要な対応国にスペインとメキシコを含み、国ごとに販売する商品を設定できます。
+
+## よくある質問
+
+**Q. 日本からスペインの消費者に商品を送ると、関税はいくらからかかりますか？**
+
+A. 金額の下限はなく、150ユーロ以下の荷物も関税の対象です。EUは2026年7月1日に150ユーロ以下の免税をなくし、消費者への通販では、1品（関税分類などが同じ商品は、個数にかかわらず1品）につき3ユーロの関税を2028年7月1日まで暫定的にかけています。ただし、日本とEUの経済連携協定のような特恵を受ける商品は、IOSS（付加価値税の申告制度）を使わず、所定の申告（H1）をすれば対象外です。このほか、2026年11月1日適用開始の手数料が、荷物の金額にかかわらず1品2ユーロかかります（2026年11月時点）。
+
+---
+
 ## 5. まとめ
 
 ### スペイン語ホームページ制作で成功するためのチェックリスト
 
-- ✔ ターゲット地域（スペイン本国か中南米か）を明確にし、適切なスペイン語・語彙・表現を使っているか？
-- ✔ UTF-8文字コードを設定し、ñやアクセント符号付き文字が正しく表示・入力できるか？
-- ✔ EU向けの場合、GDPRに準拠したCookieバナーとプライバシーポリシーを設置しているか？
-- ✔ hreflang属性を正しく設定し、Google検索で適切な地域のユーザーに正しいページが表示されるか？
-- ✔ 問い合わせ手段としてWhatsApp Businessへのリンクを設置しているか？
-- ✔ スマートフォン表示の最適化と、ページ表示速度の高速化を実施しているか？
+- ターゲット地域（スペイン本国か中南米か）を明確にし、適切なスペイン語・語彙・表現を使っているか？
+- UTF-8文字コードを設定し、ñやアクセント符号付き文字が正しく表示・入力できるか？
+- EU向けの場合、GDPRに準拠したCookieバナーとプライバシーポリシーを設置しているか？
+- hreflang属性を正しく設定し、Google検索で適切な地域のユーザーに正しいページが表示されるか？
+- 問い合わせ手段としてWhatsApp Businessへのリンクを設置しているか？
+- スマートフォン表示の最適化と、ページ表示速度の高速化を実施しているか？
 
-これらを全て自社で対応するには、スペイン語圏に関する専門的な知識と技術が必要です。しかし、Leapを使えば、これらの「スペイン語圏特有の壁」を最初からクリアした状態でWebサイトを作成できます。
+これらを全て自社で対応するには、スペイン語圏に関する専門的な知識と技術が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [Language tags in HTML and XML - W3C](https://www.w3.org/International/articles/language-tags/)
+- [Locale Data Summary for Spanish [es] - Unicode CLDR Charts](https://www.unicode.org/cldr/charts/48/summary/es.html)
+- [OXXO での支払い - Stripe ドキュメント](https://docs.stripe.com/payments/oxxo?locale=ja-JP)
+- [Bizum による支払い - Stripe ドキュメント](https://docs.stripe.com/payments/bizum?locale=ja-JP)
+- [Cross-border VAT rates in Europe - Your Europe](https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm)
+- [Returns - Your Europe](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm)
+- [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [The temporary EUR 3 customs duty and the Union handling fee（PDF） - European Commission](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)
+- [Guidance and legal text on temporary flat fee on low-value imports - European Commission](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)
+- [EU-Japan agreement - European Commission](https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/japan/eu-japan-agreement_en)

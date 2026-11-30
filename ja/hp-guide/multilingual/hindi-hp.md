@@ -35,7 +35,7 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 - **Unicodeを必ず使用する：** ヒンディー語のUnicode範囲はU+0900〜U+097Fです。かつて使われていた「Kruti Dev」「Shusha」「Chanakya」などのレガシーフォントはWebでの互換性が低く、文字化けや検索エンジンによる認識不能の原因になります。テキストはすべてUnicode（UTF-8）で管理してください。
 - **ファイルはUTF-8で保存する：** HTMLファイルのエンコーディングをUTF-8に設定し、HTTPヘッダーでも`Content-Type: text/html; charset=utf-8`を明示することで、文字化けを防げます。
-- **HTMLの言語属性を設定する：** `<html lang="hi">`と指定することで、ブラウザや検索エンジンがヒンディー語コンテンツとして正しく認識します。
+- **HTMLの言語属性を設定する：** `<html lang="hi">`と指定することで、ブラウザや読み上げソフトがヒンディー語として正しく扱えます（Googleはlang属性ではなく、ページの表示内容から言語を判断します。2026年11月時点）。
 
 **注意：** 翻訳ツールでヒンディー語に変換しただけでは、地域ごとの慣用表現や敬語ニュアンスが不自然になることがあります。インドのネイティブスピーカーによる最終確認を入れることを強くお勧めします。
 
@@ -49,9 +49,9 @@ Webサイトには必ずデーヴァナーガリーに対応したWebフォン�
 font-family: 'Noto Sans Devanagari', 'Hind', sans-serif;
 ```
 
-❌ やってはいけないこと
+やってはいけないこと
 
-- Kruti Dev、Mangal、Shusha などのレガシーフォントをWebに使用する（コピー&ペーストや検索が正しく機能しません）
+- Kruti Dev、Shusha などのレガシーフォントをWebに使用する（コピー&ペーストや検索が正しく機能しません。2026年11月時点）
 - 日本語や英語向けのフォントをそのままヒンディー語テキストに適用する（文字が豆腐（□）になるか、不正確な形で表示されます）
 
 ### 1-3. 法律とライセンス：hreflang設定・URLと音声検索への対応
@@ -101,10 +101,10 @@ Googleが検索エンジンシェアを独占するインドでは、中国の�
 
 色はインド文化において深い意味を持ちます。ヒンディー語サイトのデザインでは、以下の色の文化的意味を理解した上で配色を決めましょう。
 
-- 🟠 **サフラン（オレンジ）：** インドを象徴する最も神聖な色のひとつ。「純粋さ」「勇気」「希望」を表し、国旗にも使われています。ポジティブな印象を与えたい場面に適しています。
-- 🟢 **緑（Green）：** 「繁栄」「自然」「成長」を象徴します。農業や自然・健康に関連するビジネスとの親和性が高い色です。
-- 🔴 **赤（Red）：** 「エネルギー」「情熱」「祝い」を表し、ブライダルや祝祭関連のサイトでは最もよく使われます。CTAボタンにも効果的です。
-- ⚪ **白（White）：** インドでは「悲しみ・喪」を連想させる場合があります。背景色として使うことは問題ありませんが、お祝い・祭典関連のページでは多用を避けましょう。
+- **サフラン（オレンジ）：** インドを象徴する最も神聖な色のひとつ。「純粋さ」「勇気」「希望」を表し、国旗にも使われています。ポジティブな印象を与えたい場面に適しています。
+- **緑（Green）：** 「繁栄」「自然」「成長」を象徴します。農業や自然・健康に関連するビジネスとの親和性が高い色です。
+- **赤（Red）：** 「エネルギー」「情熱」「祝い」を表し、ブライダルや祝祭関連のサイトでは最もよく使われます。CTAボタンにも効果的です。
+- **白（White）：** インドでは「悲しみ・喪」を連想させる場合があります。背景色として使うことは問題ありませんが、お祝い・祭典関連のページでは多用を避けましょう。
 
 ### 3-2. おすすめのフォントと文字サイズ：デーヴァナーガリーの可読性設定
 
@@ -148,15 +148,55 @@ line-height: 1.9;
 
 ---
 
+## ヒンディー語ホームページを海外向け・多言語にするには
+
+ヒンディー語ホームページを海外向け・多言語にするには、英語版と対で公開し、言葉・価格・決済と通関の案内・同意文をインド向けに整えます（2026年11月時点）。
+
+1. **英語版とURLを分ける**：hreflang（言語別ページの指定）で、ヒンディー語は `hi-IN`、インド向けの英語は `en-IN` と示します。言語の切り替えリンクも置きます。
+2. **日常の言葉に直す**：Googleのインド向け資料は、学術的な直訳を避け、エラー文まで訳し、ブランド名などを除いて文字の種類を混ぜないよう勧めています。検索語は、ローマ字書きのヒンディー語も調べます。
+3. **価格を10万単位で区切る**：Googleの資料は、英語の数字（0〜9）と、ラーク（10万）の桁区切りを勧めています。本記事でNode.js 24に1234567ルピーを表示させると、`ja-JP` は「₹1,234,567.00」、`hi-IN` は「₹12,34,567.00」でした。
+4. **決済と通関を案内する**：Googleの資料はUPIと代引きの用意を勧めていますが、StripeでUPIを受け付けられる国に日本はありません。個人の宅配便での輸入にも関税などがかかり、パスポートなどの本人確認書類が必要です。禁止・制限品目も確かめます。
+5. **同意文を用意する**：デジタル個人データ保護法は、インドの人への商品・サービスの提供に関わる国外での処理も対象です。通知と同意の依頼には、英語か憲法第8附則の言語（ヒンディー語など22言語）で読める選択肢が必要です。通知の規則は、2025年11月の官報で公布18か月後の施行とされました。最新の状況を確かめます。
+
+集客までAIに任せられる越境ECツールのLeapは、インドへの販売に対応しています。決済はクレジットカード（Visa・Mastercard）、通貨は米ドル・ユーロ・日本円です。
+
+---
+
+## よくある質問
+
+**Q. インドに販売するとき、ヒンディー語の次にどの言語を足せばよいですか？**
+
+A. まず英語版を用意し、次に、販売したい地域で使われる言語を足すのがおすすめです。2011年の国勢調査で母語とする人の割合は、ヒンディー語が43.63%、ベンガル語が8.03%、マラーティー語が6.86%、テルグ語が6.70%でした。割合の大きさだけで決めず、問い合わせや注文の多い地域に合わせます。足す言語では、トップ・商品・決済のページから訳します。
+
+---
+
 ## 5. まとめ
 
 ### ヒンディー語ホームページ制作で成功するためのチェックリスト
 
-- ✔ ファイルエンコーディングをUTF-8に設定し、`<html lang="hi">`を指定しているか？
-- ✔ Kruti Devなどのレガシーフォントを排除し、Noto Sans Devanagariなどのウェブフォントを設定しているか？
-- ✔ フォントサイズ16px以上・行間1.8以上でデーヴァナーガリーが読みやすく表示されているか？
-- ✔ スマートフォンからの表示・操作に問題がないか（レスポンシブ・ボタンサイズ・読み込み速度）？
-- ✔ 問い合わせページにWhatsApp連絡先またはQRコードを設置しているか？
-- ✔ 英語版と併用する場合、hreflangタグとGoogle Search Consoleへのサイトマップ送信を設定しているか？
+- ファイルエンコーディングをUTF-8に設定し、`<html lang="hi">`を指定しているか？
+- Kruti Devなどのレガシーフォントを排除し、Noto Sans Devanagariなどのウェブフォントを設定しているか？
+- フォントサイズ16px以上・行間1.8以上でデーヴァナーガリーが読みやすく表示されているか？
+- スマートフォンからの表示・操作に問題がないか（レスポンシブ・ボタンサイズ・読み込み速度）？
+- 問い合わせページにWhatsApp連絡先またはQRコードを設置しているか？
+- 英語版と併用する場合、hreflangタグとGoogle Search Consoleへのサイトマップ送信を設定しているか？
 
-これらを全て自社で対応するには、専門的な技術と知識が必要です。しかし、Leapを使えば、これらの「ヒンディー語サイト特有のハードル」を最初からクリアした状態でWebサイトを作成できます。
+これらを全て自社で対応するには、専門的な技術と知識が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [App and website localization for Indian users (PDF) - Think with Google](https://thinkwithgoogle.com/_qs/documents/13326/App_and_website_localization_for_Indian_users.pdf)
+- [cldr-json: Hindi numbers - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main/hi)
+- [UPI 支払い - Stripe ドキュメント](https://docs.stripe.com/payments/upi)
+- [FAQ – Import of Gifts and Personal Imports through Courier (PDF) - Chennai Customs](https://chennaicustoms.gov.in/wp-content/uploads/2025/10/Faq.pdf)
+- [貿易管理制度 | インド - ジェトロ](https://www.jetro.go.jp/world/asia/in/trade_02.html)
+- [The Digital Personal Data Protection Act, 2023 (PDF) - Ministry of Electronics and IT, Government of India](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+- [Digital Personal Data Protection Rules, 2025, The Gazette of India (PDF) - Ministry of Electronics and IT, Government of India](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+- [Constitution of India（第8附則） - Constitute](https://www.constituteproject.org/constitution/India_2016?lang=en)
+- [Census of India 2011, Language (Table C-16, PDF) - Office of the Registrar General, India](https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Why use the language attribute? - W3C](https://www.w3.org/International/questions/qa-lang-why)
+- [Mangal font family - Microsoft Learn](https://learn.microsoft.com/en-us/typography/font-list/mangal)

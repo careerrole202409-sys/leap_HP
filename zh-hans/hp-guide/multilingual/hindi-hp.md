@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   印度互联网完全开放，不存在内容访问限制，但有若干重要的技术注意事项：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 印地语市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">印地语市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 天城文字体未加载 —— 浏览器回退到操作系统默认字体，排版参差不齐</li>
     <li style="margin-bottom:8px;">· 低端安卓设备上 JavaScript 运行缓慢 —— 大量印度用户使用 2,000–5,000 元人民币价位的安卓手机</li>
@@ -63,10 +63,10 @@ author_bio: HP业务专家团队
 ### 1-3. 法律与许可：上线前必须确认的当地规定
 
 <p>
-  印度目前没有正式生效的综合性数据保护法（《数字个人数据保护法》2023 年通过，具体实施规则仍在制定中），但以下合规要点已明确：
+  印度的《数字个人数据保护法》于 2023 年通过，实施规则已于 2025 年 11 月 14 日公布，并设有 18 个月的分阶段合规期（截至 2026 年 11 月）。以下是需要了解的合规要点：
 </p>
 <ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>《数字个人数据保护法》（DPDP，2023）：</strong>印度首部综合数据保护法，已通过但实施细则尚未完全公布。核心义务包括：处理个人数据须获得明确同意、数据主体有权访问和纠正数据、数据泄露须通知主管机构。即使细则未完全落地，现在建立数据保护框架也是明智之举。</li>
+  <li><strong>《数字个人数据保护法》（DPDP，2023）：</strong>印度首部综合数据保护法，实施细则已于 2025 年 11 月 14 日公布。核心义务包括：处理个人数据须获得明确同意、数据主体有权访问和纠正数据、数据泄露须通知主管机构。趁着分阶段合规期，现在建立数据保护框架也是明智之举。</li>
   <li><strong>隐私政策：</strong>目前建议提供英语隐私政策（因为法律通常用英语起草），面向大众消费者网站的印地语摘要版可增加可访问性。</li>
   <li><strong>RBI 对支付的监管：</strong>印度储备银行（RBI）严格监管支付处理。向印度消费者收款需使用已获 RBI 授权的支付网关（如 Razorpay、PayU、Paytm）—— 不能直接使用境外支付渠道绕过这一要求。</li>
 </ul>
@@ -119,10 +119,10 @@ author_bio: HP业务专家团队
   印度文化色彩丰富，但城市数字受众的审美偏好受到全球设计趋势的影响，逐步走向更现代的风格：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟠 <strong>橙色与藏红花色：</strong>在印度文化中与活力、宗教节庆和吉祥高度相关，是佛教、印度教和锡克教传统中的重要颜色。橙色在面向印度消费者的 CTA 中被证明是高转化色。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>生长、繁荣和健康，在农业、金融科技（印度的 UPI / Paytm 以绿色为品牌色）和健康品类中广泛使用。对穆斯林受众，绿色也有宗教文化联想。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和稳定，广泛用于印度 B2B 和金融服务。HDFC、ICICI 和 Infosys 等主要机构均以蓝色为品牌核心色。</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>白色（极简）：</strong>现代印度科技品牌（Zomato、Swiggy 等）越来越倾向于干净的白底配鲜明品牌强调色，反映全球设计趋势对印度数字受众的影响。</li>
+  <li style="margin-bottom: 12px;"><strong>橙色与藏红花色：</strong>在印度文化中与活力、宗教节庆和吉祥高度相关，是佛教、印度教和锡克教传统中的重要颜色。橙色在面向印度消费者的 CTA 中被证明是高转化色。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>生长、繁荣和健康，在农业、金融科技（印度的 UPI / Paytm 以绿色为品牌色）和健康品类中广泛使用。对穆斯林受众，绿色也有宗教文化联想。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和稳定，广泛用于印度 B2B 和金融服务。HDFC、ICICI 和 Infosys 等主要机构均以蓝色为品牌核心色。</li>
+  <li style="margin-bottom: 12px;"><strong>白色（极简）：</strong>现代印度科技品牌（Zomato、Swiggy 等）越来越倾向于干净的白底配鲜明品牌强调色，反映全球设计趋势对印度数字受众的影响。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -180,36 +180,71 @@ author_bio: HP业务专家团队
   <li><strong>天城文输入的移动端体验：</strong>印地语键盘输入在移动端有特殊的可用性挑战 —— 搜索框和表单字段需使用正确的 <code>inputmode</code> 和 <code>lang</code> 属性，以触发正确的移动端键盘。</li>
 </ul>
 
+## 如何让印地语网站面向海外并支持多语言
+
+要让印地语网站面向海外并支持多语言，应与英语版一起上线，并针对印度调整用语、价格、支付与清关说明以及同意文本（截至2026年11月）。
+
+1. **印地语版与英语版使用不同网址：** 用hreflang（标明语言和地区版本的标注）将印地语标为 `hi-IN`，面向印度的英语标为 `en-IN`。并放置切换语言的链接。
+2. **改用日常用语：** Google面向印度用户的本地化资料建议避免学术化的直译，连错误提示也要翻译，并且除品牌名等以外不要混用不同文字。搜索词不能只靠翻译，还应调查用罗马字母书写的印地语。
+3. **价格按拉克（10万）分位：** Google的资料建议使用英文数字（0–9），并采用拉克（10万）分位。我们用Node.js 24显示1234567卢比，`ja-JP` 的结果是“₹1,234,567.00”，`hi-IN` 则是“₹12,34,567.00”。
+4. **说明支付与清关：** Google的资料建议提供UPI和货到付款，但Stripe可受理UPI的国家列表中没有日本。个人通过快递进口时也要缴纳关税等税费，并需提供护照等身份证明文件。还应确认禁止和限制进口的商品。
+5. **准备同意文本：** 《数字个人数据保护法》同样适用于与向印度境内的人提供商品或服务有关的境外处理。通知和同意请求必须提供以英语或宪法第八附表所列语言（包括印地语在内的22种语言）阅读的选项。2025年11月的公报规定，有关通知的规则在公布18个月后施行。请确认最新情况。
+
+连获客都能交给AI的跨境电商工具Leap支持面向印度销售。支付方式为信用卡（Visa、Mastercard），货币为美元、欧元和日元。
+
+## 常见问题（FAQ）
+
+**Q. 面向印度销售时，印地语之后应该增加哪种语言？**
+
+A. 建议先准备英语版，再增加目标销售地区所使用的语言。在2011年的人口普查中，以印地语为母语的人占43.63%，孟加拉语占8.03%，马拉地语占6.86%，泰卢固语占6.70%。不要只看比例，应根据咨询和订单较多的地区来决定。对于新增的语言，先从首页、商品页和结账页开始翻译。
+
 ## 5. 总结
 
 ### 打造成功的印地语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否加载了支持天城文的字体（如 Noto Sans Devanagari 或 Hind），并在低端安卓设备上完成渲染测试？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否集成了 UPI 支付（通过 Razorpay 或 PayU 等已获 RBI 授权的支付网关）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在低端安卓设备的移动网络连接下完成了性能测试？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否提供了 WhatsApp 联系选项和显眼的本地联系电话，以适应印度受众的沟通偏好？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>印地语关键词研究是否同时覆盖了天城文字符和 Hinglish（罗马字拼写印地语）两种形式？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已了解 DPDP（2023年数字个人数据保护法）的基本要求，并规划了相应的数据保护框架？</span>
   </li>
 </ul>
 <p>
-  天城文字体管理、UPI 支付集成、低端设备性能优化和双语内容策略 —— 这些构成了印度市场特有的技术挑战组合。Leap 处理本地化基础设施，让你专注于内容质量和业务增长。
+  天城文字体管理、UPI 支付集成、低端设备性能优化和双语内容策略 —— 这些构成了印度市场特有的技术挑战组合。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [App and website localization for Indian users (PDF) - Think with Google](https://thinkwithgoogle.com/_qs/documents/13326/App_and_website_localization_for_Indian_users.pdf)
+- [cldr-json: Hindi numbers - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main/hi)
+- [UPI payments - Stripe Documentation](https://docs.stripe.com/payments/upi)
+- [FAQ – Import of Gifts and Personal Imports through Courier (PDF) - Chennai Customs](https://chennaicustoms.gov.in/wp-content/uploads/2025/10/Faq.pdf)
+- [贸易管理制度 | 印度（日语）- 日本贸易振兴机构（JETRO）](https://www.jetro.go.jp/world/asia/in/trade_02.html)
+- [管理多区域和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [The Digital Personal Data Protection Act, 2023 (PDF) - Ministry of Electronics and IT, Government of India](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+- [Digital Personal Data Protection Rules, 2025, The Gazette of India (PDF) - Ministry of Electronics and IT, Government of India](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+- [印度宪法（第八附表，英语）- Constitute](https://www.constituteproject.org/constitution/India_2016?lang=en)
+- [Census of India 2011, Language (Table C-16, PDF) - Office of the Registrar General, India](https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf)
+- [DPDP Rules, 2025 Notified（英语）- 印度政府新闻信息局](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655)

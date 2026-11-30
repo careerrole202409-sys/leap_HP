@@ -67,7 +67,7 @@ B2Cビジネスや若者向けサービスにおいて、ピジン語の導入�
 
 検索エンジンのシェアは**Googleがほぼ100%**です。SEO対策はGoogle向けに行います。
 
-- **ハイブリッドSEO：** ユーザーは情報検索には「標準英語」を使い、エンタメやローカルな話題には「ピジン語」を混ぜて検索します。見出しや重要なメタタグは英語ベースにしつつ、ブログやよくある質問（FAQ）でピジン語のキーワードを拾う戦略が有効です。
+- **ハイブリッドSEO：** ユーザーは情報検索には「標準英語」を使い、エンタメやローカルな話題には「ピジン語」を混ぜて検索します。主要なページの見出しや重要なメタタグは英語ベースにしつつ、ブログやよくある質問（FAQ）は別ページにして、ピジン語のキーワードを拾う戦略が有効です（2026年11月時点）。
 - **Core Web Vitalsの徹底：** モバイルからのアクセスが圧倒的であるため、Googleのページ表示速度評価が検索順位に直結します。
 
 ### 2-3. PaystackとFlutterwave — アフリカ標準の決済ゲートウェイ
@@ -118,6 +118,27 @@ B2Cビジネスや若者向けサービスにおいて、ピジン語の導入�
 
 ---
 
+## ナイジェリア・ピジン語ホームページを海外向け・多言語にするには
+
+ナイジェリア・ピジン語ホームページを海外向け・多言語にするには、検索の受け皿を英語版にし、ピジン語版は親しみを伝える別のページとして足す形が現実的です（2026年11月時点）。
+
+1. **言語ごとにURLを分け、hreflangは英語版に付ける**：hreflang（言語別のページをGoogleに伝える指定）で使える言語コードは、ISO 639-1に載っているものだけです。ピジン語のコード `pcm` はISO 639-3のため使えません。英語版に `en` や `en-NG`（ナイジェリア向け英語）、該当する言語がない人向けに `x-default` を指定し、ピジン語版へは普通のリンクで案内します。言語を推測した自動転送は避けます。主要言語のハウサ語（`ha`）・ヨルバ語（`yo`）・イボ語（`ig`）も訳すなら、hreflangを使えます。
+2. **ピジン語版のHTMLは `lang="pcm"` にする**：音声読み上げなどに言語を伝えられます。ただし、Googleはlang属性ではなく、表示内容から言語を判断します。
+3. **英語のまま公開しない**：WordPress.orgでは2022年、Google検索でピジン語版が標準のように表示されると報告され、調査した担当者は、アメリカ英語と判定されたことが一因と推測しました。本文とメニューの言語は1つにそろえ、英語版に添えるピジン語は短いコピーにとどめます。
+4. **国ごとに書き方を確かめる**：ピジン語には、ガーナやカメルーンなど地域ごとの違いがあります。BBCのピジン語とWikipediaのナイジェリア・ピジン語でも語順や語彙が異なるため、対象国の話者に校正を頼みます。
+
+サイト制作と海外集客をまとめて進める方法の1つに、集客までAIに任せられる越境ECツールのLeapがあります。ただし、LeapのEC機能の対応国（主要22カ国）にナイジェリアは含まれていません。
+
+---
+
+## よくある質問
+
+**Q. ナイジェリアに商品を販売する場合、ピジン語のページだけで足りますか？**
+
+A. ピジン語のページだけでは足りず、英語の商品ページと、決済・輸入の条件の確認が必要です。Paystackを使えるのは、ナイジェリア・ガーナ・南アフリカ・ケニアで登録された事業者だけで、日本は含まれていません（コートジボワールとエジプトは限定的な試験提供。2026年11月時点）。また、加工食品や化粧品などは、登録申請用の見本などを除き、NAFDAC（ナイジェリア食品医薬品管理庁）への登録がないと、輸入・広告・販売ができません。販売する前に、使う決済サービスと商品の登録条件を確かめてください。
+
+---
+
 ## 5. まとめ
 
 ### ナイジェリア・ピジン語ホームページ制作で成功するためのチェックリスト
@@ -128,4 +149,20 @@ B2Cビジネスや若者向けサービスにおいて、ピジン語の導入�
 - 問い合わせ導線として「WhatsApp」のチャットボタンを設置しているか？
 - 決済が必要な場合、PaystackやFlutterwaveなどの現地で信頼されるゲートウェイを導入しているか？
 
-これらを一から構築・最適化するのは非常に困難ですが、Leapを使えば、アフリカ市場特有の通信事情や文化特性をクリアした超軽量な多言語Webサイトを最初から作成できます。
+これらを一から構築・最適化するのは非常に困難です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Choosing a language tag - W3C](https://www.w3.org/International/questions/qa-choosing-language-tags)
+- [Why use the language attribute? - W3C](https://www.w3.org/International/questions/qa-lang-why)
+- [pcm - ISO 639-3](https://iso639-3.sil.org/code/pcm)
+- [Language Subtag Registry - IANA](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+- [Codes for the Representation of Names of Languages - Library of Congress](https://www.loc.gov/standards/iso639-2/php/code_list.php)
+- [#6480: Google search for "wordpress themes" returns Nigerian Pidgin as default site - WordPress.org](https://lists.wordpress.org/pipermail/wp-meta/2022-September/050856.html)
+- [Does Generative AI speak Nigerian-Pidgin? - arXiv](https://arxiv.org/html/2404.19442v5)
+- [What is Paystack and how does it work? - Paystack](https://support.paystack.com/en/articles/2130562)
+- [Food, Drugs and Related Products (Registration, etc.) Act - NAFDAC](https://www.nafdac.gov.ng/wp-content/uploads/Files/Resources/Regulations/NAFDAC_Acts/FOOD-DRUGS-AND-RELATED-PRODUCTS-REGISTRATION-ACT-Cap.F.33.pdf)

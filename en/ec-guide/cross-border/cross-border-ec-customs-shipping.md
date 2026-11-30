@@ -21,7 +21,7 @@ author_bio: A team of experts in overseas business
 
 ## Quick Overview: Cross-Border EC Customs and Shipping: What's the Real Total Cost?
 
-"We shipped to Singapore and our customer came back to us saying they'd been charged extra duties on delivery." This is one of the most common complaints cross-border ecommerce beginners run into. This article focuses on three markets — Singapore (no customs duty in principle, but watch out for the 8% GST), Hong Kong (no customs duty, one of the world's largest free trade ports), and Taiwan (Column 1 tariff rates favorable to Japan) — and walks through how customs duties work by product category, how to choose between DDP and DAP, how to find HS codes, and what to expect for shipping costs via EMS, DHL, and FedEx. By the end, you'll have a clear framework for estimating the total cross-border cost of selling your products internationally.
+"We shipped to Singapore and our customer came back to us saying they'd been charged extra duties on delivery." This is one of the most common complaints cross-border ecommerce beginners run into. This article focuses on three markets — Singapore (no customs duty in principle, but watch out for the 9% GST), Hong Kong (no customs duty, one of the world's largest free trade ports), and Taiwan (Column 1 tariff rates favorable to Japan) — and walks through how customs duties work by product category, how to choose between DDP and DAP, how to find HS codes, and what to expect for shipping costs via EMS, DHL, and FedEx. By the end, you'll have a clear framework for estimating the total cross-border cost of selling your products internationally.
 
 
 ## Why "Customs Trouble" Is So Common in Cross-Border EC
@@ -31,11 +31,11 @@ Cross-border ecommerce is often treated as a straightforward extension of domest
 Customs duties generally fall into three categories: specific duties (based on weight or unit count), ad valorem duties (calculated as a percentage of the declared product value), and compound duties (a combination of both). Which type applies varies by country and product category. In addition, some countries charge a Goods and Services Tax (GST) or Value Added Tax (VAT) on top of any customs duty — meaning "no customs duty" does not automatically mean "zero tax burden." Understanding the specific rules of each target market is the essential starting point.
 
 
-## Shipping to Singapore | No Customs Duty in Principle, But the 8% GST Matters
+## Shipping to Singapore | No Customs Duty in Principle, But the 9% GST Matters
 
 Singapore is one of the most import-friendly markets for cross-border ecommerce. With the exception of a limited number of items (such as certain alcoholic beverages), virtually all imported goods are exempt from customs duty. Singapore has both a "General" and a "Preferential" tariff structure, but in practice only a narrow range of products are affected by that distinction.
 
-What does require close attention is Singapore's Goods and Services Tax (GST). Since 2023, Singapore's GST rate has been raised to 8% (up from 7%), and it applies to imported low-value goods as well. The essential understanding: zero customs duty, but 8% GST applies separately. Whether you incorporate GST into your displayed price or disclose it at checkout is a business decision — but in either case, communicating this clearly before purchase is what prevents complaints.
+What does require close attention is Singapore's Goods and Services Tax (GST). As of November 2026, Singapore's GST rate is 9%, and it applies to imported low-value goods as well. The essential understanding: zero customs duty, but 9% GST applies separately. Whether you incorporate GST into your displayed price or disclose it at checkout is a business decision — but in either case, communicating this clearly before purchase is what prevents complaints.
 
 Singapore also has a well-developed intellectual property protection framework and has positioned itself as a regional business hub through initiatives such as its IP Strategy 2030. Consumer confidence in Japanese products is high across cosmetics, lifestyle goods, and food categories. With GST handled correctly, Singapore is a relatively low-barrier entry market for cross-border EC beginners.
 
@@ -80,7 +80,7 @@ EMS is generally the lower-cost option, leveraging Japan Post's international ne
 
 ## Common Failure Patterns and How to Prevent Them
 
-The most frequent mistake cross-border EC beginners make is assuming "no customs duty" means "no tax at all." Singapore and Hong Kong are both low on customs duty, which creates a false sense of security. Overlooking GST in Singapore — 8% that applies even when customs duty is zero — can collapse margin assumptions entirely. Communicating anticipated costs proactively on product pages and at checkout, so that any tax surprise is discovered before purchase rather than at delivery, is the most effective way to prevent complaints.
+The most frequent mistake cross-border EC beginners make is assuming "no customs duty" means "no tax at all." Singapore and Hong Kong are both low on customs duty, which creates a false sense of security. Overlooking GST in Singapore — 9% that applies even when customs duty is zero — can collapse margin assumptions entirely. Communicating anticipated costs proactively on product pages and at checkout, so that any tax surprise is discovered before purchase rather than at delivery, is the most effective way to prevent complaints.
 
 The other classic failure pattern is expanding to multiple markets simultaneously before the operations are solid for any one of them. Singapore, Hong Kong, and Taiwan are all relatively accessible entry markets — but starting with one, working out the customs flow, shipping workflow, and customer support process end to end, and only then expanding to additional markets is a far more manageable path for smaller operators.
 
@@ -109,17 +109,14 @@ A. Beyond customs rules, it matters whether you support the payment methods that
 
 ## Summary
 
-Singapore (no customs duty in principle, but 8% GST applies), Hong Kong (no customs duty, no VAT/GST — a genuine free trade port), and Taiwan (Column 1 tariff classification favorable to Japan) are all relatively accessible entry markets for Japanese EC operators. At the same time, even in "zero customs duty" markets, there are other tax obligations and regulatory requirements that can catch sellers off guard — and whether you communicate these correctly on your product pages determines whether international customers trust you or file complaints.
+Singapore (no customs duty in principle, but 9% GST applies), Hong Kong (no customs duty, no VAT/GST — a genuine free trade port), and Taiwan (Column 1 tariff classification favorable to Japan) are all relatively accessible entry markets for Japanese EC operators. At the same time, even in "zero customs duty" markets, there are other tax obligations and regulatory requirements that can catch sellers off guard — and whether you communicate these correctly on your product pages determines whether international customers trust you or file complaints.
 
 Getting all of this right — understanding local tax rules, producing localized content in the local language, running marketing that resonates with local consumers, and displaying prices that account for GST and VAT — requires real expertise and time. Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
 - [Singapore Customs — Importing Goods Overview](https://www.customs.gov.sg/businesses/importing-goods/overview)
-- [Hong Kong Customs and Excise Department — Trade Facilitation Overview](https://www.customs.gov.hk/en/trade_facilitation/overview/index.html)
 - [Taiwan Customs Administration — Tariff Rate Inquiry](https://portal.sw.nat.gov.tw/APGW/GeoInfo.jsp)
 - [JETRO World Tariff — Cross-Border Tariff Reference Tool](https://www.jetro.go.jp/en/reports/tariff/)
-- [DHL International Shipping](https://www.dhl.com/global-en/home/express/shipping/international-shipping.html)
 - [FedEx International Shipping](https://www.fedex.com/en-us/shipping/international.html)
-- [Japan Post — EMS International Express Mail Service](https://www.post.japanpost.jp/int/service/ems.html)
 - [Cross-Border EC and Customs Duties — Comprehensive Guide | Commerce Drive by AnyMind](https://note.com/commerce_drive/n/ne20862fbe1bf)

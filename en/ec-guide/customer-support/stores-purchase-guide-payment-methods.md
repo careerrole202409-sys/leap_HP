@@ -31,13 +31,37 @@ Many online shops support both creating an account before you buy and checking o
 
 ## The Main Payment Methods Available
 
-According to STORES's official site, its payment service, STORES Payments, supports a wide range of payment methods. For credit cards, it supports Visa, Mastercard, JCB, American Express, Diners Club, and Discover, including contactless payment. For e-money, it supports transit cards like Suica and PASMO, along with QUICPay+ and iD. For QR code payments, it's listed as supporting PayPay, d払い, Rakuten Pay, SmartCode, au PAY, Merpay, FamiPay, Bank Pay, Alipay+, and WeChat Pay, among others. Which of these you can actually use depends on which payment methods the specific shop has set up, so check what's offered on the checkout screen for the shop you're buying from.
+According to the feature list on STORES's official site, the STORES online store accepts credit cards (Visa, Mastercard, JCB, American Express, Diners Club, and Discover), convenience store payment, carrier billing, bank transfer, PayPal, pay-later (Paidy), atone, Rakuten Pay, PayPay balance, and Amazon Pay (as of November 2026; cash on delivery is available on the Standard plan only). E-money, WeChat Pay, and Alipay+ are methods for STORES Payments, which is used for in-person sales. Which of these you can actually use depends on which payment methods the specific shop has set up, so check what's offered on the checkout screen for the shop you're buying from.
 
 ## What to Do If Your Confirmation Email Never Arrives
 
 Sometimes a confirmation email takes a while to show up after you complete a purchase, or never arrives at all. Common causes include a mistyped email address at checkout, or the message landing in a spam folder. If you can't find it, check your spam folder first, and if it's still not there, double-check that you entered your email address correctly when you ordered. If that doesn't resolve it, reaching out directly to the shop you bought from is the next step — they can look up your order details for you. We weren't able to fully confirm the specifics of how STORES handles resending a confirmation email from official sources at the time of writing. Whether that feature exists is worth checking with the shop you bought from, or STORES's own help center.
 
-For sellers, fielding these purchase-related questions one at a time is a real time cost. Linking a guide like this from your own FAQ page gives buyers a chance to answer their own questions before checkout, which can meaningfully cut down on your support workload. This kind of day-to-day customer support work is less glamorous than building the store itself, but it's essential for building customer trust over time. Leap's AI E-Commerce Agent is built around the idea of supporting a wide range of day-to-day e-commerce operations through conversation with AI, including this kind of efficiency gain in customer support.
+For sellers, fielding these purchase-related questions one at a time is a real time cost. Linking a guide like this from your own FAQ page gives buyers a chance to answer their own questions before checkout, which can meaningfully cut down on your support workload. This kind of day-to-day customer support work is less glamorous than building the store itself, but it's essential for building customer trust over time. With Leap, a cross-border ecommerce tool that lets AI handle marketing too, you can have the AI chat draft your replies to inquiries.
+
+## Selling Overseas: How International Customers Buy and Pay on STORES
+
+To let overseas customers buy from your STORES online store, connect it to the proxy purchasing service WorldShopping through the Overseas Sales Integration (海外販売連携) and have customers order through its dedicated cart (all details as of November 2026). The cart appears when someone visits from abroad, supports English, Traditional Chinese, Simplified Chinese, Korean, and Japanese, and accepts overseas addresses.
+
+Your shop ships to a designated warehouse in Japan. You can sell to 228 countries and regions, with international payment, shipping, customs clearance, and fraud prevention handled for you. The integration has no setup or monthly fee (STORES online store fees are charged separately).
+
+Customers pay in two stages.
+
+| Payment | What it covers |
+|---|---|
+| First (when ordering) | Item price, domestic shipping, and a proxy purchasing fee (10% of the item price plus domestic shipping) |
+| Second (before shipping) | International shipping, a ¥500 handling fee, insurance (if added), and taxes such as GST or VAT for some destinations |
+
+Also explain these points in English or other languages on your FAQ page.
+
+- **Payment methods**: Visa, Mastercard, Amex, JCB, PayPal, Alipay, and more. The options vary by country, and payments are processed in Japanese yen.
+- **International shipping cost**: Customers can check an estimate before ordering. The second payment is due within 40 days of the first notice that the package is ready to ship.
+- **Duties**: Generally paid by the customer. For shipments to the US, they can sometimes be paid at checkout; otherwise they are paid to the carrier.
+- **Cancellations and returns**: WorldShopping tells merchants that it follows each shop's own policy. Ask customers to check WorldShopping's rules on returns and refunds as well before they order.
+
+If an overseas customer contacts you, point them to WorldShopping's support, which answers in Japanese, English, Chinese, and Korean. Reply templates are also available.
+
+If you would rather sell directly from your own cross-border store instead of through a proxy, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is another option.
 
 ## FAQ
 
@@ -47,11 +71,15 @@ A. Depending on the shop, you may be able to check out without creating an accou
 
 **Q. Can I use the same payment methods on every shop?**
 
-A. No. STORES Payments supports a wide range of methods — credit cards, e-money, and QR code payments among them — but which ones you can actually use depends on what the specific shop has set up. Check what's available at checkout for the shop you're buying from.
+A. No. The STORES online store supports a wide range of methods — credit cards, convenience store payment, carrier billing, and PayPal among them — but which ones you can actually use depends on what the specific shop has set up. Check what's available at checkout for the shop you're buying from.
 
 **Q. What's the first thing to do if my confirmation email doesn't arrive?**
 
 A. Check your spam folder first, and if it's not there, confirm that you entered your email address correctly when you ordered. If that doesn't resolve it, the next step is contacting the shop you bought from directly.
+
+**Q. Can customers buy from STORES shops from overseas?**
+
+A. Yes. If the shop has set up the Overseas Sales Integration, overseas customers can buy through WorldShopping's dedicated cart. However, some items cannot be shipped abroad because of laws or carrier rules. Also, bank transfer on the STORES online store does not accept payments sent from outside Japan (as of November 2026).
 
 ## Summary and Key Takeaway
 
@@ -59,10 +87,22 @@ Putting together a clear guide to buying on STORES helps shoppers, but it also m
 
 For more on this, see our guide to the STORES login screen and answering buyer inquiries.
 
-[Leap E-Commerce Guide Blog](https://www.leap.site/en/blog)  
-[Request a Demo or Consultation](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
 - [STORES Payments - STORES official](https://stores.fun/payments)
 - [STORES Online Store Features - STORES official](https://stores.fun/ec)
+- [Feature List - STORES Online Store (in Japanese)](https://stores.fun/ec/functions)
+- [Payment Methods Available in Each STORES Service - STORES Magazine (in Japanese)](https://stores.fun/magazine/articles/stores-service-payment-summary)
+- [STORES Launches Overseas Sales Integration - PR TIMES (in Japanese)](https://prtimes.jp/main/html/rd/p/000000277.000031375.html)
+- [WorldShopping User Guide - WorldShopping (in Japanese)](https://www.worldshopping.global/ja/how-it-works/)
+- [Pricing - WorldShopping BIZ (in Japanese)](https://www.worldshopping.biz/price/)
+- [Costs Paid by Overseas Customers - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff3281b3880fed48c7ca302f)
+- [How Overseas Users Pay - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff328162b313c46c1c0ac099)
+- [Payment Methods for Overseas Customers - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff32817bb5ced651956c331d)
+- [Who Pays Duties and How - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff3281f594a7d32221871a39)
+- [Returns and Cancellations - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff3281b78ba7e0ea97a68d1a)
+- [Is the Whole Store Translated? - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff32813fa732d7a180e77121)
+- [When Overseas Users Contact You - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff32813e8493f1aebbbb1509)
+- [Handling Inquiries From Overseas Users - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff328142be07db177bd22758)

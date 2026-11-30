@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   马哈拉施特拉邦的互联网环境与印度整体一致 —— 完全开放，Google、WhatsApp 和 YouTube 均可正常使用。主要技术考量与印度市场整体相似，但有若干马哈拉施特拉邦特有的注意事项：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 马拉地语市场常见问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">马拉地语市场常见问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 使用印地语内容覆盖马拉地语市场 —— 马拉地人对自己的语言有强烈认同感，这会被视为不尊重</li>
     <li style="margin-bottom:8px;">· 天城文字体未正确加载，尤其是马拉地语特有连字无法正确渲染</li>
@@ -118,10 +118,10 @@ author_bio: HP业务专家团队
   马哈拉施特拉邦的视觉审美融合了马拉地传统文化色彩和现代都市设计风格：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟠 <strong>橙色（藏红花色）：</strong>与印度教传统、节庆（象神节 Ganesh Chaturthi、蒂拉克节 Tilak Jayanti）高度关联，是马哈拉施特拉邦文化认同的重要颜色。橙色在面向马拉地消费者的 CTA 和节庆营销中有强烈共鸣。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任和专业，在孟买金融、科技和 B2B 服务中主导，孟买"蓝领"金融从业者群体对蓝色品牌形象有天然认同感。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>自然、农业和健康，在马哈拉施特拉邦农业和食品品类中广泛使用，也是印度整体的吉祥色之一。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>黄色与金色：</strong>繁荣、庆典和神圣，在宗教节庆场景和婚庆相关品类中有特别的文化共鸣。</li>
+  <li style="margin-bottom: 12px;"><strong>橙色（藏红花色）：</strong>与印度教传统、节庆（象神节 Ganesh Chaturthi、蒂拉克节 Tilak Jayanti）高度关联，是马哈拉施特拉邦文化认同的重要颜色。橙色在面向马拉地消费者的 CTA 和节庆营销中有强烈共鸣。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任和专业，在孟买金融、科技和 B2B 服务中主导，孟买"蓝领"金融从业者群体对蓝色品牌形象有天然认同感。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>自然、农业和健康，在马哈拉施特拉邦农业和食品品类中广泛使用，也是印度整体的吉祥色之一。</li>
+  <li style="margin-bottom: 12px;"><strong>黄色与金色：</strong>繁荣、庆典和神圣，在宗教节庆场景和婚庆相关品类中有特别的文化共鸣。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -179,36 +179,68 @@ author_bio: HP业务专家团队
   <li><strong>天城文输入移动端体验：</strong>确保表单和搜索框设置了正确的 <code>lang="mr"</code> 属性，以在移动端触发合适的马拉地语键盘（与印地语键盘略有不同）。</li>
 </ul>
 
+## 如何让马拉地语网站面向海外并支持多语言
+
+要让马拉地语网站面向海外并支持多语言，应与使用相同文字的印地语版以及英语版分开设置网址，并针对印度调整价格格式、支付、清关说明和商品标签（截至2026年11月）。
+
+1. **每种语言使用独立网址：** 马拉地语用 `mr`，印地语用 `hi`，面向印度的英语用 `en-IN`，并用hreflang（标明语言和地区版本的标注）相互引用。Google是根据页面显示的内容而非lang属性判断语言的，因此不能只翻译菜单，正文也要翻译。Google还建议标题（title元素）使用与正文相同的语言和文字。
+2. **统一价格的数字格式：** 我们用Node.js 24显示1234567卢比，`hi-IN` 的结果是“₹12,34,567.00”，`mr-IN` 则是“₹१,२३४,५६७.००”，数字和分位方式都不同。Google面向印度用户的本地化资料建议使用英文数字，并采用拉克（10万）分位。
+3. **确认可用的支付方式：** 能否使用UPI，应向签约的支付服务商确认。以Stripe为例，可受理UPI的国家列表中没有日本。
+4. **向买家说明清关手续：** 据印度海关介绍，个人通过快递进口时也要缴纳关税等税费，并需提供Aadhaar或护照等身份证明文件。商业进口还必须持有进出口商代码（IEC）。
+5. **准备进口商品标签：** 据日本贸易振兴机构（JETRO）介绍，进口商品的零售包装必须标明进口商名称、净含量、最高零售价（MRP）等。自2026年7月起，销售进口商品的电商经营者还必须提供按原产国搜索和排序的功能。是否适用，请向专业人士确认。
+
+如果希望把网站搭建和海外获客一并推进，连获客都能交给AI的跨境电商工具Leap是选择之一。印度属于可销售的国家，但支付方式为信用卡，货币为美元、欧元和日元。
+
+## 常见问题（FAQ）
+
+**Q. 面向印度销售，应该先做马拉地语网站还是英语网站？**
+
+A. 如果面向全印度销售，建议先做英语版，等到希望增加马哈拉施特拉邦的顾客时，再增加马拉地语版。英语版也能供印度以外国家的读者使用。马拉地语版可以先从浏览量高的商品页面、配送与退货说明以及结账页面的文字做起，以控制翻译量。
+
 ## 5. 总结
 
 ### 打造成功的马拉地语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>内容是否由精通马拉地语（而非印地语）的母语人士创作或审校？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否设置了正确的 <code>lang="mr"</code> 属性，并加载了支持马拉地语连字的字体（如 Noto Sans Devanagari 或 Laila）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已测试马拉地语特有连字（如 ळ）在目标字体中的渲染效果？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已集成 UPI 支付（通过 Razorpay 等 RBI 授权网关）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在网站显眼位置集成了 WhatsApp Business 联系入口？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>关键词研究是否针对马拉地语受众使用 Google Keyword Planner（地区筛选为马哈拉施特拉邦）独立完成，而非依赖印地语关键词数据？</span>
   </li>
 </ul>
 <p>
-  马拉地语市场的独特性不在于技术复杂度，而在于文化深度 —— 马拉地人希望被真正理解和尊重，而非被视为"印地语受众的延伸"。Leap 处理本地化基础设施，让你专注于与马哈拉施特拉邦受众建立真实的文化连接。
+  马拉地语市场的独特性不在于技术复杂度，而在于文化深度 —— 马拉地人希望被真正理解和尊重，而非被视为"印地语受众的延伸"。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [影响 Google 搜索中的标题链接 - Google 搜索中心](https://developers.google.com/search/docs/appearance/title-link?hl=zh-cn)
+- [App and website localization for Indian users (PDF) - Think with Google](https://thinkwithgoogle.com/_qs/documents/13326/App_and_website_localization_for_Indian_users.pdf)
+- [cldr-json: Marathi and Hindi numbers - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [UPI payments - Stripe Documentation](https://docs.stripe.com/payments/upi)
+- [FAQ – Import of Gifts and Personal Imports through Courier (PDF) - Chennai Customs](https://chennaicustoms.gov.in/wp-content/uploads/2025/10/Faq.pdf)
+- [貿易管理制度 | インド - ジェトロ](https://www.jetro.go.jp/world/asia/in/trade_02.html)
+- [Legal Metrology (Packaged Commodities) Amendment Rules, 2026, The Gazette of India (PDF) - Fox Mandal](https://foxmandal.in/wp-content/uploads/2026/02/Legal-Metrology-Packaged-Commodities-Amendment-Rules-2026.pdf)

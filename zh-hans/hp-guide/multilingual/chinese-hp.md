@@ -47,7 +47,7 @@ author_bio: HP业务专家团队
   防火长城（Great Firewall）是面向中国大陆用户的网站最核心的技术考量：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 面向中国大陆用户的网站常见致命错误</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">面向中国大陆用户的网站常见致命错误</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 使用 Google Analytics、Google Fonts、Google Maps 或任何 Google CDN 资源 —— 这些在中国大陆均被封锁，会导致页面加载严重卡顿（等待连接超时）</li>
     <li style="margin-bottom:8px;">· 嵌入 Facebook、Twitter/X、YouTube、Instagram 社交分享插件 —— 同样被封锁，导致页面部分功能失效</li>
@@ -117,10 +117,10 @@ author_bio: HP业务专家团队
   中国视觉设计有其独特的审美传统，同时也深受现代科技公司设计趋势的影响：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>在中国文化中代表喜庆、热情和好运，是所有颜色中文化共鸣最强烈的一种，也是促销、节庆营销和 CTA 的首选色彩。春节、双十一等重要节点的营销视觉，红色几乎是标配。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>金色与黄色：</strong>财富、繁荣和高端定位，与红色搭配是中国传统节庆的经典配色。在奢侈品、金融和高端消费品类中广泛使用。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任、科技和专业，在 B2B 软件、金融服务和政府相关品类中主导。阿里巴巴（蓝色+橙色）和腾讯（蓝色）建立了中国科技行业的蓝色信任联想。</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色（高端）：</strong>在奢侈品、高端电子产品和精英定位品牌中代表精致感，随着中国消费升级，黑色系高端品牌设计在年轻城市受众中有较强共鸣。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>在中国文化中代表喜庆、热情和好运，是所有颜色中文化共鸣最强烈的一种，也是促销、节庆营销和 CTA 的首选色彩。春节、双十一等重要节点的营销视觉，红色几乎是标配。</li>
+  <li style="margin-bottom: 12px;"><strong>金色与黄色：</strong>财富、繁荣和高端定位，与红色搭配是中国传统节庆的经典配色。在奢侈品、金融和高端消费品类中广泛使用。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任、科技和专业，在 B2B 软件、金融服务和政府相关品类中主导。阿里巴巴（蓝色+橙色）和腾讯（蓝色）建立了中国科技行业的蓝色信任联想。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色（高端）：</strong>在奢侈品、高端电子产品和精英定位品牌中代表精致感，随着中国消费升级，黑色系高端品牌设计在年轻城市受众中有较强共鸣。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -179,36 +179,67 @@ author_bio: HP业务专家团队
   <li><strong>小程序（Mini Program）：</strong>对于有意深度运营中国大陆市场的企业，微信小程序是比独立网站更符合中国用户习惯的数字触点。小程序的访问门槛低（无需下载），与微信生态深度整合，是中国大陆电商和服务类业务的重要渠道。</li>
 </ul>
 
+## 如何让中文网站面向海外并支持多语言
+
+要让中文网站面向海外并支持多语言，应为简体和繁体分别设置网址，只有用语、价格或销售条件不同的国家和地区才进一步拆分（截至2026年11月）。
+
+1. **简体与繁体使用不同网址，并用hreflang说明：** 在hreflang（向Google说明各语言版本的标注）中，简体中文可用 `zh-Hans`，繁体中文可用 `zh-Hant`。各版本之间还需要相互引用。
+2. **按国家和地区拆分时使用国家或地区代码：** 面向台湾时使用 `zh-TW`，会被识别为繁体中文。面向美国的简体中文读者可用 `zh-Hans-US`。如果新加坡、马来西亚等多个国家共用同一套简体页面，不带国家代码的 `zh-Hans` 就够了。
+3. **确认台湾与香港的用语差异：** 同为繁体中文，在Node.js 24的国家名称数据中，Italy在台湾写作“义大利”，在香港写作“意大利”（此处以简体字表示）。不要只把简体字转换成繁体字，应请目标地区的人校对。
+4. **价格标注货币代码：** 用Node.js 24的默认格式测试，`zh-TW` 下的新台币显示为“$1,280.00”，`zh-CN` 下的人民币显示为“¥1,280.00”，容易与美元、日元混淆。写成“TWD 1,280.00”即可区分。
+5. **切换链接用目标页面的文字书写：** 简体版链接写“简体中文”，繁体版链接则用繁体字书写。国旗代表的是国家而不是语言，不适合用于翻译页面的链接。
+
+如果希望一并推进网站制作和海外获客，连获客都能交给AI的跨境电商工具Leap是方法之一。Leap的电商功能支持中国大陆、台湾、香港、新加坡和马来西亚，但货币只有美元、欧元和日元三种，不支持新台币和人民币。
+
+## 常见问题（FAQ）
+
+**Q. 用中文做海外销售时，应该先做简体页面还是繁体页面？**
+
+A. 取决于最先销售的国家和地区：中国大陆、新加坡、马来西亚先做简体，台湾、香港先做繁体。获客方式也是判断依据。Google在中国大陆长期被屏蔽，因此很难指望通过Google获客。而根据Statcounter 2026年10月的统计，Google在搜索引擎中所占的份额在台湾为80.02%，在香港为89.59%。如果想一边通过Google获客一边试水，可以从繁体版开始。
+
 ## 5. 总结
 
 ### 打造成功的中文网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已完成 ICP 备案，并在网站页脚显著展示备案号？（这是在中国大陆境内服务器托管的法律要求）</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已将所有 Google 依赖（Analytics、Fonts、Maps、CDN）替换为中国可访问的替代方案？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在网站集成微信公众号二维码和/或企业微信客服入口？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在百度资源平台（Ziyuan）注册网站并安装百度统计代码？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>电商结账是否已同时集成微信支付和支付宝？（需要中国大陆注册的公司主体）</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已在中国大陆网络环境（或使用中国 IP 测试）下完整验证页面加载，确认无 Google 超时等问题？</span>
   </li>
 </ul>
 <p>
-  中国大陆市场是所有语言中进入门槛最高的 —— ICP 备案的法律要求、完整的防火长城技术适配、微信生态的深度整合和百度 SEO 的专项工作，都需要专门的中国本地化策略，而非简单地翻译内容。Leap 的本地化基础设施帮你处理技术层面的中国市场适配，让你专注于真正打动中国受众的内容和产品体验。
+  中国大陆市场是所有语言中进入门槛最高的 —— ICP 备案的法律要求、完整的防火长城技术适配、微信生态的深度整合和百度 SEO 的专项工作，都需要专门的中国本地化策略，而非简单地翻译内容。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Requirements for Chinese Text Layout - W3C](https://www.w3.org/TR/clreq/)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)
+- [Safety and security: China travel advice - GOV.UK](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
+- [Search Engine Market Share in Taiwan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/taiwan)
+- [Search Engine Market Share in Hong Kong - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/hong-kong)

@@ -71,15 +71,15 @@ SEO 方面，页面标题、Meta 描述、Alt 属性、站点地图自动生成�
 
 Squarespace 深受创作者、摄影师和品牌型企业的青睐。所有模板均由专业设计师打造，被誉为"选完模板，设计就已完成"。
 
-基础套餐月费约 25 美元（Personal 方案）；含电商功能的 Basic Commerce 方案约 36 美元/月起。界面以英语为主，官方日语支持相对薄弱，需提前考量。
+按年付费时，以日元计价的月费为 Basic 1,180 日元、Core 2,080 日元、Advanced 3,040 日元，所有方案都可以销售商品（截至2026年11月）。界面以英语为主，官方日语支持相对薄弱，需提前考量。
 
 SEO 方面，具备简洁的 HTML 结构、自动生成的站点地图及移动端优化等基础能力，但精细化 SEO 控制不及 Webflow。在日本市场的普及率低于 Wix 和 STUDIO，日语社区资源和教程也相对匮乏。
 
 ### STUDIO：为日语环境深度优化的设计型工具
 
-STUDIO 由日本株式会社 STUDIO 研发运营。作为国产工具，其优势在于原生日语支持、完整的日语字体适配，以及符合日本商业惯例的丰富模板。
+STUDIO 由日本的 Studio 株式会社（截至2026年11月）研发运营。作为国产工具，其优势在于原生日语支持、完整的日语字体适配，以及符合日本商业惯例的丰富模板。
 
-套餐从免费起步（STUDIO 子域名）；含自定义域名的 Starter 方案月费数千日元起，同时提供含 CMS 和商业功能的高阶套餐。
+套餐从免费起步（STUDIO 子域名）；支持自定义域名的方案中，Mini（2 页＋404 页面）月费 590 日元，Personal（150 页）月费 1,190 日元，同时提供面向商业用途的高阶套餐（均为按年付费的价格，截至2026年11月）。
 
 STUDIO 的设计自由度远超 Wix，支持像素级元素定位，能够忠实还原设计师的视觉构想。在日本，众多专业网页设计师将其用于企业官网、品牌站和个人作品集的日常项目中。
 
@@ -115,7 +115,7 @@ Webflow 将 HTML、CSS、JavaScript 的概念以无代码形式实现，面向�
 
 **推荐：Wix 或 Squarespace**
 
-希望一站式搭建含商品页、购物车、支付及库存管理功能的电商网站，Wix 电商套餐或 Squarespace Commerce 方案均有成熟的实战积累。STUDIO 的电商功能目前较为有限，不适合正式的电商运营。
+希望一站式搭建含商品页、购物车、支付及库存管理功能的电商网站，Wix 电商套餐或 Squarespace（截至2026年11月，所有方案都可以销售商品）均有成熟的实战积累。STUDIO 的电商功能目前较为有限，不适合正式的电商运营。
 
 ### 海外站・多语言网站
 
@@ -155,19 +155,44 @@ Webflow 方面，**Dell Technologies** 的活动推广站和 **Discord** 的部�
 
 ---
 
-## FAQ：关于无代码建站工具的常见问题
+## 用无代码工具建的网站，如何面向海外并实现多语言
 
-**Q1. 无代码工具能做好 SEO 吗？**
+要让用无代码工具建的网站面向海外并实现多语言，有官方多语言功能或对接服务的工具就直接使用，没有的则为各语言单独建页面，或使用外部翻译服务。四款工具的支持情况如下（截至2026年11月）。
 
-基础 SEO 设置（页面标题、Meta 描述、Alt 属性、站点地图）方面，Wix、Squarespace、STUDIO、Webflow 均已支持。Webflow 尤其出色，结构化数据和 301 重定向等高级 SEO 控制均可精细管理。但无论使用哪款工具，SEO 效果的根本在于内容质量和对搜索意图的匹配程度。工具间的功能差异远不如持续产出对访客真正有价值的内容更能影响长期排名。
+| 工具 | 多语言方式 | 需要确认的要点 |
+|---|---|---|
+| Wix | 使用Wix Multilingual，可手动或自动翻译成180多种语言 | 机器翻译的免费额度为3,000词；无法按语言显示不同的货币 |
+| Squarespace | 通过对接服务Weglot翻译 | 仅支持7.1版本；免费范围为1种语言、2,000词以内 |
+| STUDIO | 没有专用功能，通过各语言的页面或项目、外部翻译服务实现 | 无论哪种方法，都需要较高级的设置或复杂的运营管理 |
+| Webflow | 使用附加功能Webflow Localize，由AI或人工翻译 | 每月9美元起（按年付费，网站套餐费用另计）；与电商功能同时使用时，商品无法多语言化 |
 
-**Q2. 以后可以更换工具吗？**
+可以按以下步骤推进。
 
-现实而言，无代码工具之间的迁移并不容易。不存在从 Wix 一键迁移到 STUDIO 或 Webflow 的机制，多数情况下需要从头重建网站。因此，初期选型不仅要考虑"现在能否顺畅使用"，更要从"3 至 5 年后能否持续在这个平台运营"的长期视角出发。平台锁定风险不容忽视，导出功能的有无（Webflow 支持导出静态代码）也应纳入评估清单。
+1. **确定国家和语言**：Wix的主语言一经选定便无法更改。
+2. **筛选要翻译的页面**：免费翻译的词数和页面数都有上限，可以先从公司介绍、商品等页面开始。
+3. **按语言区分URL**：Google建议使用各语言独立的URL和hreflang（说明各语言页面之间关系的标记）。Webflow会自动添加hreflang；Squarespace与Weglot的组合，则在设置语言子域名后添加，但原语言的页面需要另行确认。
+4. **确认后再发布**：除STUDIO外的三款工具，机器翻译的文字都可以由人工修改。切换语言的链接也要一并检查。
+5. **持续更新并扩展**：修改原文后也要检查译文，并根据反响增加语言。
 
-**Q3. 想做多语言网站，该选哪款工具？**
+如果想连各语言的字体排版都精细打磨，可以考虑Webflow；如果想把商品销售、多语言博客和邮件营销一并推进，连获客都能交给AI的跨境电商工具Leap也是候选之一。
 
-Wix Multilingual 和 Webflow 的多语言 CMS 是两大主流选项。但需要清楚认识到，工具的多语言功能仅是"切换显示语言"的手段，并不能替代真正的本地化运营。要让当地用户真正产生共鸣，不能止步于翻译，还需根据当地文化、消费行为和搜索关键词对内容本身进行重新设计，即"本地化"。忽视这一点，仅凭翻译推进海外扩张，往往难以在当地获得有效的搜索流量和询盘转化。
+## 常见问题（FAQ）
+
+**Q. 无代码工具能做好 SEO 吗？**
+
+A. 基础 SEO 设置（页面标题、Meta 描述、Alt 属性、站点地图）方面，Wix、Squarespace、STUDIO、Webflow 均已支持。Webflow 尤其出色，结构化数据和 301 重定向等高级 SEO 控制均可精细管理。但无论使用哪款工具，SEO 效果的根本在于内容质量和对搜索意图的匹配程度。工具间的功能差异远不如持续产出对访客真正有价值的内容更能影响长期排名。
+
+**Q. 以后可以更换工具吗？**
+
+A. 现实而言，无代码工具之间的迁移并不容易。不存在从 Wix 一键迁移到 STUDIO 或 Webflow 的机制，多数情况下需要从头重建网站。因此，初期选型不仅要考虑"现在能否顺畅使用"，更要从"3 至 5 年后能否持续在这个平台运营"的长期视角出发。平台锁定风险不容忽视，导出功能的有无（Webflow 支持导出静态代码）也应纳入评估清单。
+
+**Q. 想做多语言网站，该选哪款工具？**
+
+A. Wix Multilingual 和 Webflow 的多语言 CMS 是两大主流选项。但需要清楚认识到，工具的多语言功能仅是"切换显示语言"的手段，并不能替代真正的本地化运营。要让当地用户真正产生共鸣，不能止步于翻译，还需根据当地文化、消费行为和搜索关键词对内容本身进行重新设计，即"本地化"。忽视这一点，仅凭翻译推进海外扩张，往往难以在当地获得有效的搜索流量和询盘转化。
+
+**Q. 用Wix建的网站，也能把商品卖给海外买家吗？**
+
+A. 可以。在Wix Stores的配送地区中加入目标国家，并设置配送方式和费用，就能向海外买家销售。系统自带的“国内”和“海外”两个地区默认都是免运费，请在上线前重新确认。在Business和Business Elite套餐中，可以用货币换算工具改变价格的显示货币，但交易货币不会改变（截至2026年11月，Wix Harmony编辑器不支持该工具）。
 
 ---
 
@@ -182,18 +207,29 @@ Wix Multilingual 和 Webflow 的多语言 CMS 是两大主流选项。但需要�
 
 选好工具、完成上线，只是起点。此后需要持续改进网站、强化 SEO、不断打磨"向谁传递什么"的内容策略。
 
-如果您已建立起面向国内市场的官网，并正在考虑向海外拓展，欢迎了解 Leap 提供的多语言网站建设工具。我们不止于翻译，而是针对当地市场从零开始重新设计、搭建本地化页面，实现真正契合当地用户搜索意图的网络营销。
-
-- [HP 制作手册：网站设计・搭建类文章列表](/zh-hans/hp-guide/site-setup/)
-- [HP 制作手册：多语言化・海外拓展指南](/zh-hans/hp-guide/multilingual/)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ---
 
 **参考资料**
 
 - https://techgym.jp/column/no-kode/
-- https://note.com/anyakudesign/n/ndc9554ed4918
 - https://atsoho.com/blog/nocode-web-design-tools-comparison-studio-webflow-wix
-- https://sk-t.com/media/seo/20250425-1730/
 - https://wix-media.creative-raja.com/4620
 - https://nocode.plumsa.co.jp/?p=1339
+- [Wix Multilingual概览 - Wix帮助中心（英语）](https://support.wix.com/en/article/wix-multilingual-an-overview)
+- [添加并设置Wix Multilingual - Wix帮助中心（英语）](https://support.wix.com/en/article/wix-multilingual-adding-and-setting-up-wix-multilingual)
+- [Wix Stores：创建配送地区 - Wix帮助中心（英语）](https://support.wix.com/en/article/wix-stores-creating-shipping-and-delivery-regions)
+- [Wix Stores：添加并设置货币换算工具 - Wix帮助中心（英语）](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-a-currency-converter)
+- [使用Weglot创建多语言网站 - Squarespace帮助中心（英语）](https://support.squarespace.com/hc/en-us/articles/205809778)
+- [如何选择Squarespace方案 - Squarespace帮助中心（英语）](https://support.squarespace.com/hc/en-us/articles/206536797)
+- [价格 - Squarespace（英语）](https://www.squarespace.com/pricing)
+- [想用Studio制作多语言网站 - Studio帮助（日语）](https://help.studio.design/ja/articles/9317101)
+- [价格方案 - Studio（日语）](https://studio.design/ja/pricing)
+- [Studio株式会社（日语）](https://studio.inc/)
+- [Webflow Localize - Webflow（英语）](https://webflow.com/localization)
+- [套餐与价格 - Webflow（英语）](https://webflow.com/pricing)
+- [Phrase与Webflow的对接 - Webflow（英语）](https://webflow.com/integrations/phrase)
+- [管理多区域和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [hreflang标签出错时的处理方法 - Weglot帮助中心（英语）](https://support.weglot.com/article/304-i-have-some-errors-with-the-hreflang-tags)
+- [如何制作多语言网站 - Wix博客（英语）](https://www.wix.com/blog/how-to-build-multilingual-website)

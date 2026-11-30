@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   Indonesia operates an open internet environment, but the government has been increasingly active in digital regulation:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Common issues for Indonesian websites</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Indonesian websites</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Heavy pages that perform poorly on mid-range Android smartphones on 4G mobile networks</li>
     <li style="margin-bottom:8px;">· Non-registration with KOMINFO (Indonesia's Ministry of Communication and Information Technology) — required for certain digital service providers since 2022</li>
@@ -113,10 +113,10 @@ author_bio: Expert team for global business
   Indonesian color symbolism reflects the country's diverse cultural heritage — Javanese, Islamic, and contemporary digital influences:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> One of the national flag colors (red and white). Energy, courage, and action. Widely used for CTA buttons and sale indicators. A universally safe choice for emphasis.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White:</strong> The second national flag color. Purity, cleanliness, and simplicity. A natural background color and default clean base for Indonesian web design.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> Islamic tradition and nature. Highly positive — green is the color of Islam (the predominant religion) and associated with growth and prosperity.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Gold/yellow:</strong> The traditional color of Javanese royalty and prestige. Used in premium, luxury, and heritage-focused branding.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> One of the national flag colors (red and white). Energy, courage, and action. Widely used for CTA buttons and sale indicators. A universally safe choice for emphasis.</li>
+  <li style="margin-bottom: 12px;"><strong>White:</strong> The second national flag color. Purity, cleanliness, and simplicity. A natural background color and default clean base for Indonesian web design.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> Islamic tradition and nature. Highly positive — green is the color of Islam (the predominant religion) and associated with growth and prosperity.</li>
+  <li style="margin-bottom: 12px;"><strong>Gold/yellow:</strong> The traditional color of Javanese royalty and prestige. Used in premium, luxury, and heritage-focused branding.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -172,36 +172,72 @@ author_bio: Expert team for global business
   <li><strong>App-like PWA:</strong> Progressive Web Apps are well-suited to the Indonesian market — they deliver app-like experience without requiring App Store distribution, and can be "installed" on Android home screens.</li>
 </ul>
 
+## How to Take an Indonesian Website International and Multilingual
+
+To take an Indonesian website international, give each language its own URL, build separate pages for Malay readers, and shape your product pages around Indonesia's online selling rules and import duties (as of November 2026).
+
+1. **Build a separate Malay version:** The languages are close, but the wording differs. March, for example, is "Maret" in Indonesian and "Mac" in Malay. The language codes used in hreflang, which tells Google about your language versions, differ too: `id` for Indonesian and `ms` for Malay.
+2. **Match price formats and payment methods:** Indonesian uses a period for thousands and a comma for decimals, while Malay does the reverse. Review your payment methods too, since e-wallets (such as GoPay and DANA) and bank transfers are widely used in Indonesian ecommerce.
+3. **Check the listing requirements:** Under Minister of Trade Regulation No. 19 of 2026, in force since June 8, 2026, foreign merchants listing on Indonesian platforms must write product descriptions in easy-to-understand Indonesian and show the country of shipment. They must also submit items such as a legalized business license from their home country and proof of any mandatory national standard (SNI) or halal certification. Note that search and recommendations give priority to domestic products.
+4. **Check product permits and import duties:** Importing cosmetics, or processed food sold directly to consumers, requires a distribution permit from BPOM, the national food and drug agency. Small shipments sent by international post or courier are duty-free up to a customs value of USD 3. Above USD 3 and up to USD 1,500, the rate is generally 7.5%, with product-specific rates such as 25% for bags, clothing, and footwear.
+
+If you want to go from site building to overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. Leap's store features support Indonesia, but the supported currencies are US dollars, euros, and Japanese yen, not rupiah, and standard checkout is by card.
+
+## FAQ
+
+**Q. Can I sell products under USD 100 online to consumers in Indonesia from overseas?**
+
+A. Generally not through cross-border ecommerce platforms, except for goods approved by the minister. Minister of Trade Regulation No. 19 of 2026 sets a minimum price of USD 100 FOB (free on board) per unit for finished foreign goods sold directly into Indonesia (as of November 2026). The regulation also covers "Retail Online," meaning merchants that sell through their own websites, so if you sell from your own site, ask a local specialist whether the rule applies to you.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Indonesian Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you reviewed UU PDP 2022 compliance requirements and implemented appropriate data processing consent mechanisms?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you integrated QRIS and WhatsApp Business as primary payment and contact channels?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is content sensitive to halal considerations where relevant (food, cosmetics, finance)?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the site load quickly on a mid-range Android device on a 4G mobile connection?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Are you hosted in AWS Singapore (ap-southeast-1) or a comparable Southeast Asia region?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you registered with KOMINFO if your service collects and processes Indonesian user data at scale?</span>
   </li>
 </ul>
 <p>
-  Indonesia's UU PDP compliance requirements, QRIS payment ecosystem, and KOMINFO registration obligations make launching correctly in Indonesia more complex than it first appears. Leap handles the localization and compliance infrastructure — so you can focus on building your Indonesian audience.
+  Indonesia's UU PDP compliance requirements, QRIS payment ecosystem, and KOMINFO registration obligations make launching correctly in Indonesia more complex than it first appears.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [ind - ISO 639-3](https://iso639-3.sil.org/code/ind)
+- [msa - ISO 639-3](https://iso639-3.sil.org/code/msa)
+- [cldr-dates-full: id/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/id/ca-gregorian.json)
+- [cldr-dates-full: ms/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/ms/ca-gregorian.json)
+- [cldr-numbers-full: id/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/id/numbers.json)
+- [cldr-numbers-full: ms/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/ms/numbers.json)
+- [Perkuat Legalitas dan Daya Saing di Perniagaan Elektronik - Kementerian Perdagangan](https://www.kemendag.go.id/berita/siaran-pers/perkuat-legalitas-dan-daya-saing-di-perniagaan-elektronik-mendag-busan-ajak-pelaku-usaha-segera-miliki-nib)
+- [Peraturan Menteri Perdagangan Nomor 19 Tahun 2026 - DDTC](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-menteri-perdagangan-19-tahun-2026)
+- [インドネシア 関税制度「その他」詳細（PDF） - ジェトロ](https://www.jetro.go.jp/ext_images/jfile/country/idn/trade_03/pdfs/idn3K010_kanzeisonota.pdf)
+- [化粧品の現地輸入規則および留意点：インドネシア向け輸出 - ジェトロ](https://www.jetro.go.jp/world/qa/04A-030106.html)
+- [インドネシア医薬品食品監督庁（BPOM）、加工食品の輸入規制を解説 - ジェトロ](https://www.jetro.go.jp/biznews/2025/01/46059bd3eed82e4c.html)
+- [Payment methods in Indonesia - Antom](https://www.antom.com/markets/indonesia)

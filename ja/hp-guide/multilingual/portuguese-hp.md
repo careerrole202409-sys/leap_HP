@@ -70,8 +70,8 @@ GDPRに違反した場合、最大で「全世界年間売上高の4%」また�
 
 ブラジルのユーザーは、Webサイトに対して**「親しみやすさ」「温かみ」「人間らしさ」**を強く求めます。堅苦しいコーポレートサイトよりも、語りかけるようなフレンドリーなトーンが好まれます。一方、ポルトガルのユーザーはより落ち着いたフォーマルな表現を好む傾向があります。
 
-- **ブラジル向け：** 一人称・二人称を積極的に使い、「あなたのために」という語りかけを前面に出す。社員の顔写真や動画メッセージが信頼感を高めます。
-- **ポルトガル・EU向け：** 実績・認証・受賞歴など客観的な信頼指標を重視する。プライバシーポリシーやセキュリティの明示が特に効果的です。
+- **ブラジル向け：** 一人称・二人称を積極的に使い、「あなたのために」という語りかけを前面に出します。社員の顔写真や動画メッセージが信頼感を高めます。
+- **ポルトガル・EU向け：** 実績・認証・受賞歴など客観的な信頼指標を重視します。プライバシーポリシーやセキュリティの明示が特に効果的です。
 - **共通：** 「保証」「返品対応」「サポート体制」を明確に示すことで、購入・契約のハードルが下がります。
 
 ### 2-2. 検索エンジン（SEO）の最適化：pt-BRとpt-PTのhreflang設定
@@ -98,10 +98,10 @@ GDPRに違反した場合、最大で「全世界年間売上高の4%」また�
 
 色は文化的なメッセージを持ちます。ブラジルとポルトガルでは、色に対する感覚に若干の違いがあります。
 
-- 🟢 **緑・黄（Green / Yellow）：** ブラジル国旗の色であり、ブラジル人にとって強いナショナルアイデンティティを持ちます。ブラジル向けのキャンペーンや祝祭（カーニバル・6月祭りなど）に合わせると効果的です。
-- 🔵 **青（Blue）：** ブラジル・ポルトガルともに信頼・誠実さの象徴として広く好まれます。金融・医療・テクノロジー分野のWebサイトに特に適しています。
-- 🔴 **赤（Red）：** 情熱・エネルギーを象徴し、セールやCTAボタンに効果的です。ただし、ブラジルでは政治的な連想（特定の政党カラー）を持つ場合があるため、文脈に注意しましょう。
-- 🟣 **紫（Purple）：** ブラジルでは「悲しみ・喪」を連想させる色とされており、特に葬儀以外の文脈での多用は避けた方が無難です。
+- **緑・黄（Green / Yellow）：** ブラジル国旗の色であり、ブラジル人にとって強いナショナルアイデンティティを持ちます。ブラジル向けのキャンペーンや祝祭（カーニバル・6月祭りなど）に合わせると効果的です。
+- **青（Blue）：** ブラジル・ポルトガルともに信頼・誠実さの象徴として広く好まれます。金融・医療・テクノロジー分野のWebサイトに特に適しています。
+- **赤（Red）：** 情熱・エネルギーを象徴し、セールやCTAボタンに効果的です。ただし、ブラジルでは政治的な連想（特定の政党カラー）を持つ場合があるため、文脈に注意しましょう。
+- **紫（Purple）：** ブラジルでは「悲しみ・喪」を連想させる色とされており、特に葬儀以外の文脈での多用は避けた方が無難です。
 
 ### 3-2. おすすめのフォントと文字サイズ：Latin Extendedサポートのある設定
 
@@ -141,9 +141,31 @@ font-family: "Inter", "Lato", "Open Sans", "Roboto", sans-serif;
 
 また、ブラジルでは地域によって通信環境の格差が大きく、農村部や北部・北東部地域では低速回線のユーザーも多数います。ページの表示速度を最優先に考え、以下の点に配慮してください。
 
-- **Core Web Vitals の最適化：** GoogleのCWV指標（LCP・FID・CLS）を良好に保つことが、ブラジル市場でのGoogle検索順位にも直結します。
-- **画像の最適化：** WebP形式の採用、遅延読み込み（lazy loading）、適切な解像度の設定を徹底する。
+- **Core Web Vitals の最適化：** GoogleのCWV指標（2026年11月時点ではLCP・INP・CLS）を良好に保つことが、ブラジル市場でのGoogle検索順位にも直結します。
+- **画像の最適化：** WebP形式の採用、遅延読み込み（lazy loading）、適切な解像度の設定を徹底します。
 - **決済手段への対応（ECサイトの場合）：** ブラジルでは「Pix（ピックス）」と呼ばれる即時決済システムや「Boleto（ボレト）」という銀行振込伝票が広く使われています。クレジットカード以外の決済手段への対応がコンバージョン率向上に直結します。
+
+---
+
+## ポルトガル語ホームページを海外向け・多言語にするには
+
+ポルトガル語ホームページを海外向け・多言語にするには、ブラジル向けとポルトガル向けを分け、表記・決済・税金を国に合わせます（以下、2026年11月時点）。
+
+1. **汎用ページ**：Googleは、地域を特定できない人向けの汎用URLの用意もすすめています（hreflangは`pt`）。
+2. **言語の切り替え**：「Português (Brasil)」などと書きます。W3Cは、国旗は言語を表さないとしています。
+3. **価格と表示幅**：価格はレアルとユーロで示します。CLDR（Unicodeの地域別書式）では「R$ 1.234,56」「1234,56 €」です。訳文は英語より長くなりやすいため、ボタンは広めにします。
+4. **決済手段**：日本のStripeアカウントでは、ポルトガルのMB WAYは使えますが、PixとMultibancoは対象外です。ブラジルは分割払いも一般的です。
+5. **入力欄と輸入条件**：ブラジルの住所欄にはCEP（郵便番号）やbairro（地区）を設けます。送り状には受取人のCPF（納税者番号。ない外国人は旅券番号）が必須で、事前許可が要る品目もあります。
+6. **ブラジルの税金**：3,000米ドルまでの輸入税は、商品・送料・保険の計の60%です。歳入庁の制度Remessa Conformeの認定サイトなら、50ドルまで0%、50ドル超は60%から30ドルを引いた額です。ICMS（商品流通サービス税）もかかります。
+7. **ポルトガルの税金**：EUでは、個人向け通販の150ユーロ以下の荷物に、原則、品目（同じ関税分類の商品など）ごとに3ユーロの関税（2028年7月1日まで）がかかります。11月1日からは、金額を問わず品目ごとに2ユーロの手数料も加わりました。付加価値税もかかります。
+
+集客までAIに任せられる越境ECツールのLeapは、主要な対応国にブラジルを含み、ポルトガルは含みません。通貨は米ドル・ユーロ・日本円です。
+
+## よくある質問
+
+**Q. ポルトガル語のサイト1つで、ブラジルとポルトガルの両方に販売できますか？**
+
+A. 販売はできますが、ページは分けることをおすすめします。言葉づかいに加えて、通貨（レアルとユーロ）、決済手段、税金の案内が違うためです。まず主力の国のページを作り、もう一方の国には、言葉・価格・送料・税金を合わせたページを足します。
 
 ---
 
@@ -151,11 +173,30 @@ font-family: "Inter", "Lato", "Open Sans", "Roboto", sans-serif;
 
 ### ポルトガル語ホームページ制作で成功するためのチェックリスト
 
-- ✔ ターゲットが「ブラジル（PT-BR）」か「ポルトガル・EU（PT-PT）」かを明確に区別し、語彙・文体・表現を使い分けているか？
-- ✔ HTMLに`charset="UTF-8"`を設定し、ã・ç・êなどの特殊文字が正しく表示されているか？
-- ✔ `hreflang`属性を正しく設定し、ブラジルとポルトガル向けのページをGoogleが適切に判別できるようになっているか？
-- ✔ ポルトガル・EU向けサイトで、GDPR（またはブラジル向けにLGPD）に準拠したCookie同意バナーとプライバシーポリシーを整備しているか？
-- ✔ ブラジル向けにWhatsAppのフローティングボタンを設置し、即時問い合わせができる導線を作っているか？
-- ✔ モバイルファーストで設計され、低速回線でも快適に表示できる軽量なページになっているか？
+- ターゲットが「ブラジル（PT-BR）」か「ポルトガル・EU（PT-PT）」かを明確に区別し、語彙・文体・表現を使い分けているか？
+- HTMLに`charset="UTF-8"`を設定し、ã・ç・êなどの特殊文字が正しく表示されているか？
+- `hreflang`属性を正しく設定し、ブラジルとポルトガル向けのページをGoogleが適切に判別できるようになっているか？
+- ポルトガル・EU向けサイトで、GDPR（またはブラジル向けにLGPD）に準拠したCookie同意バナーとプライバシーポリシーを整備しているか？
+- ブラジル向けにWhatsAppのフローティングボタンを設置し、即時問い合わせができる導線を作っているか？
+- モバイルファーストで設計され、低速回線でも快適に表示できる軽量なページになっているか？
 
-これらを全て自社で対応するには、言語・文化・法規制の幅広い専門知識が必要です。しかし、Leapを使えば、これらの「ポルトガル語特有の壁」を最初からクリアした状態でWebサイトを作成できます。
+これらを全て自社で対応するには、言語・文化・法規制の幅広い専門知識が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [Indicating the language of a link destination - W3C（英語）](https://www.w3.org/International/questions/qa-link-lang)
+- [CLDR numbers（ポルトガル語・ブラジル） - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt/numbers.json)
+- [CLDR numbers（ポルトガル語・ポルトガル） - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-numbers-full/main/pt-PT/numbers.json)
+- [PIX 支払い - Stripe ドキュメント](https://docs.stripe.com/payments/pix?locale=ja-JP)
+- [Multibanco による決済 - Stripe ドキュメント](https://docs.stripe.com/payments/multibanco?locale=ja-JP)
+- [MB WAY 支払い - Stripe ドキュメント](https://docs.stripe.com/payments/mb-way?locale=ja-JP)
+- [ブラジルにおける越境ECの概要と留意点：ブラジル向け輸出 - ジェトロ](https://www.jetro.go.jp/world/qa/SP-241201.html)
+- [Quanto vou pagar de impostos? - Receita Federal（ブラジル連邦歳入庁、ポルトガル語）](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quanto-pagarei-de-imposto)
+- [Fim da 'taxa das blusinhas' para compras até US$ 50 agora é lei - Câmara dos Deputados（ブラジル下院、ポルトガル語）](https://camara.leg.br/noticias/1304183-fim-da-taxa-das-blusinhas-para-compras-ate-us-50-agora-e-lei)
+- [EU Customs Reform - European Commission（英語）](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [Ensuring fairness and safety: €3 customs duty for low-value parcels - European Commission（英語）](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- [The temporary EUR 3 customs duty and the Union handling fee: Guidance for Member States and Trade - European Commission (PDF)（英語）](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)
+- [Interaction to Next Paint becomes a Core Web Vital on March 12 - web.dev（英語）](https://web.dev/blog/inp-cwv-march-12)

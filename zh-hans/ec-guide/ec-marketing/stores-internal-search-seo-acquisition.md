@@ -37,7 +37,20 @@ author_bio: 电商业务专家团队
 
 与Google搜索并列的另一个重要流量来源，是来自SNS的搜索流量。正如我们在另一篇文章中介绍过的，STORES官方调查显示，Instagram是被最多提及的、对集客有效的SNS平台。而充分发挥Instagram集客效果的关键之一，正是话题标签（Hashtag）的使用方式。除了标明商品品类的通用标签之外，将品牌名称与潜在购买者实际可能搜索的具体关键词组合使用，有助于提升通过Instagram内搜索及话题标签浏览带来的流量。与其每次发帖都重复使用相同的标签，不如针对每款商品重新审视哪些词语更容易被搜索到——这种看似琐碎的持续优化，往往能带来切实有效的积累。
 
-"商品搜不到"这一困扰的本质，很多时候并非缺少某项特定功能，而是没有系统性地搭建起从外部搜索引擎和SNS通向自家店铺的流量通道。Leap提供的AI电商代理，正是基于"通过与AI对话支持电商运营各类日常事务"这一理念开发的，也将这类搜索优化与集客实务纳入了视野。
+"商品搜不到"这一困扰的本质，很多时候并非缺少某项特定功能，而是没有系统性地搭建起从外部搜索引擎和SNS通向自家店铺的流量通道。连获客都能交给AI的跨境电商工具Leap，正是基于"通过与AI对话支持电商运营各类日常事务"这一理念开发的，也将这类搜索优化与集客实务纳入了视野。
+
+## STORES店铺如何通过搜索优化向海外销售
+
+STORES店铺要向海外销售，需要分别做好两项准备：“让海外顾客买得到”和“让海外顾客搜得到”（以下内容截至2026年11月）。
+
+1. **让海外顾客买得到**：设置“海外销售对接”，接入代购服务WorldShopping BIZ。可面向228个国家和地区销售，该服务的初期费用和月费全免（STORES的使用费另计）。海外买家需支付商品价格与日本国内运费的10%的代购手续费。部分商品无法受理。
+2. **确认哪些内容会变成英语**：开启STORES的“英语支持”后，店铺会以英语显示，但功能一览并未说明商品名称和描述是否也包含在内。WorldShopping BIZ只翻译购物车和支付页面。
+3. **锁定国家，使用当地人的搜索词**：Google会寻找与搜索者语言一致的页面。它有时也会翻译搜索结果，但可翻译成的语言中不包括中文。可以从已有访问量的国家等入手，锁定销售国家，并确认当地使用的搜索引擎。不要只依赖直译，应选择当地人可能会搜索的词语，译文请母语人士把关。
+4. **一个页面只用一种语言**：Google建议为每种语言使用不同的URL，并让每个页面的内容和导航只使用一种语言。
+5. **统一Merchant Center的语言**：商品数据和商品页面应使用同一种语言。如果大部分商品数据与数据源的语言不同，商品可能无法通过审核。
+6. **确认海外反响**：通过Google Analytics对接和WorldShopping BIZ的数据面板，分析访问和购买数据。
+
+如果想重点从海外搜索获客，请准备一个每种语言都有独立URL（如/en/）、并以当地货币标价的网站，再设置hreflang（说明各语言页面之间关系的标记）。如果还希望把多语言博客的撰写一并交出去，连获客都能交给AI的跨境电商工具Leap也是一种选择。
 
 ## 常见问题（FAQ）
 
@@ -53,16 +66,29 @@ A. 不建议强行堆砌与商品无关的关键词。真正重要的是，将�
 
 A. 比起数量多少，标签与商品、品牌的相关性更为重要。过于通用的标签容易被淹没在大量其他帖子之中，因此建议将品牌名称与具体关键词组合使用。
 
+**Q. 在STORES商品页面补写英语，就更容易被海外的Google搜索找到吗？**
+
+A. 只在日语页面上补写英语，并不是Google推荐的做法。Google根据页面上显示的内容判断语言，并建议避免同时显示原文和译文。如果想吸引用英语搜索的顾客，请在日语页面之外，用单独的URL准备全英语页面（截至2026年11月）。
+
 ## 总结与思考
 
 面对"STORES上商品搜不到"这一困扰，首先应该意识到的一点，是STORES本身并不存在商城型的跨店铺整体搜索。理解了这一前提之后，应采取的对策自然会聚焦到一个方向上："如何通过Google搜索和SNS被顾客找到"。优化商品名称与描述、对接Google Merchant Center、在SNS上运用话题标签策略——这三项举措都算不上什么花哨的捷径，但只要持续踏实地积累，就能切实提高被顾客找到的概率。
 
 如果想进一步了解，也可以参考我们解析STORES入驻店铺集客战略的文章。
 
-[前往Leap电商指南博客](https://www.leap.site/zh-hans/blog)  
-[预约演示或咨询](https://www.leap.site/zh-hans/about/#contact)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
 - [STORES的网店功能介绍 - STORES官方](https://stores.fun/ec)
 - [STORES与SNS咨询公司FinT达成合作，为电商店铺提供专属价格的SNS运营支持 - EC no Mikata](https://ecnomikata.com/ecnews/ecconsulting/25876/)
+- [功能与特点 - STORES网店（日语）](https://stores.fun/ec/functions)
+- [STORES网店推出免初期费用和月费的“海外销售对接” - STORES（日语）](https://stores.fun/newsroom/posts/2026-07-07-ec-overseas-sales)
+- [STORES网店推出“海外销售对接”，可免初期费用和月费向228个国家和地区销售 - PR TIMES（STORES株式会社，日语）](https://prtimes.jp/main/html/rd/p/000000277.000031375.html)
+- [整个电商网站都会被翻译吗？ - WorldShopping BIZ FAQ（日语）](https://faq.worldshopping.biz/199c9760ff32813fa732d7a180e77121)
+- [WorldShopping BIZ官方网站（日语）](https://www.worldshopping.biz/)
+- [管理多区域网站和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Google搜索中的翻译结果 - Google搜索中心](https://developers.google.com/search/docs/appearance/translated-results?hl=zh-cn)
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [SEO新手指南 - Google搜索中心](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-cn)
+- [支持的语言和币种 - Google Merchant Center帮助](https://support.google.com/merchants/answer/160637?hl=zh-Hans)

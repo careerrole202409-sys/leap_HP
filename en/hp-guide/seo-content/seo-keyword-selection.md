@@ -129,16 +129,37 @@ CrowdWorks, Japan's largest crowdsourcing platform, aggressively targeted keywor
 
 What both of these cases share is this: a precise understanding of who their users are, and a disciplined commitment to creating content around the words those users would actually search. Keywords aren't tags to game the algorithm — they're the language of your users. Internalizing that perspective is the most direct path to lasting SEO results.
 
-## Frequently Asked Questions (FAQ)
+## How to Do Keyword Research for Overseas and Multilingual Sites
 
-### Q1. How many keywords should I target per article?
-As a guideline, aim for one primary keyword and two to three secondary keywords per article. The primary keyword must appear in the article title, H1 heading, and meta description. Secondary keywords should be worked naturally into H2/H3 headings and the body text. Stuffing too many keywords makes the writing feel unnatural and risks Google's algorithm flagging the page as low quality.
+To take keyword research overseas, don't stop at translating your existing keywords. Research search terms afresh for each combination of country and language (all details below are as of November 2026).
 
-### Q2. Is it possible to rank for highly competitive keywords?
-Even when competing domains have strong authority, differentiation is possible through comprehensive coverage, originality, and E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) signals. Adding perspectives competitors haven't covered, or incorporating real-world business experience and client case studies, has helped many sites overturn established rankings. Internal linking strategy and thematic consistency across the whole site also contribute to individual article performance.
+1. **Decide on country and language together.** Even within English, Americans say "elevator" while the British say "lift." Rather than targeting "English-speaking markets" as a whole, start with one country.
+2. **Check which search engines people use.** According to Statcounter, in October 2026 Google held 48.48% and Naver 42.25% of the market in South Korea, while in China Baidu held 49% and Google 6.83%. Steps 3 onward apply to countries where you plan to attract visitors through Google.
+3. **Collect local wording.** Alongside literal translations of your existing keyword ideas, pick up expressions from local competitors, product names on local shopping sites and reviews, then have someone who knows the local language well check them.
+4. **Compare search volume in Keyword Planner.** Set the location (such as country, region or city) and the language to match your target market. To get keyword ideas, you need to complete your account setup and enter billing information. Keywords with very low search volume can't be looked up.
+5. **Read Google Trends as a proportion.** Its figures are scaled from 0 to 100 based on a term's share of all searches for that place and period. The same score in two countries doesn't necessarily mean the same search volume.
+6. **Look at local search results.** On a computer, choose the country under the region settings in Google's search settings, see whether articles or product pages rank, and decide which type of page to build.
+7. **Give each language its own URL and review by country.** Google recommends using different URLs for different language versions. After launch, check the response by country in Search Console's Performance report.
 
-### Q3. Isn't targeting low-volume keywords inefficient?
-Not at all. Even keywords with 100–500 monthly searches attract users with specific, well-defined needs — meaning the conversion potential of each visit tends to be higher. Building up a collection of long-tail articles also raises your domain authority over time, making it progressively easier to rank for more competitive keywords. Evaluating keywords by intent alignment rather than raw volume is the foundation of a sustainable mid-to-long-term SEO strategy.
+If you'd also like help creating multilingual blog articles from the keywords you choose, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is another option.
+
+## FAQ
+
+**Q. How many keywords should I target per article?**
+
+A. As a guideline, aim for one primary keyword and two to three secondary keywords per article. The primary keyword must appear in the article title, H1 heading, and meta description. Secondary keywords should be worked naturally into H2/H3 headings and the body text. Stuffing too many keywords makes the writing feel unnatural and risks Google's algorithm flagging the page as low quality.
+
+**Q. Is it possible to rank for highly competitive keywords?**
+
+A. Even when competing domains have strong authority, differentiation is possible through comprehensive coverage, originality, and E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) signals. Adding perspectives competitors haven't covered, or incorporating real-world business experience and client case studies, has helped many sites overturn established rankings. Internal linking strategy and thematic consistency across the whole site also contribute to individual article performance.
+
+**Q. Isn't targeting low-volume keywords inefficient?**
+
+A. Not at all. Even keywords with 100–500 monthly searches attract users with specific, well-defined needs — meaning the conversion potential of each visit tends to be higher. Building up a collection of long-tail articles also raises your domain authority over time, making it progressively easier to rank for more competitive keywords. Evaluating keywords by intent alignment rather than raw volume is the foundation of a sustainable mid-to-long-term SEO strategy.
+
+**Q. Is translating my existing keywords enough for overseas SEO?**
+
+A. No. People in your target market may not search for the literal translation, and even within English, wording can differ by country, as with "elevator" and "lift." Treat translated terms as just one set of candidates, then set the location and language in Keyword Planner to your target market and compare them with local expressions and their search volume.
 
 ## Conclusion: Keyword Research Is the Blueprint for Your Entire Web Marketing Strategy
 
@@ -154,12 +175,7 @@ Here's a summary of what this article has covered:
 
 Getting keyword research right drives more traffic to your site and generates a steady stream of high-quality visits that lead to inquiries and conversions. That said, there's a ceiling to what keyword strategy alone can achieve. After earning search traffic, optimizing the page design, UI/UX, and CTAs that turn those visitors into outcomes is equally important — and web marketing works best as an integrated, end-to-end system.
 
-At Leap, we apply this kind of SEO thinking to website development and content strategy that extends to multilingual sites and international markets. If you want to take the SEO knowledge you've built for domestic audiences and apply it to overseas expansion, explore the rest of our content.
-
-Leap continuously publishes resources on global business for companies expanding internationally.
-For more on multilingual website development, cross-border EC strategy, and overseas market localization:
-- [Leap Blog (Global Business Resources)](https://www.leap.site/en/blog)
-- [Leap Service Overview](https://www.leap.site/en/)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 - [How to Think About Keyword Selection in SEO](https://www.pignus.co.jp/column/seo/20217/)
@@ -168,3 +184,12 @@ For more on multilingual website development, cross-border EC strategy, and over
 - [How to Do SEO: Keyword Selection Methods](https://stock-sun.com/column/seo-measures-how-to/)
 - [SEO and Keyword Design in Content Marketing](https://zeroxeed.co.jp/seo-contents-marketing/5138/)
 - [SEO Keyword Research Guide for Web Writers](https://www.newinfo.press/entry/web-writer/seo)
+- [elevator noun - Oxford Advanced Learner's Dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/elevator)
+- [Search Engine Market Share China - Statcounter Global Stats](https://gs.statcounter.com/search-engine-market-share/all/china)
+- [Search Engine Market Share Republic Of Korea - Statcounter Global Stats](https://gs.statcounter.com/search-engine-market-share/all/south-korea)
+- [Use Keyword Planner - Google Ads Help](https://support.google.com/google-ads/answer/7337243?hl=en)
+- [Refine your new keywords in Keyword Planner - Google Ads Help](https://support.google.com/google-ads/answer/6325025?hl=en)
+- [FAQ about Google Trends data - Trends Help](https://support.google.com/trends/answer/4365533?hl=en)
+- [See results for a different country - Google Search Help](https://support.google.com/websearch/answer/873?hl=en&co=GENIE.Platform%3DDesktop)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Performance report (Search results): Dimensions and data groupings - Search Console Help](https://support.google.com/webmasters/answer/17011259?hl=en)

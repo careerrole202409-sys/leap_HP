@@ -40,7 +40,7 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 中国には**「金盾（グレートファイアウォール）」**と呼ばれる強力なネット検閲システムが存在します。これにより、Googleの全サービス（検索、Maps、Gmail、YouTubeなど）や、Facebook、X（Twitter）、Instagramへのアクセスが遮断されています。
 
-❌ やってはいけないこと
+やってはいけないこと
 
 - YouTube動画を埋め込む（動画部分が真っ白になります）
 - Google Mapsを埋め込む（地図が表示されません）
@@ -90,9 +90,9 @@ ICPライセンスを取得していないサイトは、中国国内サーバ�
 
 色は文化的なメッセージを持ちます。中国市場向けのデザインでは、以下の色の意味を理解しておきましょう。
 
-- 🔴 **赤（Red）：** 最も好まれる色。「幸福」「繁栄」「お祝い」を象徴します。セールや重要なボタン（CTA）によく使われます。
-- 🟡 **金（Gold）：** 「富」「高貴さ」の象徴。赤と組み合わせることで、高級感と縁起の良さを演出できます。
-- ⚪ **白（White）：** Webの背景色としては問題ありませんが、要素として多用しすぎると「葬儀（喪）」を連想させる場合があるため、祝い事のページでは注意が必要です。
+- **赤（Red）：** 最も好まれる色。「幸福」「繁栄」「お祝い」を象徴します。セールや重要なボタン（CTA）によく使われます。
+- **金（Gold）：** 「富」「高貴さ」の象徴。赤と組み合わせることで、高級感と縁起の良さを演出できます。
+- **白（White）：** Webの背景色としては問題ありませんが、要素として多用しすぎると「葬儀（喪）」を連想させる場合があるため、祝い事のページでは注意が必要です。
 
 ### 3-2. おすすめのフォントと文字サイズ：簡体字の可読性設定
 
@@ -129,14 +129,49 @@ font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
 
 ---
 
+## 中国語ホームページを海外向け・多言語にするには
+
+中国語ホームページを海外向け・多言語にするには、簡体字と繁体字でURLを分け、用語・価格・販売条件が違う国や地域だけをさらに分けます（2026年11月時点）。
+
+1. **簡体字と繁体字でURLを分け、hreflangで伝える**：hreflang（言語別のページをGoogleに伝える指定）では、簡体字に `zh-Hans`、繁体字に `zh-Hant` を使えます。版どうしの相互の指定も必要です。
+2. **国や地域で分けるときは、国コードを使う**：台湾向けは `zh-TW` とすると、繁体字と判断されます。アメリカの簡体字読者向けは `zh-Hans-US` です。シンガポールやマレーシアなど複数の国に同じ簡体字版を見せるなら、国を付けない `zh-Hans` で足ります。
+3. **台湾と香港の用語の違いを確かめる**：同じ繁体字でも、「イタリア」はNode.js 24の国名データで台湾が「義大利」、香港が「意大利」でした。簡体字から字体を変換するだけにせず、対象地域の人に校正を頼みます。
+4. **価格に通貨コードを付ける**：Node.js 24の標準の書式では、`zh-TW` の台湾ドルが「$1,280.00」、`zh-CN` の人民元が「¥1,280.00」となり、米ドルや日本円と見分けにくい形でした。「TWD 1,280.00」のように書けば区別できます。
+5. **切り替えリンクは「简体中文」「繁體中文」と書く**：リンクの文字は移動先の言語で書きます。国旗は言語ではなく国を表すため、翻訳ページへのリンクには向きません。
+
+サイト制作と海外集客をまとめて進める方法の1つに、集客までAIに任せられる越境ECツールのLeapがあります。LeapのEC機能は中国本土・台湾・香港・シンガポール・マレーシアに対応していますが、通貨は米ドル・ユーロ・日本円の3つで、台湾ドルや人民元には対応していません。
+
+---
+
+## よくある質問
+
+**Q. 中国語で海外販売をする場合、簡体字と繁体字のどちらのページから作るべきですか？**
+
+A. 先に販売する国・地域で決め、中国本土・シンガポール・マレーシアなら簡体字、台湾・香港なら繁体字から作ります。集客の方法も判断材料です。中国本土ではGoogleが恒常的に遮断されているため、Googleでの集客は見込みにくくなります。一方、Statcounterの2026年10月の集計では、検索エンジンに占めるGoogleの割合は台湾で80.02%、香港で89.59%でした。Googleで集客しながら試したい場合は、繁体字版から始める方法があります。
+
+---
+
 ## 5. まとめ
 
 ### 中国語ホームページ制作で成功するためのチェックリスト
 
-- ✔ ターゲットに合わせて「簡体字」か「繁体字」を選んでいるか？
-- ✔ Google系サービス（YouTube, Maps, Fonts）を排除または代替手段に切り替えたか？
-- ✔ ICPライセンスが不要なサーバー（香港や日本）を選定しているか？
-- ✔ Baidu向けのSEO対策（メタタグ、サイトマップ）を行っているか？
-- ✔ 問い合わせ手段としてWeChatのQRコードを設置したか？
+- ターゲットに合わせて「簡体字」か「繁体字」を選んでいるか？
+- Google系サービス（YouTube, Maps, Fonts）を排除または代替手段に切り替えたか？
+- ICPライセンスが不要なサーバー（香港や日本）を選定しているか？
+- Baidu向けのSEO対策（メタタグ、サイトマップ）を行っているか？
+- 問い合わせ手段としてWeChatのQRコードを設置したか？
 
-これらを全て自社で対応するには、専門的な技術と知識が必要です。しかし、Leapを使えば、これらの「中国特有の壁」を最初からクリアした状態でWebサイトを作成できます。
+これらを全て自社で対応するには、専門的な技術と知識が必要です。
+
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
+
+## 参考資料・出典一覧
+
+- [ページのローカライズ版 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [多地域、多言語サイトの管理 - Google 検索セントラル](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+- [Requirements for Chinese Text Layout - W3C](https://www.w3.org/TR/clreq/)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)
+- [Safety and security: China travel advice - GOV.UK](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
+- [Search Engine Market Share in Taiwan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/taiwan)
+- [Search Engine Market Share in Hong Kong - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/hong-kong)

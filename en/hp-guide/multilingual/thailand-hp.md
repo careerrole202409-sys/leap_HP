@@ -46,7 +46,7 @@ author_bio: Expert team for global business
   Thailand operates an open internet environment with some important legal constraints:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Critical content restrictions in Thailand</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Critical content restrictions in Thailand</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Lèse-majesté (มาตรา 112 / Section 112): Thailand's lèse-majesté law strictly prohibits any content that could be perceived as insulting, defaming, or threatening the Thai monarchy. This is enforced vigorously — even indirect criticism carries severe penalties. Foreign businesses must review all Thai-language content for potential violations.</li>
     <li style="margin-bottom:8px;">· Computer Crime Act (CCA): Thailand's CCA criminalizes content deemed false, harmful to national security, or offensive to public morality. Online publishers can be held liable for third-party comments on their platforms.</li>
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Thai color symbolism is rich and context-specific — color carries strong day-of-the-week, astrological, and royal associations in Thai culture:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟡 <strong>Yellow:</strong> Royal color — strongly associated with the monarchy and Monday (auspicious for royalty). Extremely positive connotation in Thai culture. Yellow flowers (marigolds) are offered at temples. The yellow "We love the King" movement has given yellow strong patriotic and royalist associations.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Sunday's color. Energy, luck (influenced by Chinese-Thai culture). Associated with good fortune in Thai-Chinese business tradition. Widely used for CTAs and promotional content.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> Friday's color and the color associated with the current King Vajiralongkorn. Trust and royalty. Very safe and positive choice in contemporary Thai design.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White:</strong> Purity, cleanliness, and Buddhist virtue. Associated with Wednesday. Used extensively as a clean base color in Thai web design.</li>
+  <li style="margin-bottom: 12px;"><strong>Yellow:</strong> Royal color — strongly associated with the monarchy and Monday (auspicious for royalty). Extremely positive connotation in Thai culture. Yellow flowers (marigolds) are offered at temples. The yellow "We love the King" movement has given yellow strong patriotic and royalist associations.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Sunday's color. Energy, luck (influenced by Chinese-Thai culture). Associated with good fortune in Thai-Chinese business tradition. Widely used for CTAs and promotional content.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Friday's color and the color associated with the current King Vajiralongkorn. Trust and royalty. Very safe and positive choice in contemporary Thai design.</li>
+  <li style="margin-bottom: 12px;"><strong>White:</strong> Purity, cleanliness, and Buddhist virtue. Associated with Wednesday. Used extensively as a clean base color in Thai web design.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,36 +173,62 @@ author_bio: Expert team for global business
   <li><strong>PromptPay mobile UX:</strong> PromptPay QR payments must display correctly on mobile — the QR code must be large enough to scan comfortably on a phone screen, and deep links to banking apps should work correctly across the major Thai banking apps.</li>
 </ul>
 
+## How to Take a Thai Website International and Multilingual
+
+To take a Thai website international, give each language its own URL, connect the versions with hreflang, and adapt dates, line breaks and payments for Thailand (all information as of November 2026).
+
+1. **Separate your URLs:** Google recommends a different URL for each language. The hreflang value is `th` for Thai and `ja` for Japanese. Use `x-default` for the page aimed at readers whose language you don't support.
+2. **Consider an English version too:** Searches in Thailand are mostly in Thai, but English is also used in tourism and business. Don't place Thai and English side by side on one page.
+3. **Choose a domain:** A country-code domain such as `.co.th` is tied to a specific country. If more languages are coming, a subdirectory such as `example.com/th/` is easier to maintain.
+4. **Align the calendar:** In CLDR, Unicode's locale data, Thailand's first-choice calendar is the Buddhist calendar. When we tested this in Node.js 24, `Intl.DateTimeFormat` showed the year 2026 as "2569" with `th-TH` and as the Gregorian year with `th-TH-u-ca-gregory`.
+5. **Check line breaks:** Spaces in Thai separate phrases, not words, and text wraps at word boundaries. Check that product names are not cut in the middle of a word.
+6. **Check which payment methods you can use:** Shoppers in Thailand use PromptPay (QR code transfers), TrueMoney (a digital wallet), cards and other methods. PromptPay on Stripe is for accounts in Thailand and doesn't support cross-border payments (access for US accounts is limited).
+7. **Compare marketplaces too:** Shopee and Lazada are the main online marketplaces in Thailand.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, doesn't include Thailand among its 22 main supported countries. It is an option when you expand to other markets as well.
+
+## FAQ
+
+**Q. If I sell to Thailand from a Thai-language site, do even low-value parcels incur import duty?**
+
+A. Yes, low-value parcels are subject to duty too. Thailand abolished its low-value exemption for air and postal shipments on January 1, 2026, and duty now applies to all imports with a customs value of 1 baht or more. VAT is also charged, and some products, such as alcoholic beverages and electrical appliances, are subject to excise tax as well (as of November 2026). Duty rates vary by product type, so check them before you sell and explain in Thai any costs the buyer will bear.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Thai Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Are you using a Thai-optimized font (Noto Sans Thai, Sarabun, or Kanit) with generous line-height (1.8–2.0) for diacritic clearance?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Has all Thai content been reviewed for PDPA compliance and for any potential lèse-majesté issues?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Have you set up a Line Official Account with a visible QR code on your website?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Is PromptPay integrated as a payment option for Thai users?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Does the site render correctly in Line's in-app browser?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
     <span>Are you hosted in AWS Singapore (ap-southeast-1) with a Bangkok CDN PoP for optimal Thai user performance?</span>
   </li>
 </ul>
 <p>
-  Thai script rendering, PDPA compliance, the lèse-majesté content requirement, and Line's central role in Thai digital life make Thai-language websites require careful technical and legal preparation. Leap handles the Thai script configuration and localization infrastructure — so your Thai website is correct, compliant, and performs from the first day.
+  Thai script rendering, PDPA compliance, the lèse-majesté content requirement, and Line's central role in Thai digital life make Thai-language websites require careful technical and legal preparation.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Thai Script Resources - W3C](https://www.w3.org/International/sealreq/thai/)
+- [CSS3 and International Text - W3C](https://www.w3.org/International/articles/css3-text/)
+- [Calendar preference data (CLDR) - Unicode](https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-core/supplemental/calendarPreferenceData.json)
+- [PromptPay payments - Stripe Docs](https://docs.stripe.com/payments/promptpay)
+- [Customs clearance for small shipments: Thailand (in Japanese) - JETRO](https://www.jetro.go.jp/world/qa/04A-051025.html)

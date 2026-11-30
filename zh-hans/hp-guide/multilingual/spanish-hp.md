@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   主要技术考量集中在<strong>移动端性能</strong>上，尤其是拉丁美洲的大量用户通过价格亲民的安卓设备使用移动网络上网。
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 常见性能问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">常见性能问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 未压缩的大图在 3G/4G 连接下导致加载停滞</li>
     <li style="margin-bottom:8px;">· 重量级 JavaScript 框架在中端安卓设备上性能表现差</li>
@@ -119,10 +119,10 @@ author_bio: HP业务专家团队
   西班牙语文化（尤其是拉丁美洲）倾向于比北欧或英语市场更温暖、饱和度更高的色彩方案：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>红色与橙色：</strong>活力、热情与温暖 —— 在拉丁美洲市场尤其能引发共鸣。红色广泛用于 CTA 按钮和促销信息。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>黄色与暖金：</strong>乐观、庆典与欢乐，在面向拉丁美洲受众的食品、零售和消费品牌中常见。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>自然、健康与新鲜感，在有机、农业和健康品类中广受欢迎。在墨西哥，国旗绿也带有爱国主义联想。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>在整个西语市场中代表信任和专业 —— 尤其适用于 B2B、金融和政府相关服务。</li>
+  <li style="margin-bottom: 12px;"><strong>红色与橙色：</strong>活力、热情与温暖 —— 在拉丁美洲市场尤其能引发共鸣。红色广泛用于 CTA 按钮和促销信息。</li>
+  <li style="margin-bottom: 12px;"><strong>黄色与暖金：</strong>乐观、庆典与欢乐，在面向拉丁美洲受众的食品、零售和消费品牌中常见。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>自然、健康与新鲜感，在有机、农业和健康品类中广受欢迎。在墨西哥，国旗绿也带有爱国主义联想。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>在整个西语市场中代表信任和专业 —— 尤其适用于 B2B、金融和政府相关服务。</li>
 </ul>
 <p>
   西班牙的设计风格略微偏向欧洲极简主义；拉丁美洲市场则对更大胆、视觉能量更强的布局反应更好。
@@ -181,36 +181,70 @@ author_bio: HP业务专家团队
   <li><strong>点触目标尺寸：</strong>所有交互元素最小 44×44px。</li>
 </ul>
 
+## 西班牙语网站如何面向海外并实现多语言
+
+要让西班牙语网站面向海外并实现多语言，应以主要销售国的西班牙语为基础制作，只为价格、配送或税费不同的国家增加专用页面（以下信息截至2026年11月）。
+
+1. **确定国家和要翻译的页面**：选用主要销售国的表达方式，从商品、购物车、结算、配送和退货页面开始翻译。多个国家共用的页面，应避免某个国家特有的表达。
+2. **不要用hreflang把“拉美”合并处理**：表示拉美西班牙语的`es-419`是有效的语言标签，但Google不支持将其用作hreflang的值。国别页面使用`es-ES`、`es-MX`等，不限定地区的页面使用`es`。
+3. **金额写法要符合当地习惯**：按照Unicode地区数据（CLDR）的格式，西班牙写作“12.345,67 €”，墨西哥写作“$12,345.67”，小数点和千位分隔符正好相反。“$”也是阿根廷、智利和哥伦比亚比索的符号，因此应附上“MXN”等货币代码。
+4. **确认可以使用的支付方式**：在支付服务Stripe上，墨西哥的便利店支付“OXXO”和西班牙的“Bizum”所支持的账户所在国中都没有日本。可以以银行卡为主，并确认所用支付服务支持的国家。
+5. **针对西班牙分别说明税费和退货**：加那利群岛、休达和梅利利亚不适用欧盟增值税规则。另外，欧盟消费者网购商品后，可在收货后14天内无理由撤回合同（易腐食品、定制商品等除外）。如果退货运费由买家承担，应在购买前告知。
+
+连获客都能交给AI的跨境电商工具Leap，主要支持国家包含西班牙和墨西哥，可按国家设置销售的商品。
+
+## 常见问题（FAQ）
+
+**Q. 从日本向西班牙消费者寄送商品，金额达到多少需要缴纳关税？**
+
+A. 没有金额下限，150欧元以下的包裹也要征收关税。欧盟于2026年7月1日取消了150欧元以下的免税待遇，对面向消费者的网购商品，按每件3欧元征收临时关税，直至2028年7月1日（关税分类等信息相同的商品，不论数量均算作一件）。不过，享受日本与欧盟经济伙伴关系协定等优惠待遇的商品，如果不使用IOSS（增值税申报制度）并按规定形式（H1）申报，则不在征收范围内。此外，自2026年11月1日起适用的手续费，不论包裹金额多少，每件收取2欧元（截至2026年11月）。
+
 ## 5. 总结
 
 ### 打造成功的西班牙语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已为目标市场（西班牙、拉丁美洲、美国拉丁裔）选择了正确的西班牙语变体并设置了正确的 <code>lang</code> 属性？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>针对西班牙市场，是否已落实符合 GDPR 要求的 Cookie 同意横幅和西班牙语隐私政策？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>如果同时运营多个西班牙语地区版本，是否已配置 hreflang 标签？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>针对拉丁美洲受众，是否已在醒目位置展示 WhatsApp 联系选项？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>关键词研究是否针对具体目标西语市场进行，而非笼统地研究"西班牙语"关键词？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否能在中端安卓设备的移动网络连接下快速加载？</span>
   </li>
 </ul>
 <p>
-  管理多个西班牙语地区变体、hreflang 配置和各市场差异化的 CTA 策略，会带来相当的本地化复杂度。Leap 自动处理本地化基础层 —— 让你的西班牙语网站从一开始就针对正确的市场完成优化。
+  管理多个西班牙语地区变体、hreflang 配置和各市场差异化的 CTA 策略，会带来相当的本地化复杂度。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [Language tags in HTML and XML - W3C（英语）](https://www.w3.org/International/articles/language-tags/)
+- [Locale Data Summary for Spanish [es]（英语） - Unicode CLDR Charts](https://www.unicode.org/cldr/charts/48/summary/es.html)
+- [OXXO付款 - Stripe文档](https://docs.stripe.com/payments/oxxo?locale=zh-CN)
+- [Bizum支付 - Stripe文档](https://docs.stripe.com/payments/bizum?locale=zh-CN)
+- [Cross-border VAT rates in Europe - Your Europe（英语）](https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm)
+- [Returns - Your Europe（英语）](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm)
+- [EU Customs Reform - European Commission（英语）](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
+- [The temporary EUR 3 customs duty and the Union handling fee（PDF，英语） - European Commission](https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf)
+- [Guidance and legal text on temporary flat fee on low-value imports - European Commission（英语）](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)
+- [EU-Japan agreement - European Commission（英语）](https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/japan/eu-japan-agreement_en)

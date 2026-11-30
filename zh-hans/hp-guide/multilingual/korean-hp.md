@@ -45,7 +45,7 @@ author_bio: HP业务专家团队
   韩国拥有全球最快的网络之一，纯粹的加载速度并非主要挑战，但有几个平台兼容性问题需要特别注意：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 韩国特有的技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">韩国特有的技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· KakaoTalk 内置浏览器（카카오톡 인앱 브라우저）对某些 CSS 的渲染效果与 Chrome 或 Safari 不同，需单独测试</li>
     <li style="margin-bottom:8px;">· Naver 博客和 Naver Cafe 的内容预览依赖 Open Graph 标签，需确保 og:title、og:description、og:image 正确配置</li>
@@ -114,10 +114,10 @@ author_bio: HP业务专家团队
   韩国设计美学融合东西方风格，呈现出独特的色彩与视觉规律：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>最受信赖的商业色彩 —— 在韩国企业、金融和科技领域大量使用，与可靠性和专业性高度关联。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>醒目有力，常见于促销标签、限时活动和紧迫感营造。同时因太极旗（태극기）而具有积极的民族认同联想。</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>白色与干净背景：</strong>极简主义在韩国科技和生活方式品牌中备受推崇，留白传递品质感与现代感。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>黄色 / Kakao 黄（#FAE100）：</strong>与 Kakao 品牌强烈关联。若不做 KakaoTalk 整合，应避免使用这一具体色调，以防造成品牌混淆。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>最受信赖的商业色彩 —— 在韩国企业、金融和科技领域大量使用，与可靠性和专业性高度关联。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>醒目有力，常见于促销标签、限时活动和紧迫感营造。同时因太极旗（태극기）而具有积极的民族认同联想。</li>
+  <li style="margin-bottom: 12px;"><strong>白色与干净背景：</strong>极简主义在韩国科技和生活方式品牌中备受推崇，留白传递品质感与现代感。</li>
+  <li style="margin-bottom: 12px;"><strong>黄色 / Kakao 黄（#FAE100）：</strong>与 Kakao 品牌强烈关联。若不做 KakaoTalk 整合，应避免使用这一具体色调，以防造成品牌混淆。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -176,36 +176,71 @@ author_bio: HP业务专家团队
   <li><strong>点触目标尺寸：</strong>最小 44×44px。KakaoTalk 聊天按钮应保持大尺寸、持续可见，通常以浮动行动按钮（FAB）形式呈现。</li>
 </ul>
 
+## 如何把韩语网站做成面向海外的多语言网站
+
+要把韩语网站做成面向海外的多语言网站，应为每种语言设置独立的URL，提供韩国消费者常用的支付方式，并在下单页面收集清关所需的信息（截至2026年11月）。
+
+1. **每种语言使用独立的URL**：在hreflang（语言版本标注）中，韩语用"ko"，只面向韩国读者时用"ko-KR"，并让韩语版与日语版、英语版相互引用。"kr"是国家代码，不能单独使用。不要根据推测的语言自动跳转，应放置通往各语言版本的链接。
+2. **确认当地的支付方式**：在韩国，信用卡使用普遍，电子钱包也越来越受欢迎。以Stripe为例，日本的商家也能接受韩国的银行卡和Naver Pay等，但交易货币为韩元。
+3. **收集清关信息**：个人收取的电商商品要通过国际快递以目录通关（可省略进口申报的通关方式）送达，需要收件人的个人通关固有号码。收件人的姓名和电话会与登记信息核对，2025年11月21日以后新申领或变更号码的人，邮政编码也要核对。2026年8月28日以后新申领、变更或更新号码的人，原则上每笔交易还要输入一次性验证码。
+4. **说明免税条件**：150美元以下的自用物品免征关税等税费，但食品、酒类、药品等不能使用目录通关。如果把同一天从同一海外供应商购买的应税物品分开寄送，可能会合并计税。
+5. **确认单据使用的语言**：从日本用EMS寄往韩国时，收件人姓名和地址可以用韩文书写，但报关单须用英语（推荐）或法语填写，网购商品还需附1份商业发票。
+
+连获客都能交给AI的跨境电商工具Leap支持面向韩国销售，但货币为美元、欧元和日元，不支持韩元。
+
+## 常见问题（FAQ）
+
+**Q. 从日本的自有网站向韩国销售，需要在韩国关税厅登记吗？**
+
+A. 如果要享受电商商品的简化通关（省略或简化进口申报、查验等手续），就需要登记。2026年1月1日起施行的修订版《关税法》也适用于在韩国没有住所或营业场所的电商经营者，登记有效期为3年。海外经营者需在关税厅的专用网站完成邮箱验证，并提交域名注册证明和营业地所在国的营业登记证进行申请。根据DHL面向台湾的说明，从2027年1月1日起，通过未登记平台销售的B2C货件将不能再使用低价值货物的简易申报。也请向所用的承运商确认需要办理的手续（截至2026年11月）。
+
 ## 5. 总结
 
 ### 打造成功的韩语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>韩语文案的语体是否正确（B2B 用합쇼체正式语体，B2C 可用해요체礼貌非正式语体），并经过母语人士审校？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已向 Naver Search Advisor 提交网站并设置 Naver 博客作为内容营销渠道？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已创建 KakaoTalk Channel 并在网站上集成聊天按钮？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在页脚展示了사업자등록번호（韩国营业执照号）？（法律要求）</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在 KakaoTalk 和 Naver 的内置浏览器中正常显示？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否使用了韩文优化字体（Noto Sans KR 等），并设置了合适的行高？</span>
   </li>
 </ul>
 <p>
-  进入韩国市场需要完成 Naver/KakaoTalk 等平台专项集成、营业执照合规展示以及韩文字体优化 —— Leap 自动处理这些本地化基础设施配置，让你的韩语网站从第一天起就正确呈现。
+  进入韩国市场需要完成 Naver/KakaoTalk 等平台专项集成、营业执照合规展示以及韩文字体优化。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [韩国的支付方式 - Stripe文档](https://docs.stripe.com/payments/countries/korea)
+- [小件货物的清关与关税制度（韩国）2025年12月（日语）- JETRO](https://www.jetro.go.jp/ext_images/_Reports/02/2025/705f86052879fae7/202512.pdf)
+- [国别国际邮件条件：韩国（日语）- 日本邮政](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=49)
+- [特快物品进口通关事务处理告示（PDF，韩语）- 韩国国家法令信息中心](https://www.law.go.kr/LSW/flDownload.do?flSeq=169816613)
+- [个人通关固有号码核验加强（韩语）- 大韩民国政策简报](https://www.korea.kr/news/policyNewsView.do?newsId=148957974)
+- [海外直购的免税与目录通关（韩语）- 大韩民国政策简报](https://www.korea.kr/news/policyNewsView.do?newsId=148922451)
+- [电商专用通关平台试运行（韩语）- 大韩民国政策简报](https://www.korea.kr/news/policyNewsView.do?newsId=148970524)
+- [电商专用通关平台正式开通（韩语）- 韩国关税厅新闻稿](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786528)
+- [电商经营者登记系统启用（韩语）- 韩国关税厅新闻稿](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156764130)
+- [2027年韩国跨境电商通关系统（ECCS）（中文）- DHL](https://www.dhl.com/discover/zh-tw/ship-with-dhl/export-with-dhl/korea-eccs-2027)

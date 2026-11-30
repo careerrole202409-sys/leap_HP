@@ -46,7 +46,7 @@ author_bio: Expert team for global business
   Russia's internet environment has become increasingly distinctive from the global internet since 2014 and especially since 2022:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Important constraints for the Russian market</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Important constraints for the Russian market</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Many international payment systems (Visa, Mastercard, PayPal, Stripe) suspended operations in Russia in 2022 — payment infrastructure requires Russia-specific solutions</li>
     <li style="margin-bottom:8px;">· Some Western CDNs and cloud services have restricted Russian access since 2022 — test your site's accessibility from Russian IP addresses</li>
@@ -114,10 +114,10 @@ author_bio: Expert team for global business
   Russian color associations blend Slavic tradition and contemporary European design sensibilities:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> The most culturally loaded color in Russian context — associated with beauty (the Russian word "красный" historically meant both red and beautiful), the Soviet legacy, and national pride. Widely used in Russian brand design for energy and emphasis. Context matters — red in a commercial context signals action and strength.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> Trust, reliability, and professionalism. Common in Russian finance, tech, and government digital design. VKontakte's dominant blue has reinforced blue as the "default" professional internet color for Russian audiences.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White:</strong> Clarity, cleanliness, and modernity. Standard background color for Russian web design — clean white with strong typography is a respected aesthetic.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Gold/yellow:</strong> Premium quality and prestige. Used in luxury, financial, and premium consumer contexts. Yandex's gold-yellow logo has made yellow-orange a recognizable tech palette in Russian digital culture.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> The most culturally loaded color in Russian context — associated with beauty (the Russian word "красный" historically meant both red and beautiful), the Soviet legacy, and national pride. Widely used in Russian brand design for energy and emphasis. Context matters — red in a commercial context signals action and strength.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust, reliability, and professionalism. Common in Russian finance, tech, and government digital design. VKontakte's dominant blue has reinforced blue as the "default" professional internet color for Russian audiences.</li>
+  <li style="margin-bottom: 12px;"><strong>White:</strong> Clarity, cleanliness, and modernity. Standard background color for Russian web design — clean white with strong typography is a respected aesthetic.</li>
+  <li style="margin-bottom: 12px;"><strong>Gold/yellow:</strong> Premium quality and prestige. Used in luxury, financial, and premium consumer contexts. Yandex's gold-yellow logo has made yellow-orange a recognizable tech palette in Russian digital culture.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -173,6 +173,27 @@ author_bio: Expert team for global business
   <li><strong>VK sharing:</strong> Social sharing buttons for Russian sites should include VK alongside (or instead of) Facebook/Twitter — VK is the platform Russian users actually use to share content.</li>
 </ul>
 
+## How to Take a Russian Website International and Multilingual
+
+To take a Russian website international and multilingual, treat readers in Russia and readers elsewhere as separate audiences, then decide on languages, search engines and whether you can sell, country by country (all details below are as of November 2026).
+
+1. **Choose the countries where your readers live.** Unicode's locale data (CLDR) estimates that 72% of people in Kazakhstan, 36% in Kyrgyzstan and 6% in Germany can read and write Russian.
+2. **Offer the local language too.** Consider adding Kazakh for Kazakhstan and Uzbek for Uzbekistan. Ukrainian is a separate language from Russian.
+3. **Check search engine share outside Russia.** According to StatCounter's October 2026 data, Google's share is 68.25% in Kazakhstan (Yandex has 29.61%), 83.3% in Kyrgyzstan and 88.47% in Germany.
+4. **Put hreflang in your HTML.** Use `ru` for a generic Russian version and `kk` for Kazakh. Yandex no longer supports specifying language versions in a sitemap.
+5. **Don't switch languages automatically.** Google advises against redirecting visitors based on what you think their language is, and suggests linking to the other language versions instead.
+6. **Choose payments, currency and social media by country.** The payment methods, currencies and social platforms people use differ from one country to the next.
+7. **Check the rules on Russian citizens' personal data.** With some exceptions, Russian law doesn't allow it to be recorded or stored in databases outside Russia when it is collected. Companies based abroad may be covered too.
+8. **Check export controls and shipping to Russia.** If you export from Japan, goods listed in Appended Table 2-3 of the Export Trade Control Order need approval from the Minister of Economy, Trade and Industry, with some exceptions. Japan Post's country page lists letter-post items, parcels and EMS to Russia as not accepted.
+
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, counts Germany among its main supported countries, but not Russia, Kazakhstan or Kyrgyzstan. It supports US dollars, euros and Japanese yen.
+
+## FAQ
+
+**Q. Is Russian alone enough for a website aimed at Kazakhstan?**
+
+A. You can start with Russian alone, but adding a Kazakh version is the safer choice. Under the constitution in force as of November 2026, Russian is officially used along with Kazakh in state organizations and local self-government bodies. If you add a Kazakh version, set hreflang to `ru-KZ` for your Russian pages for Kazakhstan and `kk` for the Kazakh ones.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Russian Website
@@ -204,5 +225,22 @@ author_bio: Expert team for global business
   </li>
 </ul>
 <p>
-  Yandex's distinct SEO requirements, Russia's 152-FZ data localization law, and the Telegram/VK-centered social ecosystem make Russian-language websites significantly more complex than simply translating content. Leap handles the Cyrillic configuration and localization infrastructure — so your Russian website is correctly set up from the start.
+  Yandex's distinct SEO requirements, Russia's 152-FZ data localization law, and the Telegram/VK-centered social ecosystem make Russian-language websites significantly more complex than simply translating content.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Indexing localized pages - Yandex Webmaster](https://yandex.com/support/webmaster/en/yandex-indexing/locale-pages.html)
+- [Territory-Language Information - Unicode CLDR](https://www.unicode.org/cldr/charts/49/supplemental/territory_language_information.html)
+- [Search Engine Market Share Kazakhstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kazakhstan)
+- [Search Engine Market Share Kyrgyzstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kyrgyzstan)
+- [Search Engine Market Share Germany - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/germany)
+- [The new Constitution of the Republic of Kazakhstan - Constitutional Court (gov.kz)](https://www.gov.kz/org/ksrk/press/news/details/1262585?lang=en)
+- [Федеральный закон N 152-ФЗ, Статья 18 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/)
+- [Федеральный закон N 152-ФЗ, Статья 1 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/d44bdb356e6a691d0c72fef05ed16f68af0af9eb/)
+- [輸出貿易管理令 - e-Gov法令検索](https://laws.e-gov.go.jp/law/324CO0000000378)
+- [国・地域別情報（ロシア） - 日本郵便](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=169)

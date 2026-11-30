@@ -49,7 +49,7 @@ author_bio: HP业务专家团队
   俄罗斯互联网环境受到严格的政府监管，与开放的西方互联网存在显著差异：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 俄罗斯市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">俄罗斯市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 仅依赖 Google Analytics —— Yandex.Metrika 在俄罗斯是更重要的流量分析工具，许多 Yandex SEO 功能依赖 Metrika 数据</li>
     <li style="margin-bottom:8px;">· 西里尔字体未加载 —— 浏览器回退到操作系统默认字体，排版不可控</li>
@@ -118,10 +118,10 @@ author_bio: HP业务专家团队
   俄罗斯设计审美呈现出独特的双重性 —— 既有来自苏联时期视觉文化的影响，也有现代数字品牌的全球化趋势：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔵 <strong>深蓝与海军蓝：</strong>信任、专业和机构公信力的核心色，在俄罗斯银行、政府和 B2B 服务中主导。Sberbank 的绿色是知名例外，但蓝色系依然是俄罗斯金融服务的整体色调基调。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>在俄罗斯历史文化中具有深厚联想（苏联国旗、克里姆林宫），在商业品牌中也常用于紧迫感和 CTA。需注意：红色在俄罗斯有强烈的政治文化背景，不宜在无意中触发这类联想。</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色与深色系：</strong>在俄罗斯奢侈品牌、科技公司和 B2B SaaS 中广泛使用，传递精致感和技术专业性。</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色（Sberbank 效应）：</strong>Sberbank 的强势品牌色使绿色在俄罗斯金融领域有独特联想，在其他品类中绿色代表自然和增长。</li>
+  <li style="margin-bottom: 12px;"><strong>深蓝与海军蓝：</strong>信任、专业和机构公信力的核心色，在俄罗斯银行、政府和 B2B 服务中主导。Sberbank 的绿色是知名例外，但蓝色系依然是俄罗斯金融服务的整体色调基调。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>在俄罗斯历史文化中具有深厚联想（苏联国旗、克里姆林宫），在商业品牌中也常用于紧迫感和 CTA。需注意：红色在俄罗斯有强烈的政治文化背景，不宜在无意中触发这类联想。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色与深色系：</strong>在俄罗斯奢侈品牌、科技公司和 B2B SaaS 中广泛使用，传递精致感和技术专业性。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色（Sberbank 效应）：</strong>Sberbank 的强势品牌色使绿色在俄罗斯金融领域有独特联想，在其他品类中绿色代表自然和增长。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -179,6 +179,27 @@ author_bio: HP业务专家团队
   <li><strong>Yandex.Maps vs Google Maps：</strong>Yandex 地图在俄罗斯的精度和覆盖率优于 Google Maps，在落地页嵌入地图时，优先考虑 Yandex 地图。</li>
 </ul>
 
+## 俄语网站如何面向海外并实现多语言
+
+要让俄语网站面向海外并实现多语言，应把俄罗斯国内与境外的读者分开考虑，按国家确定语言、搜索引擎以及能否销售（以下内容截至2026年11月）。
+
+1. **选定读者所在的国家**：根据CLDR（Unicode的地区数据）的估算，具备俄语读写能力的人口比例，哈萨克斯坦为72%，吉尔吉斯斯坦为36%，德国为6%。
+2. **同时准备当地语言版本**：面向哈萨克斯坦可考虑增加哈萨克语，面向乌兹别克斯坦可考虑增加乌兹别克语。乌克兰语是不同于俄语的另一种语言。
+3. **在俄罗斯境外要确认各搜索引擎的份额**：StatCounter 2026年10月的数据显示，Google的份额在哈萨克斯坦为68.25%（Yandex为29.61%），吉尔吉斯斯坦为83.3%，德国为88.47%。
+4. **将hreflang写在HTML中**：通用俄语版用`ru`，哈萨克语版用`kk`。Yandex已不再支持通过站点地图指定语言版本。
+5. **不要自动切换语言**：Google建议避免根据推测的语言自动重定向，而是放置指向其他语言版本的链接。
+6. **按国家选择支付方式、货币和社交媒体**：各国常用的支付方式、货币和社交媒体各不相同。
+7. **确认俄罗斯公民个人数据的规定**：根据俄罗斯法律，除部分例外情形外，收集时不得使用境外数据库进行记录和存储。境外企业也可能适用。
+8. **确认对俄出口管制与配送**：如从日本出口，日本《出口贸易管理令》附表第二之三所列货物，除部分例外情形外，须经日本经济产业大臣批准。日本邮政的国别页面显示，寄往俄罗斯的普通函件、包裹和EMS均为“不可寄送”。
+
+连获客都能交给AI的跨境电商工具Leap的主要支持国家包含德国，但不包含俄罗斯、哈萨克斯坦和吉尔吉斯斯坦。支持的货币为美元、欧元和日元。
+
+## 常见问题（FAQ）
+
+**Q. 面向哈萨克斯坦的网站，只有俄语版就够了吗？**
+
+A. 可以先只用俄语版起步，但同时准备哈萨克语版更稳妥。根据截至2026年11月的现行宪法，俄语在国家机关和地方自治机关中与哈萨克语一同正式使用。制作哈萨克语版时，请将面向哈萨克斯坦的俄语版的hreflang设为`ru-KZ`，哈萨克语版设为`kk`。
+
 ## 5. 总结
 
 ### 打造成功的俄语网站检查清单
@@ -210,5 +231,22 @@ author_bio: HP业务专家团队
   </li>
 </ul>
 <p>
-  俄罗斯市场的 Yandex SEO 专项工作、152-FZ 数据本地化合规和西里尔字体管理，构成了一套独特的技术挑战组合。Leap 处理本地化基础设施，让你专注于内容质量和在俄语市场建立可信度。
+  俄罗斯市场的 Yandex SEO 专项工作、152-FZ 数据本地化合规和西里尔字体管理，构成了一套独特的技术挑战组合。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Indexing localized pages - Yandex Webmaster](https://yandex.com/support/webmaster/en/yandex-indexing/locale-pages.html)
+- [Territory-Language Information - Unicode CLDR](https://www.unicode.org/cldr/charts/49/supplemental/territory_language_information.html)
+- [Search Engine Market Share Kazakhstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kazakhstan)
+- [Search Engine Market Share Kyrgyzstan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/kyrgyzstan)
+- [Search Engine Market Share Germany - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/germany)
+- [The new Constitution of the Republic of Kazakhstan - Constitutional Court (gov.kz)](https://www.gov.kz/org/ksrk/press/news/details/1262585?lang=en)
+- [Федеральный закон N 152-ФЗ, Статья 18 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/)
+- [Федеральный закон N 152-ФЗ, Статья 1 - КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_61801/d44bdb356e6a691d0c72fef05ed16f68af0af9eb/)
+- [輸出貿易管理令 - e-Gov法令検索](https://laws.e-gov.go.jp/law/324CO0000000378)
+- [国・地域別情報（ロシア） - 日本郵便](https://www.post.japanpost.jp/cgi-kokusai/country.php?cid=169)

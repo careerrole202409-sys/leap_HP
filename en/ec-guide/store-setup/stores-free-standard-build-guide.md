@@ -43,7 +43,31 @@ The ease of building by simply picking a template is one of STORES's biggest str
 
 Taken together, building on STORES suits a "launch quickly and cheaply with a template, then adjust from there" approach. A practical way forward is to actually lay out some products, get a feel for how you want to run the shop, and then consider upgrading once you hit a point where you need Standard-only features — a custom domain, or POS integration if you run a physical location. Understanding the design-flexibility limits going in, and weighing them against the benefit of getting something live quickly, is what determines whether STORES is the right fit for you.
 
-Building the store itself is only preparation for starting the business. After laying out your template and products, the real work is growing sales from there — which takes an acquisition mindset you can't skip. Leap's AI E-Commerce Agent is built around the idea of supporting everything from building your store through running it and driving acquisition through conversation with AI, with an eye toward the challenges that come after the build.
+Building the store itself is only preparation for starting the business. After laying out your template and products, the real work is growing sales from there — which takes an acquisition mindset you can't skip. With Leap, a cross-border ecommerce tool that lets AI handle marketing too, you can build your site, run it, and attract customers through conversation with AI.
+
+## How to Sell Internationally with STORES
+
+To sell overseas with a STORES online store, use the Overseas Sales Integration (海外販売連携) to connect it to WorldShopping BIZ (WSB), a proxy purchasing service. It is available even on the Free plan, WSB charges no setup or monthly fee, and you can sell to 228 countries and regions (details below are as of November 2026).
+
+| Item | What you get on the Free plan |
+|---|---|
+| Shop language | Turn on "English support" (英語対応) and the shop switches to English labels |
+| Cart and checkout | WSB covers English, Traditional Chinese, Simplified Chinese, Korean, and Japanese |
+| Prices and payment methods | WSB shows prices in US dollars (alongside yen) and accepts major credit cards, PayPal, and more |
+| Shipping | You ship to a designated warehouse in Japan; WSB packs orders for overseas delivery and arranges international shipping |
+| Buyer support | WSB handles inquiries and fraudulent payment prevention |
+
+Here is how to get started:
+
+1. Apply through the WSB application form and receive your token, a string used for the connection (allow up to five business days)
+2. Paste the token into the Overseas Sales Integration settings page in your STORES online store dashboard and save it
+3. Tell WSB that setup is complete and confirm that everything works
+
+WSB does not translate your whole site, and the official STORES feature list does not say how much "English support" covers, so add English to your product names and descriptions. Items prohibited in international mail, made-to-order items, subscription products, downloads, and some other items cannot be handled, so set them as excluded. Returns and cancellations follow your shop's own terms. A custom domain and hiding the STORES logo are Standard plan features.
+
+Overseas buyers pay a proxy purchasing fee of 10% of the product price plus domestic shipping, along with domestic shipping, international shipping, and a ¥500 overseas delivery fee. Customs duties are also generally paid by the buyer.
+
+If you want your whole shop to be multilingual and multi-currency and to attract overseas customers as well, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is another option.
 
 ## FAQ
 
@@ -59,16 +83,28 @@ A. Without a custom domain, your shop is published under STORES's standard domai
 
 A. If you're after an elaborate custom design that goes beyond a template's framework, you may run into real constraints. On the other hand, being able to publish a polished-looking shop quickly with no design expertise required is a major advantage if speed matters more to you than design flexibility.
 
+**Q. Can I start selling overseas on the free STORES plan?**
+
+A. Yes. The Overseas Sales Integration for STORES online stores is available on the Free plan too. For STORES users, the connected WorldShopping BIZ service has no setup fee, monthly fee, or sales commission. STORES's own charges still apply, and the Free plan's payment fee starts at 5.5% (as of November 2026; from December 1, 2026, ¥40 is added per order).
+
 ## Summary and Key Takeaway
 
 The answer to "how far can you build on STORES for free" comes down to this: getting your shop published is something you can do almost entirely on the Free plan. Features that matter once you're serious about the business, like a custom domain, are reserved for the Standard plan. Understanding the design-flexibility tradeoff upfront, and deciding whether the ease of getting started outweighs it, is what determines whether STORES is the right choice for you. Building the store is only the starting line — what you do with running and growing it afterward is what actually determines success.
 
 For more on this, see our guide to the basics of how STORES works.
 
-[Leap E-Commerce Guide Blog](https://www.leap.site/en/blog)  
-[Request a Demo or Consultation](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
 - [STORES Online Store Features - STORES official](https://stores.fun/ec)
 - [STORES Pricing Plans - STORES official](https://stores.fun/pricing)
+- [STORES Launches Overseas Sales Integration - PR TIMES (in Japanese)](https://prtimes.jp/main/html/rd/p/000000277.000031375.html)
+- [How to Apply and Fees for STORES Users - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/19bc9760ff328015a76ff51d7273275b)
+- [Is the Whole Store Translated? - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff32813fa732d7a180e77121)
+- [Products and Services That Cannot Be Handled - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/19ac9760ff3280229387c2a5d107150f)
+- [Feature List - STORES Online Store (in Japanese)](https://stores.fun/ec/functions)
+- [Online Store Pricing Plans - STORES (in Japanese)](https://stores.fun/ec/pricing)
+- [Pricing - WorldShopping BIZ (in Japanese)](https://www.worldshopping.biz/price/)
+- [Who Pays Customs Duties and How - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff3281f594a7d32221871a39)
+- [Returns and Cancellations - WorldShopping BIZ FAQ (in Japanese)](https://faq.worldshopping.biz/199c9760ff3281b78ba7e0ea97a68d1a)

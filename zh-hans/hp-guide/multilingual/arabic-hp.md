@@ -53,7 +53,7 @@ author_bio: HP业务专家团队
   <li><strong>阿拉伯语 + 数字的混排：</strong>包含嵌入英文单词或数字的阿拉伯文会使用 Unicode 双向算法。需充分测试混排字符串 —— 它可能产生意外的显示效果。</li>
 </ul>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 最常见的 RTL 错误</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">最常见的 RTL 错误</p>
   <p style="margin:0;">只在 CSS 中添加 <code>direction: rtl</code>，而不在 HTML 元素上设置 <code>dir="rtl"</code>，也没有对布局组件进行全面审查。这会产生"半 RTL"页面 —— 部分元素是 RTL，但布局结构仍是 LTR，造成破碎的视觉体验。</p>
 </div>
 
@@ -116,10 +116,10 @@ author_bio: HP业务专家团队
   阿拉伯文化的色彩寓意融合了伊斯兰传统、地区差异和现代设计趋势：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>伊斯兰文化中最重要的颜色 —— 与天堂、先知及宗教纯洁性相关联。出现在沙特、巴基斯坦、利比亚等多国国旗中，在整个阿拉伯世界具有强烈的正面含义。在金融、健康和专业服务品类中是建立信任的最自然选择。</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>黑色与金色：</strong>高端奢侈组合，在海湾市场奢侈品消费旺盛的背景下广泛应用，传达专属感和卓越品质。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>信任、科技与企业公信力 —— 与西方市场相似，在海湾地区政府和金融机构品牌中大量使用。</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>红色：</strong>在正式商业场景中应谨慎使用。虽无负面含义，但在部分阿拉伯专业语境中，红色的正面联想不如在中国或拉丁美洲市场强烈。作为促销重点强调色效果良好。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>伊斯兰文化中最重要的颜色 —— 与天堂、先知及宗教纯洁性相关联。出现在沙特、巴基斯坦、利比亚等多国国旗中，在整个阿拉伯世界具有强烈的正面含义。在金融、健康和专业服务品类中是建立信任的最自然选择。</li>
+  <li style="margin-bottom: 12px;"><strong>黑色与金色：</strong>高端奢侈组合，在海湾市场奢侈品消费旺盛的背景下广泛应用，传达专属感和卓越品质。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>信任、科技与企业公信力 —— 与西方市场相似，在海湾地区政府和金融机构品牌中大量使用。</li>
+  <li style="margin-bottom: 12px;"><strong>红色：</strong>在正式商业场景中应谨慎使用。虽无负面含义，但在部分阿拉伯专业语境中，红色的正面联想不如在中国或拉丁美洲市场强烈。作为促销重点强调色效果良好。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -178,36 +178,67 @@ author_bio: HP业务专家团队
   <li><strong>点触目标尺寸：</strong>最小 44×44px，WhatsApp 和拨打电话按钮应保持大尺寸、持续可见的浮动形式。</li>
 </ul>
 
+## 如何让阿拉伯语网站面向海外并支持多语言
+
+要让阿拉伯语网站面向海外并支持多语言，应为每种语言设置单独的网址，让从右到左和从左到右书写的语言共用同一套CSS，并按国家确定数字写法（截至2026年11月）。
+
+1. **为每种语言设置单独的网址：** Google建议为每个语言版本使用不同的网址，并用hreflang（向搜索引擎说明各语言、各地区页面的标注）加以说明。避免根据推测的语言自动重定向，应放置指向其他语言版本的链接。
+2. **共用一套CSS：** W3C（制定网页技术标准的组织）建议用HTML的 `dir` 属性而不是CSS来指定文字方向，边距和对齐则用 `start`、`end` 代替左右。这样即使文字方向改变，也不必改写CSS。
+3. **包裹混排文字：** 阿拉伯语句子中夹有英文品牌名、型号或网址时，显示顺序可能错乱。由程序插入的文字，应放在 `<bdi>` 或带有 `dir="auto"` 的元素中。
+4. **按国家确定数字写法：** 我们用Node.js 24的 `Intl.NumberFormat` 对1234进行了实测，`ar-SA`（沙特阿拉伯）和 `ar-EG`（埃及）显示为“١٬٢٣٤”，`ar-AE`（阿联酋）则显示为“1,234”。各国的默认写法不同，应根据目标国家确定，并在全站保持一致。
+5. **语言切换不用国旗：** 国旗代表的是国家，而不是语言，而且很多国家使用同一种语言。应直接写明该语言自身的名称，例如“العربية”。
+
+如果希望把多语言网站的搭建和海外获客一并推进，连获客都能交给AI的跨境电商工具Leap是选择之一。不过，Leap的电商功能所支持的22个主要国家和地区中不包括阿拉伯国家。
+
+## 常见问题（FAQ）
+
+**Q. 面向阿拉伯语市场销售商品时，需要按国家分别制作页面吗？**
+
+A. 如果价格、配送或销售条件因国家而异，就应分开制作；如果相同，先从一个不指定国家的阿拉伯语页面（hreflang为 `ar`）开始更为现实。按国家拆分时，应按“语言-国家”的顺序标注，例如 `ar-SA`（沙特阿拉伯）、`ar-AE`（阿联酋），并让各页面互相引用。Google还建议为无法确定所在地区的用户准备一个不指定国家的 `ar` 页面。开始销售之前，还请确认所用的电商工具是否支持向该国销售。
+
 ## 5. 总结
 
 ### 打造成功的阿拉伯语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在 <code>&lt;html&gt;</code> 元素上设置了 <code>dir="rtl"</code>，并在整个布局中使用了 CSS 逻辑属性？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否审查了所有方向性图标、滑块和导航组件，确认它们已针对 RTL 正确镜像？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否使用了阿拉伯语优化字体（Cairo、Tajawal 或 Noto Sans Arabic），并设置了合适的行高（1.8–2.0）？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否以醒目方式展示了 WhatsApp Business 按钮作为主要联系 CTA？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已对内容进行了符合目标市场的文化与宗教敏感性审查？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在移动端完整测试了整个页面 —— 包括 RTL 模式下的表单和交互元素？</span>
   </li>
 </ul>
 <p>
-  RTL 布局是本地化工作中技术挑战最大的环节之一 —— 它需要重新审视整个代码库中的所有布局假设。Leap 自动处理 RTL 配置，让你的阿拉伯语网站从第一天起就正确显示，无需手动调整 CSS。
+  RTL 布局是本地化工作中技术挑战最大的环节之一 —— 它需要重新审视整个代码库中的所有布局假设。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [Arabic & Persian Layout Requirements - W3C](https://www.w3.org/TR/alreq/)
+- [cldr-numbers-full - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)

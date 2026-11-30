@@ -45,7 +45,7 @@ author_bio: Expert team for global business
   The <strong>Great Firewall of China</strong> is the single biggest technical barrier for foreign businesses. Many services that are standard elsewhere are blocked or severely throttled in mainland China:
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ Blocked or unreliable in mainland China</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Blocked or unreliable in mainland China</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· Google (Search, Analytics, Fonts, Maps, Tag Manager)</li>
     <li style="margin-bottom:8px;">· Facebook, Instagram, Twitter/X, YouTube</li>
@@ -120,10 +120,10 @@ author_bio: Expert team for global business
   Color symbolism in Chinese culture is distinct and carries strong connotations that should inform your design choices:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🔴 <strong>Red (红色):</strong> The most auspicious color in Chinese culture — associated with luck, celebration, prosperity, and happiness. Widely used for CTAs, promotional banners, and brand elements. The instinctive choice for "positive" actions.</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>Gold / Yellow (金色):</strong> Represents wealth, status, and imperial prestige. Frequently paired with red for a premium, celebratory feel — especially in luxury and gifting contexts.</li>
-  <li style="margin-bottom: 12px;">⚪ <strong>White (白色):</strong> Associated with mourning and funerals in traditional Chinese culture. Use carefully — all-white packaging or dominant white branding can trigger negative associations in some demographics.</li>
-  <li style="margin-bottom: 12px;">🟢 <strong>Green (绿色):</strong> Mostly positive (nature, health, growth), but "wearing a green hat" (戴绿帽) is a colloquial phrase for infidelity — avoid green hats in imagery.</li>
+  <li style="margin-bottom: 12px;"><strong>Red (红色):</strong> The most auspicious color in Chinese culture — associated with luck, celebration, prosperity, and happiness. Widely used for CTAs, promotional banners, and brand elements. The instinctive choice for "positive" actions.</li>
+  <li style="margin-bottom: 12px;"><strong>Gold / Yellow (金色):</strong> Represents wealth, status, and imperial prestige. Frequently paired with red for a premium, celebratory feel — especially in luxury and gifting contexts.</li>
+  <li style="margin-bottom: 12px;"><strong>White (白色):</strong> Associated with mourning and funerals in traditional Chinese culture. Use carefully — all-white packaging or dominant white branding can trigger negative associations in some demographics.</li>
+  <li style="margin-bottom: 12px;"><strong>Green (绿色):</strong> Mostly positive (nature, health, growth), but "wearing a green hat" (戴绿帽) is a colloquial phrase for infidelity — avoid green hats in imagery.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -188,36 +188,67 @@ author_bio: Expert team for global business
   <li><strong>Tap targets:</strong> Minimum 44×44px, same as global best practice.</li>
 </ul>
 
+## How to Take a Chinese Website International and Multilingual
+
+To take a Chinese website international, give Simplified and Traditional Chinese their own URLs, then split further only for countries or regions where wording, prices, or sales terms differ (as of November 2026).
+
+1. **Separate Simplified and Traditional URLs and declare them with hreflang:** In hreflang, the annotation that tells Google about language versions, you can use `zh-Hans` for Simplified Chinese and `zh-Hant` for Traditional Chinese. The versions must also reference each other.
+2. **Use region codes when you split by country or region:** For Taiwan, `zh-TW` is understood as Traditional Chinese. For Simplified Chinese readers in the United States, use `zh-Hans-US`. If several countries, such as Singapore and Malaysia, share the same Simplified pages, `zh-Hans` without a country code is enough.
+3. **Check wording differences between Taiwan and Hong Kong:** Both use Traditional Chinese, but in Node.js 24's region names, "Italy" is 義大利 for Taiwan and 意大利 for Hong Kong. Don't stop at converting Simplified characters. Have someone from your target region review the text.
+4. **Add currency codes to prices:** In Node.js 24's default formatting, Taiwan dollars in `zh-TW` appeared as "$1,280.00" and renminbi in `zh-CN` as "¥1,280.00", both easy to mistake for US dollars or Japanese yen. Writing "TWD 1,280.00" makes the currency clear.
+5. **Label switcher links 简体中文 and 繁體中文:** Write each link in the language it leads to. Flags represent countries rather than languages, so they don't suit links to translated pages.
+
+One way to handle site building and overseas marketing together is Leap, a cross-border ecommerce tool that lets AI handle marketing too. Leap's store features support mainland China, Taiwan, Hong Kong, Singapore, and Malaysia, but its currencies are limited to US dollars, euros, and Japanese yen, so Taiwan dollars and renminbi are not supported.
+
+## FAQ
+
+**Q. When selling internationally in Chinese, should I build Simplified or Traditional pages first?**
+
+A. Let your first market decide: start with Simplified for mainland China, Singapore, and Malaysia, or Traditional for Taiwan and Hong Kong. How you plan to attract visitors matters as well. Google is permanently blocked in mainland China, so you can't expect much traffic from it there. By contrast, Statcounter's October 2026 figures put Google's share of the search engine market at 80.02% in Taiwan and 89.59% in Hong Kong. If you want to test the waters while attracting visitors through Google, starting with a Traditional Chinese version is an option.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Chinese Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you chosen Simplified (mainland/Singapore) or Traditional (Taiwan/HK) Chinese, and set the correct <code>lang</code> attribute?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you removed all Google dependencies (Fonts, Analytics, Maps) for mainland China compatibility?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>If targeting mainland China, have you obtained an ICP filing and hosted on a mainland server?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set up a WeChat Official Account and displayed your QR code on the site?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Does the site render correctly in WeChat's in-app browser?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you verified your site with Baidu Webmaster Tools and submitted a sitemap?</span>
   </li>
 </ul>
 <p>
-  Chinese-market website setup is one of the most technically demanding localization projects. Leap handles the infrastructure and localization decisions automatically — so you can focus on the business, not the configuration.
+  Chinese-market website setup is one of the most technically demanding localization projects.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Requirements for Chinese Text Layout - W3C](https://www.w3.org/TR/clreq/)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)
+- [Safety and security: China travel advice - GOV.UK](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
+- [Search Engine Market Share in Taiwan - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/taiwan)
+- [Search Engine Market Share in Hong Kong - Statcounter](https://gs.statcounter.com/search-engine-market-share/all/hong-kong)

@@ -74,7 +74,7 @@ This is the section that most guides skip over or treat too briefly. Shopify ope
 ### Absolutely Prohibited Products (Key Categories)
 
 **Adult and sexually explicit content**
-Adult content and products are prohibited under Shopify's core Terms of Service. Age verification measures do not make these permissible — the platform's policy prohibits them outright.
+Pornography and other adult content and services are on the prohibited business list of Stripe, which processes Shopify Payments transactions in Japan, so they cannot use Shopify Payments (as of November 2026).
 
 **Counterfeit and replica goods**
 Selling products that infringe on trademarks or copyrights is both a policy violation and a legal risk. Shopify has the authority to remove infringing products immediately upon receiving a valid infringement report.
@@ -100,7 +100,7 @@ Standard supplements can often be listed without issue, but products that make m
 Some regulatory relaxation around CBD has been signaled since 2023, but selling CBD in Japan still requires careful navigation of the PMD Act and local regulations. Confirm with Shopify before proceeding.
 
 **High-risk business categories**
-Shopify designates certain business types as "high-risk," including some that appear benign on the surface. Fortune-telling services, travel agencies, delivery and logistics brokerage, and mobile device sales are among the categories that fall into this classification. If your business model resembles any of these, contact Shopify support for confirmation before launching.
+Shopify designates certain business types as "high-risk," including some that appear benign on the surface. Fortune-telling services (a prohibited business for Shopify Payments in Japan as of November 2026), travel agencies, delivery and logistics brokerage, and mobile device sales are among the categories that fall into this classification. If your business model resembles any of these, contact Shopify support for confirmation before launching.
 
 ### What Happens If You Violate the Terms
 
@@ -127,19 +127,45 @@ American sustainable shoe brand Allbirds entered into an exclusive distribution 
 
 Sundrug, one of Japan's major national drugstore chains, has integrated its Shopify online store with its physical POS and membership data, implementing a unified commerce model. Its approach — delivering a consistent customer experience across online and offline touchpoints — while carefully managing compliance for health-adjacent product categories, offers a useful reference for operators working in regulated product spaces.
 
-## FAQ: Common Questions About What to Sell on Shopify
+## Choosing Products to Sell Internationally on Shopify
 
-### Q1. Can I sell food and beverages on Shopify?
+When you also sell overseas on Shopify, choose products by checking two things on top of Shopify's policies: whether the item can be shipped abroad, and whether it can be imported into the destination country (all details below are as of November 2026).
+
+Japan Post does not accept items such as the following for international mail:
+
+| Category | Cannot be sent to any country | Cannot be sent to some countries |
+|---|---|---|
+| Cosmetics | Perfume, nail polish, and sunscreen or hair tonic with more than 24% alcohol | Check by country |
+| Alcohol and food | Alcoholic beverages over 24% alcohol | Alcohol, meat, vegetables, and fruit. Where beef is prohibited, also items such as cup noodles, curry, and bouillon |
+| Electronics | Power banks, e-cigarettes | Devices with lithium batteries installed (accepted only if they meet certain conditions, and only for some countries and regions) |
+
+In Shopify, work through these steps in order:
+
+1. **Narrow down your countries and products**: A product that sells in Japan will not necessarily sell overseas. Starting with places such as countries that send a lot of traffic to your site, research demand, shipping costs, and regulations.
+2. **Check export and import rules**: Look up each country's prohibited items and local import regulations. Rules can be strict for categories such as food and cosmetics. For items such as antiques, also check whether an export permit is needed. What you can ship also varies by carrier.
+3. **Exclude products you won't sell there**: In the Shopify admin, go to Markets > Catalogs, create a catalog, select the products, and click Exclude from catalog. Set the status to Active, assign the catalog to the market, and save.
+4. **Add HS codes and countries of origin**: These are used to calculate duties and import taxes. Show these costs before purchase to help avoid refused deliveries.
+5. **Check what customers will see**: On the Products page, use View as to confirm that excluded products are marked Unpublished.
+
+If you want to take on overseas marketing too, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is another option. You can set the countries where each product is sold, and it stays hidden everywhere else.
+
+## FAQ
+
+**Q. Can I sell food and beverages on Shopify?**
 
 A. General food and beverage products are permitted on Shopify. Alcoholic beverages, however, require a liquor sales license under Japanese law, and Shopify Payments has separate requirements for this category that you'll need to confirm. Functional foods and health supplements that make medicinal claims may be classified as quasi-pharmaceutical products and fall under Shopify Payments restrictions. Don't assume "it's edible, so it's fine" — for anything in the health food or supplement space, review the full text of the policy or contact Shopify support directly.
 
-### Q2. How do I sell digital content like PDFs or video courses?
+**Q. How do I sell digital content like PDFs or video courses?**
 
 A. Shopify supports digital product sales through apps like Digital Downloads, which automatically generate a download link for customers upon purchase. There are no inventory or shipping requirements, making the cost structure fundamentally different from physical goods. One important note: selling content that incorporates someone else's copyrighted material without authorization constitutes infringement. Only sell content you've created yourself or for which you hold valid licenses.
 
-### Q3. Can I sell fortune-telling or consultation services on Shopify?
+**Q. Can I sell fortune-telling or consultation services on Shopify?**
 
-A. Fortune-telling and similar services are classified under Shopify's "high-risk business" categories, which restricts their eligibility for Shopify Payments. Consulting services booked through Shopify's scheduling features, or the sale of structured courses, may be permissible — but fortune-telling and psychological counseling services specifically face limited payment options. One workaround is to pair Shopify with an external payment provider like Stripe, but we strongly recommend confirming with Shopify before building out your store around these categories.
+A. Fortune-telling is on the Japan-specific prohibited business list of Stripe, which processes Shopify Payments transactions in Japan, so it cannot use Shopify Payments (as of November 2026). Consulting services booked through Shopify's scheduling features, or the sale of structured courses, may be permissible — but fortune-telling and psychological counseling services specifically face limited payment options. Using Stripe directly is not a workaround, because the same prohibition applies. If you are considering another external payment provider, we strongly recommend confirming with both the provider and Shopify first.
+
+**Q. Can I use Shopify Markets to keep a product from being sold in a specific country?**
+
+A. Yes. Assign the market a catalog that excludes the product. By default, all of your products are available in every market. It will no longer appear in your online store's product listings or search results for that market. Note that catalogs from parent markets and submarkets of the same type are combined, and customers can buy products from both, so exclude the product from both catalogs. Draft orders are also an exception: you can add any product to one regardless of market restrictions (as of November 2026).
 
 ## Conclusion: Product Selection Starts With Understanding the Rules
 
@@ -149,16 +175,25 @@ Choosing the right products means evaluating three things simultaneously: whethe
 
 Building a cross-border perspective into your product strategy from early on is also worth prioritizing. International demand for Japanese products remains strong, particularly in apparel, cosmetics, lifestyle goods, and food, where Asian and Western markets offer real expansion potential.
 
-Leap provides end-to-end support for cross-border e-commerce expansion using Shopify — from multilingual storefront builds to international web marketing. If you're exploring overseas expansion with a Shopify-powered store, browse our related guides below.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
-* [Shopify Blog: What to Sell Online — Finding Profitable Products](https://www.shopify.com/blog/what-to-sell-online)
 * [Shopify Blog: Best Dropshipping Products to Sell](https://www.shopify.com/blog/best-dropshipping-products)
 * [Shopify Blog: Trending Products to Sell](https://www.shopify.com/blog/trending-products)
-* [Shopify Blog: Shopify Success Stories](https://www.shopify.com/blog/shopify-success-stories)
 * [Shopify Help Center: Prohibited Products on Shop](https://help.shopify.com/en/manual/online-sales-channels/shop/eligibility/prohibited-products)
 * [Shopify Help Center: Resolving Terms of Service Violations](https://help.shopify.com/en/manual/compliance/legal/terms-violations)
 * [Shopify Help Center: Ensuring Your Store Complies With Shopify's Policies](https://help.shopify.com/en/manual/your-account/legal)
 * [Shopify Payments Terms of Service](https://www.shopify.com/legal/terms-payments)
 * [GO RIDE: Prohibited Items on Shopify Explained](https://goriderep.com/en/blogs/news/prohibited-goods-shopify)
+* [Items That Cannot Be Sent by International Mail - Japan Post (in Japanese)](https://www.post.japanpost.jp/service/send/oversea/attention/restriction/)
+* [Creating Catalogs for Markets - Shopify Help Center](https://help.shopify.com/en/manual/markets/customizations/catalogs)
+* [Setting Up Duty and Import Tax Collection at Checkout - Shopify Help Center](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties)
+* [What Is Cross-Border Ecommerce? - Shopify (in Japanese)](https://www.shopify.com/jp/blog/what-is-ekkyoec)
+* [Cross-Border Ecommerce Challenges and How to Overcome Them - JETRO (in Japanese)](https://www.jetro.go.jp/biz/areareports/2025/c13613e3ff11e482.html)
+* [Payment Processors for Shopify Payments - Shopify](https://www.shopify.com/legal/processor-list)
+* [Prohibited and Restricted Businesses - Stripe (Japan, in Japanese)](https://stripe.com/jp/legal/restricted-businesses)
+* [Beyond Selling: How to Use Cross-Border Ecommerce - JETRO (in Japanese)](https://www.jetro.go.jp/biz/areareports/2026/8c39a2db23c31a25.html)
+* [What to Know About Customs Duties When Starting Cross-Border Ecommerce - J-Net21 (in Japanese)](https://j-net21.smrj.go.jp/qa/development/Q1441.html)
+* [Prohibited vs. Restricted Items in International Shipping (2026) - DHL (in Japanese)](https://www.dhl.com/discover/ja-jp/logistics-advice/import-export-advice/restricted-items-shipping-guide)
+* [Global Ecommerce Strategy for Enterprises - Shopify (in Japanese)](https://www.shopify.com/jp/blog/global-commerce-b-ja)

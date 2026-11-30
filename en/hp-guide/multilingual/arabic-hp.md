@@ -53,7 +53,7 @@ author_bio: Expert team for global business
   <li><strong>Mixed content (Arabic + English/numbers):</strong> Arabic text that contains embedded English words or numerals uses the Unicode Bidirectional Algorithm. Test mixed-language strings thoroughly — they can produce unexpected display results.</li>
 </ul>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ The most common RTL mistake</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">The most common RTL mistake</p>
   <p style="margin:0;">Simply adding <code>direction: rtl</code> to CSS without using <code>dir="rtl"</code> on the HTML element, and without auditing layout components. This produces partially-mirrored pages where some elements are RTL but layout structure remains LTR — creating a broken visual experience.</p>
 </div>
 
@@ -117,10 +117,10 @@ author_bio: Expert team for global business
   Color symbolism in Arab culture blends Islamic tradition, regional variation, and modern design trends:
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>Green:</strong> The most significant color in Islamic culture — associated with paradise, the Prophet, and spiritual purity. Used in the flags of Saudi Arabia, Pakistan, Libya, and others. Strong positive connotations across the Arab world. Natural choice for trust, wellness, and financial services.</li>
-  <li style="margin-bottom: 12px;">⚫ <strong>Black and gold:</strong> A premium, luxury combination. Widely used for high-end brands targeting Gulf markets where luxury spending is significant. Conveys exclusivity and prestige.</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>Blue:</strong> Trust, technology, and corporate credibility — similar to its role in Western markets. Used across Gulf government and financial sector branding.</li>
-  <li style="margin-bottom: 12px;">🔴 <strong>Red:</strong> Use sparingly in formal business contexts — while not negative, red has a more cautious connotation in some professional Arab settings compared to Chinese or Latin American markets. Effective for promotional emphasis.</li>
+  <li style="margin-bottom: 12px;"><strong>Green:</strong> The most significant color in Islamic culture — associated with paradise, the Prophet, and spiritual purity. Used in the flags of Saudi Arabia, Pakistan, Libya, and others. Strong positive connotations across the Arab world. Natural choice for trust, wellness, and financial services.</li>
+  <li style="margin-bottom: 12px;"><strong>Black and gold:</strong> A premium, luxury combination. Widely used for high-end brands targeting Gulf markets where luxury spending is significant. Conveys exclusivity and prestige.</li>
+  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust, technology, and corporate credibility — similar to its role in Western markets. Used across Gulf government and financial sector branding.</li>
+  <li style="margin-bottom: 12px;"><strong>Red:</strong> Use sparingly in formal business contexts — while not negative, red has a more cautious connotation in some professional Arab settings compared to Chinese or Latin American markets. Effective for promotional emphasis.</li>
 </ul>
 
 ### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
@@ -179,36 +179,67 @@ author_bio: Expert team for global business
   <li><strong>Tap targets:</strong> Standard minimum 44×44px. WhatsApp and phone call buttons should be prominently visible with a persistent floating position.</li>
 </ul>
 
+## How to Take an Arabic Website International and Multilingual
+
+To take an Arabic website international, give each language its own URL, build the layout so right-to-left and left-to-right languages can share one stylesheet, and decide on numerals country by country (as of November 2026).
+
+1. **Give each language its own URL:** Google recommends using a different URL for each language version and connecting them with hreflang, the annotation that tells search engines which page serves which language or region. Avoid automatic redirects based on a guess at the visitor's language, and link to the other versions instead.
+2. **Share one stylesheet:** The W3C, the body that sets web standards, advises setting text direction with the HTML `dir` attribute rather than CSS, and using `start` and `end` instead of left and right for margins, padding, and alignment. When the direction changes, the CSS doesn't have to.
+3. **Wrap mixed text:** English brand names, part numbers, or URLs inside Arabic sentences can end up in the wrong order on screen. Wrap dynamically inserted text in `<bdi>` or in an element with `dir="auto"`.
+4. **Decide on numerals by country:** When we passed 1234 to `Intl.NumberFormat` in Node.js 24, `ar-SA` (Saudi Arabia) and `ar-EG` (Egypt) displayed "١٬٢٣٤", while `ar-AE` (UAE) displayed "1,234". Because the defaults differ by country, choose the style that suits your target market and use it consistently across the site.
+5. **Keep flags out of the language switcher:** Flags represent countries, not languages, and many countries share a language. Label the link with the language's own name, such as العربية.
+
+If you want site building and overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. Note that no Arab country is among the 22 major countries supported by Leap's store features.
+
+## FAQ
+
+**Q. If I sell products in Arabic-speaking markets, should I create separate pages for each country?**
+
+A. Split the pages if prices, shipping, or sales terms differ by country; if they don't, starting with a single Arabic page that targets no specific country (hreflang `ar`) is the practical choice. For country versions, put the language before the country, as in `ar-SA` (Saudi Arabia) or `ar-AE` (UAE), and make sure the pages reference each other. Google also recommends keeping a general `ar` page for users whose region can't be determined. Before you start selling, confirm that your ecommerce tool supports sales to that country.
+
 ## 5. Summary
 
 ### Checklist for Building a Successful Arabic Website
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you set <code>dir="rtl"</code> on the <code>&lt;html&gt;</code> element and used CSS logical properties throughout the layout?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you audited all directional icons, sliders, and navigation components to confirm they're correctly mirrored for RTL?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is an Arabic-optimized font (Cairo, Tajawal, or Noto Sans Arabic) applied with appropriate line-height (1.8–2.0)?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Is a WhatsApp Business button prominently displayed as the primary contact CTA?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you reviewed content for cultural and religious sensitivity appropriate to your target market?</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>Have you tested the full page — including forms and interactive elements — on mobile in RTL mode?</span>
   </li>
 </ul>
 <p>
-  RTL layout is one of the most technically demanding localization tasks — it requires rethinking layout assumptions made throughout your entire codebase. Leap handles RTL configuration automatically, so your Arabic site looks and behaves correctly from day one without manual CSS overrides.
+  RTL layout is one of the most technically demanding localization tasks — it requires rethinking layout assumptions made throughout your entire codebase.
 </p>
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
+## References
+
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
+- [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
+- [Arabic & Persian Layout Requirements - W3C](https://www.w3.org/TR/alreq/)
+- [cldr-numbers-full - Unicode CLDR (GitHub)](https://github.com/unicode-org/cldr-json/tree/main/cldr-json/cldr-numbers-full/main)
+- [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
+- [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)

@@ -43,7 +43,7 @@ author_bio: HP业务专家团队
   尼日利亚互联网基本开放，但有若干重要的技术和市场特征须了解：
 </p>
 <div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">❌ 尼日利亚市场常见技术问题</p>
+  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">尼日利亚市场常见技术问题</p>
   <ul style="list-style:none; padding:0; margin:0;">
     <li style="margin-bottom:8px;">· 未优化移动数据流量 —— 尼日利亚移动数据费用相对收入较高，页面过重会直接导致用户流失</li>
     <li style="margin-bottom:8px;">· 未集成 Paystack 或 Flutterwave —— 尼日利亚本地最主流的支付网关，不集成意味着放弃大量本地支付场景</li>
@@ -112,10 +112,10 @@ author_bio: HP业务专家团队
   尼日利亚视觉审美充满活力，受到非洲流行文化（Afropop、Nollywood）和快速发展的本土科技品牌的影响：
 </p>
 <ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;">🟢 <strong>绿色：</strong>尼日利亚国旗色，在本土品牌中广泛使用传递国家认同。Flutterwave 的橙绿、Paystack 的蓝绿代表了尼日利亚科技品牌对绿色的多元化诠释。</li>
-  <li style="margin-bottom: 12px;">🟠 <strong>橙色：</strong>活力、能量和行动感，在尼日利亚金融科技（Flutterwave、PiggyVest）和电商品牌中广泛使用，与非洲流行文化中的活力感高度契合。</li>
-  <li style="margin-bottom: 12px;">🔵 <strong>蓝色：</strong>专业和信任，在银行、保险和 B2B 服务中主导，GTBank（橙色+绿色）是有趣的反例，展示了尼日利亚金融品牌也欢迎大胆的颜色创新。</li>
-  <li style="margin-bottom: 12px;">🟡 <strong>金色与黄色：</strong>成功、繁荣和顶级定位，在尼日利亚奢侈品、房地产和高端服务品牌中广泛使用。</li>
+  <li style="margin-bottom: 12px;"><strong>绿色：</strong>尼日利亚国旗色，在本土品牌中广泛使用传递国家认同。Flutterwave 的橙绿、Paystack 的蓝绿代表了尼日利亚科技品牌对绿色的多元化诠释。</li>
+  <li style="margin-bottom: 12px;"><strong>橙色：</strong>活力、能量和行动感，在尼日利亚金融科技（Flutterwave、PiggyVest）和电商品牌中广泛使用，与非洲流行文化中的活力感高度契合。</li>
+  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>专业和信任，在银行、保险和 B2B 服务中主导，GTBank（橙色+绿色）是有趣的反例，展示了尼日利亚金融品牌也欢迎大胆的颜色创新。</li>
+  <li style="margin-bottom: 12px;"><strong>金色与黄色：</strong>成功、繁荣和顶级定位，在尼日利亚奢侈品、房地产和高端服务品牌中广泛使用。</li>
 </ul>
 
 ### 3-2. 推荐字体与字号：提升可读性的设置建议
@@ -171,36 +171,69 @@ author_bio: HP业务专家团队
   <li><strong>离线友好设计：</strong>尼日利亚部分地区网络不稳定，关键内容不应依赖 JavaScript 完全渲染，确保在 JavaScript 加载失败时仍能显示核心信息。</li>
 </ul>
 
+## 如何让尼日利亚皮钦语网站面向海外并支持多语言
+
+要让尼日利亚皮钦语网站面向海外并支持多语言，较为现实的做法是由英语版承接搜索流量，再把皮钦语版作为拉近距离的独立页面（截至2026年11月）。
+
+1. **每种语言使用不同的网址，hreflang用于英语版：** hreflang（向Google说明各语言版本的标注）只支持ISO 639-1中列出的语言代码。皮钦语的代码 `pcm` 属于ISO 639-3，因此无法使用。英语版可标注 `en` 或 `en-NG`（面向尼日利亚的英语），为没有对应语言的用户设置 `x-default`，并用普通链接引导用户前往皮钦语版。应避免根据推测的语言自动跳转。如果还要翻译成主要语言豪萨语（`ha`）、约鲁巴语（`yo`）和伊博语（`ig`），则可以使用hreflang。
+2. **皮钦语版的HTML设置 `lang="pcm"`：** 这样可以向语音朗读等工具说明页面的语言。不过，Google判断页面语言依据的是可见内容，而不是lang属性。
+3. **不要把仍是英语的页面当作皮钦语版发布：** 2022年，有人向WordPress.org报告，Google搜索中皮钦语版被当作默认网站显示，负责调查的人员推测，原因之一是它被识别为美式英语。正文和菜单应统一为一种语言，英语页面中的皮钦语只用于简短的标语。
+4. **按国家确认写法：** 皮钦语存在地区差异，例如加纳和喀麦隆各有不同。BBC的皮钦语与维基百科的尼日利亚皮钦语在语序和词汇上也不一样，因此应请目标国家的使用者校对。
+
+如果希望一并推进网站制作和海外获客，连获客都能交给AI的跨境电商工具Leap是方法之一。不过，Leap的电商功能所支持的22个主要国家和地区中不包括尼日利亚。
+
+## 常见问题（FAQ）
+
+**Q. 向尼日利亚销售商品时，只有皮钦语页面够吗？**
+
+A. 不够，还需要英语商品页面，并确认支付和进口的条件。Paystack仅供在尼日利亚、加纳、南非和肯尼亚注册的企业使用（在科特迪瓦和埃及为小范围测试），在其他国家注册的企业无法使用（截至2026年11月）。此外，加工食品、化妆品等未在NAFDAC（尼日利亚国家食品药品监督管理局）注册的商品，除用于注册申请的样品等情况外，不得进口、宣传和销售。开始销售前，请确认所用支付服务和商品注册的条件。
+
 ## 5. 总结
 
 ### 打造成功的尼日利亚皮钦语网站检查清单
 
 <ul style="list-style: none; padding: 0;">
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>皮钦语文案是否由精通尼日利亚皮钦语的母语者创作或审校，而非直接从英语逐字翻译？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>页面大小是否已控制在 500KB 以内，所有图片是否使用 WebP 格式高度压缩？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已集成 Paystack 或 Flutterwave，并支持 USSD 支付选项？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否在网站显眼位置集成了 WhatsApp Business 联系入口？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>网站是否在 Tecno 或 Infinix 等低端非洲市场安卓设备上完成了性能测试？</span>
   </li>
   <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">✔</span>
+    <span style="color:#C10033; margin-right: 8px;">•</span>
     <span>是否已了解 NDPA（2023年尼日利亚数据保护法）要求，并准备了符合规定的隐私政策？</span>
   </li>
 </ul>
 <p>
-  尼日利亚市场的皮钦语文案真实性、极度移动化的用户习惯和数据成本敏感性，构成了一套对外国品牌而言需要认真适配的挑战。Leap 处理本地化基础设施，让你专注于与 Naija 受众建立真实的共鸣。
+  尼日利亚市场的皮钦语文案真实性、极度移动化的用户习惯和数据成本敏感性，构成了一套对外国品牌而言需要认真适配的挑战。
 </p>
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+
+## 参考资料
+
+- [网页的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多区域网站和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [Choosing a language tag - W3C](https://www.w3.org/International/questions/qa-choosing-language-tags)
+- [Why use the language attribute? - W3C](https://www.w3.org/International/questions/qa-lang-why)
+- [pcm - ISO 639-3](https://iso639-3.sil.org/code/pcm)
+- [Language Subtag Registry - IANA](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+- [Codes for the Representation of Names of Languages - Library of Congress](https://www.loc.gov/standards/iso639-2/php/code_list.php)
+- [#6480: Google search for "wordpress themes" returns Nigerian Pidgin as default site - WordPress.org](https://lists.wordpress.org/pipermail/wp-meta/2022-September/050856.html)
+- [Does Generative AI speak Nigerian-Pidgin? - arXiv](https://arxiv.org/html/2404.19442v5)
+- [What is Paystack and how does it work? - Paystack](https://support.paystack.com/en/articles/2130562)
+- [Food, Drugs and Related Products (Registration, etc.) Act - NAFDAC](https://www.nafdac.gov.ng/wp-content/uploads/Files/Resources/Regulations/NAFDAC_Acts/FOOD-DRUGS-AND-RELATED-PRODUCTS-REGISTRATION-ACT-Cap.F.33.pdf)
