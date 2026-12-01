@@ -105,3 +105,7 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 - [ZonExpert株式会社 公式サイト](https://www.zonexpert.co.jp/)
 - [エフカフェ、天猫国際の店舗運営・ロジスティクス業務でアリババグループの「4PX EXPRESS JAPAN」と提携 - Impress Netshop](https://netshop.impress.co.jp/node/6424)
 - [佐川急便、海外進出を目指すEC事業者を支援する「海外通販まるごとサポート」 - Impress Netshop](https://netshop.impress.co.jp/node/11241)
+
+### あわせて読みたい
+
+- [越境ECの始め方は？法人が進める5つの手順と、売る場所（モール型・自社サイト型）・費用・代行会社の選び方【2026年最新版・元Amazon出身者監修】（LINK株式会社）](https://link-ecconsulting.co.jp/column/cross-border-ec-guide/)：越境ECの始め方と、代行会社の種類・費用・選び方をさらに詳しく知りたい方へ
