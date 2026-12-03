@@ -210,3 +210,4 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 ### あわせて読みたい
 
 - [eBay輸出の始め方｜アカウント作成から初出品までの手順と最初にかかるお金（Trade Force）](https://blog.trade-force.net/articles/ebay-start-guide)：eBayで輸出を始める手順と初期費用を知りたい方へ
+- [個人でアメリカ向け越境ECを始める方法（Trade Pawtal）](https://tradepawtal.com/post/us-cross-border-exp/)：個人でアメリカ向けの越境ECを始める方法を知りたい方へ
