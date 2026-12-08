@@ -129,19 +129,19 @@ Autolingual offers a native translator review service as an optional add-on to f
 
 One context where this option sees strong use is manufacturing. Companies such as Torishima Pump Mfg. Co., Ltd. and Meidensha Corporation — both in the heavy industry space — are among Autolingual's adopters. It is likely that they combine native translator review with AI translation for technical catalogs and product specification documents to ensure precise communication of technical information to overseas buyers. The most practical approach is to apply native review selectively to the highest-priority content, keeping costs manageable while maintaining quality where it matters most.
 
-## Frequently Asked Questions (FAQ)
+## FAQ
 
-**Q1. Does it work with WordPress or Shopify?**
+**Q. Does it work with WordPress or Shopify?**
 
-Yes. Autolingual can be implemented on any type of site — WordPress, Shopify, custom CMS, and others. Since it operates by embedding a script in the head tag, WordPress users can add it with a single line in a plugin or theme file. For Shopify, it can be added to the theme's Liquid file. Note that for single-page applications (SPAs) that rely heavily on JavaScript-based dynamic rendering, separate verification is recommended.
+A. Yes. Autolingual can be implemented on any type of site — WordPress, Shopify, custom CMS, and others. Since it operates by embedding a script in the head tag, WordPress users can add it with a single line in a plugin or theme file. For Shopify, it can be added to the theme's Liquid file. Note that for single-page applications (SPAs) that rely heavily on JavaScript-based dynamic rendering, separate verification is recommended.
 
-**Q2. When are translations updated?**
+**Q. When are translations updated?**
 
-Changes to the Japanese site are automatically detected and reflected across all language versions in real time. However, depending on cache conditions, some changes may experience a lag of a few minutes to several tens of minutes before appearing. For time-sensitive updates, you can manually trigger a translation refresh from the management dashboard. For major announcements or campaign launches, we recommend making it a habit to manually confirm that the update has propagated correctly.
+A. Changes to the Japanese site are automatically detected and reflected across all language versions in real time. However, depending on cache conditions, some changes may experience a lag of a few minutes to several tens of minutes before appearing. For time-sensitive updates, you can manually trigger a translation refresh from the management dashboard. For major announcements or campaign launches, we recommend making it a habit to manually confirm that the update has propagated correctly.
 
-**Q3. Will multilingual SEO be properly recognized by Google?**
+**Q. Will multilingual SEO be properly recognized by Google?**
 
-Autolingual supports automatic hreflang tag configuration, which is designed to correctly communicate language and regional targeting to Google. When the subdirectory (path) method is selected, multilingual pages inherit the SEO authority of the main domain. That said, if translated content lacks originality — relying entirely on AI translation without customization — Google's assessment may be limited. For key pages, it is worth considering native translator review or the addition of original, locally tailored content.
+A. Autolingual supports automatic hreflang tag configuration, which is designed to correctly communicate language and regional targeting to Google. When the subdirectory (path) method is selected, multilingual pages inherit the SEO authority of the main domain. That said, if translated content lacks originality — relying entirely on AI translation without customization — Google's assessment may be limited. For key pages, it is worth considering native translator review or the addition of original, locally tailored content.
 
 ## In Closing: What Becomes Possible Once You've Cleared the Multilingual Launch Barrier
 
@@ -151,7 +151,7 @@ For small and mid-sized businesses working to expand into Southeast Asian, East 
 
 At the same time, as you push further into translation quality, local market localization, and serious multilingual SEO, there are areas that script-based translation tools alone cannot reach. Content architecture rooted in local user behavior — and optimized UI and conversion funnels for each language — is ultimately what drives inquiry volume from overseas markets.
 
-Leap supports companies that have used tools like Autolingual as a starting point for multilingualization and are ready to go further with market-specific web marketing. By building new, locally localized pages — rather than simply translating existing ones — it becomes possible to run a web strategy that directly drives international inquiries and customer acquisition. We continue to share practical information on overseas web marketing on the Leap blog.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 

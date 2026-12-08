@@ -178,16 +178,19 @@ Failure to comply with these regulations can result in fines and damage to corpo
 
 ---
 
-## FAQ: Common Questions About Overseas Sales Emails
+## FAQ
 
-### Q1. I’m not confident in my English. Can I still write overseas sales emails?
-**A1.** Yes, absolutely. Today, there are many high-accuracy translation tools and generative AI solutions that can support basic email writing. What matters more than perfect English is polite language and clearly expressing your intent. By using the templates and simple expressions introduced in this article, your message can be conveyed effectively. Leap’s platform also offers email composition support features, so please take advantage of them.
+**Q. I’m not confident in my English. Can I still write overseas sales emails?**
 
-### Q2. Our overseas email reply rate is very low. What could be the cause?
-**A2.** There may be multiple causes, but the main ones are likely: weak subject line appeal, lack of personalization, unclear value proposition, confusing CTA, insufficient cultural consideration, and poor timing. Review the points covered in this article, especially whether your email makes the recipient feel it is relevant to them. A/B testing subject lines and email body content can also be very effective.
+A. Yes, absolutely. Today, there are many high-accuracy translation tools and generative AI solutions that can support basic email writing. What matters more than perfect English is polite language and clearly expressing your intent. By using the templates and simple expressions introduced in this article, your message can be conveyed effectively.
 
-### Q3. I’m beginning overseas sales. Which country or region should I approach first?
-**A3.** Choosing target markets requires a comprehensive assessment of your product/service characteristics, market demand, competition, and cultural compatibility. Thorough market research is very important. Rather than focusing on one country, consider small-scale test marketing in a few candidate regions and refine your strategy based on responses. Leap supports agent list creation and can help you choose suitable target markets aligned with your international expansion strategy.
+**Q. Our overseas email reply rate is very low. What could be the cause?**
+
+A. There may be multiple causes, but the main ones are likely: weak subject line appeal, lack of personalization, unclear value proposition, confusing CTA, insufficient cultural consideration, and poor timing. Review the points covered in this article, especially whether your email makes the recipient feel it is relevant to them. A/B testing subject lines and email body content can also be very effective.
+
+**Q. I’m beginning overseas sales. Which country or region should I approach first?**
+
+A. Choosing target markets requires a comprehensive assessment of your product/service characteristics, market demand, competition, and cultural compatibility. Thorough market research is very important. Rather than focusing on one country, consider small-scale test marketing in a few candidate regions and refine your strategy based on responses.
 
 ---
 
@@ -197,6 +200,4 @@ This article has covered everything from scenario-specific email examples to sub
 
 However, turning these insights into practice and achieving consistent results requires time and effort. Particularly for SMEs, conducting overseas market research and overcoming language and cultural barriers on top of daily operations can be a significant burden.
 
-This is where Leap can help. Our SaaS platform provides end-to-end support for overseas partner sales. From creating agent lists and supporting effective sales email composition to negotiation, contracting, and post-contract management (visibility, resource sharing, AI-driven strategy recommendations), we powerfully support your international business expansion.
-
-If you are wondering, "I want to challenge overseas expansion, but I don’t know where to start," or "I want to proceed with overseas sales more efficiently," please consult Leap.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

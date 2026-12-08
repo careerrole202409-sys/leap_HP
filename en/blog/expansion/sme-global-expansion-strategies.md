@@ -102,16 +102,19 @@ Institutions like JETRO and the Small and Medium Enterprise Agency offer support
 
 ---
 
-## Overseas Expansion Q&A
+## FAQ
 
-**Q1. What should I do first when thinking about going global?**
-A: Define your purpose clearly. Then conduct thorough research on your target market — market size, competitive landscape, regulations. Without a clear purpose, your strategy will lack direction.
+**Q. What should I do first when thinking about going global?**
 
-**Q2. Is overseas expansion possible with limited capital?**
-A: Yes. Start with low-investment formats like cross-border e-commerce or indirect export through a trading company. Subsidies and grants are also worth exploring.
+A. Define your purpose clearly. Then conduct thorough research on your target market — market size, competitive landscape, regulations. Without a clear purpose, your strategy will lack direction.
 
-**Q3. How do we find good sales distributors?**
-A: Referrals from public institutions like JETRO, exhibiting at international trade shows, and using business matching platforms are all effective. Specialist platforms in particular can make the listing and outreach process much more efficient.
+**Q. Is overseas expansion possible with limited capital?**
+
+A. Yes. Start with low-investment formats like cross-border e-commerce or indirect export through a trading company. Subsidies and grants are also worth exploring.
+
+**Q. How do we find good sales distributors?**
+
+A. Referrals from public institutions like JETRO, exhibiting at international trade shows, and using business matching platforms are all effective. Specialist platforms in particular can make the listing and outreach process much more efficient.
 
 ---
 
@@ -121,4 +124,4 @@ From exports, partnerships, and local presence — the right choice depends on y
 
 Thorough preparation, deep local understanding, and reliable partners are what make growth in global markets stick.
 
-Leap's SaaS platform provides end-to-end support for SMEs building overseas distributor networks — from building distributor lists and conducting negotiations to contract management and AI-powered strategy recommendations. If you're ready to take your first step into global markets, we're here to help.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

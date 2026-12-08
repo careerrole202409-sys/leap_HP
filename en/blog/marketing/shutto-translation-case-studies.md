@@ -102,16 +102,19 @@ Before implementing Shutto Translation, the cost of running a multilingual site 
 
 As the NTT DATA Intramart case demonstrates, switching to Shutto Translation enabled one company to compress translation costs to one-tenth of their previous level. With entry plans starting at ¥8,000/month (excl. tax) and no upfront fees, Shutto Translation is a genuinely realistic option for mid-sized businesses looking to start global outreach.
 
-## Frequently Asked Questions
+## FAQ
 
-**Q: Can Shutto Translation be used on e-commerce sites? Can it be integrated with an existing site?**
-**A:** Yes, Shutto Translation supports virtually any HTML-based website, including e-commerce sites. Since it operates by adding just one line of JavaScript, no major changes to the existing site architecture are needed. It has a strong track record with popular CMS platforms like WordPress and Movable Type, as well as e-commerce platforms including futureshop. It also supports dynamic content such as cart pages and member areas, enabling comprehensive multilingualization of an entire e-commerce site. Setup simply involves specifying which pages to translate in the management dashboard, keeping IT staff workload to a minimum.
+**Q. Can Shutto Translation be used on e-commerce sites? Can it be integrated with an existing site?**
 
-**Q: How good is the translation quality? Is automatic translation alone good enough for practical use?**
-**A:** Shutto Translation uses a Google Translate-based engine, and for typical business documents and product descriptions, the output is generally of practical quality without additional editing. That said, for industry-specific jargon or brand-voice copy, we recommend using the self-translation feature for adjustments or applying professional translation selectively. The dictionary registration feature allows product names, company names, and brand names to be locked in as intended. One manufacturer reported that "overseas customers said the products were easier to understand than reading the English version" — showing that with proper use, translation quality can reach a solid business standard.
+A. Yes, Shutto Translation supports virtually any HTML-based website, including e-commerce sites. Since it operates by adding just one line of JavaScript, no major changes to the existing site architecture are needed. It has a strong track record with popular CMS platforms like WordPress and Movable Type, as well as e-commerce platforms including futureshop. It also supports dynamic content such as cart pages and member areas, enabling comprehensive multilingualization of an entire e-commerce site. Setup simply involves specifying which pages to translate in the management dashboard, keeping IT staff workload to a minimum.
 
-**Q: We already have in-house translators. Is there still a benefit to using Shutto Translation?**
-**A:** Yes, Shutto Translation delivers high value even for organizations with dedicated translators. Automatic translation can cover multilingualization across all pages first, while translators use the self-translation feature to refine only the most important pages. This allows translators to focus their time on editing and quality review — improving the quality of each page they touch. The NTT DATA Intramart case noted that "even translators with low IT literacy can easily operate the interface" — meaning the translation workflow can be completed without relying on dedicated engineers.
+**Q. How good is the translation quality? Is automatic translation alone good enough for practical use?**
+
+A. Shutto Translation uses a Google Translate-based engine, and for typical business documents and product descriptions, the output is generally of practical quality without additional editing. That said, for industry-specific jargon or brand-voice copy, we recommend using the self-translation feature for adjustments or applying professional translation selectively. The dictionary registration feature allows product names, company names, and brand names to be locked in as intended. One manufacturer reported that "overseas customers said the products were easier to understand than reading the English version" — showing that with proper use, translation quality can reach a solid business standard.
+
+**Q. We already have in-house translators. Is there still a benefit to using Shutto Translation?**
+
+A. Yes, Shutto Translation delivers high value even for organizations with dedicated translators. Automatic translation can cover multilingualization across all pages first, while translators use the self-translation feature to refine only the most important pages. This allows translators to focus their time on editing and quality review — improving the quality of each page they touch. The NTT DATA Intramart case noted that "even translators with low IT literacy can easily operate the interface" — meaning the translation workflow can be completed without relying on dedicated engineers.
 
 ## In Closing: If You're Considering Shutto Translation, Start by Auditing Your Own Challenges
 
@@ -119,7 +122,7 @@ As the case studies in this article show, Shutto Translation has been adopted by
 
 Particularly notable is the NTT DATA Intramart case of achieving "one-tenth the translation cost." Even companies that already had a translation system in place achieved dramatic cost reductions after switching to Shutto Translation. For a mid-sized company still in the "considering multilingual support" phase, the zero-upfront-cost, ¥8,000/month (excl. tax) entry point is a genuinely realistic option.
 
-At the same time, multilingualizng a website is just the entry point for reaching overseas audiences. To communicate in a way that truly resonates with local customers, translation alone is not enough — the content itself needs to be localized for the target market. At Leap, we don't just translate Japanese sites; we support the creation of multilingual pages optimized for each target market, along with comprehensive overseas web marketing.
+At the same time, multilingualizng a website is just the entry point for reaching overseas audiences. To communicate in a way that truly resonates with local customers, translation alone is not enough — the content itself needs to be localized for the target market. Leap, a cross-border ecommerce tool that lets AI handle marketing too, lets you choose a language and target country, and the AI proposes localization improvements that you can apply as they are. The idea is not to simply translate a Japanese site, but to build multilingual pages suited to each target market.
 
 If you're exploring Shutto Translation and also thinking seriously about international expansion, we invite you to explore Leap's global business blog — covering everything from choosing translation tools to localization strategy, cross-border e-commerce, and multilingual SEO.
 
@@ -137,7 +140,4 @@ If you're exploring Shutto Translation and also thinking seriously about interna
 * [Shutto Translation Product Information (IT Trend)](https://it-trend.jp/ai_translation_tool/13717)
 * [Shutto Translation Partnership (futureshop)](https://www.future-shop.jp/tieup/problem/sales/shuttotranslation/)
 
----
-
-This article was written by the Leap Editorial Team. Leap supports Japanese small and mid-sized businesses looking to expand internationally with multilingual website creation, localization, and overseas marketing services.
-[Leap Global Business Blog →](https://www.leap.site/en/blog)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

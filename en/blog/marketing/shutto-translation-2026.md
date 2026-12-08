@@ -27,7 +27,7 @@ June 10, 2026 | Read time: approx. 8 min
 
 The confusion stems from two things: the shutdown of an older product called the "WordPress smartphone conversion plugin" that shared the Shutto brand name, and the fact that the company's name and ownership have changed over the years. Far from winding down, Shutto Translation actually rolled out major updates in 2026 — a new pricing structure and a generative AI translation feature — and continues to grow.
 
-This article covers four things: ① why the "discontinued" rumor took hold, ② current service status and recent news, ③ the March 2026 pricing revision and new features in detail, and ④ an overview of current plans and capabilities. Whether you're comparing localization tools or evaluating Shutto Translation for your site, read on for a complete picture.
+This article covers four things: 1. why the "discontinued" rumor took hold, 2. current service status and recent news, 3. the March 2026 pricing revision and new features in detail, and 4. an overview of current plans and capabilities. Whether you're comparing localization tools or evaluating Shutto Translation for your site, read on for a complete picture.
 
 ## Why Did the "Shutto Translation Is Discontinued" Rumor Spread?
 
@@ -104,17 +104,17 @@ For mid-sized businesses generating tens of billions of yen in annual revenue, b
 
 ## FAQ
 
-**Q1. Why can't I use the Shutto WordPress plugin?**
+**Q. Why can't I use the Shutto WordPress plugin?**
 
-The "shutto WordPress plugin" released in 2012 was a standalone product for converting PC sites to smartphone layouts — a completely different service from today's website translation SaaS. Development on that plugin ended years ago. That said, installing Shutto Translation on a WordPress site is still fully supported: you add it by embedding the JavaScript tag into the site's header, rather than installing a plugin.
+A. The "shutto WordPress plugin" released in 2012 was a standalone product for converting PC sites to smartphone layouts — a completely different service from today's website translation SaaS. Development on that plugin ended years ago. That said, installing Shutto Translation on a WordPress site is still fully supported: you add it by embedding the JavaScript tag into the site's header, rather than installing a plugin.
 
-**Q2. Is the free trial still available after the March 2026 pricing revision?**
+**Q. Is the free trial still available after the March 2026 pricing revision?**
 
-Yes, free trials are still available as of June 2026. You can register at the [official registration page](https://adm.shutto-translation.com/register). Note that the generative AI translation feature added in March 2026 is not included in the free trial — an upgrade to a paid plan is required to access it. For full details on the post-revision pricing structure, refer to the official announcement.
+A. Yes, free trials are still available as of June 2026. You can register at the [official registration page](https://adm.shutto-translation.com/register). Note that the generative AI translation feature added in March 2026 is not included in the free trial — an upgrade to a paid plan is required to access it. For full details on the post-revision pricing structure, refer to the official announcement.
 
-**Q3. Does Shutto Translation support SEO for international audiences?**
+**Q. Does Shutto Translation support SEO for international audiences?**
 
-Shutto Translation offers an optional "international search engine" feature that serves translated pages under a custom domain, enabling Google and other search engines to index them as distinct multilingual pages. The custom domain option incurs an additional fee, but it's a worthwhile consideration for businesses seriously pursuing cross-border e-commerce or international marketing. The generative AI translation feature released in March 2026 is also explicitly recommended for SEO pages, given that translation quality can influence how search engines evaluate and rank your content.
+A. Shutto Translation offers an optional "international search engine" feature that serves translated pages under a custom domain, enabling Google and other search engines to index them as distinct multilingual pages. The custom domain option incurs an additional fee, but it's a worthwhile consideration for businesses seriously pursuing cross-border e-commerce or international marketing. The generative AI translation feature released in March 2026 is also explicitly recommended for SEO pages, given that translation quality can influence how search engines evaluate and rank your content.
 
 ## Summary: Shutto Translation Is Still Evolving in 2026
 
@@ -124,7 +124,9 @@ When evaluating any multilingual tool, service longevity and active development 
 
 That said, there is a real gap between "adding a translation tool" and "generating actual business from international markets." Multilingual support is the starting point; closing the gap requires understanding local market needs, designing content for overseas audiences, and building the conversion pathways that actually drive inquiries and purchases.
 
-At Leap, we support businesses beyond the translation layer — from multilingual website strategy and design to international marketing consultation. If you've already installed a translation tool but haven't seen the results you expected, we'd welcome the opportunity to help.
+If you want to go beyond translation and localize for each target market, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. With Leap, you choose a language and target country, and the AI suggests localization improvements that you can apply as they are.
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
@@ -133,8 +135,3 @@ At Leap, we support businesses beyond the translation layer — from multilingua
 - [shutto翻訳 Generative AI Translation Feature Launch (February 9, 2026)](https://www.submit.ne.jp/shutto-translation/news/20260209)
 - [Color Me Shop News: shutto翻訳 Now Available on App Store (February 16, 2026)](https://shop-pro.jp/news/20260216-shutto-translation/)
 - [shutto翻訳 Product Profile (ITreview)](https://www.itreview.jp/products/shuttohonyaku/profile)
-- [e-Agency Inc.: shutto WordPress Plugin Launch Press Release (December 2012)](https://www.e-agency.co.jp/news/2012120.html)
-
-## About Leap
-
-Leap regularly publishes resources for small and medium businesses pursuing international expansion — from translation tool comparisons to practical content strategy for overseas audiences. For actionable guidance, [explore our blog here.](https://www.leap.site/en/blog/)
