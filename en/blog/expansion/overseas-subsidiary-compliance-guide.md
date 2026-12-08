@@ -191,15 +191,18 @@ Companies like Panasonic and Hitachi have invested heavily in global whistleblow
 
 ---
 
-## FAQ: Overseas Subsidiary Compliance
+## FAQ
 
-**Q1. Our overseas subsidiary is small. Do we really need a full compliance program?**
+**Q. Our overseas subsidiary is small. Do we really need a full compliance program?**
+
 Yes — but "full" doesn't mean large. A proportionate compliance program for an SME-scale subsidiary might be: a one-page code of conduct, annual training (2 hours), a reporting email address operated by Japan HQ, and quarterly compliance check-ins by the HQ finance/legal team. The key is that it's genuine, not that it's elaborate.
 
-**Q2. When should we involve external legal counsel?**
+**Q. When should we involve external legal counsel?**
+
 At minimum: before making the first hire, before signing the first significant contract, and before taking any action in response to a possible compliance violation. Early legal involvement is almost always less expensive than late involvement after a problem has escalated.
 
-**Q3. What's the biggest mistake companies make in overseas compliance?**
+**Q. What's the biggest mistake companies make in overseas compliance?**
+
 The most common fatal mistake is treating compliance as a one-time setup activity rather than an ongoing operational commitment. The compliance environment changes (laws change, the business changes, the risk profile changes), and a compliance program that isn't actively maintained quickly becomes a liability rather than a protection.
 
 ---
@@ -210,4 +213,4 @@ Revenue growth, market expansion, distributor network development — all of the
 
 Invest in compliance infrastructure proportionate to your risk exposure. Treat it as an ongoing operational commitment rather than a one-time project. And leverage the specialist resources available — JETRO advisers, local legal counsel, and industry associations — to stay current with the evolving compliance landscape.
 
-Leap's platform supports the operational transparency that is a prerequisite for good compliance management — centralizing distributor and partner communications, contract terms, and activity history so that oversight is practical rather than theoretical.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

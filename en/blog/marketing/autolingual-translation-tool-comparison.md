@@ -122,19 +122,19 @@ Adoption by a government agency like Japan's Ministry of Health, Labour and Welf
 
 For small and mid-sized business teams with international responsibilities, what matters most is that a service with this kind of institutional track record is available starting at just a few thousand yen per month. The ability to access the same translation infrastructure used by large organizations at a startup-friendly cost is one of Autolingual's core value propositions.
 
-## FAQ: Common Questions About Autolingual
+## FAQ
 
-### Q1. Does embedding a script really multilingualize the entire site? I'm concerned about breaking the existing site.
+**Q. Does embedding a script really multilingualize the entire site? I'm concerned about breaking the existing site.**
 
-Yes, in most cases, adding the script to the head tag is all it takes to enable multilingual display. Since the process doesn't rewrite the existing HTML or CSS, it has no effect on the Japanese version's appearance or behavior. The service is compatible with a wide range of platforms, including WordPress and custom-built systems. For dynamic content or sites with complex JavaScript implementations, we recommend verifying behavior during the 14-day free trial before committing.
+A. Yes, in most cases, adding the script to the head tag is all it takes to enable multilingual display. Since the process doesn't rewrite the existing HTML or CSS, it has no effect on the Japanese version's appearance or behavior. The service is compatible with a wide range of platforms, including WordPress and custom-built systems. For dynamic content or sites with complex JavaScript implementations, we recommend verifying behavior during the 14-day free trial before committing.
 
-### Q2. How does translation quality compare to WOVN or a professional translation agency?
+**Q. How does translation quality compare to WOVN or a professional translation agency?**
 
-Autolingual achieves more natural output than generic machine translation by layering a proprietary AI — trained on website-specific expression patterns — on top of DeepL and Google Translate. Proper nouns and specialized terminology can be corrected through the dictionary registration feature. That said, for highly specialized content such as legal documents or precise medical information, the optional native translator review is recommended. Quality differences versus WOVN.io vary by use case, language pair, and content type — the most reliable approach is to run the same pages through trial versions of both services and compare directly.
+A. Autolingual achieves more natural output than generic machine translation by layering a proprietary AI — trained on website-specific expression patterns — on top of DeepL and Google Translate. Proper nouns and specialized terminology can be corrected through the dictionary registration feature. That said, for highly specialized content such as legal documents or precise medical information, the optional native translator review is recommended. Quality differences versus WOVN.io vary by use case, language pair, and content type — the most reliable approach is to run the same pages through trial versions of both services and compare directly.
 
-### Q3. What about SEO? Can I expect organic traffic from English or Chinese Google searches?
+**Q. What about SEO? Can I expect organic traffic from English or Chinese Google searches?**
 
-Script-based multilingualization tools may not be indexed by Google as separate pages if the URL remains the same as the Japanese version. Autolingual offers an SEO option that enables language-specific URLs, allowing each language version to have its own URL and be indexed independently. If you're serious about capturing organic search traffic from markets in Southeast Asia, East Asia, or North America — in English, Chinese, Thai, Vietnamese, or other languages — we strongly recommend activating this option.
+A. Script-based multilingualization tools may not be indexed by Google as separate pages if the URL remains the same as the Japanese version. Autolingual offers an SEO option that enables language-specific URLs, allowing each language version to have its own URL and be indexed independently. If you're serious about capturing organic search traffic from markets in Southeast Asia, East Asia, or North America — in English, Chinese, Thai, Vietnamese, or other languages — we strongly recommend activating this option.
 
 ## In Closing: Autolingual Is a Strong First Step for SMBs Going Global
 
@@ -144,7 +144,7 @@ It's particularly worth serious consideration for international business manager
 
 That said, website multilingualization is only the entry point for global expansion. Whether translated pages resonate with local customers, whether they are properly indexed by local search engines, and whether the site is designed to convert visits into inquiries or purchases — these are challenges that translation tools alone cannot solve.
 
-At Leap, we provide end-to-end support: from building localized websites tailored to the target market's perspective, to executing overseas marketing strategies. If you've multilingualized your site but aren't seeing results, we invite you to explore Leap's global business support services.
+If you want to go beyond translation to full localization, another option is Leap, a cross-border ecommerce tool that lets AI handle marketing too. Choose your languages and target countries, and the AI suggests localization changes you can apply right away.
 
 ## References
 
@@ -161,8 +161,4 @@ This article was written with reference to the following sources.
 
 ## A Note from Leap
 
-Leap shares practical know-how on multilingual web marketing for Japanese SMBs pursuing international expansion — from comparing and selecting website multilingualization tools to building overseas landing pages and e-commerce sites, and developing localization strategies for target markets.
-
-Find resources for your global business journey here:
-
-Leap Global Business Blog: [https://www.leap.site/en/blog/](https://www.leap.site/en/blog/)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

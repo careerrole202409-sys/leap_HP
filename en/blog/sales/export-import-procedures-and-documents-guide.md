@@ -122,7 +122,7 @@ Courier online tools such as DHL’s MyDHL+ allow you to create and submit comme
 ### The future of document preparation with AI
 AI technology is bringing innovation to trade document preparation. Automating data extraction with AI-OCR, verifying consistency between documents, and compliance checking can significantly save time, reduce human error, and cut costs.
 
-For example, companies like Omron have used AI in customs classification work to reduce the workload of routine tasks. Leap’s platform also supports overseas expansion with AI-powered strategy proposals and document management.
+For example, companies like Omron have used AI in customs classification work to reduce the workload of routine tasks. Leap, a cross-border ecommerce tool that lets AI handle marketing too, also builds overseas-ready sites and runs overseas marketing through chat.
 
 ### Case studies: SMEs improving document preparation and efficiency
 AI adoption is not limited to large corporations. In addition to Omron, many SMEs have used support from JETRO and chambers of commerce for guidance on document types and preparation methods, enabling them to start exports smoothly. Leveraging external support is also a key point in improving efficiency.
@@ -146,16 +146,19 @@ Choose a partner with experience in your product category and trade destination,
 
 ---
 
-## Frequently asked questions (FAQ)
+## FAQ
 
-**Q1: I want to start exporting or importing. What should I do first?**
-A1: First, research whether your products or services can compete in the overseas market. Then consult support organizations such as JETRO or chambers of commerce to learn the basic export/import flow and required procedures. It can be a good strategy to start with a small test export. Leap also supports overseas agent development from the early stages, so feel free to ask for help.
+**Q. I want to start exporting or importing. What should I do first?**
 
-**Q2: What are the benefits of asking a specialist to prepare documents?**
-A2: The biggest benefits are reducing time and effort, and achieving accurate document preparation that lowers the risk of customs problems and extra costs. In particular, HS classification and dealing with complex regulations often require specialist knowledge. Leap’s platform supports everything from contract negotiation to post-contract management, making data sharing and progress tracking smoother.
+A. First, research whether your products or services can compete in the overseas market. Then consult support organizations such as JETRO or chambers of commerce to learn the basic export/import flow and required procedures. It can be a good strategy to start with a small test export.
 
-**Q3: What should I be careful about when using EPAs/FTAs?**
-A3: To receive preferential tariff treatment under an EPA/FTA, you must first accurately identify the HS code for the exported product and confirm that it satisfies the agreement's origin rules (classification change rules, value-added rules, etc.). Then obtain and submit the correct EPA certificate of origin. Since rules differ by agreement, detailed prior verification is essential.
+**Q. What are the benefits of asking a specialist to prepare documents?**
+
+A. The biggest benefits are reducing time and effort, and achieving accurate document preparation that lowers the risk of customs problems and extra costs. In particular, HS classification and dealing with complex regulations often require specialist knowledge.
+
+**Q. What should I be careful about when using EPAs/FTAs?**
+
+A. To receive preferential tariff treatment under an EPA/FTA, you must first accurately identify the HS code for the exported product and confirm that it satisfies the agreement's origin rules (classification change rules, value-added rules, etc.). Then obtain and submit the correct EPA certificate of origin. Since rules differ by agreement, detailed prior verification is essential.
 
 ---
 
@@ -165,6 +168,4 @@ Export/import procedures and trade document preparation may seem complex and dif
 
 This article introduced key information to help you succeed. Accurate document preparation, correct HS classification and Incoterms understanding, and consulting specialists when necessary are the keys to smooth and safe international trade. Especially, AI-driven efficiency improvements are becoming increasingly important.
 
-Leap supports Japanese SMEs seeking overseas expansion through a SaaS platform that strengthens agent network creation, contract negotiation, and post-contract management. We help reduce the burden of complex trade operations so customers can focus on their core business.
-
-If you are interested, please visit our service page. We are here to support your overseas challenge with full force!
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

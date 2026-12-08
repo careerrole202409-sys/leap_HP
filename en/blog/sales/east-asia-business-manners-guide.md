@@ -16,7 +16,7 @@ author_bio: A team of experts in international business
 
 If you are a small or medium-sized enterprise owner or an overseas business manager wondering, "Where should I start with overseas expansion?" or "I don't understand local business customs and feel uneasy," welcome. This is Leap.
 
-We provide a SaaS platform that supports Japanese SMEs with overseas market entry and channel development through local agents. Overseas expansion faces language and cultural barriers, and above all, an invisible hurdle called "business manners."
+We provide Leap, a cross-border ecommerce tool that lets AI handle marketing too, to support Japanese SMEs with overseas market entry. Overseas expansion faces language and cultural barriers, and above all, an invisible hurdle called "business manners."
 
 This article focuses on East Asia — especially China, Korea, and Taiwan — and explains the business manners and taboos you need to know. After reading this, your chances of successful local negotiations will increase significantly, and you will be able to build stronger trust with local partners.
 
@@ -120,19 +120,19 @@ Like mainland China, giving watches or umbrellas is taboo. Handkerchiefs and tow
 
 ---
 
-## FAQ: Answers to common questions about East Asia business
+## FAQ
 
-### Q1. What is the most important mindset for business in East Asia?
+**Q. What is the most important mindset for business in East Asia?**
 
-A1. The most important mindset is humility and a sincere effort to understand and respect the other party's culture. The manners described in this article are basic guidelines, but what matters most is showing respect and adapting flexibly to the situation. Even if you sometimes feel unsure, a sincere attitude will be noticed.
+A. The most important mindset is humility and a sincere effort to understand and respect the other party's culture. The manners described in this article are basic guidelines, but what matters most is showing respect and adapting flexibly to the situation. Even if you sometimes feel unsure, a sincere attitude will be noticed.
 
-### Q2. It's hard to remember all the manners. What are the must-know common points?
+**Q. It's hard to remember all the manners. What are the must-know common points?**
 
-A2. Yes, there are a few essential common points across the region. First, punctuality is critical — especially for initial meetings and formal occasions. Second, exchange business cards with both hands and handle the received card carefully. Third, show deference to the host or seniors at meals. Additionally, avoid actions that damage the other person's face or dignity. Keeping these points in mind will greatly improve first impressions.
+A. Yes, there are a few essential common points across the region. First, punctuality is critical — especially for initial meetings and formal occasions. Second, exchange business cards with both hands and handle the received card carefully. Third, show deference to the host or seniors at meals. Additionally, avoid actions that damage the other person's face or dignity. Keeping these points in mind will greatly improve first impressions.
 
-### Q3. What are the differences for online meetings compared to face-to-face?
+**Q. What are the differences for online meetings compared to face-to-face?**
 
-A3. The basics of showing respect are the same in online meetings. Dress appropriately for business, pay attention to your background, and join on time. Since facial expressions are harder to read on screen, use slightly larger gestures and reactions. In online settings, listen carefully and avoid interrupting. It also helps to be attentive to digital communication style. In China, for example, WeChat is widely used for business communication, so consider using the local tools favored by your counterpart.
+A. The basics of showing respect are the same in online meetings. Dress appropriately for business, pay attention to your background, and join on time. Since facial expressions are harder to read on screen, use slightly larger gestures and reactions. In online settings, listen carefully and avoid interrupting. It also helps to be attentive to digital communication style. In China, for example, WeChat is widely used for business communication, so consider using the local tools favored by your counterpart.
 
 ---
 
@@ -144,10 +144,4 @@ China values "mianzi" and "guanxi," Korea requires strong respect for hierarchy 
 
 At the same time, memorizing all this information can be challenging, especially for SMEs entering overseas markets for the first time. Language barriers and unfamiliar customs are real obstacles.
 
-That is where Leap can help.
-
-Leap's SaaS platform supports the entire overseas agent sales process — from creating a local agent list and negotiating contracts to post-contract management, visualization, document sharing, and AI-based strategy proposals. We help simplify complex overseas sales operations and improve your global business success rate.
-
-If you want to learn more or discuss whether Leap is right for your company, please visit our service page. Our experienced team is ready to support your overseas expansion.
-
-Capture East Asia business opportunities with cultural insight and a partner who understands the entire process. Let's take the first step together.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

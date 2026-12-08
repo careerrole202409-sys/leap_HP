@@ -193,16 +193,19 @@ Under EXW, FCA, or FOB, the buyer controls the main freight cost. If you have a 
 
 ---
 
-## Incoterms FAQ
+## FAQ
 
-**Q1. What is the single most important thing to remember about Incoterms?**
-A: Never confuse the transfer of **risk** with the transfer of **costs**. Under C-terms (CIF, CFR, CPT, CIP), the seller pays freight to the destination, but risk passes to the buyer at the port of export or when goods are handed to the first carrier. Misunderstanding this point can leave you without recourse if something goes wrong in transit.
+**Q. What is the single most important thing to remember about Incoterms?**
 
-**Q2. Which Incoterm should a first-time SME exporter choose?**
-A: There is no single right answer, but as a general guide: sellers often find EXW or FCA the least burdensome to start with. Buyers often prefer DAP or DDP to minimize import-side responsibilities. Most importantly, assess your own situation, your relationship with the trading partner, and your risk tolerance.
+A. Never confuse the transfer of **risk** with the transfer of **costs**. Under C-terms (CIF, CFR, CPT, CIP), the seller pays freight to the destination, but risk passes to the buyer at the port of export or when goods are handed to the first carrier. Misunderstanding this point can leave you without recourse if something goes wrong in transit.
 
-**Q3. What happens if Incoterms are written incorrectly or ambiguously in the contract?**
-A: Vague or incorrect wording — such as failing to specify the version (e.g., "Incoterms® 2020") or leaving the location unspecified (e.g., "FOB Japan" without naming the exact port) — can lead to disputes over who bears costs and risks. In the worst case, the deal can fall apart. Always draft contracts carefully and consider having them reviewed by a specialist.
+**Q. Which Incoterm should a first-time SME exporter choose?**
+
+A. There is no single right answer, but as a general guide: sellers often find EXW or FCA the least burdensome to start with. Buyers often prefer DDP, which minimizes import-side responsibilities, while under DAP the buyer still handles import clearance. Most importantly, assess your own situation, your relationship with the trading partner, and your risk tolerance.
+
+**Q. What happens if Incoterms are written incorrectly or ambiguously in the contract?**
+
+A. Vague or incorrect wording — such as failing to specify the version (e.g., "Incoterms® 2020") or leaving the location unspecified (e.g., "FOB Japan" without naming the exact port) — can lead to disputes over who bears costs and risks. In the worst case, the deal can fall apart. Always draft contracts carefully and consider having them reviewed by a specialist.
 
 ---
 
@@ -212,6 +215,4 @@ Incoterms may look intimidating at first, but they are the common language of in
 
 In particular, when building overseas sales channels through distributors, defining trade terms clearly from the outset is the foundation of a strong business relationship. A solid grasp of Incoterms gives you a real edge in those negotiations.
 
-"But we don't have the expertise or the time — it's still daunting." We hear this from business owners all the time. Leap was built precisely for SMEs like yours. Our SaaS platform supports every stage of overseas distributor development — from prospect lists and negotiations to contract management — and continues through post-contract performance tracking, document sharing, and AI-driven strategy recommendations.
-
-Deepening your understanding of Incoterms and applying that knowledge to real contracts is a process Leap's platform actively supports. Free yourself from the burden of information management and focus your energy on building your global strategy. Understand Incoterms, partner with Leap, and take your next bold step into international markets.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

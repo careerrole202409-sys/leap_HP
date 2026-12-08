@@ -211,16 +211,19 @@ JETRO's Business Support Centers in major ASEAN cities can provide referrals to 
 
 ---
 
-## FAQ: Southeast Asia Legal Setup
+## FAQ
 
-**Q1. Which country is the easiest to set up in?**
-Singapore is objectively the most straightforward: 1-2 days for company formation, transparent licensing, and a highly developed supporting professional services ecosystem. Thailand via BOI is also relatively efficient for qualifying businesses. Vietnam has the most process steps.
+**Q. Which country is the easiest to set up in?**
 
-**Q2. Can I set up one entity to operate across multiple ASEAN countries?**
-Not operationally. Each country requires its own local entity for local business activities. You can establish a holding company in Singapore or Hong Kong and use that as the parent for country-specific subsidiaries, which is a common structure for multi-country ASEAN operations.
+A. Singapore is objectively the most straightforward: 1-2 days for company formation, transparent licensing, and a highly developed supporting professional services ecosystem. Thailand via BOI is also relatively efficient for qualifying businesses. Vietnam has the most process steps.
 
-**Q3. How important is it to have a local director?**
-Singapore explicitly requires one. Other countries have varying requirements, but practically speaking, having a trusted local director who understands the local environment is highly valuable even where not legally required. This person should be well-vetted — they have significant legal responsibilities.
+**Q. Can I set up one entity to operate across multiple ASEAN countries?**
+
+A. Not operationally. Each country requires its own local entity for local business activities. You can establish a holding company in Singapore or Hong Kong and use that as the parent for country-specific subsidiaries, which is a common structure for multi-country ASEAN operations.
+
+**Q. How important is it to have a local director?**
+
+A. Singapore explicitly requires one. Other countries have varying requirements, but practically speaking, having a trusted local director who understands the local environment is highly valuable even where not legally required. This person should be well-vetted — they have significant legal responsibilities.
 
 ---
 
@@ -228,4 +231,4 @@ Singapore explicitly requires one. Other countries have varying requirements, bu
 
 The path to sustainable business in Southeast Asia begins with getting the legal foundation right. Entity formation that allows the right activities, correct licenses before commencing operations, and properly documented work permits for your people — these are not bureaucratic inconveniences. They are the license to operate.
 
-Once your legal foundation is in place, Leap's platform supports the channel development work that drives revenue: identifying, qualifying, and managing local distributors and partners from the market entry phase through sustained operations.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

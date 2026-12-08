@@ -21,7 +21,7 @@ author_bio: A team of ecommerce experts
 
 To sell on eBay from Japan, you create an eBay account, link it to Payoneer (the payment service used to receive your sales proceeds) while creating your first listing, and start selling once the document review is complete. There is no upfront fee to register an account.
 
-The core fees are an insertion fee when you list, a final value fee when an item sells (13.6% plus $0.40 per order in most categories), and an international fee of 1.35% when a Japan-based seller sells to a buyer outside Japan. The currency conversion charge (3.0% as of November 2026) is scheduled to increase on or after December 2, 2026.
+The core fees are an insertion fee when you list, a final value fee when an item sells (13.6% plus $0.40 per order in most categories), and an international fee of 1.35% when a Japan-based seller sells to a buyer outside Japan. The currency conversion charge is 3.25% as of December 2026, according to eBay's international selling fees page.
 
 This article is based on eBay's official guides and fee pages, with information current as of November 2026.
 
@@ -101,7 +101,7 @@ eBay's core fees are the insertion fee, the final value fee, and the internation
 | Insertion fee | Up to 250 free listings per month, then $0.35 per listing (most categories) | When you list (charged even if the item does not sell) |
 | Final value fee | In most categories, 13.6% of the total amount of the sale (on the portion up to $7,500) plus $0.40 per order ($0.30 for orders of $10 or less) | When the item sells |
 | International fee | 1.35% of the total amount of the sale (when a seller registered in Japan sells to a buyer outside Japan) | When the item sells |
-| Currency conversion charge | 3.0% (scheduled to increase on or after December 2, 2026) | When the listing currency differs from the currency you receive |
+| Currency conversion charge | 3.25% (as of December 2026) | When the listing currency differs from the currency you receive |
 | Store subscription | $0 without a store; Starter from $4.95 per month (annual plan) | Monthly |
 
 The total amount of the sale includes shipping and taxes paid by the buyer. Rates vary by category; for example, Watches, Parts & Accessories are charged 15% on the portion up to $1,000.
@@ -117,11 +117,11 @@ The international fee is discounted based on your sales if your sales two months
 | $50,000–$99,999.99 | 0.70% |
 | $100,000 or more | 0.40% |
 
-### The Currency Conversion Charge Changes on or After December 2, 2026
+### The Currency Conversion Charge Has Increased to 3.25%
 
-The currency conversion charge is the fee eBay applies when it converts your funds because the currency of the site you listed on differs from the currency you receive. eBay Japan's fee page explains that for sales on non-USD eBay sites, eBay converts proceeds to US dollars using the base exchange rate plus a 3% conversion charge. For example, if a seller in Japan sells on eBay.de (the German site), the charge applies when the euro proceeds are converted to US dollars.
+The currency conversion charge is the fee eBay applies when it converts your funds because the currency of the site you listed on differs from the currency you receive. eBay Japan's fee page explains that for sales on non-USD eBay sites, eBay converts proceeds to US dollars using the base exchange rate plus a conversion charge (that page still says 3%, so check the rate on eBay's international selling fees page). For example, if a seller in Japan sells on eBay.de (the German site), the charge applies when the euro proceeds are converted to US dollars.
 
-As of November 27, 2026, eBay's international selling fees page lists a 3.0% currency conversion charge for "all other eBay Global countries," which include Japan, and announces that the charge will increase on or after December 2, 2026. The page does not state the new rate, so if you plan to list on sites other than eBay.com, check the official page after December 2.
+As of December 2026, eBay's international selling fees page lists a 3.25% currency conversion charge for "all other eBay Global countries," which include Japan (2.75% for Israel and Malaysia, 3.75% for Latin American countries). The charge was previously 3.0%, and eBay had announced an increase on or after December 2, 2026. The page does not state the date the rate changed. Rates can change, so if you plan to list on sites other than eBay.com, check the official page for the latest figure.
 
 ### Fee Estimate: What You Pay When a $100 Item Sells
 
@@ -197,7 +197,7 @@ A. For items priced under $2,500, the seller must ship DDP and cover the duties.
 
 Selling on eBay from Japan follows a simple flow: create an account, list an item, link Payoneer, and pass the document review, all without upfront costs. In most categories, fees come to about 15% of the total sale (a 13.6% final value fee, $0.40 per order, and a 1.35% international fee).
 
-What is easy to miss are the conditions that do not appear in the fee table: selling limits for new sellers, the DDP requirement for US orders, and the currency conversion charge change on or after December 2, 2026. Think of eBay's fees as the cost of reaching buyers around the world. Once you see which countries and products sell, build customer relationships through your own store. This two-step approach is a realistic way for small and mid-sized Japanese businesses to grow their international sales.
+What is easy to miss are the conditions that do not appear in the fee table: selling limits for new sellers, the DDP requirement for US orders, and the currency conversion charge increase (from 3.0% to 3.25%). Think of eBay's fees as the cost of reaching buyers around the world. Once you see which countries and products sell, build customer relationships through your own store. This two-step approach is a realistic way for small and mid-sized Japanese businesses to grow their international sales.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 

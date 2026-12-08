@@ -81,7 +81,7 @@ eBay is a marketplace used by people in more than 190 markets. For sellers in Ja
 - **Insertion fees (ebay.com)**: Up to 250 listings per month are free, then $0.35 per listing
 - **Final value fees (ebay.com)**: For most categories, 13.6% of the total sale amount (on the portion up to $7,500 per item) plus $0.40 per order ($0.30 for orders of $10 or less)
 - **International fee**: Sellers with a registered address in Japan pay 1.35% of the total sale amount when selling to buyers outside Japan, with discounts based on sales volume
-- **Currency conversion fee**: Applies when the listing currency differs from your payout currency; the rate for sellers in Japan is 3.0%, and eBay has announced an increase for conversions on or after December 2, 2026
+- **Currency conversion fee**: Applies when the listing currency differs from your payout currency. The rate for "all other eBay global countries," which includes sellers in Japan, is 3.25% (as of December 2026; previously 3.0%)
 - **Stores**: Subscribing to a store plan (Starter from $4.95/month) increases your free listing allowance
 
 eBay Japan describes eBay as a marketplace where people look for one-of-a-kind finds and treasured items, which makes it a good fit for sellers of unique items and collectibles who want to reach buyers worldwide.
@@ -109,6 +109,15 @@ Qoo10 is a marketplace for consumers in Japan, operated by eBay Japan G.K. It is
 
 In November 2024, Singapore's High Court ordered the company that operated Qoo10 in Singapore to be wound up. Older articles that recommend "selling to Southeast Asia through Qoo10" are best not treated as a current option.
 
+## eBay vs. Qoo10: What Is the Difference?
+
+The main difference between eBay and Qoo10 is where the buyers are. eBay is a marketplace for selling from Japan to buyers overseas, while Qoo10 is a marketplace for consumers in Japan.
+
+| Item | eBay | Qoo10 |
+|---|---|---|
+| Buyers | Buyers in 190+ markets | Consumers in Japan |
+| Seller fees | For most categories, 13.6% + $0.40 per order | 6–10% by category (payment fees included) |
+
 ## Fee Estimate: What a $100 Sale Costs on Each Marketplace
 
 Using figures from the official pricing pages, we estimated the marketplace fees on a single item with a total sale amount of $100 (as of November 2026, our own estimate).
@@ -119,7 +128,7 @@ Using figures from the official pricing pages, we estimated the marketplace fees
 | eBay (ebay.com) | Category with a 13.6% final value fee, no store, within free listing allowance | $13.60 + $0.40 + $1.35 international fee = $15.35 |
 | Shopee | Cannot be estimated because rates are not published | — |
 
-On both Amazon and eBay, roughly 15% of the total sale amount goes to fees. You can think of these fees as including the cost of bringing buyers to you. With your own store, you have to acquire customers yourself. When comparing options, look beyond fee rates and add up the cost and effort of marketing. Also note that eBay may charge a currency conversion fee depending on your payout currency, and on every marketplace you need to budget separately for shipping, duties, and returns.
+On both Amazon and eBay, roughly 15% of the total sale amount goes to fees. You can think of these fees as including the cost of bringing buyers to you. With your own store, you have to acquire customers yourself. When comparing options, look beyond fee rates and add up the cost and effort of marketing. Also note that eBay may charge a currency conversion fee (3.25%) depending on your payout currency, and on every marketplace you need to budget separately for shipping, duties, and returns.
 
 ## How to Choose a Cross-Border Marketplace
 
@@ -148,6 +157,10 @@ A. It depends on the marketplace; Shopee's official site states that both compan
 **Q. How much does it cost to start selling on a cross-border marketplace?**
 
 A. As of November 2026, Shopee charges no setup or monthly fees. On Amazon.com, the Professional plan is $39.99 per month, and the Individual plan has no monthly fee but costs $0.99 per item sold. eBay costs $0 per month without a store, and stores start at $4.95 per month. Seller fees apply separately on all of them.
+
+**Q. What is the difference between eBay and Qoo10?**
+
+A. They differ in where the buyers are. eBay lets you sell from Japan to buyers in more than 190 markets, while Qoo10 is a marketplace for consumers in Japan. To sell overseas, consider eBay.
 
 **Q. Does selling on a marketplace mean I don't have to ship overseas myself?**
 

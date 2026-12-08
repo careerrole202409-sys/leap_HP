@@ -217,16 +217,19 @@ Core products, proprietary materials, and high-specification components may need
 
 ---
 
-## FAQ: Overseas Office Setup
+## FAQ
 
-**Q1. How long does it actually take to open an overseas office?**
-Plan for 3-6 months from decision to operational. The entity formation timeline varies enormously by country: Singapore and Hong Kong are typically 1-2 weeks; China can be 3-6 months; India and Indonesia often 2-4 months. Factor in the parallel work of office setup and hiring — which typically take 4-8 weeks once started.
+**Q. How long does it actually take to open an overseas office?**
 
-**Q2. What's the biggest mistake SMEs make in overseas office setup?**
-Underestimating the time required for legal and regulatory steps, and therefore committing to customers or partners before the entity is properly formed. The second most common: hiring before the entity exists, creating legal employment status problems. Follow the 100-day sequence, and resist the pressure to shortcut legal steps.
+A. Plan for 3-6 months from decision to operational. The entity formation timeline varies enormously by country: Singapore and Hong Kong are typically 1-2 weeks; China can be 3-6 months; India and Indonesia often 2-4 months. Factor in the parallel work of office setup and hiring — which typically take 4-8 weeks once started.
 
-**Q3. Should we send someone from Japan HQ for the setup phase?**
-For most markets, yes — at least for the first 60 days. Having a Japanese-company employee on the ground for the setup phase ensures the company's values and working practices are established from the start. This person doesn't need to be the permanent head of the operation; their role is launch and transition.
+**Q. What's the biggest mistake SMEs make in overseas office setup?**
+
+A. Underestimating the time required for legal and regulatory steps, and therefore committing to customers or partners before the entity is properly formed. The second most common: hiring before the entity exists, creating legal employment status problems. Follow the 100-day sequence, and resist the pressure to shortcut legal steps.
+
+**Q. Should we send someone from Japan HQ for the setup phase?**
+
+A. For most markets, yes — at least for the first 60 days. Having a Japanese-company employee on the ground for the setup phase ensures the company's values and working practices are established from the start. This person doesn't need to be the permanent head of the operation; their role is launch and transition.
 
 ---
 
@@ -234,4 +237,4 @@ For most markets, yes — at least for the first 60 days. Having a Japanese-comp
 
 The paradox of the 100-day roadmap is that the discipline of following a structured plan is what creates the freedom to respond to unexpected challenges. When the critical legal steps are done, when the office is set up, when key hires are onboarded — the team has the stability to deal with the inevitable surprises of a new market.
 
-Leap's SaaS platform supports the ongoing operations phase that follows the 100-day setup: managing distributor relationships, tracking partner performance, coordinating communications, and generating strategic insights. When your office is operational and the channel-building work begins, Leap is ready to be your operational backbone.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

@@ -20,7 +20,7 @@ author_bio: A team of experts in international business
 ## [1-Minute Overview] The Big Picture of Shutto Translation Setup and How to Use This Guide
 Website owners who want to go multilingual but find building translated pages from scratch too costly and time-consuming have turned to "Shutto Translation." This SaaS multilingualization tool from e-365 Co., Ltd. (formerly e-Agency) lets you make your entire site multilingual in as little as 3 minutes by adding just one line of JavaScript to your `<head>` tag.
 
-This article is structured as a complete implementation guide for engineers and web managers working through the setup process. Specifically, it covers: ① the basic 3 steps from account registration to URL registration in the dashboard and tag installation; ② platform-specific installation instructions for static sites, WordPress, Shopify, ColorMeShop, and futureshop; ③ setup via Google Tag Manager and key caveats; ④ translation exclusion settings to protect personal and confidential information; and ⑤ pre-launch verification checkpoints.
+This article is structured as a complete implementation guide for engineers and web managers working through the setup process. Specifically, it covers: 1.  the basic 3 steps from account registration to URL registration in the dashboard and tag installation; 2.  platform-specific installation instructions for static sites, WordPress, Shopify, ColorMeShop, and futureshop; 3.  setup via Google Tag Manager and key caveats; 4.  translation exclusion settings to protect personal and confidential information; and 5.  pre-launch verification checkpoints.
 
 Whether you're still evaluating Shutto Translation or you've already signed up and are stuck on the tag installation step, this guide is structured so you can follow along and reach launch — read on to the end.
 
@@ -136,15 +136,19 @@ Once tag installation and translation settings are complete, work through the fo
 
 If issues are found during the checklist review, correct the text using the self-translation feature in the dashboard and republish. For detailed feature documentation, visit the official manual homepage (https://www.submit.ne.jp/shutto-translation/hc/manual) and browse by category.
 
-## Frequently Asked Questions (FAQ)
-**Q1. I'm not sure I can add the tag to the `<head>`. Will placing it in the `<body>` still work?**
-Placing the tag inside `<head>` is recommended, but if that is not possible for any reason, placing it immediately after the opening `<body>` tag (at the very top) will work. The condition is that the tag is loaded when the page loads, so avoid placing it at the bottom of the `<body>` tag. If placing it inside `<head>`, it must come after the `<title>` and canonical tags.
+## FAQ
 
-**Q2. After installing on WordPress, a theme update wiped out the tag. What should I do?**
-If you edited the theme directly, a theme update will overwrite your changes. To prevent this, either create a child theme and place the tag there, or use a plugin such as "Insert Headers and Footers." A plugin-based installation is unaffected by theme updates. Managing everything through Google Tag Manager is another option, though keep in mind the potential impact of ad blockers.
+**Q. I'm not sure I can add the tag to the `<head>`. Will placing it in the `<body>` still work?**
 
-**Q3. Our e-commerce site has thousands of product pages. Do I need to register every page in the dashboard?**
-Shutto Translation includes an "Auto Page Registration" feature. With the implementation tag installed on your site, turning on auto page registration automatically adds pages to the dashboard as visitors access them. A bulk CSV import feature is also available — prepare a CSV file of your product page URLs and import them all at once. For an e-commerce site with thousands of pages, manual one-by-one registration is not required.
+A. Placing the tag inside `<head>` is recommended, but if that is not possible for any reason, placing it immediately after the opening `<body>` tag (at the very top) will work. The condition is that the tag is loaded when the page loads, so avoid placing it at the bottom of the `<body>` tag. If placing it inside `<head>`, it must come after the `<title>` and canonical tags.
+
+**Q. After installing on WordPress, a theme update wiped out the tag. What should I do?**
+
+A. If you edited the theme directly, a theme update will overwrite your changes. To prevent this, either create a child theme and place the tag there, or use a plugin such as "Insert Headers and Footers." A plugin-based installation is unaffected by theme updates. Managing everything through Google Tag Manager is another option, though keep in mind the potential impact of ad blockers.
+
+**Q. Our e-commerce site has thousands of product pages. Do I need to register every page in the dashboard?**
+
+A. Shutto Translation includes an "Auto Page Registration" feature. With the implementation tag installed on your site, turning on auto page registration automatically adds pages to the dashboard as visitors access them. A bulk CSV import feature is also available — prepare a CSV file of your product page URLs and import them all at once. For an e-commerce site with thousands of pages, manual one-by-one registration is not required.
 
 ## Conclusion — Open the Door to Global Markets with Shutto Translation
 Getting started with Shutto Translation begins with adding a single JavaScript tag. Follow the basic three-step flow — account registration, URL registration, tag installation, and publishing — choose the installation method that fits your environment, configure translation exclusions, and run your pre-launch verification. Your existing website can be transformed into a multilingual site in the shortest possible time.
@@ -153,7 +157,7 @@ Some organizations, like NTT DATA Intramart, have multilingualized sites with ov
 
 That said, simply delivering your site to a global audience is only the first step. The next challenge is whether the content is actually *trusted* once it reaches them. Even a fully translated page won't drive inquiries or purchases if it doesn't resonate with the values and interests of local users.
 
-At Leap, in addition to helping clients leverage tools like Shutto Translation, we provide original multilingual page creation and localization support optimized for local markets. If you're interested in an approach that goes beyond translation to truly rebuild content for a local audience, we invite you to explore [Leap's blog and case studies](https://www.leap.site/en/blog).
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, complements translation tools like Shutto Translation: choose a language and a target country, and the AI proposes localization improvements that you can apply right away. If you're interested in an approach that goes beyond translation to truly rebuild content for a local audience, it is worth considering.
 
 ## References
 - [Shutto Translation Publishing Manual (STEP 3)](https://www.submit.ne.jp/shutto-translation/hc/manual/publishing)
@@ -164,4 +168,4 @@ At Leap, in addition to helping clients leverage tools like Shutto Translation, 
 - [Multilingualize Your Shop in as Little as 3 Minutes! "Shutto Translation" Now in the App Store (ColorMeShop)](https://shop-pro.jp/news/20260216-shutto-translation/)
 - [IT trend: Shutto Translation Product Information](https://it-trend.jp/ai_translation_tool/13717)
 
-Leap continuously publishes information on multilingual web marketing for business owners and managers considering global expansion — from market trends in each country to multilingual e-commerce operations and cross-border sales practice. [Browse our other articles](https://www.leap.site/en/blog) for actionable insights you can use in the field.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

@@ -148,16 +148,19 @@ The key insight: these programs work best in sequence, not in isolation. Each st
 
 ---
 
-## FAQ: Japan's Public Support Programs
+## FAQ
 
-**Q1. I'm already in business overseas. Is it too late to use JETRO?**
-No — JETRO supports companies at every stage. Whether you're doing initial market research, building distributor relationships in a new country, dealing with a specific regulatory challenge, or expanding to a third market, JETRO's advisers can add value.
+**Q. I'm already in business overseas. Is it too late to use JETRO?**
 
-**Q2. Which program should I start with?**
-Start with a JETRO Concierge consultation. It's free, takes 1-2 hours, and is specifically designed to help you understand which other programs make sense for your situation. Think of it as the master key.
+A. No — JETRO supports companies at every stage. Whether you're doing initial market research, building distributor relationships in a new country, dealing with a specific regulatory challenge, or expanding to a third market, JETRO's advisers can add value.
 
-**Q3. Are all of these programs actually free?**
-Most initial-stage services (consultation, mini-research) are free or very low cost. Some programs like expert dispatch and trade show support have nominal participation fees or cost-sharing arrangements. A small number of programs have competitive selection processes. Ask at your initial consultation for a clear picture of what's available to your company at no cost.
+**Q. Which program should I start with?**
+
+A. Start with a JETRO Concierge consultation. It's free, takes 1-2 hours, and is specifically designed to help you understand which other programs make sense for your situation. Think of it as the master key.
+
+**Q. Are all of these programs actually free?**
+
+A. Most initial-stage services (consultation, mini-research) are free or very low cost. Some programs like expert dispatch and trade show support have nominal participation fees or cost-sharing arrangements. A small number of programs have competitive selection processes. Ask at your initial consultation for a clear picture of what's available to your company at no cost.
 
 ---
 
@@ -165,6 +168,6 @@ Most initial-stage services (consultation, mini-research) are free or very low c
 
 Japan's public overseas expansion support ecosystem is one of the most comprehensive in the world. For SMEs working with limited resources, it provides strategic leverage: access to information, expertise, connections, and credibility that would otherwise take years and significant capital to build independently.
 
-The companies that succeed overseas don't go it alone. They use JETRO for market intelligence and connections, SMRJ for hands-on business development, local government programs for supplementary support — and private sector partners like Leap for executing the distributor-channel strategy that drives sustained revenue growth.
+The companies that succeed overseas don't go it alone. They use JETRO for market intelligence and connections, SMRJ for hands-on business development, local government programs for supplementary support — and private sector partners such as Leap, a cross-border ecommerce tool that lets AI handle marketing too, for turning that groundwork into overseas sales.
 
-Leap's SaaS platform supports every phase of overseas distributor development — from building prospect lists and managing negotiations to tracking contract performance and generating AI-powered strategy recommendations. Use the public support ecosystem to open the door; use Leap to build what's on the other side.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

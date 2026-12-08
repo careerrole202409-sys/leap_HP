@@ -134,7 +134,8 @@ Going global is certainly a major challenge, but with proper preparation and the
 
 Now is the time to open new doors to growth. With government support and assistance from specialist organizations readily available, why not take your first step toward overseas expansion?
 
----
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
+
 
 ### References and Sources
 
