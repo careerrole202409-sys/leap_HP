@@ -112,6 +112,11 @@ Leapは、日本語サイトの翻訳ではなく、現地市場向けにコン�
 - [Leap 海外ビジネスマニュアル（ブログ）へ](https://www.leap.site/ja/blog)
 - [デモ・お問い合わせはこちら](https://www.leap.site/ja/about/#contact)
 
+### あわせて読みたい
+
+- [WordPressを多言語化するプラグイン比較｜GTranslate、Polylang、WPML、Bogo（KCLUB MARKETING）](https://kohsukenemoto.com/wordpress/plugin/wordpress-multilingual-plugins/)：WordPressの多言語化プラグインを比較したい方へ
+- [JetWooBuilderの使い方：無料版ElementorでWooCommerceの商品ページを作る手順【画面つき】（KCLUB MARKETING）](https://kohsukenemoto.com/crocoblock/jetwoobuilder/)：WooCommerceの商品ページの作り方を知りたい方へ
+
 ### 参考資料・出典一覧
 
 * [WPBeginner「WordPress サイトを多言語化するおすすめプラグイン9選」](https://www.wpbeginner.com/ja/showcase/9-best-translation-plugins-for-wordpress-websites/)
