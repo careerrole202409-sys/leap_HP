@@ -157,6 +157,10 @@ A. できます。ツールで自社ECを作る方法なら、プログラミン
 
 Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
 
+### あわせて読みたい
+
+- [ネットショップ作成サービス4選を比較｜BASE・STORES・Shopify・WordPressはどれがおすすめ？（もっと！WordPressテーマ！）](https://cafekumapapa.com/online-shop-service-comparison/)：国内向けのネットショップ作成サービスを比較したい方へ
+
 ## 参考資料・出典一覧
 
 - [料金プラン - Leap](https://www.leap.site/ja/pricing/)
