@@ -209,3 +209,7 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 - [EU Customs Reform - European Commission](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
 - [Union Handling Fee (UHF) – 1 November 2026 - Revenue（アイルランド歳入庁）](https://www.revenue.ie/en/customs/individuals/union-handling-fee/index.aspx)
 - [ZenGroup、Nova Globalと提携し欧州10カ国への新たな配送ルートを構築（2026年10月13日） - PR TIMES](https://prtimes.jp/main/html/rd/p/000000544.000023616.html)
+
+### あわせて読みたい
+
+- [ブレグジット後の英国販売 2026｜通関 + EORI（Zunapro）](https://www.zunapro.com/uk/ja/blog/post-brexit-selling-uk-ecommerce-guide)：英国向けの通関とEORI番号の手続きを知りたい方へ
