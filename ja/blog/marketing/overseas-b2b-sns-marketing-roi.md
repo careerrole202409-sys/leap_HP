@@ -134,6 +134,10 @@ Leapは、日本語サイトの翻訳ではなく、現地市場に合わせて�
 - [Leap 海外ビジネスマニュアル（ブログ）へ](https://www.leap.site/ja/blog)
 - [デモ・お問い合わせはこちら](https://www.leap.site/ja/about/#contact)
 
+### あわせて読みたい
+
+- [【BtoB企業向け】SNSマーケティング成功事例16選！メリットや運用のコツまで紹介（Emooove Sales Column）](https://emooove.co.jp/column/btob-sns-marketing-success/)：国内のBtoB企業のSNS活用事例を知りたい方へ
+
 ### 参考資料・出典一覧
 
 *[LinkedIn Business「The B2B Institute: Why B2B Marketing Matters」](https://business.linkedin.com/marketing-solutions/b2b-institute)
