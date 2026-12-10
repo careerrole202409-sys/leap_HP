@@ -30,6 +30,8 @@ author_bio: 海外ビジネスのエキスパートチーム
 
 さらに、Googleの2023年以降のコアアップデートでは、「コンテンツの深さと専門性（E-E-A-T）」が評価軸として一層重要視されるようになっています。商品説明だけのページは情報の薄いページとみなされやすく、検索順位が伸び悩む要因にもなっています。越境EC SEOで成果を出すためには、この構造的な限界を正しく認識した上で、戦略を組み直す必要があります。
 
+なお、商品ページの最適化を含むECサイトのSEO施策の基本は、株式会社Proteaの「[ECサイトのSEO対策とは？売上アップに役立つ施策とポイント](https://www.protea-inc.co.jp/sub-media/ecommerce-seo-measures/)」でも整理されています。
+
 ## 海外ユーザーの購買行動と「課題起点」の検索パターン
 
 越境ECで売上を伸ばすには、海外ユーザーがどのように情報収集し、購買を決断するかを深く理解することが不可欠です。
@@ -120,3 +122,4 @@ Googleのアルゴリズムは、ユーザーの検索意図（サーチイン�
 - [Shopifyの多言語化と翻訳アプリの選び方【2026】（Pepin）](https://pepin.studio/ja/journal/shopify-multilingual-guide)：Shopifyで多言語化を進める際の翻訳アプリの選び方を知りたい方へ
 - [越境EC消費税2026｜輸出免税と還付申告を税理士が解説（税理士法人 辻総合会計）](https://m-assets.com/lp/online/blog/ec-export-tax-refund)：越境ECの輸出免税と還付申告の実務を知りたい方へ
 - [BtoB企業の被リンク獲得方法11選！SEO歴7年のプロが具体的な手法を公開（エイチリンク株式会社）](https://h-link-marketing.co.jp/btob-backlink/)：被リンク獲得の具体的な手法を知りたい方へ
+- [ECサイトのSEO対策とは？売上アップに役立つ施策とポイント（株式会社Protea）](https://www.protea-inc.co.jp/sub-media/ecommerce-seo-measures/)：商品ページの最適化を含むECサイトのSEO施策を知りたい方へ

@@ -116,6 +116,7 @@ Leapは、日本語サイトの翻訳ではなく、現地市場向けにコン�
 
 - [WordPressを多言語化するプラグイン比較｜GTranslate、Polylang、WPML、Bogo（KCLUB MARKETING）](https://kohsukenemoto.com/wordpress/plugin/wordpress-multilingual-plugins/)：WordPressの多言語化プラグインを比較したい方へ
 - [JetWooBuilderの使い方：無料版ElementorでWooCommerceの商品ページを作る手順【画面つき】（KCLUB MARKETING）](https://kohsukenemoto.com/crocoblock/jetwoobuilder/)：WooCommerceの商品ページの作り方を知りたい方へ
+- [Shopify制作会社おすすめ8選｜Shopify Plus・越境EC・運用まで、認定・実績・事例で比較（株式会社Abin）](https://abin.co.jp/know-how/shopify-seisaku-osusume/)：越境ECも含めてShopify制作会社を比べたい方へ
 
 ### 参考資料・出典一覧
 
