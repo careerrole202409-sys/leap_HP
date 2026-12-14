@@ -210,16 +210,19 @@ For SMEs, the cost of international IP litigation can be prohibitive. Japan's pu
 
 ---
 
-## FAQ: Overseas IP Protection
+## FAQ
 
-**Q1. Our budget is limited. Which IP to protect first?**
-Prioritize in this order: (1) trademark in every country where you will market or sell under your brand name — the cost is modest and the protection is critical; (2) design rights for your most distinctive product designs; (3) patents for your core technology innovations, filed first in markets where you will have significant manufacturing or sales, and where infringement risk is high.
+**Q. Our budget is limited. Which IP to protect first?**
 
-**Q2. Should we let our overseas distributor manage our IP registration?**
-Never. If a trademark is registered in the distributor's name, you lose control of your brand in that market when the distribution relationship ends. Always register and hold IP in your own company's name — in every market. This is non-negotiable.
+A. Prioritize in this order: (1) trademark in every country where you will market or sell under your brand name — the cost is modest and the protection is critical; (2) design rights for your most distinctive product designs; (3) patents for your core technology innovations, filed first in markets where you will have significant manufacturing or sales, and where infringement risk is high.
 
-**Q3. Is China's IP protection system usable now?**
-Significantly improved from 10-15 years ago. China has substantially strengthened its IP enforcement system, including specialized IP courts, substantially increased penalties, and a more predictable court process. While enforcement remains more challenging than in Japan or Europe, IP protection in China is now feasible and important — especially trademark and patent registration in China before market entry.
+**Q. Should we let our overseas distributor manage our IP registration?**
+
+A. Never. If a trademark is registered in the distributor's name, you lose control of your brand in that market when the distribution relationship ends. Always register and hold IP in your own company's name — in every market. This is non-negotiable.
+
+**Q. Is China's IP protection system usable now?**
+
+A. Significantly improved from 10-15 years ago. China has substantially strengthened its IP enforcement system, including specialized IP courts, substantially increased penalties, and a more predictable court process. While enforcement remains more challenging than in Japan or Europe, IP protection in China is now feasible and important — especially trademark and patent registration in China before market entry.
 
 ---
 
@@ -231,4 +234,4 @@ Think of IP protection as portfolio management: identify your most valuable asse
 
 Use INPIT's subsidies to offset patent filing costs, JETRO's expertise to understand country-specific practices, and qualified local IP attorneys to manage the execution.
 
-And when your overseas distributor network is built and operating, ensuring that IP ownership is clearly established in every market — and that your distributor agreements explicitly protect your IP rights — is a foundational element of the Leap platform's approach to sustainable overseas channel development.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

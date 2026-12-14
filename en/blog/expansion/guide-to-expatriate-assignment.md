@@ -175,6 +175,4 @@ McDonald's is well known for developing menus that respect local food cultures a
 
 Successful overseas expatriate assignments don't happen overnight. They require thorough preparation, continuous effort, and above all, deep cross-cultural understanding and adaptation.
 
-Leap's SaaS platform helps Japanese SMEs navigate every phase of overseas expansion — from distributor lists, negotiations, and contracts, to post-contract management, performance visualization, document sharing, and AI-driven strategy recommendations. Our tools are designed to help expatriates build and manage effective distributor networks in the field.
-
-Ready to move your overseas business to the next level? Explore Leap's services and let us power your global ambition.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

@@ -179,16 +179,19 @@ For overseas operations specifically, the "Check" step requires discipline: it's
 
 ---
 
-## FAQ: Overseas Business KPIs
+## FAQ
 
-**Q1. How many KPIs should we have for an overseas operation?**
-Fewer is almost always better. 5-7 KPIs per management level is a practical ceiling. More than that, and nobody can hold all of them in focus. The test: if you have 20 KPIs, remove the 15 that decision-makers reference least frequently. If they were never used, they were never KPIs — just metrics.
+**Q. How many KPIs should we have for an overseas operation?**
 
-**Q2. How often should KPIs be reviewed?**
-Operational KPIs (activity-level metrics): weekly or monthly. Strategic KPIs (market share, CLV, NPS): quarterly. Annual reviews alone are insufficient for overseas operations — the environment changes too fast.
+A. Fewer is almost always better. 5-7 KPIs per management level is a practical ceiling. More than that, and nobody can hold all of them in focus. The test: if you have 20 KPIs, remove the 15 that decision-makers reference least frequently. If they were never used, they were never KPIs — just metrics.
 
-**Q3. Who should own KPI accountability overseas?**
-There must be one named person accountable for each KPI. Shared accountability produces diffuse accountability, which produces no accountability. Define owners explicitly.
+**Q. How often should KPIs be reviewed?**
+
+A. Operational KPIs (activity-level metrics): weekly or monthly. Strategic KPIs (market share, CLV, NPS): quarterly. Annual reviews alone are insufficient for overseas operations — the environment changes too fast.
+
+**Q. Who should own KPI accountability overseas?**
+
+A. There must be one named person accountable for each KPI. Shared accountability produces diffuse accountability, which produces no accountability. Define owners explicitly.
 
 ---
 
@@ -196,4 +199,4 @@ There must be one named person accountable for each KPI. Shared accountability p
 
 The right KPIs for overseas operations are the ones that give you early warning of problems before they become crises, accurate signals of whether your market-building strategy is working, and cultural relevance — measuring the behaviors that actually drive success in a specific market, not the behaviors that look good in a reporting template.
 
-Leap's SaaS platform helps make overseas distributor performance visible and manageable. Distributor activity, contract status, communication history, and performance trends are all centralized — giving you the operational data you need to run a meaningful KPI review for your overseas channel operations.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

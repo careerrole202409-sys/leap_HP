@@ -149,16 +149,19 @@ Match your promotion spend to where your target customers actually consume infor
 
 ---
 
-## 4P Localization FAQ
+## FAQ
 
-**Q1. Do we have to localize every P, or can we keep some the same?**
-You don't need to localize everything. The goal is to identify which elements need to change and which can stay the same. Many companies successfully maintain their product and pricing while localizing promotion and distribution. Some maintain nearly identical promotions but need to completely rethink distribution. Do the analysis for each P separately.
+**Q. Do we have to localize every P, or can we keep some the same?**
 
-**Q2. How much does product localization typically cost?**
-This varies enormously by product type. For manufactured goods, even minor changes (packaging, labeling, voltage) can require regulatory re-certification. For software, localization is primarily language and sometimes UI/UX. For food products, ingredient substitution may be required. Get specific quotes from specialists in the target market before budgeting.
+A. You don't need to localize everything. The goal is to identify which elements need to change and which can stay the same. Many companies successfully maintain their product and pricing while localizing promotion and distribution. Some maintain nearly identical promotions but need to completely rethink distribution. Do the analysis for each P separately.
 
-**Q3. Is "glocal" (global + local) just marketing language, or is it real?**
-It's real and important. The best global brands maintain globally consistent brand identity, values, and quality standards while actively adapting execution to local context. The failure mode is either going too far toward global uniformity (and losing local relevance) or too far toward local adaptation (and losing brand consistency). Finding the right balance is both art and science.
+**Q. How much does product localization typically cost?**
+
+A. This varies enormously by product type. For manufactured goods, even minor changes (packaging, labeling, voltage) can require regulatory re-certification. For software, localization is primarily language and sometimes UI/UX. For food products, ingredient substitution may be required. Get specific quotes from specialists in the target market before budgeting.
+
+**Q. Is "glocal" (global + local) just marketing language, or is it real?**
+
+A. It's real and important. The best global brands maintain globally consistent brand identity, values, and quality standards while actively adapting execution to local context. The failure mode is either going too far toward global uniformity (and losing local relevance) or too far toward local adaptation (and losing brand consistency). Finding the right balance is both art and science.
 
 ---
 
@@ -168,4 +171,4 @@ The 4P framework forces you to be specific. It's easy to say "we'll adapt to loc
 
 That specificity is what separates companies that plan from companies that execute.
 
-Leap's SaaS platform supports the execution side: building and managing the distributor networks that are at the heart of the "Place" P for most overseas market entries. From identifying and vetting candidate distributors to managing the full lifecycle of those relationships, Leap provides the operational infrastructure that turns your 4P strategy into sustained revenue growth.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

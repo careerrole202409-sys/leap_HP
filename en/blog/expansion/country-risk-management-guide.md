@@ -113,16 +113,19 @@ Using these resources as a foundation, and supplementing with specialized insigh
 
 ---
 
-## Frequently Asked Questions (FAQ)
+## FAQ
 
-**Q1. When should a country risk evaluation be conducted?**
-A: The most important time is at the early feasibility study stage, when overseas expansion is first being considered. After entering the market, re-evaluation should be performed at least once a year — or whenever a major political or economic change occurs — and countermeasures should be updated accordingly.
+**Q. When should a country risk evaluation be conducted?**
 
-**Q2. How much does a risk evaluation cost, and how long does it take?**
-A: Initial research can be done at low cost by using information from public institutions. More detailed market research or engagement with specialists will incur costs, but compared to the cost of withdrawal, it is a necessary investment. The process typically takes anywhere from a few weeks to several months.
+A. The most important time is at the early feasibility study stage, when overseas expansion is first being considered. After entering the market, re-evaluation should be performed at least once a year — or whenever a major political or economic change occurs — and countermeasures should be updated accordingly.
 
-**Q3. Is it possible to completely eliminate country risk?**
-A: It is impossible to reduce risk to zero. The goal is not to avoid risk, but to "keep it within an acceptable range." Preparing for risk events through insurance, staged investment, and clearly defined withdrawal triggers is the key to sound management.
+**Q. How much does a risk evaluation cost, and how long does it take?**
+
+A. Initial research can be done at low cost by using information from public institutions. More detailed market research or engagement with specialists will incur costs, but compared to the cost of withdrawal, it is a necessary investment. The process typically takes anywhere from a few weeks to several months.
+
+**Q. Is it possible to completely eliminate country risk?**
+
+A. It is impossible to reduce risk to zero. The goal is not to avoid risk, but to "keep it within an acceptable range." Preparing for risk events through insurance, staged investment, and clearly defined withdrawal triggers is the key to sound management.
 
 ---
 
@@ -132,7 +135,7 @@ Country risk in overseas expansion is an unavoidable challenge, but through prop
 
 In particular, when seeking to expand sales channels through overseas distributors, understanding country risk is essential to the partner selection process itself.
 
-Leap offers a SaaS platform dedicated to overseas distributor development, providing end-to-end support from building distributor lists and conducting negotiations to contract management and post-contract performance tracking — including risk management. We are a reliable partner to help you achieve concrete results in an uncertain global market.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ---
 
