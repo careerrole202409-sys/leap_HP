@@ -16,7 +16,7 @@ author_bio: A team of experts in international business
 
 "Could a company like ours really expand overseas?" This is one of the most common questions SME owners ask. Whether the driver is a shrinking domestic market, intensifying competition, or the explosive growth of Asian economies, there are many reasons to look outward. But the uncertainty of entering an unknown market can be paralyzing.
 
-This is where SWOT analysis helps. By systematically mapping your company's **Strengths**, **Weaknesses**, and the market's **Opportunities** and **Threats**, you gain an objective picture of where you stand. It becomes the compass that tells you whether global expansion is viable — and what strategy will give you the best chance of winning.
+This is where SWOT analysis helps. By systematically mapping your company's **Strengths**, **Weaknesses**, and the market's **Opportunities** and **Threats**, you gain an objective picture of where you stand. It becomes the guide that tells you whether global expansion is viable — and what strategy will give you the best chance of winning.
 
 This article walks you through how to apply SWOT analysis to your overseas expansion plans, with real-world examples to show how it translates into action.
 
@@ -96,16 +96,19 @@ The most challenging scenario: your weaknesses align with market threats. Here, 
 
 ---
 
-## SWOT Analysis FAQ
+## FAQ
 
-**Q1. I've never done a SWOT analysis. Where do I start?**
-Begin by clearly defining your purpose: "Why do we want to expand overseas?" and "What do we want to achieve?" A clear purpose sets the direction for the analysis. Then brainstorm with multiple internal stakeholders — list everything you can think of for each quadrant. Bringing in an external specialist for an objective view is also highly effective.
+**Q. I've never done a SWOT analysis. Where do I start?**
 
-**Q2. Can SMEs really compete successfully overseas?**
-Absolutely — and many already do. The key is not trying to compete on the same terms as large corporations, but instead identifying niche markets or specific needs where your strengths shine. Companies like Osaka Stainless (precision components) and Coax Corporation (electronic parts) have succeeded internationally through distinctive technology and the agility of small-company operations.
+A. Begin by clearly defining your purpose: "Why do we want to expand overseas?" and "What do we want to achieve?" A clear purpose sets the direction for the analysis. Then brainstorm with multiple internal stakeholders — list everything you can think of for each quadrant. Bringing in an external specialist for an objective view is also highly effective.
 
-**Q3. What if SWOT analysis suggests global expansion isn't viable right now?**
-That's a valuable result too. Rather than proceeding regardless, use the analysis to build a concrete action plan for addressing your weaknesses, or for strengthening your position in the domestic market before the timing is right. Patience and preparation matter more than speed.
+**Q. Can SMEs really compete successfully overseas?**
+
+A. Absolutely — and many already do. The key is not trying to compete on the same terms as large corporations, but instead identifying niche markets or specific needs where your strengths shine. Companies like Osaka Stainless (precision components) and Coax Corporation (electronic parts) have succeeded internationally through distinctive technology and the agility of small-company operations.
+
+**Q. What if SWOT analysis suggests global expansion isn't viable right now?**
+
+A. That's a valuable result too. Rather than proceeding regardless, use the analysis to build a concrete action plan for addressing your weaknesses, or for strengthening your position in the domestic market before the timing is right. Patience and preparation matter more than speed.
 
 ---
 
@@ -115,7 +118,7 @@ SWOT analysis is one of the most powerful tools for objectively reassessing your
 
 But the path from analysis to strategy to execution — especially finding, negotiating with, and managing overseas distributors — is one of the hardest challenges for SMEs.
 
-Leap's SaaS platform was built for exactly this challenge. From building distributor lists and supporting negotiations to contract management and AI-driven strategy recommendations, we provide end-to-end support for every phase of overseas distributor development. Once SWOT has shown you the way, Leap helps you execute with confidence.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ---
 

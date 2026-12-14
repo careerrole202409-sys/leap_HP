@@ -82,7 +82,7 @@ AI chatbots that operate 24/7 are especially useful for first-line support for o
 
 Remote assistance tools that share the customers PC or smartphone screen, or even diagnose and resolve issues remotely, are invaluable for technical support. Motorola uses the video support tool "Rescue Lens" so support staff can see what customers see in real time, enabling faster problem resolution and reducing return rates. This enables support beyond physical distance.
 
-Our Leap platform also offers features to streamline content sharing and communication with overseas distributors, supporting this digital transformation.
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, also lets you build multilingual sites and manage customer inquiries (including drafting replies) through chat, in line with this digital shift.
 
 ---
 
@@ -131,16 +131,19 @@ Actively collect customer feedback through surveys, interviews, and social media
 
 ---
 
-## Overseas After-Sales Service FAQ Corner
+## FAQ
 
-**Q1: Where should we start when building an overseas after-sales service system?**
-A1: Start by understanding the customer characteristics and business practices of your target countries and regions. Then consider your own resources (people, products, money, information) and set a realistic support scope and level. Don't aim for perfection from the beginning; start small and run PDCA cycles to gradually strengthen the system. For example, begin with email and chat support, prepare an FAQ, and later consider partnering with local agents.
+**Q. Where should we start when building an overseas after-sales service system?**
 
-**Q2: What should we look for when choosing local partners?**
-A2: Track record and expertise are important, but even more critical is whether they understand and are passionate about your products and services and whether they act with sincerity toward customers. Also check whether communication can be smooth and whether you can establish regular reporting and information sharing. Be sure to compare multiple candidates before signing a contract, and if possible, set a trial period. Our Leap platform helps support distributor management after contracting and makes this kind of collaboration smoother.
+A. Start by understanding the customer characteristics and business practices of your target countries and regions. Then consider your own resources (people, products, money, information) and set a realistic support scope and level. Don't aim for perfection from the beginning; start small and run PDCA cycles to gradually strengthen the system. For example, begin with email and chat support, prepare an FAQ, and later consider partnering with local agents.
 
-**Q3: I am worried about the cost of digital tools… is it okay for SMEs?**
-A3: Yes. In recent years, many SaaS-based CRMs, chatbots, and knowledge base tools have become affordable for SMEs. Many services also offer free trials, so try them and choose tools that fit your needs and budget. The important thing is not to adopt an expensive, feature-rich tool, but to select tools that truly solve your challenges and use them effectively.
+**Q. What should we look for when choosing local partners?**
+
+A. Track record and expertise are important, but even more critical is whether they understand and are passionate about your products and services and whether they act with sincerity toward customers. Also check whether communication can be smooth and whether you can establish regular reporting and information sharing. Be sure to compare multiple candidates before signing a contract, and if possible, set a trial period.
+
+**Q. I am worried about the cost of digital tools… is it okay for SMEs?**
+
+A. Yes. In recent years, many SaaS-based CRMs, chatbots, and knowledge base tools have become affordable for SMEs. Many services also offer free trials, so try them and choose tools that fit your needs and budget. The important thing is not to adopt an expensive, feature-rich tool, but to select tools that truly solve your challenges and use them effectively.
 
 ---
 
@@ -152,6 +155,4 @@ Overcoming time differences, distances, and language and cultural barriers to pr
 
 Excellent after-sales service does more than improve customer satisfaction; it encourages repeat purchases, generates positive word-of-mouth, and makes your brand value in overseas markets more solid. This is an essential investment for sustainable growth.
 
-Leap supports Japanese SMEs aiming for overseas expansion with full commitment. Our SaaS platform enables seamless support across all phases of overseas business, from finding distributors to post-contract management and AI-driven strategy proposals.
-
-If you would like to learn more about concrete overseas after-sales methods, choose digital tools that fit your company, or see what Leaps platform can do, please feel free to contact us. We will accompany you on the first step toward your overseas business success.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

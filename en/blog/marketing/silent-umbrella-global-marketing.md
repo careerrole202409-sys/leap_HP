@@ -79,19 +79,19 @@ Today the company operates with a team of around ten people, including President
 
 Japan consumes approximately 120 to 130 million umbrellas per year. Close to 60% of those are disposable vinyl umbrellas, and over 90% of the market is made up of overseas-manufactured products. Within that landscape, Maruyasu has continued producing umbrellas that embody the full depth of Japanese umbrella-making technique — earning consistent recognition as a popular choice in premium gift catalogs. That accumulated craft is the foundation on which something as unprecedented as the Silent Umbrella became possible.
 
-### FAQ
+## FAQ
 
-#### Q1. Is the Silent Umbrella only for people with visual impairments?
+**Q. Is the Silent Umbrella only for people with visual impairments?**
 
-The development process began with the needs of visually impaired people, but the umbrella is designed for anyone. People with auditory hypersensitivity, professionals working in audio, recording, or live commentary, people who want to hold a conversation in the rain, and anyone who simply prefers a quieter environment — the umbrella serves a wide range of needs. Kantele's coverage confirmed that inquiries from people with auditory hypersensitivity have been increasing, and this is an umbrella built for everyone who wants to improve their acoustic environment, regardless of disability status.
+A. The development process began with the needs of visually impaired people, but the umbrella is designed for anyone. People with auditory hypersensitivity, professionals working in audio, recording, or live commentary, people who want to hold a conversation in the rain, and anyone who simply prefers a quieter environment — the umbrella serves a wide range of needs. Kantele's coverage confirmed that inquiries from people with auditory hypersensitivity have been increasing, and this is an umbrella built for everyone who wants to improve their acoustic environment, regardless of disability status.
 
-#### Q2. It's a handmade umbrella at a premium price point — is it worth it?
+**Q. It's a handmade umbrella at a premium price point — is it worth it?**
 
-It passes through more than 100 production steps and is fully repairable — a Japanese-made umbrella designed to be used and loved for years rather than discarded. It is fundamentally different from a mass-produced vinyl umbrella. The moment when a student with low vision tried one for the first time and said, with a smile, "The sound disappeared" — that story captures the value more clearly than any specification. The umbrella has also begun to be stocked at the welfare goods purchasing center of the Japan Federation of the Blind (Nippon Shikaku Shogaisha Dantai Rengo), reflecting formal recognition of its quality and usefulness from a public institution.
+A. It passes through more than 100 production steps and is fully repairable — a Japanese-made umbrella designed to be used and loved for years rather than discarded. It is fundamentally different from a mass-produced vinyl umbrella. The moment when a student with low vision tried one for the first time and said, with a smile, "The sound disappeared" — that story captures the value more clearly than any specification. The umbrella has also begun to be stocked at the welfare goods purchasing center of the Japan Federation of the Blind (Nippon Shikaku Shogaisha Dantai Rengo), reflecting formal recognition of its quality and usefulness from a public institution.
 
-#### Q3. Is international demand developing? Are overseas sales expanding?
+**Q. Is international demand developing? Are overseas sales expanding?**
 
-International interest is building steadily — a UK media outlet requested and received an actual umbrella. With the launch of the [global website created by Leap](https://maruyasu-lp.pages.dev/), an international access point for the brand is now in place. The company is currently strengthening multilingual web communication and exploring participation in international trade fairs, building out distribution channels step by step. The combination of universal design and Made in Japan quality gives the Silent Umbrella genuine competitive standing in Western and Asian markets.
+A. International interest is building steadily — a UK media outlet requested and received an actual umbrella. With the launch of the [global website created by Leap](https://maruyasu-lp.pages.dev/), an international access point for the brand is now in place. The company is currently strengthening multilingual web communication and exploring participation in international trade fairs, building out distribution channels step by step. The combination of universal design and Made in Japan quality gives the Silent Umbrella genuine competitive standing in Western and Asian markets.
 
 ### Conclusion: Delivering an Innovation Born From Empathy to the World
 
@@ -99,10 +99,7 @@ The Silent Umbrella took 18 years to develop, sparked by a single request from a
 
 Best Product recognition from the Osaka-Made Brand program, official adoption by the Japan Federation of the Blind — a product with this level of proven quality and human story still reaches international audiences with limited multilingual content. Building the infrastructure to reach global customers through cross-border e-commerce and multilingual web marketing would allow the Silent Umbrella to generate the even greater social impact it is capable of.
 
-Leap supports small and medium-sized Japanese businesses with exceptional products and craftsmanship in building multilingual websites and e-commerce platforms, and in developing overseas web marketing strategies. If you want to bring your strengths to international audiences — reaching buyers and consumers in English-speaking markets, Europe, or Asia — we'd be glad to hear from you.
-
-- [Leap Global Business Blog](https://www.leap.site/en/blog)
-- [Request a Demo or Contact Us](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ### References
 

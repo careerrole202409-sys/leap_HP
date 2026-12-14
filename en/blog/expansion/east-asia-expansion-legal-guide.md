@@ -141,14 +141,17 @@ To prevent post-entry problems before they happen, evaluate law firm candidates 
 
 ## FAQ
 
-**Q1. What initial costs should I budget for company formation?**
-Varies by country and structure. As a rough guide: setting up a WFOE in China typically involves tens of thousands of CNY in consultant fees; in South Korea, an investment of 100 million KRW or more is standard for a local corporation; in Taiwan, registered capital of TWD 500,000 or more is often recommended for a limited liability company. Add office rent and operating capital to your financial plan.
+**Q. What initial costs should I budget for company formation?**
 
-**Q2. Can I complete the procedures entirely on my own?**
-Without fluency in local law, language, and business customs, doing it entirely on your own is extremely difficult. The cost of document errors (resubmissions, delays) and unintentional regulatory violations typically far exceeds the upfront cost of hiring specialists.
+A. Varies by country and structure. As a rough guide: setting up a WFOE in China typically involves tens of thousands of CNY in consultant fees; in South Korea, an investment of 100 million KRW or more is standard for a local corporation; in Taiwan, registered capital of TWD 500,000 or more is often recommended for a limited liability company. Add office rent and operating capital to your financial plan.
 
-**Q3. Which country is the easiest to enter — China, South Korea, or Taiwan?**
-It depends on your industry and goals. For consumer market scale, China; for IT and content, South Korea; for high-tech supply chains, Taiwan. There is no single answer — compare based on your own strategy.
+**Q. Can I complete the procedures entirely on my own?**
+
+A. Without fluency in local law, language, and business customs, doing it entirely on your own is extremely difficult. The cost of document errors (resubmissions, delays) and unintentional regulatory violations typically far exceeds the upfront cost of hiring specialists.
+
+**Q. Which country is the easiest to enter — China, South Korea, or Taiwan?**
+
+A. It depends on your industry and goals. For consumer market scale, China; for IT and content, South Korea; for high-tech supply chains, Taiwan. There is no single answer — compare based on your own strategy.
 
 ---
 
@@ -156,7 +159,7 @@ It depends on your industry and goals. For consumer market scale, China; for IT 
 
 Expansion into China, South Korea, and Taiwan offers transformative growth opportunities for Japanese SMEs. But the foundation of that success is solid legal compliance. Understanding each country's unique regulations and getting the right specialist support is the key to minimizing risk and maximizing return.
 
-Leap's SaaS platform provides end-to-end support for building overseas distributor networks — from prospect lists and negotiations to contract management and post-contract tracking. We help make the complex process of global expansion visible, efficient, and effective.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ---
 

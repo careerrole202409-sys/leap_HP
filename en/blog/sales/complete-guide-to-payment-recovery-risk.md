@@ -150,17 +150,17 @@ Trade credit insurance covers losses an exporter incurs from various risks in in
 
 ## Frequently Asked Questions About International Trade
 
-**Q1. Which payment method is best for getting started with international trade?**
+**Q. Which payment method is best for getting started with international trade?**
 
-A1. There's no single "best" answer — it depends on your relationship with the buyer, the transaction amount, and conditions in the buyer's country, among other factors. Advance payment is the safest option, but buyers may be reluctant to accept it. For new partners or those whose creditworthiness is uncertain, a letter of credit (L/C), backed by a bank's payment guarantee, is a relatively safe choice. At Leap, we support our clients in negotiating payment terms right from the early stages of discussions with potential agents — feel free to reach out if you'd like guidance.
+A. There's no single "best" answer — it depends on your relationship with the buyer, the transaction amount, and conditions in the buyer's country, among other factors. Advance payment is the safest option, but buyers may be reluctant to accept it. For new partners or those whose creditworthiness is uncertain, a letter of credit (L/C), backed by a bank's payment guarantee, is a relatively safe choice.
 
-**Q2. How thoroughly should I check a potential partner's creditworthiness, and what should I actually look at?**
+**Q. How thoroughly should I check a potential partner's creditworthiness, and what should I actually look at?**
 
-A2. Start by obtaining a report from a credit reporting agency — this gives you an objective view of the company's basic information, financial position, and credit rating. Beyond that, inquiries through your bank, gathering feedback from within the industry, and direct visits or interviews where possible are all valuable. Through the Leap platform, we also provide access to vetted agent lists and information based on past transaction track records.
+A. Start by obtaining a report from a credit reporting agency — this gives you an objective view of the company's basic information, financial position, and credit rating. Beyond that, inquiries through your bank, gathering feedback from within the industry, and direct visits or interviews where possible are all valuable.
 
-**Q3. For smaller transactions, opening an L/C or arranging trade credit insurance every time feels like a lot of effort and cost. Is there a better way?**
+**Q. For smaller transactions, opening an L/C or arranging trade credit insurance every time feels like a lot of effort and cost. Is there a better way?**
 
-A3. You're right — applying strict procedures to every small transaction often isn't practical. One option is to negotiate for partial advance payment: even collecting a portion of the amount upfront reduces your exposure. For ongoing smaller transactions, comprehensive insurance products — such as NEXI's export credit insurance for small and medium-sized enterprises — are also worth considering. The key is finding the right balance between risk and cost based on the size and frequency of your transactions.
+A. You're right — applying strict procedures to every small transaction often isn't practical. One option is to negotiate for partial advance payment: even collecting a portion of the amount upfront reduces your exposure. For ongoing smaller transactions, comprehensive insurance products — such as NEXI's export credit insurance for small and medium-sized enterprises — are also worth considering. The key is finding the right balance between risk and cost based on the size and frequency of your transactions.
 
 ---
 
@@ -168,6 +168,8 @@ A3. You're right — applying strict procedures to every small transaction often
 
 Non-payment risk is an unavoidable part of doing business internationally. But as we've covered in this guide, you can minimize its impact by understanding the different types of risk, choosing the right payment method, staying on top of credit management, and responding quickly when problems arise.
 
-For SMEs just starting to expand overseas, handling all of this in-house can be a heavy lift. At Leap, we provide a SaaS platform that helps companies build and grow their distribution networks through overseas agents — supporting every phase of international expansion, from agent selection and contracting to ongoing relationship management. That includes expert guidance on managing payment recovery risk and structuring the right payment terms for your business.
+For SMEs just starting to expand overseas, handling all of this in-house can be a heavy lift.
 
-Global markets offer enormous opportunity. Rather than letting risk hold you back, manage it wisely and grow your business with confidence. Leap is here to support your international expansion every step of the way — take a look at our service overview to learn more.
+Global markets offer enormous opportunity. Rather than letting risk hold you back, manage it wisely and grow your business with confidence.
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

@@ -69,19 +69,19 @@ MAツールがどれだけ高機能であっても、送り届けるコンテン
 
 こうした「ローカライズ」の観点が欠けると、多言語MAの投資対効果は著しく下がります。MAツールは自動化のエンジンであり、そこに流し込む燃料が現地化されたコンテンツです。選定するMAツールが何であれ、コンテンツの現地化戦略を並行して構築することが、海外マーケティングを機能させる前提条件となります。
 
-## よくある質問（FAQ）
+## よくある質問
 
-【質問】中小企業がゼロから多言語MAを導入するなら、どのツールから始めるべきですか？
-【回答】
-自社にSalesforceがない、MA専任担当者が1〜2名という体制であれば、HubSpotから始めることを推奨します。スターターから段階的にプランを上げられるため初期投資を抑えられ、多言語コンテンツ管理の機能も一定の水準が揃っています。Marketoは機能の深度が高い分だけ導入・運用コストも高くなるため、グローバルのマーケティング基盤を本格的に整備するフェーズで検討するのが現実的です。
+**Q. 中小企業がゼロから多言語MAを導入するなら、どのツールから始めるべきですか？**
 
-【質問】HubSpotで東南アジア向けに多言語サイトを運用する際、実際にどの程度のコストと工数がかかりますか？
-【回答】
-ライセンス費用はContent Hub ProとMarketing Hub Proを組み合わせた場合、月額換算で数万〜十数万円程度が目安です。ただし、これはツールの費用であり、各言語のコンテンツ作成・翻訳・校正・現地化にかかる人件費や外注費が別途発生します。東南アジア向けにタイ語・ベトナム語のコンテンツを用意する場合、現地のニュアンスを反映できる品質管理の仕組みをどう構築するかが実務上の肝になります。
+A. 自社にSalesforceがない、MA専任担当者が1〜2名という体制であれば、HubSpotから始めることを推奨します。スターターから段階的にプランを上げられるため初期投資を抑えられ、多言語コンテンツ管理の機能も一定の水準が揃っています。Marketoは機能の深度が高い分だけ導入・運用コストも高くなるため、グローバルのマーケティング基盤を本格的に整備するフェーズで検討するのが現実的です。
 
-【質問】すでにMarketoを導入している場合、HubSpotへの移行は現実的ですか？
-【回答】
-移行は技術的には可能で、実例も複数あります。ただし、Marketoで構築した複雑なスコアリングモデルや育成シナリオをHubSpotに再設計する工数、Salesforce連携の再構築など、一定のプロジェクト工数が発生します。移行を検討する際は、現行のMarketoの運用実態を整理したうえで、何を改善したいのかを明確にすることが先決です。多言語対応の改善や運用コスト削減が目的であれば、移行による恩恵は十分に期待できます。
+**Q. HubSpotで東南アジア向けに多言語サイトを運用する際、実際にどの程度のコストと工数がかかりますか？**
+
+A. ライセンス費用はContent Hub ProとMarketing Hub Proを組み合わせた場合、月額換算で数万〜十数万円程度が目安です。ただし、これはツールの費用であり、各言語のコンテンツ作成・翻訳・校正・現地化にかかる人件費や外注費が別途発生します。東南アジア向けにタイ語・ベトナム語のコンテンツを用意する場合、現地のニュアンスを反映できる品質管理の仕組みをどう構築するかが実務上の肝になります。
+
+**Q. すでにMarketoを導入している場合、HubSpotへの移行は現実的ですか？**
+
+A. 移行は技術的には可能で、実例も複数あります。ただし、Marketoで構築した複雑なスコアリングモデルや育成シナリオをHubSpotに再設計する工数、Salesforce連携の再構築など、一定のプロジェクト工数が発生します。移行を検討する際は、現行のMarketoの運用実態を整理したうえで、何を改善したいのかを明確にすることが先決です。多言語対応の改善や運用コスト削減が目的であれば、移行による恩恵は十分に期待できます。
 
 ## まとめ
 
@@ -89,14 +89,7 @@ HubSpot・Marketo・Pardotはそれぞれ異なる強みを持ち、どれが「
 
 HubSpotは中小企業が多言語MAを始めるうえで最もアクセスしやすい設計を持ち、Marketoは高度なグローバル戦略を実行する企業に適した深度を持ちます。Pardotは既存のSalesforce環境を最大限に活用したい場合に理にかなった選択です。
 
-そして、どのツールを選ぶにせよ、忘れてはならないのが現地化されたコンテンツの重要性です。MAツールは仕組みを自動化しますが、リードの心を動かすのは、その地域の言葉と文脈で語られたコンテンツです。Leapでは、多言語HPや現地にローカライズされたランディングページ・ブログ記事の制作を、MAツールとの連携を前提に支援しています。ツール選定の次のステップとして、ぜひLeapのサービスも合わせてご検討ください。
-
----
-
-海外ビジネスに役立つ情報を幅広く発信しています。
-
-- [Leap 海外ビジネスマニュアル（ブログ）へ](https://www.leap.site/ja/blog)
-- [デモ・お問い合わせはこちら](https://www.leap.site/ja/about/#contact)
+そして、どのツールを選ぶにせよ、忘れてはならないのが現地化されたコンテンツの重要性です。MAツールは仕組みを自動化しますが、リードの心を動かすのは、その地域の言葉と文脈で語られたコンテンツです。Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。
 
 ## 参考資料・出典一覧
 
@@ -105,9 +98,8 @@ HubSpotは中小企業が多言語MAを始めるうえで最もアクセスし�
 * [HubSpot「HubSpotとMarketo」製品比較ページ](https://www.hubspot.jp/products/marketing/marketing-automation/best/marketo-alternatives)
 * [HubSpot「HubSpotとSalesforce Marketing Cloud Account Engagementとの比較」](https://www.hubspot.jp/comparisons/pardot-vs-hubspot)
 * [Adobe「Marketo Engageマーケティングオートメーション」](https://business.adobe.com/jp/products/marketo.html)
-* [Marketo「Marketo、グローバルな製造業界で変革を促進」](https://jp.marketo.com/press/20161110-101.html)
 * [Hubone「WordPressからHubSpotへ！多言語管理を効率化・Salesforce連携でマーケと営業の連携を強化したHubSpot活用事例」](https://hubone.co.jp/case/08)
 * [Orange Marketing「Case Study: Simplifying Marketing Operations Through a Marketo Migration to HubSpot」](https://blog.orangemarketing.com/case-study-simplifying-marketing-operations-through-a-marketo-migration-to-hubspot)
 * [Phrase「HubspotとPhraseのインテグレーションによる多言語カスタマーエクスペリエンスの実現」](https://phrase.com/ja/integrations/hubspot/)
 * [BOXIL「MAツールのAccount Engagement（旧 Pardot）・Adobe Marketo Engage・HubSpot・SATORIを比較」](https://boxil.jp/mag/a7297/)
- *[flued「MarketoとHubSpotを徹底比較！機能の違いを知って選ぼう」](https://flued.jp/eigyou-dx/dx-tool/marketo_hubspot/)
+* [flued「MarketoとHubSpotを徹底比較！機能の違いを知って選ぼう」](https://flued.jp/eigyou-dx/dx-tool/marketo_hubspot/)

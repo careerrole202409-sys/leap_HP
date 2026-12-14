@@ -160,16 +160,19 @@ Desk research has limits. When you encounter:
 
 ---
 
-## FAQ: Overseas Desk Research
+## FAQ
 
-**Q1. How much time should desk research take?**
-For a first-pass assessment of 2-3 markets, plan for 2-4 weeks of systematic work. This is enough to produce a meaningful country comparison and identify which market warrants deeper investigation. A full market entry assessment for a single country can take 2-3 months.
+**Q. How much time should desk research take?**
 
-**Q2. What if key data doesn't exist for my product/market?**
-This is common, especially for niche B2B products in smaller markets. Approaches: look at proxy categories that are closely related; use data for the broader product family; build a bottom-up estimate from potential customer data rather than top-down from market statistics. Document your assumptions clearly.
+A. For a first-pass assessment of 2-3 markets, plan for 2-4 weeks of systematic work. This is enough to produce a meaningful country comparison and identify which market warrants deeper investigation. A full market entry assessment for a single country can take 2-3 months.
 
-**Q3. Can I do desk research with a small team?**
-Yes — and JETRO's free overseas mini-research service is specifically designed to support companies that don't have large research teams. It won't replace systematic desk research, but it fills specific information gaps efficiently.
+**Q. What if key data doesn't exist for my product/market?**
+
+A. This is common, especially for niche B2B products in smaller markets. Approaches: look at proxy categories that are closely related; use data for the broader product family; build a bottom-up estimate from potential customer data rather than top-down from market statistics. Document your assumptions clearly.
+
+**Q. Can I do desk research with a small team?**
+
+A. Yes — and JETRO's free overseas mini-research service is specifically designed to support companies that don't have large research teams. It won't replace systematic desk research, but it fills specific information gaps efficiently.
 
 ---
 
@@ -179,4 +182,4 @@ No overseas expansion strategy is stronger than the information it's built on. T
 
 Use the 4-step process in this guide to build that foundation. Then use the PESTEL+SWOT framework to turn data into insight. And use the three rules to maintain the rigor that keeps you from seeing what you want to see rather than what's actually there.
 
-When you've identified the right market and are ready to build your distributor network, Leap is ready to support that execution — from prospect identification through contract management and performance optimization.
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
