@@ -1,0 +1,1436 @@
+---
+locale: ja
+title: スポーツチームの公式グッズショップを、初期費用0円・月額0円で | Leap
+description: スポーツチームの皆様限定。テンプレート30種類以上から選んで、AIと話すだけで公式グッズショップが完成。国内のファンにも、世界22カ国の海外ファンにも、来日するファンにも届けられます。かかるのは、売れたときの決済手数料だけです。
+---
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 営業メールから案内するページなので、検索結果には出さない -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/assets/favicon.png">
+
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.leap.site{{ page.url }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="https://www.leap.site/assets/og-image.png">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E0BHMWHJNK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-E0BHMWHJNK');
+  </script>
+  <!-- Clarity -->
+  <script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "uxpxgpg8ea");
+  </script>
+
+  <script>
+    // 「動きを減らす」設定でなければ、スクロール時の表示アニメーションを有効にする
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');
+  </script>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/footer.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<!-- LP ヘッダー -->
+<header class="header-container" id="header">
+  <div class="header-main">
+    <div class="header-main-content">
+      <div class="nav-left">
+        <a href="#top" class="logo-link js-top">
+          <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767489330/CareerRole%E6%A7%98_%E6%A8%AAwhite_RGB_4_vfmrzc.png" alt="Leap" class="logo-img">
+        </a>
+        <nav class="nav-links">
+          <a href="#domestic" class="nav-link">国内のファンへ</a>
+          <a href="#inbound" class="nav-link">来日するファンへ</a>
+          <a href="#global" class="nav-link">海外のファンへ</a>
+          <a href="#pricing" class="nav-link">料金</a>
+          <a href="#faq" class="nav-link">よくある質問</a>
+        </nav>
+      </div>
+      <div class="nav-right cb-nav-right">
+        <a href="#contact" class="btn btn-start">無料で相談する</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-content">
+    <div class="mobile-nav-item"><a href="#domestic" class="mobile-nav-link">国内のファンへ</a></div>
+    <div class="mobile-nav-item"><a href="#inbound" class="mobile-nav-link">来日するファンへ</a></div>
+    <div class="mobile-nav-item"><a href="#global" class="mobile-nav-link">海外のファンへ</a></div>
+    <div class="mobile-nav-item"><a href="#pricing" class="mobile-nav-link">料金</a></div>
+    <div class="mobile-nav-item"><a href="#faq" class="mobile-nav-link">よくある質問</a></div>
+    <div class="mobile-nav-item"><a href="#company" class="mobile-nav-link">会社概要</a></div>
+    <div class="mobile-nav-item"><a href="#contact" class="mobile-nav-link">無料で相談する</a></div>
+  </div>
+</div>
+
+<main id="main-content">
+
+<style>
+/* ===== 共通 ===== */
+.cb-nav-right { display: flex !important; }
+.lp-section { padding: 4.5rem 1rem; background: white; }
+.lp-section.is-soft { background: #f8f9fc; }
+.lp-inner { max-width: 1040px; margin: 0 auto; }
+.lp-section-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 2.5rem;
+  line-height: 1.4;
+}
+.cb-btn {
+  display: inline-block; padding: 1rem 2.75rem; border: none; border-radius: 50px;
+  background: linear-gradient(135deg, #C10033 0%, #8B0024 100%);
+  color: white; font-size: 1.05rem; font-weight: 700; font-family: inherit; text-decoration: none; cursor: pointer;
+  box-shadow: 0 6px 18px rgba(193,0,51,0.3);
+}
+.cb-btn:hover { color: white; text-decoration: none; }
+
+/* 数秒おきに光が横切るエフェクト */
+.cta-shine { position: relative; overflow: hidden; }
+.cta-shine::after {
+  content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-20deg); animation: cta-shine 5s ease-in-out infinite; pointer-events: none;
+}
+@keyframes cta-shine { 0% { left: -60%; } 20% { left: 130%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .cta-shine::after { display: none; } }
+
+/* ===== ヒーロー ===== */
+.cb-hero { background: linear-gradient(180deg, #fdf1f4 0%, #fff7f9 100%); padding: 3rem 1rem 3.5rem; }
+.cb-hero-inner { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center; }
+.cb-hero-label { color: #C10033; font-weight: 700; letter-spacing: 0.08em; font-size: 0.9rem; margin-bottom: 0.8rem; }
+.cb-hero h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; color: #1a1a2e; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 1rem; }
+.cb-hero h1 span { display: inline-block; }
+.cb-hero-lead { color: #475569; font-size: 1.05rem; line-height: 1.8; margin: 0; }
+
+/* チャットで3分で作る様子のデモ */
+.cb-demo { position: relative; margin-top: 1.75rem; max-width: 620px; background: white; border: 1px solid #ecd9de; border-radius: 16px; box-shadow: 0 24px 60px rgba(193,0,51,0.14), 0 6px 18px rgba(15,23,42,0.08); overflow: hidden; }
+.cb-demo-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid #eef0f3; background: #fafbfc; }
+.cb-demo-bar > i { width: 9px; height: 9px; border-radius: 50%; background: #e2e8f0; flex-shrink: 0; }
+.cb-demo-url { flex: 1; min-width: 0; margin-left: 8px; display: flex; align-items: center; gap: 6px; background: white; border: 1px solid #e5e7eb; border-radius: 20px; padding: 3px 10px; font-size: 0.72rem; color: #64748b; white-space: nowrap; overflow: hidden; }
+.cb-demo-url svg { width: 11px; height: 11px; flex-shrink: 0; }
+.cb-demo-live { font-size: 0.66rem; font-weight: 800; color: white; background: #16a34a; border-radius: 20px; padding: 1px 8px; opacity: 0; transform: scale(0.6); transition: opacity 0.3s, transform 0.3s; }
+.cb-demo.is-live .cb-demo-live { opacity: 1; transform: none; }
+
+/* 今の段階 */
+.cb-demo-caption { display: flex; align-items: center; gap: 0.75rem; padding: 10px 14px; border-bottom: 1px solid #f3e3e7; background: linear-gradient(90deg, #fff5f7, #ffffff); }
+.cb-demo-caption-text { flex: 1; min-width: 0; font-size: 0.9rem; font-weight: 800; color: #1a1a2e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: opacity 0.25s; }
+.cb-demo-caption-text b { color: #C10033; margin-right: 0.5rem; letter-spacing: 0.05em; }
+.cb-demo-caption-text.is-fade { opacity: 0; }
+.cb-demo-bars { display: flex; gap: 4px; flex-shrink: 0; }
+.cb-demo-bars i { width: 22px; height: 4px; border-radius: 2px; background: #f1d5dc; transition: background 0.3s; }
+.cb-demo-bars i.is-done { background: #C10033; }
+
+.cb-demo-body { display: grid; grid-template-columns: 0.82fr 1.18fr; height: 290px; }
+
+/* チャット */
+.cb-demo-chat { display: flex; flex-direction: column; border-right: 1px solid #eef0f3; min-width: 0; min-height: 0; overflow: hidden; }
+/* 新しい吹き出しが下に出て、古いものは上に押し出される */
+.cb-demo-msgs { flex: 1; min-height: 0; padding: 12px 10px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; overflow: hidden; }
+.cb-msg { display: none; flex-shrink: 0; }
+.cb-msg.is-show { display: block; }
+.cb-msg { max-width: 92%; font-size: 0.78rem; line-height: 1.5; padding: 7px 10px; border-radius: 12px; opacity: 0; transform: translateY(8px); transition: opacity 0.35s, transform 0.35s; }
+.cb-msg.is-on { opacity: 1; transform: none; }
+.cb-typing { display: inline-flex; gap: 4px; padding: 3px 2px; }
+.cb-typing i { width: 6px; height: 6px; border-radius: 50%; background: #94a3b8; animation: cb-dot 1s ease-in-out infinite; }
+.cb-typing i:nth-child(2) { animation-delay: 0.15s; }
+.cb-typing i:nth-child(3) { animation-delay: 0.3s; }
+.cb-msg.is-ai { background: #f1f5f9; color: #1a1a2e; border-bottom-left-radius: 3px; }
+.cb-msg.is-me { align-self: flex-end; background: #C10033; color: white; border-bottom-right-radius: 3px; }
+.cb-demo-input { flex-shrink: 0; margin: 0 8px 8px; display: flex; align-items: center; gap: 6px; border: 1px solid #e5e7eb; border-radius: 10px; padding: 6px 8px; min-height: 32px; transition: border-color 0.2s, box-shadow 0.2s; }
+.cb-demo-input.is-focus { border-color: #C10033; box-shadow: 0 0 0 3px rgba(193,0,51,0.10); }
+.cb-demo-typed { flex: 1; font-size: 0.76rem; color: #1a1a2e; white-space: nowrap; overflow: hidden; }
+.cb-demo-typed:empty::before { content: "メッセージを入力"; color: #cbd5e1; }
+.cb-demo-typed.is-typing::after { content: ""; display: inline-block; width: 1px; height: 0.95em; margin-left: 1px; background: #C10033; vertical-align: -1px; animation: cb-caret 0.8s steps(1) infinite; }
+@keyframes cb-caret { 50% { opacity: 0; } }
+.cb-demo-send { width: 22px; height: 22px; border-radius: 6px; background: #C10033; color: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.cb-demo-send svg { width: 12px; height: 12px; }
+
+/* 右側 */
+.cb-demo-stage { position: relative; background: #f8fafc; overflow: hidden; }
+.cb-demo-layer { position: absolute; inset: 0; padding: 12px; opacity: 0; transition: opacity 0.45s; }
+.cb-demo-layer.is-on { opacity: 1; }
+.cb-demo-idle { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
+.cb-demo-idle p { margin: 0; font-size: 0.78rem; font-weight: 700; color: #94a3b8; line-height: 1.6; }
+.cb-demo-dots { display: flex; gap: 6px; }
+.cb-demo-dots i { width: 7px; height: 7px; border-radius: 50%; background: #e7b8c4; animation: cb-dot 1.2s ease-in-out infinite; }
+.cb-demo-dots i:nth-child(2) { animation-delay: 0.15s; }
+.cb-demo-dots i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes cb-dot { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(-5px); opacity: 1; } }
+
+.cb-demo-tpls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: 100%; align-items: center; }
+.cb-demo-tpl { border: 2px solid transparent; border-radius: 9px; overflow: hidden; background: white; box-shadow: 0 4px 12px rgba(15,23,42,0.08); opacity: 0; transform: translateY(10px) scale(0.96); transition: opacity 0.35s, transform 0.35s, border-color 0.2s, box-shadow 0.2s; }
+.cb-demo-tpl.is-on { opacity: 1; transform: none; }
+.cb-demo-tpl.is-picked { border-color: #C10033; transform: scale(1.06); box-shadow: 0 10px 24px rgba(193,0,51,0.25); }
+/* テンプレートのミニ見本（HTML） */
+.cb-mini { aspect-ratio: 3 / 4.2; display: flex; flex-direction: column; gap: 5px; padding: 6px; background: white; font-family: Georgia, "Times New Roman", serif; }
+.cb-mini b { font-size: 0.5rem; letter-spacing: 0.2em; color: #1a1a2e; }
+.cb-mini-hero { display: block; flex: 1.2; border-radius: 2px; }
+.cb-mini span { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.cb-mini span img, .cb-mini span em { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 2px; }
+.cb-mini.is-maison .cb-mini-hero { background: linear-gradient(90deg, rgba(20,16,12,0.6), rgba(20,16,12,0.1)), url("/assets/images/lp-demo/hero.jpg") center 40% / cover; }
+.cb-mini.is-light { background: #faf7f2; }
+.cb-mini.is-light .cb-mini-hero { background: linear-gradient(180deg, #efe7dc 0 55%, #e2d6c6 55%); }
+.cb-mini.is-light span em { background: #ebe3d8; }
+.cb-mini.is-green .cb-mini-hero { background: linear-gradient(135deg, #3f5b4c, #6f8f7a); }
+.cb-mini.is-green span em { background: #dfe8e1; }
+.cb-demo-cursor { position: absolute; left: 86%; top: 86%; width: 22px; height: 22px; z-index: 2; transition: left 0.65s cubic-bezier(.4,0,.2,1), top 0.65s cubic-bezier(.4,0,.2,1), transform 0.15s; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.25)); }
+.cb-demo-cursor.is-moved { left: 19%; top: 55%; }
+.cb-demo-cursor.is-click { transform: scale(0.8); }
+
+.cb-demo-progress { position: absolute; left: 12px; right: 12px; top: 12px; z-index: 2; display: flex; align-items: center; gap: 8px; font-size: 0.7rem; font-weight: 700; color: #64748b; background: rgba(255,255,255,0.92); border: 1px solid #e5e7eb; border-radius: 8px; padding: 6px 9px; transition: opacity 0.3s; }
+.cb-demo-progress span { flex: 1; height: 5px; background: #e2e8f0; border-radius: 3px; overflow: hidden; }
+.cb-demo-progress span i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #C10033, #ff5a7a); border-radius: 3px; }
+.cb-demo-progress.is-run span i { width: 100%; transition: width 2.2s cubic-bezier(.3,.1,.3,1); }
+.cb-demo-progress.is-hide { opacity: 0; }
+
+/* 組み上がるECサイト（文字はすべてHTML） */
+.cb-site { background: white; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; box-shadow: 0 6px 18px rgba(15,23,42,0.08); font-family: Georgia, "Times New Roman", serif; }
+.cb-site > * { opacity: 0; transform: translateY(12px); transition: opacity 0.45s, transform 0.45s; }
+.cb-site > .is-on { opacity: 1; transform: none; }
+.cb-site-head { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-bottom: 1px solid #f1f5f9; }
+.cb-site-head b { font-size: 0.74rem; color: #1a1a2e; letter-spacing: 0.22em; font-weight: 700; }
+.cb-site-head i { flex: 1; }
+.cb-site-head em { font-style: normal; font-size: 0.58rem; color: #64748b; letter-spacing: 0.06em; }
+.cb-site-lang { font-family: -apple-system, sans-serif; font-style: normal; font-size: 0.6rem; font-weight: 800; color: #C10033; border: 1px solid #f3c4cf; border-radius: 10px; padding: 0 6px; }
+.cb-site-hero { position: relative; height: 96px; background: #d9d4cc url("/assets/images/lp-demo/hero.jpg") center 40% / cover no-repeat; display: flex; flex-direction: column; justify-content: center; padding: 0 14px; }
+.cb-site-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,16,12,0.62) 0%, rgba(20,16,12,0.15) 75%); }
+.cb-site-hero strong { position: relative; color: white; font-size: 0.95rem; font-weight: 400; line-height: 1.25; max-width: 62%; }
+.cb-site-hero span { position: relative; align-self: flex-start; margin-top: 6px; font-size: 0.56rem; letter-spacing: 0.12em; color: #1a1a2e; background: white; padding: 3px 9px; text-transform: uppercase; }
+.cb-site-title { font-size: 0.72rem; color: #1a1a2e; letter-spacing: 0.08em; padding: 8px 10px 5px; }
+.cb-site-items { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 10px 10px; }
+.cb-site-item img { width: 100%; height: 44px; object-fit: cover; display: block; background: #f1f5f9; }
+.cb-site-item span { display: flex; justify-content: space-between; font-size: 0.62rem; color: #64748b; margin-top: 4px; }
+.cb-site-item b { color: #1a1a2e; font-weight: 700; }
+.cb-swap { transition: opacity 0.25s; }
+.cb-swap.is-fade { opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .cb-demo { animation: cb-float 7s ease-in-out infinite; }
+}
+@keyframes cb-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+/* フォーム上の資料 */
+.cb-form-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.1rem; }
+.cb-form-deck { position: relative; flex-shrink: 0; width: 116px; height: 78px; }
+.cb-form-deck img { position: absolute; width: 100px; border-radius: 5px; border: 1px solid #e5e7eb; box-shadow: 0 6px 14px rgba(15,23,42,0.15); }
+.cb-form-deck img:first-child { right: 0; top: 0; transform: rotate(6deg); }
+.cb-form-deck img:last-child { left: 0; bottom: 0; }
+.cb-form-head .cb-form-title, .cb-form-head .cb-form-sub { text-align: left; }
+.cb-form-head .cb-form-sub { margin: 0; }
+
+/* フォーム */
+.cb-form-card { background: white; border-radius: 18px; border: 1px solid #f1d5dc; box-shadow: 0 16px 40px rgba(193,0,51,0.10); padding: 1.75rem 1.5rem 1.5rem; scroll-margin-top: 110px; }
+.cb-form-title { font-size: 1.2rem; font-weight: 800; color: #1a1a2e; margin: 0 0 0.25rem; text-align: center; }
+.cb-form-sub { font-size: 0.85rem; color: #475569; text-align: center; margin: 0 0 1.1rem; }
+.cb-field { margin-bottom: 0.75rem; }
+.cb-field label { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #334155; margin-bottom: 4px; }
+.cb-tag { font-size: 0.68rem; font-weight: 700; padding: 1px 6px; border-radius: 4px; background: #C10033; color: white; }
+.cb-tag.is-optional { background: #E2E8F0; color: #64748B; }
+.cb-field input { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 16px; font-family: inherit; }
+.cb-field input:focus { outline: none; border-color: #C10033; box-shadow: 0 0 0 3px rgba(193,0,51,0.12); }
+.cb-form-note { font-size: 0.75rem; color: #64748b; text-align: center; line-height: 1.6; margin: 0.7rem 0 0; }
+.cb-form-note a { color: #C10033; text-decoration: underline; }
+.cb-form-card .cb-btn { display: block; width: 100%; padding: 14px; font-size: 1rem; margin-top: 1.25rem; }
+.cb-done { display: none; text-align: center; padding: 1.5rem 0.5rem; }
+.cb-done p { color: #475569; font-size: 0.9rem; margin: 0 0 0.9rem; }
+.cb-done a { color: #C10033; font-size: 0.85rem; text-decoration: underline; }
+.cb-form-card.is-done form { display: none; }
+.cb-form-card.is-done .cb-done { display: block; }
+
+@media (max-width: 900px) {
+  .cb-hero { padding: 2rem 1rem 2.5rem; }
+  .cb-hero-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+  .cb-demo { max-width: none; }
+  .cb-demo-body { height: 270px; }
+}
+
+/* ===== 特徴（課題への答え） ===== */
+.cb-answer { display: grid; grid-template-columns: 1fr 1.05fr; gap: 3rem; align-items: center; padding: 2.75rem 0; border-top: 1px solid #e5e7eb; }
+.cb-answer:first-of-type { border-top: 0; padding-top: 0; }
+.cb-answer.is-reverse .cb-answer-text { order: 2; }
+.cb-answer-q { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; font-weight: 700; color: #64748b; background: #f1f5f9; border-radius: 20px; padding: 4px 12px; margin-bottom: 0.9rem; }
+.cb-answer-q b { color: #C10033; }
+.cb-answer h3 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 800; color: #1a1a2e; line-height: 1.45; margin-bottom: 0.75rem; }
+.cb-answer p { color: #475569; line-height: 1.8; margin-bottom: 1rem; }
+.cb-answer .cb-check { margin-top: 0.25rem; }
+.cb-answer-img { width: 100%; border-radius: 14px; border: 1px solid #e5e7eb; box-shadow: 0 8px 26px rgba(15,23,42,0.08); background: white; display: block; }
+.cb-answer-tpls { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.cb-answer-tpls img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid #e5e7eb; box-shadow: 0 6px 18px rgba(15,23,42,0.08); display: block; }
+.cb-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.cb-num { background: #fff5f7; border: 1px solid #f3c4cf; border-radius: 12px; padding: 0.8rem 0.5rem; text-align: center; }
+.cb-num-value { font-size: clamp(1.5rem, 2.8vw, 1.9rem); font-weight: 900; color: #C10033; line-height: 1.15; }
+.cb-num-value small { font-size: 0.55em; margin-left: 0.1em; }
+.cb-num-label { font-size: 0.75rem; font-weight: 700; color: #64748b; margin-top: 0.2rem; }
+.cb-fx { background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 16px; padding: 1.5rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.cb-fx-card { background: white; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.25rem; box-shadow: 0 8px 22px rgba(15,23,42,0.07); }
+.cb-fx-name { font-size: 0.85rem; font-weight: 700; color: #64748b; margin-bottom: 0.3rem; }
+.cb-fx-price { display: flex; align-items: center; gap: 0.6rem; }
+.cb-fx-price strong { font-size: 2rem; font-weight: 900; color: #1a1a2e; transition: opacity 0.3s; }
+.cb-fx-cur { font-size: 0.75rem; font-weight: 800; color: #C10033; background: #fff5f7; border: 1px solid #f3c4cf; border-radius: 20px; padding: 2px 10px; transition: opacity 0.3s; }
+.cb-fx-price.is-fade strong, .cb-fx-price.is-fade .cb-fx-cur { opacity: 0; }
+.cb-fx-rate { font-size: 0.78rem; color: #64748b; margin-top: 0.3rem; }
+.cb-fx-label { font-size: 0.78rem; font-weight: 700; color: #64748b; margin-bottom: 0.45rem; }
+.cb-fx-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.cb-fx-chips span { background: white; border: 1px solid #e5e7eb; border-radius: 10px; padding: 0.45rem 0.8rem; font-size: 0.85rem; font-weight: 700; color: #1a1a2e; }
+.cb-fx-chips span b { color: #C10033; margin-left: 0.3rem; }
+@media (max-width: 860px) {
+  .cb-answer { grid-template-columns: 1fr; gap: 1.5rem; padding: 2.25rem 0; }
+  .cb-answer.is-reverse .cb-answer-text { order: 0; }
+}
+.cb-spec-toggle { max-width: 900px; margin: 2.5rem auto 0; text-align: center; }
+.cb-spec-toggle summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem;
+  font-weight: 700; color: #C10033; padding: 0.95rem 2rem; border: 2px solid #C10033; border-radius: 50px; background: white;
+  box-shadow: 0 6px 16px rgba(193,0,51,0.12); transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.cb-spec-toggle summary::-webkit-details-marker { display: none; }
+.cb-spec-toggle summary:hover { background: #fff5f7; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(193,0,51,0.18); }
+.cb-spec-toggle summary svg { width: 18px; height: 18px; transition: transform 0.25s; }
+.cb-spec-toggle[open] summary svg { transform: rotate(180deg); }
+.cb-spec-toggle summary.cta-shine::after { background: linear-gradient(100deg, rgba(193,0,51,0) 0%, rgba(193,0,51,0.12) 50%, rgba(193,0,51,0) 100%); }
+.cb-spec-toggle[open] summary { margin-bottom: 1.25rem; }
+.cb-spec-toggle .ec-spec { text-align: left; }
+@media (max-width: 520px) { .cb-spec-toggle summary { font-size: 0.88rem; padding: 0.85rem 1.1rem; gap: 0.4rem; } }
+
+/* 仕様表 */
+.ec-spec { border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; background: #fff; }
+.ec-spec-row { display: grid; grid-template-columns: 180px 1fr; border-top: 1px solid #e5e7eb; }
+.ec-spec-row:first-child { border-top: 0; }
+.ec-spec-name { background: #f8fafc; padding: 1rem 1.25rem; font-weight: 700; color: #1a1a2e; display: flex; align-items: center; }
+.ec-spec-body { padding: 1rem 1.5rem; color: #475569; line-height: 1.8; font-size: 0.93rem; }
+.ec-spec-body strong { color: #1a1a2e; }
+.ec-spec-sub { font-size: 0.85rem; color: #64748b; }
+.ec-spec-regions { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1rem; margin-top: 0.4rem; }
+.ec-spec-regions dt { font-weight: 700; color: #1a1a2e; white-space: nowrap; }
+.ec-spec-regions dd { margin: 0; }
+@media (max-width: 640px) {
+  .ec-spec-row { grid-template-columns: 1fr; }
+  .ec-spec-name { padding: 0.75rem 1rem; }
+  .ec-spec-body { padding: 0.8rem 1rem 1rem; }
+  .ec-spec-regions { grid-template-columns: 1fr; gap: 0; }
+  .ec-spec-regions dd { margin-bottom: 0.4rem; }
+}
+
+/* ===== 3ステップ ===== */
+.cb-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 860px) { .cb-steps { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; } }
+.cb-step { background: white; border: 1px solid #e5e7eb; border-radius: 16px; overflow: hidden; }
+.cb-step img { width: 100%; aspect-ratio: 16 / 9.5; object-fit: cover; object-position: top left; display: block; border-bottom: 1px solid #e5e7eb; }
+.cb-step-body { padding: 1rem 1.25rem 1.2rem; }
+.cb-step-num { display: block; font-size: 0.75rem; font-weight: 800; color: #C10033; letter-spacing: 0.08em; margin-bottom: 0.25rem; }
+.cb-step h3 { font-size: 1.1rem; font-weight: 800; color: #1a1a2e; margin: 0; line-height: 1.5; }
+
+/* ===== 途中のCTA ===== */
+.cb-mid { background: #fff5f7; border-top: 1px solid #f3c4cf; border-bottom: 1px solid #f3c4cf; padding: 2.5rem 1rem; text-align: center; }
+.cb-mid p { font-size: 1.05rem; font-weight: 700; color: #1a1a2e; margin: 0 0 1.1rem; }
+
+/* ===== 導入事例 ===== */
+.cb-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+@media (max-width: 860px) { .cb-case-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+.cb-case { background: white; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; }
+.cb-case-shot { position: relative; aspect-ratio: 16 / 10; background: #f4f5f8; border-bottom: 1px solid #e5e7eb; }
+.cb-case-shot > img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.cb-case-logo { position: absolute; left: 1rem; bottom: -22px; width: 96px; height: 44px; background: white; border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 4px 12px rgba(15,23,42,0.1); display: flex; align-items: center; justify-content: center; padding: 4px 8px; }
+.cb-case-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.cb-case-body { padding: 1.9rem 1.25rem 1.2rem; }
+
+/* ===== 料金（短い版） ===== */
+.cb-plans { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.9rem; }
+@media (max-width: 960px) { .cb-plans { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .cb-plans { grid-template-columns: 1fr; } }
+.cb-plan { position: relative; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 1.4rem 1rem 1.2rem; text-align: center; display: flex; flex-direction: column; }
+.cb-plan.is-pick { border: 2px solid #C10033; box-shadow: 0 10px 26px rgba(193,0,51,0.12); }
+.cb-plan-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 0.72rem; font-weight: 700; color: white; background: #C10033; border-radius: 20px; padding: 3px 12px; }
+.cb-plan-name { font-weight: 800; color: #1a1a2e; margin-bottom: 0.4rem; }
+.cb-plan-price { font-size: 1.6rem; font-weight: 900; color: #1a1a2e; line-height: 1.2; }
+.cb-plan-price small { font-size: 0.75rem; font-weight: 700; color: #64748b; margin-left: 0.15rem; }
+.cb-plan-spec { font-size: 0.82rem; font-weight: 700; color: #C10033; margin: 0.6rem 0 0.4rem; }
+.cb-plan-desc { font-size: 0.82rem; color: #475569; line-height: 1.6; margin: 0; }
+.cb-plan-notes { margin-top: 1.5rem; text-align: center; font-size: 0.85rem; color: #64748b; line-height: 1.8; }
+.cb-plan-notes strong { color: #1a1a2e; }
+.cb-plan-notes a { color: #C10033; font-weight: 700; }
+.cb-case-company { font-size: 0.85rem; color: #64748b; margin-bottom: 0.3rem; }
+.cb-case-title { font-size: 0.98rem; font-weight: 700; line-height: 1.55; color: #1a1a2e; margin: 0; }
+
+/* ===== FAQ ===== */
+.cb-faq { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; }
+.cb-faq details { background: white; border: 1px solid #e5e7eb; border-radius: 12px; }
+.cb-faq summary { list-style: none; cursor: pointer; display: flex; gap: 0.6rem; align-items: center; padding: 1.1rem 1.25rem; font-weight: 700; color: #1a1a2e; }
+.cb-faq summary::-webkit-details-marker { display: none; }
+.cb-faq summary::before { content: "Q."; color: #C10033; flex-shrink: 0; }
+.cb-faq summary::after { content: "+"; margin-left: auto; color: #94a3b8; font-size: 1.3rem; font-weight: 400; }
+.cb-faq details[open] summary::after { content: "−"; }
+.cb-faq details p { margin: 0; padding: 0 1.25rem 1.2rem 2.85rem; color: #475569; line-height: 1.8; font-size: 0.92rem; }
+
+/* ===== ヘッダー（スマホ） ===== */
+section[id] { scroll-margin-top: 100px; }
+@media (max-width: 768px) {
+  .cb-nav-right { margin-left: auto; margin-right: 12px; }
+  .cb-nav-right .btn { padding: 8px 14px; font-size: 13px; }
+}
+
+/* ===== 実績企業のロゴ（2段で流れる） ===== */
+.cb-logos { padding: 3.25rem 0 3.5rem; background: white; overflow: hidden; }
+.cb-logos-title { text-align: center; font-size: clamp(1.15rem, 2.2vw, 1.5rem); font-weight: 800; color: #1a1a2e; line-height: 1.5; margin: 0 1rem 1.75rem; }
+.cb-marquee { display: flex; flex-direction: column; gap: 0.75rem; }
+.cb-marquee-row { display: flex; width: max-content; gap: 0.75rem; animation: cb-marquee 40s linear infinite; }
+.cb-marquee-row.is-reverse { animation-direction: reverse; }
+.cb-marquee:hover .cb-marquee-row { animation-play-state: paused; }
+@keyframes cb-marquee { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 0.375rem)); } }
+.cb-logo { flex-shrink: 0; width: 170px; height: 64px; background: white; border: 1px solid #e5e7eb; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.cb-logo img { width: 100%; height: 100%; object-fit: contain; }
+.cb-logos-more { text-align: center; font-size: 0.85rem; font-weight: 700; color: #64748b; margin: 1rem 0 0; }
+@media (max-width: 768px) { .cb-logo { width: 120px; height: 46px; } .cb-marquee-row { gap: 0.5rem; } }
+/* 「動きを減らす」設定では、止まった一覧で見せる */
+@media (prefers-reduced-motion: reduce) {
+  .cb-marquee-row { animation: none; width: auto; flex-wrap: wrap; justify-content: center; padding: 0 1rem; }
+  .cb-logo.is-dup { display: none; }
+}
+
+/* ===== 課題 ===== */
+.cb-issues-sec { background: linear-gradient(180deg, #fdf1f4 0%, #fff7f9 100%); }
+.cb-issues { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 900px; margin: 0 auto; }
+@media (max-width: 760px) { .cb-issues { grid-template-columns: 1fr; } }
+.cb-issue { position: relative; display: flex; gap: 1.1rem; align-items: center; background: white; border: 1px solid #f1d5dc; border-radius: 16px; padding: 1.5rem 1.4rem; box-shadow: 0 8px 24px rgba(193,0,51,0.06); }
+.cb-issue-num { position: absolute; top: 0.9rem; right: 1.1rem; font-size: 0.8rem; font-weight: 800; color: #f3c4cf; letter-spacing: 0.05em; }
+.cb-issue-icon { flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%; background: #fff1f3; color: #C10033; display: flex; align-items: center; justify-content: center; }
+.cb-issue-icon svg { width: 26px; height: 26px; }
+.cb-issue h3 { margin: 0; font-size: 1.25rem; font-weight: 800; color: #1a1a2e; line-height: 1.5; }
+.cb-solve { max-width: 900px; margin: 2rem auto 0; text-align: center; background: white; border: 2px solid #C10033; border-radius: 18px; padding: 1.5rem 1rem; box-shadow: 0 10px 28px rgba(193,0,51,0.12); }
+.cb-solve-arrow { width: 44px; height: 44px; margin: -2.9rem auto 0.75rem; border-radius: 50%; background: #C10033; color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(193,0,51,0.3); }
+.cb-solve p { font-size: clamp(1.25rem, 2.6vw, 1.75rem); font-weight: 900; color: #1a1a2e; margin: 0; line-height: 1.45; }
+.cb-solve p strong { color: #C10033; }
+
+/* ===== 3ステップの矢印 ===== */
+.cb-step { position: relative; overflow: visible; }
+.cb-step img { border-radius: 16px 16px 0 0; }
+.cb-step:not(:last-child)::after {
+  content: ""; position: absolute; top: 32%; right: calc(-0.75rem - 15px); z-index: 1;
+  width: 30px; height: 30px; border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C10033' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='9 6 15 12 9 18'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+@media (max-width: 860px) {
+  .cb-steps { gap: 2rem; }
+  .cb-step:not(:last-child)::after { top: auto; right: auto; bottom: calc(-1rem - 15px); left: calc(50% - 15px); transform: rotate(90deg); }
+}
+
+/* ===== 導入事例のタグ ===== */
+.cb-case-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.7rem; }
+.cb-case-tags span { font-size: 0.72rem; font-weight: 700; color: #C10033; background: #fff5f7; border: 1px solid #f3c4cf; border-radius: 20px; padding: 2px 10px; }
+
+/* ===== 会社概要 ===== */
+.cb-company { background: #f8f9fc; padding: 2.5rem 1rem; }
+.cb-company-inner { max-width: 760px; margin: 0 auto; }
+.cb-company h2 { font-size: 1.05rem; font-weight: 800; color: #1a1a2e; margin: 0 0 0.9rem; }
+.cb-company dl { display: grid; grid-template-columns: 7rem 1fr; margin: 0; border-top: 1px solid #e5e7eb; font-size: 0.88rem; }
+.cb-company dt, .cb-company dd { margin: 0; padding: 0.65rem 0; border-bottom: 1px solid #e5e7eb; }
+.cb-company dt { font-weight: 700; color: #64748b; }
+.cb-company dd { color: #1a1a2e; line-height: 1.6; }
+
+/* ===== 最後のCTA ===== */
+.cb-mid h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); font-weight: 800; color: #1a1a2e; margin: 0 0 0.5rem; line-height: 1.45; }
+.cb-mid .cb-mid-link { display: inline-block; margin-top: 1rem; color: #C10033; font-size: 0.9rem; font-weight: 700; text-decoration: underline; }
+
+/* ===== 動き ===== */
+.js-motion .rv { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; transition-delay: calc(var(--d, 0) * 90ms); }
+.js-motion .rv.is-in { opacity: 1; transform: none; }
+
+/* ===================================================================
+   ここから下は、スポーツチーム向けLPだけの見た目
+   =================================================================== */
+
+/* ===== ヒーロー：スマホではフォームを見出しのすぐ下に出す ===== */
+.cb-hero { padding: 2.25rem 1rem 3.5rem; }
+.sp-hero-inner { grid-template-columns: 1.15fr 0.85fr; grid-template-areas: "copy side" "demo side"; row-gap: 1.5rem; align-items: start; }
+.sp-copy { grid-area: copy; }
+.sp-demo-wrap { grid-area: demo; }
+.sp-side { grid-area: side; align-self: start; }
+.cb-hero h1 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin-bottom: 1rem; }
+.cb-hero h1 em { font-style: normal; color: #C10033; }
+
+/* 0円を大きく見せる */
+.sp-zero { display: grid; grid-template-columns: 1fr 1.35fr; gap: 0.75rem; margin: 0 0 1rem; }
+.sp-zero-box { position: relative; background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 0.8rem 1rem 0.7rem; box-shadow: 0 10px 26px rgba(15,23,42,0.08); }
+.sp-zero-name { font-size: 0.85rem; font-weight: 800; color: #1a1a2e; letter-spacing: 0.04em; }
+.sp-zero-row { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.sp-zero-value { font-size: clamp(2.4rem, 5vw, 3.2rem); font-weight: 900; color: #C10033; line-height: 1.05; letter-spacing: -0.02em; }
+.sp-zero-value small { font-size: 0.42em; margin-left: 0.08em; letter-spacing: 0; }
+.sp-zero-was { font-size: 1.3rem; font-weight: 800; color: #64748b; }
+.sp-zero-was s { text-decoration-thickness: 2px; text-decoration-color: #C10033; }
+
+/* 22カ国・3言語・3通貨・ページ無制限 */
+.sp-facts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.sp-facts span { display: inline-flex; align-items: baseline; gap: 0.2rem; background: white; border: 1px solid #e5e7eb; border-radius: 30px; padding: 0.35rem 0.85rem; font-size: 0.85rem; font-weight: 700; color: #334155; }
+.sp-facts b { color: #13254f; font-size: 1.05rem; font-weight: 900; }
+
+/* 問い合わせフォーム */
+.sp-form-head { text-align: center; margin-bottom: 1.1rem; }
+.cb-form-card .cb-btn:disabled { opacity: 0.7; cursor: default; }
+.sp-form-error { display: none; font-size: 0.8rem; color: #dc2626; text-align: center; margin: 0.6rem 0 0; line-height: 1.6; }
+.sp-form-error.is-show { display: block; }
+.sp-done-icon { width: 56px; height: 56px; margin: 0 auto 0.9rem; border-radius: 50%; background: #16a34a; color: white; display: flex; align-items: center; justify-content: center; }
+.sp-done-icon svg { width: 28px; height: 28px; }
+
+@media (max-width: 900px) {
+  .sp-hero-inner { grid-template-columns: 1fr; grid-template-areas: "copy" "demo" "side"; row-gap: 1.5rem; }
+  .sp-zero { max-width: none; }
+}
+@media (max-width: 420px) {
+  .sp-zero { grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  .sp-zero-box { padding: 0.7rem 0.75rem 0.6rem; }
+  .sp-zero-was { font-size: 1.1rem; }
+}
+
+/* ===== デモ：グッズショップ ===== */
+.cb-demo { margin-top: 0.5rem; }
+.cb-mini { font-family: -apple-system, "Hiragino Sans", sans-serif; }
+.cb-mini b { font-size: 0.46rem; letter-spacing: 0.12em; }
+.cb-mini.is-team { background: white; }
+.cb-mini.is-team .cb-mini-hero { background: repeating-linear-gradient(115deg, #13254f 0 14px, #1a3268 14px 28px); position: relative; }
+.cb-mini.is-team .cb-mini-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18%; background: #C10033; }
+.cb-mini.is-team span em { background: #eef2f8; }
+.cb-mini.is-sun .cb-mini-hero { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.cb-mini.is-sun span em { background: #fff4e5; }
+.cb-mini.is-mint { background: #f5faf8; }
+.cb-mini.is-mint .cb-mini-hero { background: linear-gradient(135deg, #0f766e, #34d399); }
+.cb-mini.is-mint span em { background: #dff3ec; }
+.cb-mini span em svg { width: 100%; height: 100%; display: block; }
+
+.cb-site { font-family: -apple-system, "Hiragino Sans", sans-serif; }
+.cb-site-head b { letter-spacing: 0.14em; font-weight: 900; }
+.sp-crest { width: 16px; height: 16px; flex-shrink: 0; }
+.cb-site-hero { background: repeating-linear-gradient(115deg, #13254f 0 26px, #1a3268 26px 52px); }
+.cb-site-hero::before { background: linear-gradient(90deg, rgba(10,18,40,0.55) 0%, rgba(10,18,40,0) 80%); }
+.cb-site-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 7px; background: #C10033; }
+.cb-site-hero strong { font-weight: 900; letter-spacing: 0.02em; }
+.cb-site-hero span { font-weight: 800; }
+.cb-site-item .sp-goods { width: 100%; height: 44px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; }
+.cb-site-item .sp-goods svg { height: 36px; width: auto; }
+.sp-site-cur { font-family: -apple-system, sans-serif; font-size: 0.6rem; font-weight: 800; color: #1a1a2e; border: 1px solid #e5e7eb; border-radius: 10px; padding: 0 6px; }
+
+/* ===== 3つの売り先（全体像） ===== */
+.sp-ch-lead { text-align: center; color: #475569; line-height: 1.8; margin: -1.25rem auto 2.25rem; max-width: 640px; }
+.sp-ch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.sp-ch { position: relative; display: flex; flex-direction: column; background: white; border: 1px solid #e5e7eb; border-radius: 18px; padding: 1.6rem 1.4rem 1.4rem; text-decoration: none; color: inherit; box-shadow: 0 8px 24px rgba(15,23,42,0.05); transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+.sp-ch:hover { transform: translateY(-4px); border-color: #f3c4cf; box-shadow: 0 16px 34px rgba(193,0,51,0.12); text-decoration: none; color: inherit; }
+.sp-ch-num { position: absolute; top: 1.1rem; right: 1.25rem; font-size: 0.8rem; font-weight: 800; color: #f3c4cf; letter-spacing: 0.05em; }
+.sp-ch-icon { width: 56px; height: 56px; border-radius: 16px; background: #fff1f3; color: #C10033; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.sp-ch-icon svg { width: 28px; height: 28px; }
+.sp-ch-tag { font-size: 0.78rem; font-weight: 800; color: #C10033; letter-spacing: 0.06em; margin-bottom: 0.25rem; }
+.sp-ch h3 { font-size: 1.25rem; font-weight: 800; color: #1a1a2e; line-height: 1.45; margin: 0 0 0.5rem; }
+.sp-ch p { font-size: 0.92rem; color: #475569; line-height: 1.75; margin: 0 0 1rem; }
+.sp-ch-more { margin-top: auto; font-size: 0.85rem; font-weight: 800; color: #C10033; }
+@media (max-width: 860px) { .sp-ch-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+
+/* ===== 各売り先のセクション ===== */
+.sp-chapter { text-align: center; margin-bottom: 2.75rem; }
+.sp-chapter-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 800; color: #C10033; background: #fff5f7; border: 1px solid #f3c4cf; border-radius: 30px; padding: 0.35rem 1rem; margin-bottom: 0.9rem; }
+.sp-chapter-tag svg { width: 16px; height: 16px; }
+.sp-chapter .lp-section-title { margin-bottom: 0.75rem; }
+.sp-chapter p { color: #475569; line-height: 1.8; max-width: 660px; margin: 0 auto; }
+.cb-check { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.cb-check li { position: relative; padding-left: 1.75rem; font-weight: 700; color: #1a1a2e; line-height: 1.6; }
+.cb-check li::before { content: ""; position: absolute; left: 0; top: 0.3em; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #C10033 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.65rem no-repeat; }
+.cb-check li span { display: block; font-weight: 400; color: #64748b; font-size: 0.9rem; }
+.sp-tpl-note { grid-column: 1 / -1; text-align: center; font-size: 0.85rem; font-weight: 800; color: #C10033; margin: 0.25rem 0 0; }
+.cb-answer-tpls { grid-template-columns: repeat(3, 1fr); }
+
+
+/* インバウンド：スマホの画面 */
+.sp-phone-wrap { display: flex; justify-content: center; align-items: center; gap: 1.25rem; }
+.sp-phone { width: 230px; background: #1a1a2e; border-radius: 34px; padding: 10px; box-shadow: 0 24px 50px rgba(15,23,42,0.22); }
+.sp-phone-screen { background: white; border-radius: 26px; overflow: hidden; font-family: -apple-system, "Hiragino Sans", sans-serif; }
+.sp-phone-top { display: flex; align-items: center; gap: 6px; padding: 14px 12px 8px; }
+.sp-phone-top b { font-size: 0.72rem; font-weight: 900; letter-spacing: 0.12em; color: #1a1a2e; flex: 1; }
+.sp-phone-tog { display: flex; background: #f1f5f9; border-radius: 12px; padding: 2px; }
+.sp-phone-tog i { font-style: normal; font-size: 0.58rem; font-weight: 800; color: #94a3b8; padding: 1px 6px; border-radius: 10px; transition: background 0.3s, color 0.3s; }
+.sp-phone-tog i.is-on { background: #C10033; color: white; }
+.sp-phone-item { margin: 0 12px; background: #f1f5f9; border-radius: 14px; height: 150px; display: flex; align-items: center; justify-content: center; }
+.sp-phone-item svg { height: 118px; width: auto; }
+.sp-phone-body { padding: 10px 12px 16px; }
+.sp-phone-name { font-size: 0.82rem; font-weight: 800; color: #1a1a2e; margin-bottom: 2px; transition: opacity 0.25s; }
+.sp-phone-price { font-size: 1.15rem; font-weight: 900; color: #1a1a2e; transition: opacity 0.25s; }
+.sp-phone-ship { font-size: 0.62rem; color: #16a34a; font-weight: 700; margin: 4px 0 10px; transition: opacity 0.25s; }
+.sp-phone-btn { background: #C10033; color: white; border-radius: 10px; text-align: center; font-size: 0.72rem; font-weight: 800; padding: 8px 0; transition: opacity 0.25s; }
+.sp-phone .is-fade { opacity: 0; }
+.sp-bubbles { display: flex; flex-direction: column; gap: 0.6rem; }
+.sp-bubble { background: white; border: 1px solid #e5e7eb; border-radius: 14px; padding: 0.6rem 0.9rem; font-size: 0.82rem; font-weight: 700; color: #1a1a2e; box-shadow: 0 6px 16px rgba(15,23,42,0.06); white-space: nowrap; }
+.sp-bubble small { display: block; font-size: 0.68rem; color: #94a3b8; font-weight: 700; }
+@media (max-width: 520px) { .sp-bubbles { display: none; } }
+
+/* ===== 料金（スポーツチーム限定） ===== */
+.sp-price { max-width: 760px; margin: 0 auto; background: white; border: 2px solid #C10033; border-radius: 24px; box-shadow: 0 20px 50px rgba(193,0,51,0.14); overflow: hidden; }
+.sp-price-head { background: linear-gradient(135deg, #C10033 0%, #8B0024 100%); color: white; text-align: center; padding: 1rem; font-weight: 800; letter-spacing: 0.06em; }
+.sp-price-body { padding: 2rem 2rem 1.75rem; }
+.sp-price-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+.sp-price-box { text-align: center; background: #fff7f9; border: 1px solid #f3c4cf; border-radius: 16px; padding: 1.1rem 0.75rem 1rem; }
+.sp-price-name { font-size: 0.95rem; font-weight: 800; color: #1a1a2e; }
+.sp-price-was { font-size: 0.85rem; font-weight: 700; color: #94a3b8; margin-top: 0.2rem; min-height: 1.3em; }
+.sp-price-was s { text-decoration-thickness: 2px; text-decoration-color: #64748b; }
+.sp-price-value { font-size: clamp(2.6rem, 6vw, 3.6rem); font-weight: 900; color: #C10033; line-height: 1.1; letter-spacing: -0.02em; }
+.sp-price-value small { font-size: 0.4em; letter-spacing: 0; margin-left: 0.08em; }
+.sp-price-list { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem 1.25rem; }
+.sp-price-list li { position: relative; padding-left: 1.6rem; font-weight: 700; color: #1a1a2e; line-height: 1.5; }
+.sp-price-list li::before { content: ""; position: absolute; left: 0; top: 0.2em; width: 1.05rem; height: 1.05rem; border-radius: 50%; background: #C10033 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.6rem no-repeat; }
+.sp-price-fee { background: #f8fafc; border-radius: 14px; padding: 1rem 1.25rem; text-align: center; color: #475569; line-height: 1.8; font-size: 0.92rem; }
+.sp-price-fee strong { color: #1a1a2e; font-size: 1.05rem; }
+.sp-price-cta { text-align: center; margin-top: 1.5rem; }
+@media (max-width: 560px) {
+  .sp-price-body { padding: 1.4rem 1.1rem 1.25rem; }
+  .sp-price-row { gap: 0.6rem; }
+  .sp-price-list { grid-template-columns: 1fr; }
+}
+
+/* ===== 最後のCTA ===== */
+.sp-final { background: linear-gradient(135deg, #C10033 0%, #8B0024 100%); color: white; text-align: center; padding: 3.5rem 1rem; }
+.sp-final h2 { color: white; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 900; line-height: 1.45; margin: 0 0 0.6rem; }
+.sp-final p { color: rgba(255,255,255,0.9); margin: 0 0 1.5rem; line-height: 1.8; }
+.sp-final .cb-btn { background: white; color: #C10033; box-shadow: 0 10px 26px rgba(0,0,0,0.2); }
+.sp-final .cb-btn:hover { color: #C10033; }
+.sp-final .cta-shine::after { background: linear-gradient(100deg, rgba(193,0,51,0) 0%, rgba(193,0,51,0.12) 50%, rgba(193,0,51,0) 100%); }
+
+/* ===== 国内EC：チームの公式ショップの見本（絵） ===== */
+.sp-shop { position: relative; padding: 0 0 2.6rem; }
+.sp-shop-win { background: white; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; box-shadow: 0 16px 40px rgba(15,23,42,0.10); }
+.sp-shop-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: #f1f5f9; border-bottom: 1px solid #e5e7eb; }
+.sp-shop-bar i { width: 9px; height: 9px; border-radius: 50%; background: #cbd5e1; }
+.sp-shop-bar span { margin-left: 8px; flex: 1; font-size: 0.7rem; color: #64748b; background: white; border-radius: 20px; padding: 3px 12px; }
+.sp-shop-head { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-bottom: 1px solid #f1f5f9; }
+.sp-shop-head .sp-crest { width: 20px; height: 20px; }
+.sp-shop-head b { font-size: 0.85rem; letter-spacing: 0.2em; color: #13254f; }
+.sp-shop-head em { margin-left: auto; font-style: normal; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.14em; color: #94a3b8; }
+.sp-shop-hero { position: relative; padding: 1.4rem 1.25rem; background: repeating-linear-gradient(115deg, #13254f 0 28px, #1a3268 28px 56px); color: white; display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+.sp-shop-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: #C10033; }
+.sp-shop-hero small { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.2em; color: #fca5b9; }
+.sp-shop-hero strong { font-size: 1.3rem; font-weight: 900; line-height: 1.3; }
+.sp-shop-hero span { margin-top: 0.35rem; font-size: 0.68rem; font-weight: 800; color: #13254f; background: white; padding: 3px 12px; border-radius: 20px; }
+.sp-shop-title { font-size: 0.78rem; font-weight: 800; color: #1a1a2e; padding: 0.9rem 16px 0.5rem; }
+.sp-shop-items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 16px 16px; }
+.sp-shop-item { position: relative; }
+.sp-shop-img { aspect-ratio: 1; background: #f1f5f9; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+.sp-shop-img svg { width: 72%; height: 72%; }
+.sp-shop-item span { display: block; font-size: 0.7rem; color: #475569; margin-top: 6px; line-height: 1.4; }
+.sp-shop-item b { display: block; font-size: 0.8rem; color: #1a1a2e; }
+.sp-shop-badge { position: absolute; top: 6px; left: 6px; z-index: 1; font-style: normal; font-size: 0.6rem; font-weight: 800; color: white; background: #C10033; border-radius: 4px; padding: 1px 7px; }
+.sp-shop-mail { position: absolute; right: -0.75rem; bottom: 0; width: min(330px, 88%); display: flex; align-items: center; gap: 0.7rem; background: white; border: 1px solid #e5e7eb; border-radius: 14px; padding: 0.75rem 0.9rem; box-shadow: 0 18px 40px rgba(15,23,42,0.16); }
+.sp-shop-mail-icon { flex-shrink: 0; width: 36px; height: 36px; border-radius: 10px; background: #C10033; color: white; display: flex; align-items: center; justify-content: center; }
+.sp-shop-mail-icon svg { width: 18px; height: 18px; }
+.sp-shop-mail small { display: block; font-size: 0.64rem; color: #94a3b8; font-weight: 700; }
+.sp-shop-mail b { display: block; font-size: 0.8rem; color: #1a1a2e; line-height: 1.45; }
+.js-motion .sp-shop-mail { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease 0.5s, transform 0.5s ease 0.5s; }
+.js-motion .rv.is-in .sp-shop-mail { opacity: 1; transform: none; }
+@media (max-width: 520px) { .sp-shop-mail { right: 0; } .sp-shop-items { gap: 7px; padding: 0 12px 12px; } .sp-shop-hero strong { font-size: 1.1rem; } }
+
+/* 月額費用の箱に重ねる「スポーツチーム限定」のギザギザバッジ */
+.sp-zero { margin-top: 1.4rem; }
+.sp-burst { position: absolute; top: -2.3rem; right: -0.9rem; width: 86px; height: 86px; background: #C10033; clip-path: polygon(50.0% 0.0%, 57.3% 8.6%, 67.1% 3.0%, 71.0% 13.6%, 82.1% 11.7%, 82.2% 23.0%, 93.3% 25.0%, 89.5% 35.6%, 99.2% 41.3%, 92.0% 50.0%, 99.2% 58.7%, 89.5% 64.4%, 93.3% 75.0%, 82.2% 77.0%, 82.1% 88.3%, 71.0% 86.4%, 67.1% 97.0%, 57.3% 91.4%, 50.0% 100.0%, 42.7% 91.4%, 32.9% 97.0%, 29.0% 86.4%, 17.9% 88.3%, 17.8% 77.0%, 6.7% 75.0%, 10.5% 64.4%, 0.8% 58.7%, 8.0% 50.0%, 0.8% 41.3%, 10.5% 35.6%, 6.7% 25.0%, 17.8% 23.0%, 17.9% 11.7%, 29.0% 13.6%, 32.9% 3.0%, 42.7% 8.6%); display: flex; align-items: center; justify-content: center; transform: rotate(10deg); z-index: 2; }
+.sp-burst span { color: white; font-size: 0.66rem; font-weight: 800; line-height: 1.2; text-align: center; letter-spacing: 0.02em; }
+.sp-burst b { display: block; font-size: 1.05rem; font-weight: 900; color: #ffe600; letter-spacing: 0.06em; }
+.js-motion .sp-burst { animation: sp-burst-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both; }
+@keyframes sp-burst-in { from { opacity: 0; transform: rotate(-20deg) scale(0.4); } to { opacity: 1; transform: rotate(10deg) scale(1); } }
+.sp-burst ~ .sp-zero-row { padding-right: 3.8rem; }
+.sp-zero-was { white-space: nowrap; }
+@media (max-width: 420px) { .sp-burst ~ .sp-zero-row { padding-right: 0; } .sp-burst { width: 74px; height: 74px; top: -2rem; right: -0.4rem; } .sp-burst span { font-size: 0.58rem; } .sp-burst b { font-size: 0.92rem; } }
+
+/* ===== ヒーローの赤を減らす：赤は0円・限定バッジ・ボタンだけ ===== */
+.cb-demo { border-color: #e5e7eb; }
+.cb-demo-caption { border-bottom-color: #eef2f6; background: #f8fafc; }
+.cb-form-card { border-color: #e5e7eb; box-shadow: 0 16px 40px rgba(15,23,42,0.08); }
+.cb-tag { background: #13254f; }
+.cb-demo-caption-text b { color: #13254f; }
+.cb-demo-bars i.is-done { background: #13254f; }
+</style>
+
+<!-- グッズのイラスト（デモで使い回す） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="sp-jersey" viewBox="0 0 100 100">
+      <path d="M34 10 L42 6 Q50 15 58 6 L66 10 L88 25 L79 42 L70 37 L70 94 L30 94 L30 37 L21 42 L12 25 Z" fill="#13254f"/>
+      <rect x="45" y="12" width="10" height="82" fill="#C10033"/>
+      <path d="M42 6 Q50 15 58 6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M12 25 L21 42 M88 25 L79 42" stroke="#C10033" stroke-width="4"/>
+      <text x="50" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">10</text>
+    </symbol>
+    <symbol id="sp-scarf" viewBox="0 0 100 100">
+      <g transform="rotate(-18 50 50)">
+        <rect x="10" y="37" width="80" height="26" rx="2" fill="#13254f"/>
+        <rect x="10" y="46" width="80" height="8" fill="#C10033"/>
+        <text x="50" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="900" fill="#ffffff" letter-spacing="2">UNITED FC</text>
+        <path d="M10 39 L4 39 M10 44 L4 44 M10 49 L4 49 M10 54 L4 54 M10 59 L4 59 M90 39 L96 39 M90 44 L96 44 M90 49 L96 49 M90 54 L96 54 M90 59 L96 59" stroke="#13254f" stroke-width="2"/>
+      </g>
+    </symbol>
+    <symbol id="sp-cap" viewBox="0 0 100 100">
+      <path d="M18 64 Q18 28 50 26 Q82 28 82 64 Z" fill="#13254f"/>
+      <path d="M50 26 L50 64" stroke="#1a3268" stroke-width="2"/>
+      <path d="M48 64 L92 66 Q92 74 80 74 L48 70 Z" fill="#C10033"/>
+      <circle cx="50" cy="27" r="3" fill="#C10033"/>
+    </symbol>
+    <symbol id="sp-crest" viewBox="0 0 24 24">
+      <path d="M12 2 L21 5 L21 12 Q21 19 12 22 Q3 19 3 12 L3 5 Z" fill="#13254f"/>
+      <path d="M12 6 L17 8 L17 12 Q17 16 12 18 Q7 16 7 12 L7 8 Z" fill="#C10033"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ① ヒーロー -->
+<section class="cb-hero">
+  <div class="cb-hero-inner sp-hero-inner">
+    <div class="sp-copy">
+      <h1><span>チームの</span><span>公式グッズショップを、</span><br><span><em>0円</em>で始めませんか。</span></h1>
+      <div class="sp-facts">
+        <span><b>22</b>カ国に同時販売</span>
+        <span><b>3</b>言語</span>
+        <span><b>3</b>通貨（ドル・ユーロ・円）</span>
+      </div>
+    </div>
+
+    <div class="sp-demo-wrap">
+      <div class="cb-demo" id="cb-demo" aria-hidden="true">
+        <div class="cb-demo-bar">
+          <i></i><i></i><i></i>
+          <div class="cb-demo-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="cb-demo-urltext">app.leap.site</span><span class="cb-demo-live">公開中</span></div>
+        </div>
+        <div class="cb-demo-caption">
+          <div class="cb-demo-caption-text"><b>STEP 1</b>チャットの質問に答える</div>
+          <div class="cb-demo-bars"><i></i><i></i><i></i></div>
+        </div>
+        <div class="cb-demo-body">
+          <div class="cb-demo-chat">
+            <div class="cb-demo-msgs">
+              <div class="cb-msg is-ai" data-msg="1">何を販売しますか？</div>
+              <div class="cb-msg is-me" data-msg="2">チームの公式グッズです</div>
+              <div class="cb-msg is-ai" data-msg="3">どこのファンに届けますか？</div>
+              <div class="cb-msg is-me" data-msg="4">国内と、海外のファンです</div>
+              <div class="cb-msg is-ai" data-msg="5">ショップができました。公開しますか？</div>
+              <div class="cb-msg is-me" data-msg="6">公開します</div>
+            </div>
+            <div class="cb-demo-input"><span class="cb-demo-typed"></span><span class="cb-demo-send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span></div>
+          </div>
+          <div class="cb-demo-stage">
+            <div class="cb-demo-layer cb-demo-idle">
+              <div class="cb-demo-dots"><i></i><i></i><i></i></div>
+              <p>回答をもとに、<br>ショップを準備しています</p>
+            </div>
+            <div class="cb-demo-layer cb-demo-pick">
+              <div class="cb-demo-tpls">
+                <!-- 1つ目が、このあと組み上がるショップと同じデザイン -->
+                <div class="cb-demo-tpl"><div class="cb-mini is-team"><b>UNITED FC</b><i class="cb-mini-hero"></i><span><em><svg><use href="#sp-jersey"/></svg></em><em><svg><use href="#sp-scarf"/></svg></em></span></div></div>
+                <div class="cb-demo-tpl"><div class="cb-mini is-sun"><b>SPORTS</b><i class="cb-mini-hero"></i><span><em></em><em></em></span></div></div>
+                <div class="cb-demo-tpl"><div class="cb-mini is-mint"><b>CLUB</b><i class="cb-mini-hero"></i><span><em></em><em></em></span></div></div>
+              </div>
+              <svg class="cb-demo-cursor" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#1a1a2e" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="cb-demo-layer cb-demo-build">
+              <div class="cb-demo-progress">ショップを作成中<span><i></i></span></div>
+              <div class="cb-site">
+                <div class="cb-site-head"><svg class="sp-crest"><use href="#sp-crest"/></svg><b>UNITED FC</b><i></i><em class="cb-swap" data-ja="グッズ" data-en="Shop">グッズ</em><span class="sp-site-cur cb-swap" data-ja="¥" data-en="$">¥</span><span class="cb-site-lang cb-swap" data-ja="JA" data-en="EN">JA</span></div>
+                <div class="cb-site-hero"><strong class="cb-swap" data-ja="2027 公式グッズ" data-en="2027 Official Goods">2027 公式グッズ</strong><span class="cb-swap" data-ja="今すぐ見る" data-en="Shop now">今すぐ見る</span></div>
+                <div class="cb-site-title cb-swap" data-ja="新着アイテム" data-en="New Arrivals">新着アイテム</div>
+                <div class="cb-site-items">
+                  <div class="cb-site-item"><div class="sp-goods"><svg viewBox="0 0 100 100"><use href="#sp-jersey"/></svg></div><span><em class="cb-swap" style="font-style:normal" data-ja="ユニフォーム" data-en="Home Jersey">ユニフォーム</em><b class="cb-swap" data-ja="¥9,800" data-en="$65">¥9,800</b></span></div>
+                  <div class="cb-site-item"><div class="sp-goods"><svg viewBox="0 0 100 100"><use href="#sp-scarf"/></svg></div><span><em class="cb-swap" style="font-style:normal" data-ja="タオルマフラー" data-en="Towel Scarf">タオルマフラー</em><b class="cb-swap" data-ja="¥2,500" data-en="$17">¥2,500</b></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sp-side">
+      <div class="sp-zero">
+        <div class="sp-zero-box">
+          <div class="sp-zero-name">初期費用</div>
+          <div class="sp-zero-row"><span class="sp-zero-value">0<small>円</small></span></div>
+        </div>
+        <div class="sp-zero-box">
+          <div class="sp-burst"><span>スポーツ<br>チーム<b>限定</b></span></div>
+          <div class="sp-zero-name">月額費用</div>
+          <div class="sp-zero-row"><span class="sp-zero-value">0<small>円</small></span><span class="sp-zero-was">通常 <s>19,000円</s></span></div>
+        </div>
+      </div>
+      <div class="cb-form-card" id="contact">
+        <form id="sp-form" action="https://formspree.io/f/meeqyeev" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="スポーツLPからのお問い合わせ">
+          <div class="sp-form-head">
+            <p class="cb-form-title">無料で相談する</p>
+          </div>
+          <div class="cb-field">
+            <label for="sp-team">チーム名<span class="cb-tag">必須</span></label>
+            <input id="sp-team" name="team" type="text" autocomplete="organization" placeholder="例：〇〇FC" required>
+          </div>
+          <div class="cb-field">
+            <label for="sp-email">メールアドレス<span class="cb-tag">必須</span></label>
+            <input id="sp-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <button type="submit" class="cb-btn cta-shine" id="sp-submit">無料で相談する</button>
+          <p class="sp-form-error" id="sp-error" role="alert"></p>
+          <p class="cb-form-note">送信すると、<a href="/ja/privacypolicy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意したものとみなされます。</p>
+        </form>
+        <div class="cb-done">
+          <div class="sp-done-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <p class="cb-form-title">送信しました</p>
+          <p>お問い合わせありがとうございます。<br>担当者から、ご入力のメールアドレスにご連絡します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ② 実績企業 -->
+<section class="cb-logos">
+  <h2 class="cb-logos-title">東証プライム上場企業から国の研究機関まで、<br>幅広い企業に導入されています</h2>
+  <div class="cb-marquee">
+    <div class="cb-marquee-row">
+      <div class="cb-logo"><img src="/assets/images/lp-logos/okura.jpg" alt="大倉工業" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/jircas.jpg" alt="国際農研" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/komatsu.jpg" alt="小松ばね工業" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/maruyasu.jpg" alt="丸安洋傘" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/lap.jpg" alt="LAP" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/nanokaya.jpg" alt="七日屋" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/purely.jpg" alt="ピュアリー" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/toubo.jpg" alt="蘇州東伯商貿" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/okura.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/jircas.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/komatsu.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/maruyasu.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/lap.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/nanokaya.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/purely.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/toubo.jpg" alt="" loading="lazy"></div>
+    </div>
+    <div class="cb-marquee-row is-reverse">
+      <div class="cb-logo"><img src="/assets/images/lp-logos/purebio.jpg" alt="PureBio" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/nc.jpg" alt="N・C" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/nakashima.jpg" alt="畳のなかしま" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/yamazaki.jpg" alt="ヤマザキ" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/eptfe.jpg" alt="ePTFE" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/licox.jpg" alt="LICOX" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/vertebra.jpg" alt="VERTEBRA" loading="lazy"></div>
+      <div class="cb-logo"><img src="/assets/images/lp-logos/leaders.jpg" alt="leaders" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/purebio.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/nc.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/nakashima.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/yamazaki.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/eptfe.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/licox.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/vertebra.jpg" alt="" loading="lazy"></div>
+      <div class="cb-logo is-dup" aria-hidden="true"><img src="/assets/images/lp-logos/leaders.jpg" alt="" loading="lazy"></div>
+    </div>
+  </div>
+  <p class="cb-logos-more">他にも多数</p>
+</section>
+
+<!-- ③ 課題 -->
+<section class="lp-section cb-issues-sec" id="issues">
+  <div class="lp-inner">
+    <h2 class="lp-section-title rv">グッズの販売、<br>こんなところで止まっていませんか？</h2>
+    <div class="cb-issues">
+      <div class="cb-issue rv" style="--d:0">
+        <span class="cb-issue-num">01</span>
+        <div class="cb-issue-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>グッズは、リーグや外部のストアでしか売れていない</h3>
+      </div>
+      <div class="cb-issue rv" style="--d:1">
+        <span class="cb-issue-num">02</span>
+        <div class="cb-issue-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></div>
+        <h3>自社ショップは、制作費や月額費用が高い</h3>
+      </div>
+      <div class="cb-issue rv" style="--d:2">
+        <span class="cb-issue-num">03</span>
+        <div class="cb-issue-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>シーズン中は、ショップ運営に割ける人手がない</h3>
+      </div>
+      <div class="cb-issue rv" style="--d:3">
+        <span class="cb-issue-num">04</span>
+        <div class="cb-issue-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <h3>海外のファンや、来日するファンに届けられていない</h3>
+      </div>
+    </div>
+    <div class="cb-solve rv">
+      <div class="cb-solve-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+      <p><strong>Leap</strong>なら、<strong>0円</strong>でまとめて解決できます</p>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 3つの売り先 -->
+<section class="lp-section" id="channels">
+  <div class="lp-inner">
+    <h2 class="lp-section-title rv">1つのショップで、3つの売り先へ</h2>
+    <p class="sp-ch-lead rv">国内のファン、海外のファン、そして試合を見に来日するファン。<br>Leapなら、1つの公式ショップでまとめて届けられます。</p>
+    <div class="sp-ch-grid">
+      <a href="#domestic" class="sp-ch rv" style="--d:0">
+        <span class="sp-ch-num">01</span>
+        <div class="sp-ch-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/></svg></div>
+        <div class="sp-ch-tag">国内EC</div>
+        <h3>国内のファンへ</h3>
+        <p>リーグのストアとは別に、チームの公式ショップを持てます。</p>
+        <span class="sp-ch-more">詳しく見る &darr;</span>
+      </a>
+      <a href="#global" class="sp-ch rv" style="--d:1">
+        <span class="sp-ch-num">02</span>
+        <div class="sp-ch-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <div class="sp-ch-tag">越境EC</div>
+        <h3>海外のファンへ</h3>
+        <p>世界22カ国に同時販売。3言語・3通貨に対応します。</p>
+        <span class="sp-ch-more">詳しく見る &darr;</span>
+      </a>
+      <a href="#inbound" class="sp-ch rv" style="--d:2">
+        <span class="sp-ch-num">03</span>
+        <div class="sp-ch-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
+        <div class="sp-ch-tag">インバウンドEC</div>
+        <h3>来日するファンへ</h3>
+        <p>試合を見に来た海外のファンも、母国語とドル・ユーロで買えます。</p>
+        <span class="sp-ch-more">詳しく見る &darr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ 国内EC -->
+{% set sp_tpl_slugs = ["ec_template_1", "ec_template_2", "ec_template_3", "ec_template_4", "ec_template_5", "ec_template_6"] %}
+<section class="lp-section is-soft" id="domestic">
+  <div class="lp-inner">
+    <div class="sp-chapter rv">
+      <span class="sp-chapter-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11H3z"/></svg>01 国内EC</span>
+      <h2 class="lp-section-title">チームの公式ショップを、<br>自分たちの手で。</h2>
+      <p>リーグや外部のストアに加えて、チームの公式ショップを持てます。値段も品ぞろえも、ファンへの案内も、自分たちで決められます。</p>
+    </div>
+
+    <div class="cb-answer rv">
+      <div class="cb-answer-text">
+        <span class="cb-answer-q"><b>POINT</b>外部のストアだけの場合との違い</span>
+        <h3>売上も、ファンとのつながりも<br>チームの手元に</h3>
+        <ul class="cb-check">
+          <li>値段・品ぞろえを自分たちで決められる<span>限定グッズや記念グッズも、すぐに販売ページを作れます。</span></li>
+          <li>買ってくれたファンに、直接届けられる<span>新商品や入荷のお知らせを、メルマガで送れます。</span></li>
+          <li>リーグのストアと並べて使える<span>今の販売先はそのままで、公式ショップを足せます。</span></li>
+        </ul>
+      </div>
+      <div class="sp-shop" aria-hidden="true">
+        <div class="sp-shop-win">
+          <div class="sp-shop-bar"><i></i><i></i><i></i><span>united-fc.leap.site</span></div>
+          <div class="sp-shop-head"><svg class="sp-crest" viewBox="0 0 24 24"><use href="#sp-crest"/></svg><b>UNITED FC</b><em>OFFICIAL STORE</em></div>
+          <div class="sp-shop-hero"><small>20TH ANNIVERSARY</small><strong>20周年記念グッズ</strong><span>販売中</span></div>
+          <div class="sp-shop-title">限定・記念アイテム</div>
+          <div class="sp-shop-items">
+          <div class="sp-shop-item"><i class="sp-shop-badge">限定</i><div class="sp-shop-img"><svg viewBox="0 0 100 100"><use href="#sp-jersey"/></svg></div><span>記念ユニフォーム</span><b>¥12,000</b></div>
+          <div class="sp-shop-item"><div class="sp-shop-img"><svg viewBox="0 0 100 100"><use href="#sp-scarf"/></svg></div><span>タオルマフラー</span><b>¥2,500</b></div>
+          <div class="sp-shop-item"><i class="sp-shop-badge">記念</i><div class="sp-shop-img"><svg viewBox="0 0 100 100"><use href="#sp-cap"/></svg></div><span>記念キャップ</span><b>¥3,800</b></div>
+          </div>
+        </div>
+        <div class="sp-shop-mail">
+          <div class="sp-shop-mail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+          <div><small>UNITED FC 公式ショップ ・ たった今</small><b>【新商品】20周年記念ユニフォームが入荷しました</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cb-answer is-reverse rv">
+      <div class="cb-answer-text">
+        <span class="cb-answer-q"><b>POINT</b>作るのも、運営するのもかんたん</span>
+        <h3>テンプレート30種類以上から選んで、<br>AIと一緒に作る</h3>
+        <ul class="cb-check">
+          <li>制作会社への外注は不要<span>チャットの質問に答えて、デザインを選ぶだけです。</span></li>
+          <li>商品の登録はCSVで一括でも<span>今あるグッズのデータを、まとめて取り込めます。</span></li>
+          <li>注文・在庫・発送の管理もチャットで<span>シーズン中でも、少ない人手で回せます。</span></li>
+        </ul>
+      </div>
+      <div class="cb-answer-tpls">
+        {% for slug in sp_tpl_slugs %}{% for post in collections.templates %}{% if post.fileSlug == slug %}<img src="{{ post.data.image }}" alt="{{ post.data.name_ja }}" loading="lazy">{% endif %}{% endfor %}{% endfor %}
+        <p class="sp-tpl-note">ほかにも、テンプレートは30種類以上</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ 越境EC -->
+<section class="lp-section" id="global">
+  <div class="lp-inner">
+    <div class="sp-chapter rv">
+      <span class="sp-chapter-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/></svg>02 越境EC</span>
+      <h2 class="lp-section-title">海外のファンにも、<br>公式グッズを届ける。</h2>
+      <p>海外にいるファンにも、チームのグッズを直接届けられます。言語も通貨も、最初から対応しています。</p>
+    </div>
+
+    <div class="cb-answer rv">
+      <div class="cb-answer-text">
+        <span class="cb-answer-q"><b>POINT</b>多言語・多通貨に最初から対応</span>
+        <h3>世界22カ国に、<br>同時に販売できる</h3>
+        <div class="cb-nums">
+          <div class="cb-num"><div class="cb-num-value"><span class="js-count" data-count="22">22</span><small>カ国</small></div><div class="cb-num-label">同時に販売</div></div>
+          <div class="cb-num"><div class="cb-num-value"><span class="js-count" data-count="3">3</span><small>言語</small></div><div class="cb-num-label">ページは無制限</div></div>
+          <div class="cb-num"><div class="cb-num-value"><span class="js-count" data-count="3">3</span><small>通貨</small></div><div class="cb-num-label">ドル・ユーロ・円</div></div>
+        </div>
+        <ul class="cb-check" style="margin-top:1.25rem">
+          <li>前日の為替レートで、各通貨に自動換算</li>
+          <li>国ごとに、販売する商品を選べる</li>
+        </ul>
+      </div>
+      <div class="cb-fx" aria-hidden="true">
+        <div class="cb-fx-card">
+          <div class="cb-fx-name">Home Jersey 2027</div>
+          <div class="cb-fx-price" id="cb-fx-price"><strong>¥9,800</strong><span class="cb-fx-cur">JPY</span></div>
+          <div class="cb-fx-rate">前日の為替レートで、各国の通貨に自動換算</div>
+        </div>
+        <div>
+          <div class="cb-fx-label">販売できる地域</div>
+          <div class="cb-fx-chips"><span>北米・南米<b>4</b></span><span>ヨーロッパ<b>6</b></span><span>アジア・オセアニア<b>12</b></span></div>
+        </div>
+        <div>
+          <div class="cb-fx-label">決済</div>
+          <div class="cb-fx-chips"><span>Visa</span><span>Mastercard</span></div>
+        </div>
+      </div>
+    </div>
+
+    <details class="cb-spec-toggle">
+      <summary class="cta-shine">対応国・通貨・決済の詳しい仕様を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="ec-spec">
+        <div class="ec-spec-row"><div class="ec-spec-name">対応国</div><div class="ec-spec-body"><strong>主要22カ国</strong>
+          <dl class="ec-spec-regions">
+            <dt>北米・南米（4）</dt><dd>アメリカ、カナダ、メキシコ、ブラジル</dd>
+            <dt>ヨーロッパ（6）</dt><dd>イギリス、ドイツ、フランス、イタリア、スペイン、オランダ</dd>
+            <dt>アジア・オセアニア（12）</dt><dd>日本、オーストラリア、シンガポール、中国本土、台湾、香港、韓国、ベトナム、フィリピン、マレーシア、インドネシア、インド</dd>
+          </dl></div></div>
+        <div class="ec-spec-row"><div class="ec-spec-name">対応通貨</div><div class="ec-spec-body">米ドル・ユーロ・日本円</div></div>
+        <div class="ec-spec-row"><div class="ec-spec-name">為替対応</div><div class="ec-spec-body">商品ごとに基軸通貨を1つ選ぶと、前日の為替レートで自動換算し、ほかの通貨でも毎日自動で表示します。</div></div>
+        <div class="ec-spec-row"><div class="ec-spec-name">国ごとの商品設定</div><div class="ec-spec-body">商品ごとに販売国を設定できます。それ以外の国では商品が表示されません。</div></div>
+        <div class="ec-spec-row"><div class="ec-spec-name">決済手段</div><div class="ec-spec-body">クレジットカード（Visa・Mastercard）</div></div>
+        <div class="ec-spec-row"><div class="ec-spec-name">手数料</div><div class="ec-spec-body"><strong>売上の6%</strong> <span class="ec-spec-sub">（クレジットカード決済手数料を含む）</span></div></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ⑦ インバウンドEC -->
+<section class="lp-section is-soft" id="inbound">
+  <div class="lp-inner">
+    <div class="sp-chapter rv">
+      <span class="sp-chapter-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h20"/><path d="M6.4 17.8 2 13l2-1 4 2 4-3-7-6 2-1 9 4 4-2c1.5-.7 3 .5 2 2l-12 9z"/></svg>03 インバウンドEC</span>
+      <h2 class="lp-section-title">来日するファンの「欲しい」も、<br>取りこぼさない。</h2>
+      <p>試合を見に日本へ来る海外のファンも、自分の言葉で商品を選び、ドルやユーロで買えます。日本も販売先に入っているので、国内の住所にお届けできます。</p>
+    </div>
+
+    <div class="cb-answer rv">
+      <div class="cb-answer-text">
+        <span class="cb-answer-q"><b>POINT</b>インバウンド需要を、そのまま売上に</span>
+        <h3>言葉と通貨の壁を、<br>ショップがなくす</h3>
+        <ul class="cb-check">
+          <li>英語などのページで、グッズを紹介できる<span>3言語まで、ページ数の制限なく用意できます。</span></li>
+          <li>ドル・ユーロ・円で支払える<span>来日したファンも、慣れた通貨で価格を確かめられます。</span></li>
+          <li>日本国内の住所にお届け<span>日本も販売先の22カ国に入っています。</span></li>
+        </ul>
+      </div>
+      <div class="sp-phone-wrap" aria-hidden="true">
+        <div class="sp-phone" id="sp-phone">
+          <div class="sp-phone-screen">
+            <div class="sp-phone-top"><b>UNITED FC</b><div class="sp-phone-tog"><i class="is-on" data-lang="ja">JA</i><i data-lang="en">EN</i></div></div>
+            <div class="sp-phone-item"><svg viewBox="0 0 100 100"><use href="#sp-jersey"/></svg></div>
+            <div class="sp-phone-body">
+              <div class="sp-phone-name" data-ja="ユニフォーム 2027" data-en="Home Jersey 2027">ユニフォーム 2027</div>
+              <div class="sp-phone-price" data-ja="¥9,800" data-en="$65.00">¥9,800</div>
+              <div class="sp-phone-ship" data-ja="日本国内にお届け" data-en="Ships within Japan">日本国内にお届け</div>
+              <div class="sp-phone-btn" data-ja="カートに入れる" data-en="Add to cart">カートに入れる</div>
+            </div>
+          </div>
+        </div>
+        <div class="sp-bubbles">
+          <div class="sp-bubble"><small>Language</small>English</div>
+          <div class="sp-bubble"><small>Currency</small>USD・EUR・JPY</div>
+          <div class="sp-bubble"><small>Ship to</small>Japan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑧ 作り方は3ステップ -->
+<section class="lp-section" id="steps">
+  <div class="lp-inner">
+    <h2 class="lp-section-title rv">公式ショップは、3ステップで完成</h2>
+    <div class="cb-steps">
+      <div class="cb-step rv" style="--d:0">
+        <img src="/assets/images/lp-step-template.jpg" alt="チャットでテンプレートを選ぶ画面" loading="lazy">
+        <div class="cb-step-body">
+          <span class="cb-step-num">STEP 1</span>
+          <h3>チャットに答えて、<br>デザインを選ぶ</h3>
+        </div>
+      </div>
+      <div class="cb-step rv" style="--d:2">
+        <img src="/assets/images/top-product-management.jpg" alt="商品管理画面" loading="lazy">
+        <div class="cb-step-body">
+          <span class="cb-step-num">STEP 2</span>
+          <h3>グッズを登録する<br>（CSVで一括登録も可能）</h3>
+        </div>
+      </div>
+      <div class="cb-step rv" style="--d:4">
+        <img src="https://res.cloudinary.com/duh6rnjba/image/upload/f_auto,q_auto,w_900/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="AIチャットでの編集画面" loading="lazy">
+        <div class="cb-step-body">
+          <span class="cb-step-num">STEP 3</span>
+          <h3>AIチャットで仕上げて、<br>公開する</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑨ 途中のCTA -->
+<div class="cb-mid">
+  <p>スポーツチームの皆様は、初期費用・月額費用ともに0円です。</p>
+  <a href="#contact" class="cb-btn cta-shine">無料で相談する</a>
+</div>
+
+<!-- ⑩ 料金 -->
+<section class="lp-section is-soft" id="pricing">
+  <div class="lp-inner">
+    <h2 class="lp-section-title rv">料金</h2>
+    <div class="sp-price rv">
+      <div class="sp-price-head">スポーツチームの皆様 限定プラン</div>
+      <div class="sp-price-body">
+        <div class="sp-price-row">
+          <div class="sp-price-box">
+            <div class="sp-price-name">初期費用</div>
+            <div class="sp-price-was">&nbsp;</div>
+            <div class="sp-price-value">0<small>円</small></div>
+          </div>
+          <div class="sp-price-box">
+            <div class="sp-price-name">月額費用</div>
+            <div class="sp-price-was">通常 <s>19,000円</s></div>
+            <div class="sp-price-value">0<small>円</small></div>
+          </div>
+        </div>
+        <ul class="sp-price-list">
+          <li>世界22カ国に同時販売</li>
+          <li>3通貨（米ドル・ユーロ・円）</li>
+          <li>3言語に対応</li>
+          <li>ページ数は無制限</li>
+          <li>テンプレート30種類以上</li>
+          <li>商品・注文の管理もチャットで</li>
+        </ul>
+        <div class="sp-price-fee">
+          かかるのは、売れたときの決済手数料だけです。<br>
+          <strong>売上の6%</strong>（クレジットカード決済手数料を含む）
+        </div>
+        <div class="sp-price-cta"><a href="#contact" class="cb-btn cta-shine">無料で相談する</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑪ よくある質問 -->
+<section class="lp-section" id="faq">
+  <div class="lp-inner">
+    <h2 class="lp-section-title rv">よくある質問</h2>
+    <div class="cb-faq">
+      <details>
+        <summary>本当に費用はかかりませんか？</summary>
+        <p>初期費用・月額費用は0円です。かかるのは、商品が売れたときの決済手数料（売上の6%、クレジットカード決済手数料を含む）だけです。</p>
+      </details>
+      <details>
+        <summary>リーグや外部のストアと、一緒に使えますか？</summary>
+        <p>はい。Leap側に、ほかの販売先と一緒に使うことへの制限はありません。今の販売先はそのままで、チームの公式ショップを足せます。リーグやスポンサーとの契約で販売方法の決まりがある場合は、そちらもご確認ください。</p>
+      </details>
+      <details>
+        <summary>専門知識や英語力がなくても作れますか？</summary>
+        <p>はい。日本語のチャットで質問に答えて、テンプレートを選ぶだけで、多言語のショップを作れます。</p>
+      </details>
+      <details>
+        <summary>今あるグッズのデータは移せますか？</summary>
+        <p>はい。CSVで商品データを一括で取り込めます。</p>
+      </details>
+      <details>
+        <summary>海外のファンにも、本当に売れますか？</summary>
+        <p>はい。アメリカ・ヨーロッパ・アジアなど主要22カ国に、同時に販売できます。表示は3言語、通貨は米ドル・ユーロ・日本円に対応しています。</p>
+      </details>
+      <details>
+        <summary>契約期間の縛りはありますか？</summary>
+        <p>ありません。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ⑫ 最後のCTA -->
+<div class="sp-final">
+  <h2>チームの公式グッズショップを、<br>0円で始めませんか。</h2>
+  <p>国内のファンにも、海外のファンにも、来日するファンにも。<br>まずはお気軽にご相談ください。</p>
+  <a href="#contact" class="cb-btn cta-shine">無料で相談する</a>
+</div>
+
+<!-- ⑬ 会社概要 -->
+<section class="cb-company" id="company">
+  <div class="cb-company-inner">
+    <h2>会社概要</h2>
+    <dl>
+      <dt>会社名</dt><dd>株式会社Leap</dd>
+      <dt>設立</dt><dd>2024年7月</dd>
+      <dt>所在地</dt><dd>〒221-0056 神奈川県横浜市神奈川区金港町5-14 クアドリフォリオ8階</dd>
+      <dt>事業内容</dt><dd>越境ECツール「Leap」の提供、海外向けWebマーケティングの支援</dd>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<!-- LP フッター（ロゴとコピーライトのみ） -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="#top" class="footer-logo-link js-top">
+        <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767489330/CareerRole%E6%A7%98_%E6%A8%AAwhite_RGB_4_vfmrzc.png" alt="Leap" class="footer-logo-img">
+      </a>
+      <div class="footer-copyright">Copyright © 2025 Leap, Inc.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // 問い合わせ：会社概要ページのフォームと同じFormspreeに送る（件名で、このLPからだと分かる）
+  var card = document.getElementById('contact');
+  var form = document.getElementById('sp-form');
+  var submit = document.getElementById('sp-submit');
+  var error = document.getElementById('sp-error');
+  var showError = function (text) { error.textContent = text; error.classList.add('is-show'); };
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    error.classList.remove('is-show');
+    submit.disabled = true;
+    submit.textContent = '送信中...';
+
+    var data = new FormData(form);
+    data.append('page', location.origin + location.pathname);   // 流入元：このLPのURL
+    fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        if (typeof gtag === 'function') gtag('event', 'generate_lead', { lead_source: 'lp_sports' });
+        card.classList.add('is-done');
+      })
+      .catch(function () {
+        showError('送信できませんでした。時間をおいて、もう一度お試しください。');
+        submit.disabled = false;
+        submit.textContent = '無料で相談する';
+      });
+  });
+
+  // スクロールで画面に入った要素を表示し、数字をカウントアップする
+  var countUp = function (el) {
+    var end = Number(el.getAttribute('data-count'));
+    var start = null;
+    var step = function (ts) {
+      if (start === null) start = ts;
+      var t = Math.min((ts - start) / 1000, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - t, 3)));
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if (document.documentElement.classList.contains('js-motion') && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (items) {
+      items.forEach(function (item) {
+        if (!item.isIntersecting) return;
+        item.target.classList.add('is-in');
+        item.target.querySelectorAll('.js-count').forEach(countUp);
+        io.unobserve(item.target);
+      });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  // ヒーローのデモ：チャットに答えて、デザインを選び、グッズショップが公開されるまでを見せる
+  var motion = document.documentElement.classList.contains('js-motion');
+  var demo = document.getElementById('cb-demo');
+  if (demo) {
+    var q = function (sel) { return demo.querySelector(sel); };
+    var qa = function (sel) { return demo.querySelectorAll(sel); };
+    var typed = q('.cb-demo-typed');
+    var caption = q('.cb-demo-caption-text');
+    var captions = ['', 'チャットの質問に答える', 'デザインを選ぶ', 'ショップが完成して、公開'];
+    var timers = [];
+    var at = function (ms, fn) { timers.push(setTimeout(fn, ms)); };
+    var layer = function (name) { qa('.cb-demo-layer').forEach(function (el) { el.classList.toggle('is-on', el.classList.contains('cb-demo-' + name)); }); };
+
+    var setStep = function (n, animate) {
+      var apply = function () { caption.innerHTML = '<b>STEP ' + n + '</b>' + captions[n]; caption.classList.remove('is-fade'); };
+      qa('.cb-demo-bars i').forEach(function (b, i) { b.classList.toggle('is-done', i < n); });
+      if (!animate) { apply(); return; }
+      caption.classList.add('is-fade');
+      setTimeout(apply, 250);
+    };
+    // AIの返事：点が跳ねる「考えている表示」のあと、1文字ずつ流れるように出す
+    var aiText = {};
+    qa('.cb-msg.is-ai').forEach(function (el) { aiText[el.getAttribute('data-msg')] = el.textContent; });
+    var showMsg = function (n) {
+      var el = q('[data-msg="' + n + '"]');
+      el.classList.add('is-show');
+      requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('is-on'); }); });
+    };
+    var showAi = function (start, n) {
+      var el = q('[data-msg="' + n + '"]');
+      var text = aiText[n];
+      at(start, function () { el.innerHTML = '<span class="cb-typing"><i></i><i></i><i></i></span>'; showMsg(n); });
+      for (var i = 1; i <= text.length; i++) {
+        (function (i) { at(start + 600 + i * 30, function () { el.textContent = text.slice(0, i); }); })(i);
+      }
+    };
+    // 日本語・円 ⇔ 英語・ドル を切り替える
+    var setLang = function (lang, animate) {
+      qa('[data-' + lang + ']').forEach(function (el) {
+        if (!animate) { el.textContent = el.getAttribute('data-' + lang); return; }
+        el.classList.add('is-fade');
+        setTimeout(function () { el.textContent = el.getAttribute('data-' + lang); el.classList.remove('is-fade'); }, 250);
+      });
+    };
+    var type = function (start, text, msgNo) {
+      var input = q('.cb-demo-input');
+      at(start, function () { input.classList.add('is-focus'); typed.classList.add('is-typing'); });
+      for (var i = 1; i <= text.length; i++) {
+        (function (i) { at(start + i * 50, function () { typed.textContent = text.slice(0, i); }); })(i);
+      }
+      at(start + text.length * 50 + 250, function () { typed.textContent = ''; typed.classList.remove('is-typing'); input.classList.remove('is-focus'); showMsg(msgNo); });
+    };
+    var showFinal = function () {
+      qa('.cb-msg').forEach(function (m) { m.classList.add('is-show', 'is-on'); });
+      Object.keys(aiText).forEach(function (n) { q('[data-msg="' + n + '"]').textContent = aiText[n]; });
+      layer('build');
+      q('.cb-demo-progress').classList.add('is-hide');
+      qa('.cb-site > *').forEach(function (el) { el.classList.add('is-on'); });
+      setStep(3, false);
+      q('.cb-demo-urltext').textContent = 'your-team.leap.site';
+      demo.classList.add('is-live');
+    };
+    var reset = function () {
+      timers.forEach(clearTimeout); timers = [];
+      demo.classList.remove('is-live');
+      qa('.is-on, .is-show, .is-picked, .is-moved, .is-click, .is-run, .is-hide').forEach(function (el) { el.classList.remove('is-on', 'is-show', 'is-picked', 'is-moved', 'is-click', 'is-run', 'is-hide'); });
+      setLang('ja', false);
+      q('.cb-demo-urltext').textContent = 'app.leap.site';
+      typed.textContent = '';
+    };
+    var play = function () {
+      reset();
+      // STEP 1：チャットの質問に答える
+      setStep(1, false);
+      layer('idle');
+      showAi(200, 1);
+      type(1300, 'チームの公式グッズです', 2);
+      showAi(2450, 3);
+      type(3700, '国内と、海外のファンです', 4);
+      // STEP 2：デザインを選ぶ
+      at(4900, function () { setStep(2, true); layer('pick'); });
+      qa('.cb-demo-tpl').forEach(function (el, i) { at(5050 + i * 120, function () { el.classList.add('is-on'); }); });
+      at(5400, function () { q('.cb-demo-cursor').classList.add('is-moved'); });
+      at(6200, function () { q('.cb-demo-cursor').classList.add('is-click'); q('.cb-demo-tpl').classList.add('is-picked'); });
+      at(6350, function () { q('.cb-demo-cursor').classList.remove('is-click'); });
+      // STEP 3：ショップが完成して、公開 → 日本語・円から、英語・ドルへ
+      at(7000, function () { setStep(3, true); layer('build'); q('.cb-demo-progress').classList.add('is-run'); });
+      qa('.cb-site > *').forEach(function (el, i) { at(7300 + i * 500, function () { el.classList.add('is-on'); }); });
+      at(9600, function () { q('.cb-demo-progress').classList.add('is-hide'); });
+      showAi(10400, 5);
+      type(12000, '公開します', 6);
+      at(12900, function () { q('.cb-demo-urltext').textContent = 'your-team.leap.site'; demo.classList.add('is-live'); });
+      at(14000, function () { setLang('en', true); });
+      at(16500, function () { setLang('ja', true); });
+      at(19000, function () { setLang('en', true); });
+      at(22000, play);
+    };
+
+    if (motion) { play(); } else { showFinal(); }
+  }
+
+  // 越境EC：価格の通貨を順番に切り替える（表示例）
+  var fx = document.getElementById('cb-fx-price');
+  if (motion && fx) {
+    var prices = [['¥9,800', 'JPY'], ['$65.00', 'USD'], ['€60.00', 'EUR']];
+    var fxIndex = 0;
+    setInterval(function () {
+      fx.classList.add('is-fade');
+      setTimeout(function () {
+        fxIndex = (fxIndex + 1) % prices.length;
+        fx.querySelector('strong').textContent = prices[fxIndex][0];
+        fx.querySelector('.cb-fx-cur').textContent = prices[fxIndex][1];
+        fx.classList.remove('is-fade');
+      }, 300);
+    }, 2000);
+  }
+
+  // インバウンドEC：スマホの画面を、日本語・円と英語・ドルで切り替える
+  var phone = document.getElementById('sp-phone');
+  if (motion && phone) {
+    var phoneLang = 'ja';
+    setInterval(function () {
+      phoneLang = phoneLang === 'ja' ? 'en' : 'ja';
+      phone.querySelectorAll('.sp-phone-tog i').forEach(function (i) { i.classList.toggle('is-on', i.getAttribute('data-lang') === phoneLang); });
+      phone.querySelectorAll('[data-' + phoneLang + ']').forEach(function (el) {
+        el.classList.add('is-fade');
+        setTimeout(function () { el.textContent = el.getAttribute('data-' + phoneLang); el.classList.remove('is-fade'); }, 250);
+      });
+    }, 2600);
+  }
+
+  // ロゴを押したら、このLPの一番上に戻る
+  document.querySelectorAll('.js-top').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      // URLの「#〜」も消す（戻るの履歴は増やさない）
+      history.replaceState(null, '', location.pathname + location.search);
+    });
+  });
+
+  // スマホのメニュー
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var closeMenu = function () {
+    hamburger.classList.remove('active');
+    mobileMenu.classList.remove('active');
+    document.body.style.overflow = '';
+  };
+  hamburger.addEventListener('click', function () {
+    hamburger.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+  });
+  mobileMenu.addEventListener('click', function (e) { if (e.target === mobileMenu) closeMenu(); });
+  mobileMenu.querySelectorAll('.mobile-nav-link').forEach(function (link) { link.addEventListener('click', closeMenu); });
+})();
+</script>
+</body>
+</html>
