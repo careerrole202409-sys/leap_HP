@@ -104,6 +104,8 @@
             title: 'Leapの紹介資料',
             lead: 'ご入力後、すぐにご覧いただけます。',
             email: 'メールアドレス', required: '必須',
+            phone: '携帯電話番号',
+            phoneError: '070・080・090から始まる携帯電話番号を入力してください',
             privacy: '送信すると、<a href="/ja/privacypolicy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意したものとみなされます。',
             submit: '送信して資料を見る',
             thanks: 'ありがとうございます', thanksText: '資料を新しいタブで開きました。', open: '資料が開かない場合はこちら',
@@ -330,6 +332,13 @@
                     <label for="guide-email">{{ g.email }}<span class="guide-tag">{{ g.required }}</span></label>
                     <input id="guide-email" name="email" type="email" autocomplete="email" required>
                 </div>
+                {% if g.phone %}
+                <!-- 日本語だけ：電話でアポを取るので、携帯電話番号（070・080・090）を必須にする -->
+                <div class="guide-field">
+                    <label for="guide-phone">{{ g.phone }}<span class="guide-tag">{{ g.required }}</span></label>
+                    <input id="guide-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="09012345678" required data-error="{{ g.phoneError }}">
+                </div>
+                {% endif %}
                 <button type="submit" class="guide-submit" id="guide-submit">{{ g.submit }}</button>
                 <p class="guide-note">{{ g.privacy | safe }}</p>
             </form>
@@ -368,9 +377,30 @@
         if (e.key === 'Escape') closeGuide();
     });
 
+    // 携帯電話番号：全角数字・ハイフン・スペース・国番号（+81／0081、(0)つきも）は直してから、070・080・090で始まる11桁だけ通す
+    var guidePhone = document.getElementById('guide-phone');
+    function normalizePhone(value) {
+        var digits = value.replace(/[０-９]/g, function(c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }).replace(/\D/g, '');
+        // 日本の番号は必ず0から始まるので、81で始まるのは国番号
+        return digits.replace(/^(?:00)?810?/, '0');
+    }
+    function isValidMobile(digits) {
+        if (!/^0[789]0\d{8}$/.test(digits)) return false;
+        if (digits === '09012345678') return false;           // 見本の番号そのまま
+        if (/^(\d)\1{7}$/.test(digits.slice(3))) return false;  // 090-0000-0000 のような同じ数字の繰り返し
+        return true;
+    }
+    if (guidePhone) {
+        guidePhone.addEventListener('input', function() { guidePhone.setCustomValidity(''); });
+    }
+
     document.getElementById('guide-form').addEventListener('submit', function(e) {
         e.preventDefault();
         var form = e.target;
+        if (guidePhone) {
+            var ok = isValidMobile(normalizePhone(guidePhone.value));
+            guidePhone.setCustomValidity(ok || !guidePhone.value ? '' : guidePhone.getAttribute('data-error'));
+        }
         if (!form.reportValidity()) return;
 
         // 送信ボタンを押した流れの中で開くので、ポップアップブロックされない
@@ -378,6 +408,7 @@
 
         var data = new FormData();
         data.append(GUIDE_FORM.entries.email, form.elements.email.value.trim());
+        if (guidePhone) data.append(GUIDE_FORM.entries.phone, normalizePhone(guidePhone.value));
         data.append(GUIDE_FORM.entries.source, location.origin + location.pathname);   // 流入元：送信したページのURL
 
         // Googleフォームは応答を返さないので、裏側で送るだけにする
