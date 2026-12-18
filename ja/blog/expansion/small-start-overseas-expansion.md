@@ -114,3 +114,7 @@ SNSは国・地域によって主流のプラットフォームが違います�
 - [Leap 海外ビジネスマニュアル（ブログ）へ](https://www.leap.site/ja/blog)
 - [デモ・お問い合わせはこちら](https://www.leap.site/ja/about/#contact)
 
+### あわせて読みたい
+
+- [食品サンプル依頼が来たら最初に作るべき、輸出用の商品情報リスト（有限会社あさひ通商）](https://www.asahi-trading.com/2026/08/24/1711/)：食品の輸出で、サンプル依頼に備えて商品情報を整理したい方へ
+- 運営会社：[有限会社あさひ通商](https://www.asahi-trading.com/)
