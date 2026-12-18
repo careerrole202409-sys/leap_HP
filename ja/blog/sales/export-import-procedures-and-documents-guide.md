@@ -170,3 +170,4 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 - [輸入ビジネス、選択と集中とAIツール。（輸入ビジネスの旅）](https://import-1.net/post-58856/)：輸入ビジネスで事業の軸を絞り、AIツールで作業を減らしたい方へ
 - [MY Ho'okipa（日本の食品・飲料の海外販路開拓・輸出サポート）](https://myhookipa.com/ja/welcome/)：日本の食品・飲料を海外へ売り込む販路開拓を相談したい方へ
 - [パッキングリストとは？輸出用の書き方・記入例と無料Excelテンプレート（梱包辞典）](https://konpo-jiten.com/export-packing-list-how-to/)：パッキングリストの具体的な作成方法を知りたい方へ
+- [国内唯一の輸出手続き一括対応市場（シティ青果成田市場株式会社）](https://city-seika-narita.com/trade-support/)：青果物の輸出手続きから販路づくりまで相談したい方へ
