@@ -107,3 +107,5 @@ To learn more about Mr. Maruyama's services and track record, [contact TM Projec
 - [4P Strategy and Localization: Winning in Global Markets Without Losing What Makes You Special](/en/blog/expansion/4p-strategy-and-localization-for-global-expansion/)
 - [What's the Best Market Entry Strategy for SMEs? Exports, Distributors, and Local Offices Compared](/en/blog/expansion/sme-global-expansion-strategies/)
 - [What Is Autolingual (by Enju Inc.)? Features, Pricing, and How It Compares to WOVN and Shutto Translation](/en/blog/marketing/autolingual-translation-tool-comparison/)
+
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

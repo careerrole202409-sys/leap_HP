@@ -153,5 +153,4 @@ Overseas expansion is no longer reserved for large corporations. Combine the pow
 **For inquiries and recruiting consultations with Morgan McKinley:**
 [Morgan McKinley Japan](https://www.morganmckinley.com/jp-ja)
 
-**Try Leap's multilingual AI web creation tool:**
-[Get started for free →](https://www.leap.site/en/)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

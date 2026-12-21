@@ -107,3 +107,5 @@ author_bio: 海外业务专家团队
 - [4P战略与本地化：在全球市场取胜，同时保持你的核心竞争力](/zh-hans/blog/expansion/4p-strategy-and-localization-for-global-expansion/)
 - [最适合中小企业的海外进入方式是什么？出口、代理商与设立据点深度比较](/zh-hans/blog/expansion/sme-global-expansion-strategies/)
 - [Autolingual（Enju株式会社）是什么？功能、定价及与WOVN、Shutto翻訳的比较](/zh-hans/blog/marketing/autolingual-translation-tool-comparison/)
+
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。

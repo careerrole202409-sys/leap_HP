@@ -153,5 +153,4 @@ AI无法读懂客户的情绪并建立信任关系。在谈判现场引出对方
 **联系Morgan McKinley进行咨询或招聘洽谈：**
 [Morgan McKinley日本分公司](https://www.morganmckinley.com/jp-ja)
 
-**体验Leap的多语言AI网站制作工具：**
-[免费开始 →](https://www.leap.site/zh-hans/)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。

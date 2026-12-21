@@ -153,11 +153,4 @@ Webでの情報発信、採用ブランディング、現地ネットワーク�
 **Morgan McKinleyへのお問い合わせ・採用相談はこちら：**
 [Morgan McKinley Japan](https://www.morganmckinley.com/jp-ja)
 
-**リープの多言語AI Web制作ツールを試してみる：**
-[無料でスタート →](https://www.leap.site/ja/)
-
-海外ビジネスに役立つ情報を幅広く発信しています。
-
-- [Leap 海外ビジネスマニュアル（ブログ）へ](https://www.leap.site/ja/blog)
-- [デモ・お問い合わせはこちら](https://www.leap.site/ja/about/#contact)
-
+Leapは、集客までAIに任せられる越境ECツールです。チャットで話しかけるだけで、多言語・多通貨の越境ECサイトの作成から、SEOやメルマガなどの海外集客まで進められます。

@@ -120,6 +120,6 @@ author_bio: 海外业务专家团队
 
 <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;padding:1.5rem 2rem;margin:2rem 0;">
   <h3 style="margin-top:0;margin-bottom:0.75rem;">关于本文</h3>
-  <p style="margin:0 0 1rem;">本文由Leap编辑部采访整理。Leap是专为有意拓展海外市场的日本中小企业打造的SaaS平台，借助AI智能体，提供多语言网站建设、跨境电商搭建及海外营销推广支持。我们持续发布覆盖国内电商运营到海外市场拓展的各类实践内容，助力企业和创业者迈出走向全球的第一步。</p>
+  <p style="margin:0 0 1rem;">本文由Leap编辑部采访整理。Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。我们持续发布覆盖国内电商运营到海外市场拓展的各类实践内容，助力企业和创业者迈出走向全球的第一步。</p>
   <p style="margin:0;"><a href="https://www.leap.site/zh-hans/" style="font-weight:600;">了解Leap服务详情 →</a></p>
 </div>

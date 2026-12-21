@@ -134,6 +134,4 @@ LinkedIn上的帖子和X上的帖子，氛围完全不同。就连回复别人�
 * **LinkedIn:** [linkedin.com/in/chowon-lee](https://linkedin.com/in/chowon-lee)
 * **Email:** chowon.m.lee@gmail.com
 
-Leap为企业提供多语言网站建设与海外数字营销支持。如果您正在考虑迈出全球化的第一步，或希望强化现有的海外市场布局，欢迎随时与我们联系。
-
-**联系Leap：** [https://www.leap.site/zh-hans/about/#contact](https://www.leap.site/zh-hans/about/#contact)
+Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
