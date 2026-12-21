@@ -120,6 +120,6 @@ LinkedIn makes this possible without requiring fluency. The tools to do it well 
 
 <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;padding:1.5rem 2rem;margin:2rem 0;">
   <h3 style="margin-top:0;margin-bottom:0.75rem;">About This Article</h3>
-  <p style="margin:0 0 1rem;">This article was researched and produced by the Leap Editorial Team. Leap is a SaaS platform that helps small and medium-sized businesses build locally optimized, multilingual websites and EC stores for overseas expansion — powered by AI agents. We publish ongoing practical resources covering everything from domestic EC operations to cross-border market entry, for business owners and overseas-focused managers taking their first steps into international markets.</p>
+  <p style="margin:0 0 1rem;">This article was researched and produced by the Leap Editorial Team. Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters. We publish ongoing practical resources covering everything from domestic EC operations to cross-border market entry, for business owners and overseas-focused managers taking their first steps into international markets.</p>
   <p style="margin:0;"><a href="https://www.leap.site/en/" style="font-weight:600;">Learn more about Leap →</a></p>
 </div>

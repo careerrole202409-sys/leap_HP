@@ -115,7 +115,7 @@ The next priority is SEO strategy. When a local buyer or healthcare institution 
 
 Takeyama itself is still developing on the digital and overseas expansion front. But the expertise and trust we've built over 90 years are the real thing. If we can amplify those strengths through the power of digital, I believe it will lead to a major leap forward into our next 90 years.
 
----
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ### References
 

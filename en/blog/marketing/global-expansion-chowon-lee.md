@@ -124,7 +124,6 @@ As Japanese companies continue to explore overseas growth opportunities, the bar
 2. Expanding overseas is not only a localization challenge. Communication, positioning, and trust matter just as much.
 3. AI can create significant value, but reliable deployment requires clear boundaries, validation, and ongoing monitoring.
 
-
 Readers interested in learning more about Chowon’s work or exploring potential collaborations can connect with her through the channels below.
 
 * **GetThis:** [getthis.day](https://getthis.day)
@@ -133,6 +132,4 @@ Readers interested in learning more about Chowon’s work or exploring potential
 * **LinkedIn:** [linkedin.com/in/chowon-lee](https://linkedin.com/in/chowon-lee)
 * **Email:** chowon.m.lee@gmail.com
 
-Leap supports Japanese small and mid-sized businesses in building multilingual web presence and executing overseas digital marketing. If you're considering your first step into global markets — or looking to strengthen your existing presence — we'd be glad to talk.
-
-**Contact Leap:** [https://www.leap.site/en/about/#contact](https://www.leap.site/en/about/#contact)
+Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.

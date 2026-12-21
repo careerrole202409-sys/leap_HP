@@ -23,7 +23,7 @@ Most people searching "STORES" want to understand the basics of how this platfor
 
 ## Starting With No Setup or Monthly Fee
 
-According to the official site of STORES, Inc. (the company behind the platform), there are two plans for opening an online store: Free and Standard. The Free plan costs nothing — no setup fee, no monthly fee. The Standard plan costs ¥3,300/month (tax included) on an annual contract, or ¥3,960/month if paid monthly. Neither plan charges a setup fee to open your store itself.
+According to the official site of STORES, Inc. (the company behind the platform), there are three plans for opening an online store: Free, Standard, and Plus. The Free plan costs nothing — no setup fee, no monthly fee. The Standard plan costs ¥3,300/month (tax included) on an annual contract, or ¥3,960/month if paid monthly (as of December 2026; the price changes at renewals from February 1, 2027, as covered in the cost section below). No plan charges a setup fee to open your store itself.
 
 That said, there are differences elsewhere: the Free plan charges ¥27,720 (tax included) for the payment terminal (for mobile card payments, etc.), while the Standard plan includes one terminal for free. It's worth weighing which plan makes sense alongside the processing fee rates and features you actually need.
 
@@ -33,7 +33,32 @@ On design, the official site states that 48 design templates are available for f
 
 ## The Basics of Payment Processing Fees
 
-On fees, according to STORES's official site, the online-store processing fee is 5.5%+ on the Free plan and 3.6%+ on the Standard plan. For carrier billing and buy-now-pay-later methods like PayPal, Paidy, atone, Rakuten Pay, PayPay balance, and Amazon Pay, the rate is somewhat higher — 6.5% on Free and 4.6% on Standard. Which plan comes out ahead depends on your expected monthly sales and which payment methods your customers tend to use.
+On fees, according to STORES's official site, the online-store processing fee is 5.5% + ¥40 and up on the Free plan, 3.6% and up on Standard, and 2.9% and up on Plus. For carrier billing and buy-now-pay-later methods like PayPal, Paidy, atone, Rakuten Pay, PayPay balance, and Amazon Pay, the rate is somewhat higher — 6.5% + ¥40 on Free, 4.6% on Standard, and 3.9% on Plus. Which plan comes out ahead depends on your expected monthly sales and which payment methods your customers tend to use.
+
+## How Much Does STORES Cost? Monthly Fees and Processing Rates by Plan
+
+STORES Online Store has no setup fee on any plan. The monthly fee is ¥0 on Free, ¥3,300 (tax included, annual contract) on Standard, and ¥16,500 (tax included, annual contract) on Plus, plus payment processing fees on what you sell (STORES official site, as of December 2026).
+
+| Item | Free | Standard | Plus |
+|---|---|---|---|
+| Setup fee | ¥0 | ¥0 | ¥0 |
+| Monthly fee (tax incl., annual contract) | ¥0 | ¥3,300 | ¥16,500 |
+| Monthly fee (tax incl., monthly contract) | ¥0 | ¥3,960 | ¥19,800 |
+| Processing fee (credit cards, etc.) | 5.5% + ¥40 and up | 3.6% and up | 2.9% and up |
+| Processing fee (PayPal, Paidy, atone, Rakuten Pay, PayPay, Amazon Pay, carrier billing) | 6.5% + ¥40 | 4.6% | 3.9% |
+| Custom domain | Not available | Available | Available |
+
+### Costs Beyond the Monthly Fee, and Things to Watch
+
+1. **Standard plan price change**: According to the official site, from contract renewals on and after February 1, 2027, the Standard plan's monthly fee becomes ¥4,950 (tax included) on an annual contract and ¥6,930 (tax included) on a monthly contract
+2. **Transfer fee**: A ¥275 transfer fee applies when sales are paid out. Payouts are made at the end of the following month (accounts close at month-end) when the amount after processing and transfer fees is ¥10,000 or more
+3. **Lottery sales**: On the Free and Standard plans, 0.5% is added to the processing fee
+4. **Payment terminal**: For in-person payments, the terminal costs ¥27,720 (tax included) on Free, while Standard and Plus lend one terminal free of charge on an annual contract (it is sent after screening and must be returned if you cancel). In-person credit card processing in a physical store is priced separately from the online store: 2.48% and up on Free, 1.98% and up on Standard, and 1.88% and up on Plus (for annual cashless payment volume under ¥30 million)
+5. **Early cancellation**: Paid plans carry no refund if you cancel mid-contract
+
+### A Break-Even Estimate: Free vs. Standard
+
+Assumptions: credit card payments only, an average order of ¥10,000, the annual-contract monthly fee, and no tax or transfer fees (a rough estimate). At ¥300,000 in monthly sales (30 orders), Free costs ¥16,500 in fees plus ¥40 x 30 orders = ¥17,700, while Standard costs ¥10,800 in fees plus ¥3,300 = ¥14,100, so Standard is ¥3,600 cheaper per month. Standard becomes cheaper once monthly sales pass about ¥144,000 (the 1.9% rate gap plus the ¥40 per order, which equals 0.4%, adds up to 2.3%, and that offsets the ¥3,300 fee at this level). Using the revised ¥4,950 monthly fee from February 2027, the break-even point rises to about ¥215,000.
 
 ## Extra Features: Pre-Orders and Digital Products
 
@@ -74,6 +99,10 @@ A. Yes. Even without a physical store, you can make full use of the free design 
 **Q. Should I choose the Free plan or the Standard plan?**
 
 A. Since the processing fee rates differ, which one comes out ahead depends on your expected monthly sales and order volume. A practical approach is starting with the Free plan to test things out, then considering a switch to Standard once sales pick up.
+
+**Q. How much is the monthly fee for STORES?**
+
+A. The Free plan is ¥0, Standard is ¥3,300/month (tax included) on an annual contract or ¥3,960/month on a monthly contract, and Plus is ¥16,500/month (tax included) on an annual contract (as of December 2026). From contract renewals on and after February 1, 2027, Standard becomes ¥4,950 (annual) or ¥6,930 (monthly), tax included.
 
 **Q. Can a shop built on STORES take orders from overseas customers?**
 

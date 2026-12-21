@@ -80,16 +80,16 @@
 | N063 | 新規 | 越境EC | 競合 | クーパン 越境ec / クーパン 出店 | Coupang（クーパン）に日本から出店する方法｜手数料・配送・条件 | 韓国に売りたい事業者が、Coupangの出店条件・手数料・配送を公式情報で知れる記事。N036（韓国3モール比較）とは分け、手数料の試算を入れる | /ja/ec-guide/cross-border/coupang-selling-from-japan-guide/ | 公開済み |  |
 | N064 | 新規 | 越境EC | 競合 | スーパーデリバリー 越境ec / ラクーン 越境ec / スーパーデリバリー 海外販売 | スーパーデリバリーの越境EC（SD export）とは｜卸の海外販売の仕組みと費用 | 卸・メーカーが、SD exportで海外の小売店に売る仕組みと費用を公式情報で知れる記事。BtoBで自社サイトを持つ場合との違いを、LeapのBtoB専用カートで示す | /ja/ec-guide/cross-border/superdelivery-sd-export-guide/ | 公開済み |  |
 | N065 | 新規 | 越境EC | 競合 | ヤフオク 越境ec / ヤフー 越境ec / lineヤフー 越境ec | ヤフオク・Yahoo!ショッピングの越境EC対応｜海外から買われる仕組みと出店者の設定 | Yahoo!系に出店・出品している事業者が、海外の購入者に売れる仕組みと設定・費用を公式情報で知れる記事。自社ECで直接売る場合との違いを示す | /ja/ec-guide/cross-border/yahoo-auctions-shopping-cross-border-ec/ | 公開済み |  |
-| N066 | 新規 | 越境EC | 競合 | minne 海外販売 / ミンネ 海外販売 設定 | minneで海外販売はできる？設定方法・手数料・発送の流れ | minneの作家が、海外販売の設定と手数料、発送の流れを公式情報で知れる記事。N049（販路比較）とは分け、設定手順と購入者側の費用の例を入れる | /ja/ec-guide/cross-border/minne-overseas-selling-guide/ | 確認待ち |  |
-| N067 | 新規 | 越境EC | 競合 | creema 海外販売 / クリーマ 海外販売 | Creemaで海外販売する方法｜対象地域・手数料・設定の手順 | Creemaの作家が、海外販売の対象地域・手数料・設定を公式情報で知れる記事。手数料の試算を入れ、自分のブランドサイトを持つ選択肢でLeapに触れる | /ja/ec-guide/cross-border/creema-overseas-selling-guide/ | 確認待ち |  |
-| N068 | 新規 | 越境EC | 競合 | booth 海外販売 / booth 海外発送 | BOOTHで海外販売はできる？海外発送の仕組みと設定・注意点 | BOOTHで同人誌・グッズを売る作り手が、海外の購入者に届く仕組みと設定を公式情報で知れる記事。購入者側の費用の例を入れる | /ja/ec-guide/cross-border/booth-overseas-sales-guide/ | 確認待ち |  |
-| N069 | 新規 | 越境EC | 競合 | suzuri 海外販売 / オリジナルtシャツ 海外販売 | SUZURIで海外販売はできる？海外発送の対応状況とほかの方法 | SUZURIでグッズを作る人が、海外発送に対応しているかと、対応していない場合の方法を公式情報で知れる記事。受注生産の越境の選択肢を公平に示す | /ja/ec-guide/cross-border/suzuri-overseas-selling-guide/ | 確認待ち |  |
-| N070 | 新規 | 越境EC | 競合 | wix 海外販売 / wix 多言語 / wix 多言語化 | Wixで海外販売する方法｜多言語・多通貨・海外発送の設定と費用 | Wixでサイトを作った事業者が、多言語・多通貨・海外発送の設定と必要なプランを公式ヘルプで知れる記事。比較表にLeapを並べ、劣る点も正直に書く | /ja/ec-guide/cross-border/wix-international-selling-guide/ | 確認待ち |  |
-| N071 | 新規 | 越境EC | 競合 | printful 海外販売 / printful 使い方 | Printfulで海外販売する方法｜料金・送料・日本から使うときの注意点 | 在庫を持たずにグッズを海外へ売りたい人が、Printfulの料金・送料・連携先を公式情報で知れる記事。1点あたりの利益の試算を入れる |  | 未着手 |  |
-| N072 | 新規 | 越境EC | 競合 | paypal 越境ec / paypal 海外販売 / paypal 手数料 海外 | PayPalを越境ECに使う方法｜海外からの受け取り手数料と導入の注意点 | 海外の購入者の支払いを受けたい事業者が、PayPalの手数料・通貨換算・売り手保護を公式情報で知れる記事。N013（決済代行比較）とは分け、受け取り額の試算を入れる。Leapの決済手段は素材集どおりに書く |  | 未着手 |  |
-| N073 | 新規 | 越境EC | 競合 | スクエア 海外販売 / square オンラインビジネス 海外 | Square オンラインビジネスで海外販売はできる？対応状況と代わりの方法 | Squareで店舗とネットショップを運営する事業者が、海外販売にどこまで対応できるかを公式情報で知れる記事。できない点を補う方法を公平に示す |  | 未着手 |  |
-| N074 | 新規 | 越境EC | 競合 | ec-cube 多言語 / ec-cube 越境ec | EC-CUBEの多言語・越境EC対応｜プラグインと構築の進め方・費用 | EC-CUBEで運営中・検討中の事業者が、多言語・多通貨・海外決済への対応方法を公式情報で知れる記事。開発が必要な範囲を示し、チャットで作れるLeapとの違いを公平に書く |  | 未着手 |  |
-| N075 | 新規 | 越境EC | 競合 | shopify 越境ec 関税 / shopify 越境ec 税金 / shopify 海外販売 税金 | Shopifyの関税・税金の設定｜越境ECで関税を表示・徴収する方法 | Shopifyで海外に売る事業者が、関税と輸入税の表示・徴収の設定と対応プランを公式ヘルプで知れる記事。N054（DDPとDAP）とは分け、設定手順に絞る |  | 未着手 |  |
+| N066 | 新規 | 越境EC | 競合 | minne 海外販売 / ミンネ 海外販売 設定 | minneで海外販売はできる？設定方法・手数料・発送の流れ | minneの作家が、海外販売の設定と手数料、発送の流れを公式情報で知れる記事。N049（販路比較）とは分け、設定手順と購入者側の費用の例を入れる | /ja/ec-guide/cross-border/minne-overseas-selling-guide/ | 公開済み |  |
+| N067 | 新規 | 越境EC | 競合 | creema 海外販売 / クリーマ 海外販売 | Creemaで海外販売する方法｜対象地域・手数料・設定の手順 | Creemaの作家が、海外販売の対象地域・手数料・設定を公式情報で知れる記事。手数料の試算を入れ、自分のブランドサイトを持つ選択肢でLeapに触れる | /ja/ec-guide/cross-border/creema-overseas-selling-guide/ | 公開済み |  |
+| N068 | 新規 | 越境EC | 競合 | booth 海外販売 / booth 海外発送 | BOOTHで海外販売はできる？海外発送の仕組みと設定・注意点 | BOOTHで同人誌・グッズを売る作り手が、海外の購入者に届く仕組みと設定を公式情報で知れる記事。購入者側の費用の例を入れる | /ja/ec-guide/cross-border/booth-overseas-sales-guide/ | 公開済み |  |
+| N069 | 新規 | 越境EC | 競合 | suzuri 海外販売 / オリジナルtシャツ 海外販売 | SUZURIで海外販売はできる？海外発送の対応状況とほかの方法 | SUZURIでグッズを作る人が、海外発送に対応しているかと、対応していない場合の方法を公式情報で知れる記事。受注生産の越境の選択肢を公平に示す | /ja/ec-guide/cross-border/suzuri-overseas-selling-guide/ | 公開済み |  |
+| N070 | 新規 | 越境EC | 競合 | wix 海外販売 / wix 多言語 / wix 多言語化 | Wixで海外販売する方法｜多言語・多通貨・海外発送の設定と費用 | Wixでサイトを作った事業者が、多言語・多通貨・海外発送の設定と必要なプランを公式ヘルプで知れる記事。比較表にLeapを並べ、劣る点も正直に書く | /ja/ec-guide/cross-border/wix-international-selling-guide/ | 公開済み |  |
+| N071 | 新規 | 越境EC | 競合 | printful 海外販売 / printful 使い方 | Printfulで海外販売する方法｜料金・送料・日本から使うときの注意点 | 在庫を持たずにグッズを海外へ売りたい人が、Printfulの料金・送料・連携先を公式情報で知れる記事。1点あたりの利益の試算を入れる | /ja/ec-guide/cross-border/printful-overseas-selling-guide/ | 確認待ち |  |
+| N072 | 新規 | 越境EC | 競合 | paypal 越境ec / paypal 海外販売 / paypal 手数料 海外 | PayPalを越境ECに使う方法｜海外からの受け取り手数料と導入の注意点 | 海外の購入者の支払いを受けたい事業者が、PayPalの手数料・通貨換算・売り手保護を公式情報で知れる記事。N013（決済代行比較）とは分け、受け取り額の試算を入れる。Leapの決済手段は素材集どおりに書く | /ja/ec-guide/cross-border/paypal-cross-border-ec-guide/ | 確認待ち |  |
+| N073 | 新規 | 越境EC | 競合 | スクエア 海外販売 / square オンラインビジネス 海外 | Square オンラインビジネスで海外販売はできる？対応状況と代わりの方法 | Squareで店舗とネットショップを運営する事業者が、海外販売にどこまで対応できるかを公式情報で知れる記事。できない点を補う方法を公平に示す | /ja/ec-guide/cross-border/square-online-international-selling/ | 確認待ち |  |
+| N074 | 新規 | 越境EC | 競合 | ec-cube 多言語 / ec-cube 越境ec | EC-CUBEの多言語・越境EC対応｜プラグインと構築の進め方・費用 | EC-CUBEで運営中・検討中の事業者が、多言語・多通貨・海外決済への対応方法を公式情報で知れる記事。開発が必要な範囲を示し、チャットで作れるLeapとの違いを公平に書く | /ja/ec-guide/cross-border/ec-cube-multilingual-cross-border-guide/ | 確認待ち |  |
+| N075 | 新規 | 越境EC | 競合 | shopify 越境ec 関税 / shopify 越境ec 税金 / shopify 海外販売 税金 | Shopifyの関税・税金の設定｜越境ECで関税を表示・徴収する方法 | Shopifyで海外に売る事業者が、関税と輸入税の表示・徴収の設定と対応プランを公式ヘルプで知れる記事。N054（DDPとDAP）とは分け、設定手順に絞る | /ja/ec-guide/cross-border/shopify-duties-import-taxes-setup/ | 確認待ち |  |
 | N076 | 新規 | HP作成 | 競合 | studio 多言語対応 / studio 多言語サイト / studio 多言語化 | STUDIOの多言語対応｜多言語サイトの作り方・料金・できないこと | STUDIOでサイトを作る事業者が、多言語化の方法・料金・制限を公式ヘルプで知れる記事。翻訳とローカライズの違いに触れ、Leapも比較表に並べる |  | 未着手 |  |
 | N077 | 新規 | HP作成 | 競合 | wordpress 多言語 / wordpress 多言語対応 プラグイン / wordpress 多言語サイト | WordPressの多言語対応｜プラグインの選び方と多言語サイトの作り方 | WordPressのサイトを多言語にしたい事業者が、主なプラグインの違いと設定の流れを公式情報で知れる記事。hreflangとURLの分け方も押さえる |  | 未着手 |  |
 | N078 | 新規 | HP作成 | 競合 | jimdo 多言語 / jimdo 多言語対応 / ペライチ 多言語対応 | ジンドゥー・ペライチの多言語対応｜できること・できないことと代わりの方法 | ジンドゥーやペライチでサイトを作った小規模事業者が、多言語化にどこまで対応できるかを公式ヘルプで知れる記事。足りない場合の方法を公平に示す |  | 未着手 |  |
@@ -100,16 +100,16 @@
 | N083 | 新規 | 越境EC | 比較 | 越境ec 制作会社 / 越境ec 制作 / 越境ec サイト制作 | 越境ECサイトの制作会社の選び方｜費用相場と依頼前に決めること | 越境ECの制作を外注したい中小企業が、制作会社の選び方と費用の目安を知れる記事。N011（構築方法の比較）とは分け、依頼先選びに絞る。ツールで作る場合の費用をLeapの料金で示す | /ja/ec-guide/cross-border/cross-border-ec-production-company-guide/ | 公開済み |  |
 | N084 | 新規 | 越境EC | 比較 | 越境ec コンサル / 越境ec 支援 | 越境ECコンサルティングの選び方｜依頼できる範囲・費用・公的支援との違い | 越境ECの進め方に迷う中小企業が、コンサルに頼める範囲と費用、ジェトロなど公的支援との違いを知れる記事。N015（運営代行）とは分ける | /ja/ec-guide/cross-border/cross-border-ec-consulting-guide/ | 公開済み |  |
 | N085 | 新規 | 越境EC | 比較 | タイ 越境ec / タイ 越境ec 関税 / タイ 越境ec 注意点 | タイ向け越境ECの販路比較｜Shopee・Lazada・TikTok Shopと関税・VATの注意点 | タイに売りたい事業者が、主な販路と関税・VATの注意点を公式情報で比べられる記事。Leapの対応国にタイがないことも正直に書く | /ja/ec-guide/cross-border/thailand-cross-border-ec-sales-channels/ | 公開済み |  |
-| N086 | 新規 | 越境EC | 比較 | ヨーロッパ 越境ec / 越境ec イギリス / フランス 越境ec | ヨーロッパ向け越境ECの販路比較｜Amazon・eBay・自社ECとVAT・配送の注意点 | EU・イギリスに売りたい事業者が、主な販路とVAT・関税・配送の注意点を比べられる記事。N026（EUの3ユーロ関税）とは分け、販路選びに絞る | /ja/ec-guide/cross-border/europe-cross-border-ec-sales-channels/ | 確認待ち |  |
-| N087 | 新規 | 越境EC | 比較 | インドネシア 越境ec / インドネシア 越境ec 規制 | インドネシア向け越境ECの販路比較｜Shopee・Tokopedia・Lazadaと輸入規制の注意点 | インドネシアに売りたい事業者が、主な販路と輸入規制の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/indonesia-cross-border-ec-sales-channels/ | 確認待ち |  |
-| N088 | 新規 | 越境EC | 比較 | ベトナム 越境ec | ベトナム向け越境ECの販路比較｜Shopee・Lazada・TikTok Shopと税金の注意点 | ベトナムに売りたい事業者が、主な販路と税金・配送の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/vietnam-cross-border-ec-sales-channels/ | 確認待ち |  |
-| N089 | 新規 | 越境EC | 比較 | マレーシア 越境ec | マレーシア向け越境ECの販路比較｜Shopee・Lazadaと税金・配送の注意点 | マレーシアに売りたい事業者が、主な販路と税金・配送の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/malaysia-cross-border-ec-sales-channels/ | 確認待ち |  |
-| N090 | 新規 | 越境EC | 比較 | オーストラリア 越境ec | オーストラリア向け越境ECの販路比較｜Amazon・eBay・自社ECとGST・検疫の注意点 | オーストラリアに売りたい事業者が、主な販路とGST・検疫の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/australia-cross-border-ec-sales-channels/ | 確認待ち |  |
-| N091 | 新規 | 越境EC | 比較 | インド 越境ec | インド向け越境ECの販路比較｜Amazon・Flipkartと関税・規制の注意点 | インドに売りたい事業者が、主な販路と関税・規制の注意点を公式情報で比べられる記事 |  | 未着手 |  |
-| N092 | 新規 | 越境EC | 比較 | 台湾 越境ec 代行 / 台湾 越境ec コンサル | 台湾向け越境ECの代行サービス比較｜出店代行・運営代行の範囲と費用 | 台湾向けの販売を外注したい事業者が、代行に頼める範囲と費用を比べられる記事。N034（台湾のモール比較）とは分ける |  | 未着手 |  |
-| N093 | 新規 | 越境EC | 比較 | paypal stripe 比較 / 海外 決済 手数料 比較 | PayPalとStripeを比較｜越境ECの手数料・対応通貨・導入のしやすさ | 海外からの支払いを受けたい事業者が、2社の手数料と違いを公式情報で比べられる記事。同じ売上での手数料の試算を入れる。N013（決済代行比較）とは分け、2社に絞る |  | 未着手 |  |
-| N094 | 新規 | 越境EC | 比較 | トレカ 海外販売 / ポケカ 海外販売 / 遊戯王 海外販売 | トレカの海外販売サイト比較｜eBay・TCGplayer・自社ECの手数料と注意点 | トレーディングカードを海外に売りたい事業者が、主な販路の手数料と発送・真贋の注意点を公式情報で比べられる記事 |  | 未着手 |  |
-| N095 | 新規 | 越境EC | 比較 | フィギュア 海外販売 / 越境ec アニメグッズ / キャラクターグッズ 海外販売 | フィギュア・アニメグッズの海外販売サイト比較｜販路と権利・発送の注意点 | ホビー商材を海外に売りたい事業者が、主な販路と権利・梱包・発送の注意点を比べられる記事 |  | 未着手 |  |
+| N086 | 新規 | 越境EC | 比較 | ヨーロッパ 越境ec / 越境ec イギリス / フランス 越境ec | ヨーロッパ向け越境ECの販路比較｜Amazon・eBay・自社ECとVAT・配送の注意点 | EU・イギリスに売りたい事業者が、主な販路とVAT・関税・配送の注意点を比べられる記事。N026（EUの3ユーロ関税）とは分け、販路選びに絞る | /ja/ec-guide/cross-border/europe-cross-border-ec-sales-channels/ | 公開済み |  |
+| N087 | 新規 | 越境EC | 比較 | インドネシア 越境ec / インドネシア 越境ec 規制 | インドネシア向け越境ECの販路比較｜Shopee・Tokopedia・Lazadaと輸入規制の注意点 | インドネシアに売りたい事業者が、主な販路と輸入規制の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/indonesia-cross-border-ec-sales-channels/ | 公開済み |  |
+| N088 | 新規 | 越境EC | 比較 | ベトナム 越境ec | ベトナム向け越境ECの販路比較｜Shopee・Lazada・TikTok Shopと税金の注意点 | ベトナムに売りたい事業者が、主な販路と税金・配送の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/vietnam-cross-border-ec-sales-channels/ | 公開済み |  |
+| N089 | 新規 | 越境EC | 比較 | マレーシア 越境ec | マレーシア向け越境ECの販路比較｜Shopee・Lazadaと税金・配送の注意点 | マレーシアに売りたい事業者が、主な販路と税金・配送の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/malaysia-cross-border-ec-sales-channels/ | 公開済み |  |
+| N090 | 新規 | 越境EC | 比較 | オーストラリア 越境ec | オーストラリア向け越境ECの販路比較｜Amazon・eBay・自社ECとGST・検疫の注意点 | オーストラリアに売りたい事業者が、主な販路とGST・検疫の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/australia-cross-border-ec-sales-channels/ | 公開済み |  |
+| N091 | 新規 | 越境EC | 比較 | インド 越境ec | インド向け越境ECの販路比較｜Amazon・Flipkartと関税・規制の注意点 | インドに売りたい事業者が、主な販路と関税・規制の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/india-cross-border-ec-sales-channels/ | 確認待ち |  |
+| N092 | 新規 | 越境EC | 比較 | 台湾 越境ec 代行 / 台湾 越境ec コンサル | 台湾向け越境ECの代行サービス比較｜出店代行・運営代行の範囲と費用 | 台湾向けの販売を外注したい事業者が、代行に頼める範囲と費用を比べられる記事。N034（台湾のモール比較）とは分ける | /ja/ec-guide/cross-border/taiwan-cross-border-ec-agency-comparison/ | 確認待ち |  |
+| N093 | 新規 | 越境EC | 比較 | paypal stripe 比較 / 海外 決済 手数料 比較 | PayPalとStripeを比較｜越境ECの手数料・対応通貨・導入のしやすさ | 海外からの支払いを受けたい事業者が、2社の手数料と違いを公式情報で比べられる記事。同じ売上での手数料の試算を入れる。N013（決済代行比較）とは分け、2社に絞る | /ja/ec-guide/cross-border/paypal-vs-stripe-cross-border-ec-comparison/ | 確認待ち |  |
+| N094 | 新規 | 越境EC | 比較 | トレカ 海外販売 / ポケカ 海外販売 / 遊戯王 海外販売 | トレカの海外販売サイト比較｜eBay・TCGplayer・自社ECの手数料と注意点 | トレーディングカードを海外に売りたい事業者が、主な販路の手数料と発送・真贋の注意点を公式情報で比べられる記事 | /ja/ec-guide/cross-border/trading-card-overseas-sales-platform-comparison/ | 確認待ち |  |
+| N095 | 新規 | 越境EC | 比較 | フィギュア 海外販売 / 越境ec アニメグッズ / キャラクターグッズ 海外販売 | フィギュア・アニメグッズの海外販売サイト比較｜販路と権利・発送の注意点 | ホビー商材を海外に売りたい事業者が、主な販路と権利・梱包・発送の注意点を比べられる記事 | /ja/ec-guide/cross-border/figure-anime-goods-overseas-sales-channels/ | 確認待ち |  |
 | N096 | 新規 | 越境EC | 比較 | 中古品 海外販売 / 古着 海外販売 / 着物 海外販売 / 越境ec 古物商 | 中古品・古着・着物の海外販売｜販路の比較と古物商許可の要否 | 中古品を海外に売りたい事業者が、販路と古物商許可の扱いを警察庁などの公的情報で知れる記事 |  | 未着手 |  |
 | N097 | 新規 | HP作成 | 比較 | ホームページ 多言語化 / ホームページ 多言語化 費用 / ホームページ 多言語化 無料 | ホームページを多言語化する方法の比較｜自動翻訳・CMS・制作会社の費用と向き不向き | 自社サイトを多言語にしたい中小企業が、方法ごとの費用と向き不向きを比べられる記事。Googleの無料の方法の現状も公式情報で確かめる。Leapの料金を試算に使う |  | 未着手 |  |
 | N098 | 新規 | HP作成 | 比較 | 多言語サイト 作り方 / 多言語サイト 切り替え / 多言語サイト url | 多言語サイトのURL構造を比較｜サブディレクトリ・サブドメイン・別ドメインの選び方 | 多言語サイトを作る担当者が、URLの分け方と言語切り替え・hreflangの基本をGoogleの公式情報で知れる記事 |  | 未着手 |  |
@@ -119,14 +119,14 @@
 | N102 | 新規 | 越境EC | 知識 | 越境ec 成功事例 / 越境ec 日本企業 / 越境ec 成功 | 越境ECの成功事例｜日本企業の取り組みと共通点（出典つき） | 越境ECの進め方の手本を探す中小企業が、実在が確かめられる事例と共通点を知れる記事。出典のある事例だけを書き、素材集の公開してよい事例を使う | /ja/ec-guide/cross-border/cross-border-ec-success-cases/ | 公開済み |  |
 | N103 | 新規 | 越境EC | 知識 | 越境ec リスク / 越境ec トラブル / 越境ec 詐欺 / 越境ec 怪しい | 越境ECのリスクとトラブル対策｜不正注文・未着・返金・勧誘の見分け方 | 越境ECの不安を減らしたい事業者が、起きやすいトラブルと対策を公的機関の情報で知れる記事。N058（チャージバック）とは分け、全体像に絞る | /ja/ec-guide/cross-border/cross-border-ec-risks-troubles/ | 公開済み |  |
 | N104 | 新規 | 越境EC | 知識 | 越境ec カスタマーサポート / 越境ec 返品 / 海外 返品 対応 | 越境ECのカスタマーサポートと返品対応｜英語の問い合わせ・返送料・返金の決め方 | 海外の購入者への対応に不安がある事業者が、問い合わせ・返品・返金のルールの決め方を知れる記事。返信文をAIに任せるLeapのお問い合わせ管理を独自の情報にする | /ja/ec-guide/cross-border/cross-border-ec-customer-support-returns/ | 公開済み |  |
-| N105 | 新規 | 越境EC | 知識 | 越境ec ライブコマース | 越境ECのライブコマースとは｜中国・東南アジアでの始め方と費用 | ライブ配信で海外に売りたい事業者が、主なプラットフォームと始め方・費用を公式情報で知れる記事 | /ja/ec-guide/cross-border/cross-border-live-commerce-guide/ | 確認待ち |  |
-| N106 | 新規 | 越境EC | 知識 | 越境ec ドロップシッピング / 越境ec 無在庫 | 越境ECのドロップシッピング（無在庫販売）とは｜仕組み・規約・注意点 | 在庫を持たずに海外へ売りたい人が、仕組みと各モールの規約上の注意点を公式情報で知れる記事 | /ja/ec-guide/cross-border/cross-border-ec-dropshipping-guide/ | 確認待ち |  |
-| N107 | 新規 | 越境EC | 知識 | 越境ec 特定商取引法 / 越境ec プライバシーポリシー | 越境ECの特定商取引法の表記とプライバシーポリシー｜海外向けサイトに必要な記載 | 海外向けのECサイトを作る事業者が、特商法の表記と個人情報の扱いで必要な記載を、消費者庁などの公的情報で知れる記事。判断が必要な部分は専門家への相談を勧める | /ja/ec-guide/cross-border/cross-border-ec-legal-pages-tokushoho-privacy-policy/ | 確認待ち |  |
-| N108 | 新規 | 越境EC | 知識 | 越境ec 英語 / 越境ec 言語 / 越境ec 英語力 | 越境ECは英語だけで足りる？対応言語の決め方と必要な英語力 | 越境ECの言語対応に迷う事業者が、英語だけでよいか・何語から足すかの決め方を出典のあるデータで知れる記事。ローカライズの提案をするLeapの機能を独自の情報にする | /ja/ec-guide/cross-border/cross-border-ec-language-selection/ | 確認待ち |  |
-| N109 | 新規 | 越境EC | 知識 | 越境ec 翻訳 / ecサイト 翻訳 / 商品ページ 翻訳 | 越境ECの翻訳のやり方｜商品ページ・決済・メールを訳すときの注意点 | ECサイトを訳したい事業者が、訳す範囲と方法、機械翻訳の注意点を知れる記事。翻訳とローカライズの違いをLeapの機能で示す |  | 未着手 |  |
-| N110 | 新規 | 越境EC | 知識 | 日本酒 海外販売 / 日本酒 輸出 免許 / 越境ec お酒 | 日本酒を海外販売するには｜越境ECに必要な免許・国別の規制・送り方 | 日本酒を海外に売りたい酒蔵・酒販店が、必要な免許と国別の規制を国税庁などの公的情報で知れる記事。N056（食品）とは分ける |  | 未着手 |  |
-| N111 | 新規 | 越境EC | 知識 | 越境ec 市場規模 / 越境ec 市場規模 推移 / 越境ec 市場規模 経済産業省 | 越境ECの市場規模と推移｜経済産業省の調査で見る日本・米国・中国 | 越境ECの将来性を数字で確かめたい事業者が、経済産業省の最新の調査の数字と推移を知れる記事。数字は調査の原文のまま使う |  | 未着手 |  |
-| N112 | 新規 | 越境EC | 知識 | gpsr 越境ec / gpsr とは / eu 一般製品安全規則 | EUのGPSR（一般製品安全規則）とは｜越境ECで必要な責任者と表示 | EUに売る事業者が、GPSRの対象・EU域内の責任者・表示の要件を欧州委員会の公式情報で知れる記事 |  | 未着手 |  |
+| N105 | 新規 | 越境EC | 知識 | 越境ec ライブコマース | 越境ECのライブコマースとは｜中国・東南アジアでの始め方と費用 | ライブ配信で海外に売りたい事業者が、主なプラットフォームと始め方・費用を公式情報で知れる記事 | /ja/ec-guide/cross-border/cross-border-live-commerce-guide/ | 公開済み |  |
+| N106 | 新規 | 越境EC | 知識 | 越境ec ドロップシッピング / 越境ec 無在庫 | 越境ECのドロップシッピング（無在庫販売）とは｜仕組み・規約・注意点 | 在庫を持たずに海外へ売りたい人が、仕組みと各モールの規約上の注意点を公式情報で知れる記事 | /ja/ec-guide/cross-border/cross-border-ec-dropshipping-guide/ | 公開済み |  |
+| N107 | 新規 | 越境EC | 知識 | 越境ec 特定商取引法 / 越境ec プライバシーポリシー | 越境ECの特定商取引法の表記とプライバシーポリシー｜海外向けサイトに必要な記載 | 海外向けのECサイトを作る事業者が、特商法の表記と個人情報の扱いで必要な記載を、消費者庁などの公的情報で知れる記事。判断が必要な部分は専門家への相談を勧める | /ja/ec-guide/cross-border/cross-border-ec-legal-pages-tokushoho-privacy-policy/ | 公開済み |  |
+| N108 | 新規 | 越境EC | 知識 | 越境ec 英語 / 越境ec 言語 / 越境ec 英語力 | 越境ECは英語だけで足りる？対応言語の決め方と必要な英語力 | 越境ECの言語対応に迷う事業者が、英語だけでよいか・何語から足すかの決め方を出典のあるデータで知れる記事。ローカライズの提案をするLeapの機能を独自の情報にする | /ja/ec-guide/cross-border/cross-border-ec-language-selection/ | 公開済み |  |
+| N109 | 新規 | 越境EC | 知識 | 越境ec 翻訳 / ecサイト 翻訳 / 商品ページ 翻訳 | 越境ECの翻訳のやり方｜商品ページ・決済・メールを訳すときの注意点 | ECサイトを訳したい事業者が、訳す範囲と方法、機械翻訳の注意点を知れる記事。翻訳とローカライズの違いをLeapの機能で示す | /ja/ec-guide/cross-border/cross-border-ec-translation-guide/ | 確認待ち |  |
+| N110 | 新規 | 越境EC | 知識 | 日本酒 海外販売 / 日本酒 輸出 免許 / 越境ec お酒 | 日本酒を海外販売するには｜越境ECに必要な免許・国別の規制・送り方 | 日本酒を海外に売りたい酒蔵・酒販店が、必要な免許と国別の規制を国税庁などの公的情報で知れる記事。N056（食品）とは分ける | /ja/ec-guide/cross-border/sake-overseas-sales-licenses-regulations/ | 確認待ち |  |
+| N111 | 新規 | 越境EC | 知識 | 越境ec 市場規模 / 越境ec 市場規模 推移 / 越境ec 市場規模 経済産業省 | 越境ECの市場規模と推移｜経済産業省の調査で見る日本・米国・中国 | 越境ECの将来性を数字で確かめたい事業者が、経済産業省の最新の調査の数字と推移を知れる記事。数字は調査の原文のまま使う | /ja/ec-guide/cross-border/cross-border-ec-market-size-meti/ | 確認待ち |  |
+| N112 | 新規 | 越境EC | 知識 | gpsr 越境ec / gpsr とは / eu 一般製品安全規則 | EUのGPSR（一般製品安全規則）とは｜越境ECで必要な責任者と表示 | EUに売る事業者が、GPSRの対象・EU域内の責任者・表示の要件を欧州委員会の公式情報で知れる記事 | /ja/ec-guide/cross-border/eu-gpsr-cross-border-ec-guide/ | 確認待ち |  |
 | N113 | 新規 | 越境EC | 知識 | 越境ec vat / ioss とは / eu vat 越境ec | EUのVATとIOSSとは｜越境ECの登録・申告の基本と費用 | EUに売る事業者が、VATの仕組みとIOSSの登録・申告の基本を欧州委員会の公式情報で知れる記事。N026とは分け、制度の基本に絞る |  | 未着手 |  |
 | N114 | 新規 | 越境EC | 知識 | 韓国 越境ec事業者識別番号 / 韓国 越境ec事業者識別番号の登録義務 | 韓国の越境EC事業者の識別番号とは｜登録義務の対象と手続き | 韓国に売る事業者が、識別番号の登録義務の対象と手続きを韓国の公的機関の情報で知れる記事。確かめられない点は書かない |  | 未着手 |  |
 | N115 | 新規 | HP作成 | 知識 | ホームページ 英語版 / ホームページ 英語版 作り方 | ホームページの英語版の作り方｜翻訳の範囲・URL・公開までの手順 | 自社サイトの英語版を作りたい中小企業が、訳す範囲・URL・公開までの手順を知れる記事。英語・中国語サイトの導入事例（素材集）を使う |  | 未着手 |  |
@@ -137,18 +137,18 @@
 | N120 | 新規 | 越境EC | トレンド | chatgpt wallet / chatgpt 決済 / aiエージェント 決済 | ChatGPTの「Wallet」とは｜AIエージェントが店の決済画面で支払う仕組みと、日本のEC事業者への影響（2026年12月） | 越境ECの中小企業が、OpenAIが2026年11月に始めたWalletの仕組み・対象・店側に必要な対応をOpenAIの公式情報で知れる記事。N029（Business Hub）とは分け、決済に絞る。日本で使えるかは公式に書かれている範囲だけを書く | /ja/ec-guide/cross-border/chatgpt-wallet-ai-agent-payment/ | 公開済み | トレンド（AI）。開始は2026年11月16日の報道。公式で確かめる |
 | N121 | 新規 | 越境EC | トレンド | shopee 台湾 手数料 / shopee 手数料 改定 / shopee 台湾 越境ec | Shopee台湾の販売手数料が12月11日に改定｜日本の出品者の負担はいくら増える？ | Shopeeで台湾に売る日本の事業者が、2026年12月11日の手数料改定の中身と、価格の見直し方をShopeeの公式情報で知れる記事。価格帯別の手数料の試算を独自の情報にする。N048（ShopeeとeBayの比較）とは分け、台湾の改定に絞る | /ja/ec-guide/cross-border/shopee-taiwan-commission-fee-increase-december-2026/ | 公開済み | トレンド（モール）。改定は2026年12月11日 |
 | N122 | 新規 | 越境EC | トレンド | shopify promoted placements / shopify カタログ ai / aiエージェント 広告 | ShopifyがAIエージェントの検索結果に有料枠を追加｜Promoted Placementsの仕組みと店側の準備（2026年12月） | Shopifyを使っている・検討している事業者が、2026年12月に発表されたPromoted Placementsの仕組み・対象・費用をShopifyの公式文書で知れる記事。N025（Fall '26）とは分け、AIエージェント向けの有料枠に絞る。対象地域は公式に書かれている範囲だけを書く | /ja/ec-guide/cross-border/shopify-promoted-placements-ai-agent/ | 公開済み | トレンド（AI）。2026年12月初めの発表。招待制の開発者プレビュー |
-| N123 | 新規 | 越境EC | トレンド | search console ai クリック / search console aiモード / ai表示シェア | Search ConsoleでAIモード・AI Overviewsのクリックが見られるように｜AI表示シェアの見方と越境ECサイトの対策（2026年12月） | 海外向けサイトを運営する事業者が、2026年12月にSearch Consoleに加わったAI検索のクリック・表示シェアの見方と、数字が出ないときの確認点をGoogleの公式情報で知れる記事。多言語ブログ（SEO/AIO）でLeapに触れる | /ja/ec-guide/ec-marketing/search-console-ai-clicks-ai-overviews-ai-mode/ | 確認待ち | トレンド（AI・集客）。2026年12月初めの追加 |
-| N124 | 新規 | 越境EC | トレンド | 中国 越境ec 返品 / 跨関区返品 / 保税 返品 越境ec | 中国の越境EC保税輸入品で「区域をまたぐ返品」が全国展開｜日本の出品者に関わることと手続き（2026年12月） | 天猫国際などで中国に売る日本の事業者が、中国税関総署が2026年11月27日に全国展開を発表した返品制度の中身と、自社に関わる点をジェトロと中国税関の公式情報で知れる記事。N016（中国向けプラットフォーム比較）とは分ける | /ja/ec-guide/cross-border/china-bonded-import-cross-district-returns-2026/ | 確認待ち | トレンド（規制）。発表は2026年11月27日 |
-| N125 | 新規 | 越境EC | トレンド | automattic miles / wordpress ai サイト作成 / woocommerce ai | WordPressの運営会社がAIデザインエージェント「Miles」を買収｜WooCommerceの越境ECサイト作りはどう変わる？（2026年12月） | WordPress・WooCommerceで海外向けサイトを作る事業者が、Automatticの買収発表の中身と、今使える機能・まだ使えない機能を公式情報で知れる記事。チャットで作るLeapとの違いを公平に示す | /ja/ec-guide/cross-border/automattic-miles-wordpress-woocommerce-cross-border/ | 確認待ち | トレンド（AI・競合）。2026年12月初めの発表 |
-| N126 | 新規 | 越境EC | トレンド | google ucp カナダ / google aiモード 購入 / universal commerce protocol | GoogleのAIモードでの購入がカナダに拡大｜UCPの対象国と、日本から海外に売る事業者が確認したいこと（2026年12月） | 海外に売る事業者が、GoogleのUCPによるチェックアウトの対象国の広がりと、日本の事業者が使えるかをGoogleの公式ヘルプで知れる記事。N027（UCPの最新状況、11月）の続報として、変わった点に絞る | /ja/ec-guide/cross-border/google-ucp-ai-mode-checkout-canada-expansion/ | 確認待ち | トレンド（AI）。N027の続報 |
-| N127 | 新規 | 越境EC | トレンド | ioss 150ユーロ 撤廃 / eu vat 改正 / ioss 上限 | EUがIOSSの150ユーロ上限撤廃で合意｜越境ECのVAT申告はいつから・どう変わる？（2026年12月） | EUに売る事業者が、2026年11月のEU理事会の合意内容と適用時期を欧州委員会・EU理事会の公式情報で知れる記事。N026（3ユーロ関税）・N113（VATとIOSSの基本）とは分け、今回の変更点に絞る | /ja/ec-guide/cross-border/eu-ioss-150-euro-threshold-removal-2028/ | 確認待ち | トレンド（規制）。合意は2026年11月 |
-| N128 | 新規 | 越境EC | トレンド | google favorites / 優先ソース / google discover フォロー | Googleの「Favorites」とは｜優先ソースとDiscoverのフォローが統合、ブログ・オウンドメディアへの影響（2026年12月） | 自社ブログで海外から集客したい事業者が、Googleが2026年12月に発表したFavoritesの仕組みと、読者に登録してもらうための準備をGoogleの公式情報で知れる記事。多言語ブログでLeapに触れる | /ja/ec-guide/ec-marketing/google-favorites-preferred-sources-discover-follow/ | 確認待ち | トレンド（集客）。2026年12月初めの発表 |
-| N129 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
-| N130 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
-| N131 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
-| N132 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
-| N133 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
-| N134 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
+| N123 | 新規 | 越境EC | トレンド | search console ai クリック / search console aiモード / ai表示シェア | Search ConsoleでAIモード・AI Overviewsのクリックが見られるように｜AI表示シェアの見方と越境ECサイトの対策（2026年12月） | 海外向けサイトを運営する事業者が、2026年12月にSearch Consoleに加わったAI検索のクリック・表示シェアの見方と、数字が出ないときの確認点をGoogleの公式情報で知れる記事。多言語ブログ（SEO/AIO）でLeapに触れる | /ja/ec-guide/ec-marketing/search-console-ai-clicks-ai-overviews-ai-mode/ | 公開済み | トレンド（AI・集客）。2026年12月初めの追加 |
+| N124 | 新規 | 越境EC | トレンド | 中国 越境ec 返品 / 跨関区返品 / 保税 返品 越境ec | 中国の越境EC保税輸入品で「区域をまたぐ返品」が全国展開｜日本の出品者に関わることと手続き（2026年12月） | 天猫国際などで中国に売る日本の事業者が、中国税関総署が2026年11月27日に全国展開を発表した返品制度の中身と、自社に関わる点をジェトロと中国税関の公式情報で知れる記事。N016（中国向けプラットフォーム比較）とは分ける | /ja/ec-guide/cross-border/china-bonded-import-cross-district-returns-2026/ | 公開済み | トレンド（規制）。発表は2026年11月27日 |
+| N125 | 新規 | 越境EC | トレンド | automattic miles / wordpress ai サイト作成 / woocommerce ai | WordPressの運営会社がAIデザインエージェント「Miles」を買収｜WooCommerceの越境ECサイト作りはどう変わる？（2026年12月） | WordPress・WooCommerceで海外向けサイトを作る事業者が、Automatticの買収発表の中身と、今使える機能・まだ使えない機能を公式情報で知れる記事。チャットで作るLeapとの違いを公平に示す | /ja/ec-guide/cross-border/automattic-miles-wordpress-woocommerce-cross-border/ | 公開済み | トレンド（AI・競合）。2026年12月初めの発表 |
+| N126 | 新規 | 越境EC | トレンド | google ucp カナダ / google aiモード 購入 / universal commerce protocol | GoogleのAIモードでの購入がカナダに拡大｜UCPの対象国と、日本から海外に売る事業者が確認したいこと（2026年12月） | 海外に売る事業者が、GoogleのUCPによるチェックアウトの対象国の広がりと、日本の事業者が使えるかをGoogleの公式ヘルプで知れる記事。N027（UCPの最新状況、11月）の続報として、変わった点に絞る | /ja/ec-guide/cross-border/google-ucp-ai-mode-checkout-canada-expansion/ | 公開済み | トレンド（AI）。N027の続報 |
+| N127 | 新規 | 越境EC | トレンド | ioss 150ユーロ 撤廃 / eu vat 改正 / ioss 上限 | EUがIOSSの150ユーロ上限撤廃で合意｜越境ECのVAT申告はいつから・どう変わる？（2026年12月） | EUに売る事業者が、2026年11月のEU理事会の合意内容と適用時期を欧州委員会・EU理事会の公式情報で知れる記事。N026（3ユーロ関税）・N113（VATとIOSSの基本）とは分け、今回の変更点に絞る | /ja/ec-guide/cross-border/eu-ioss-150-euro-threshold-removal-2028/ | 公開済み | トレンド（規制）。合意は2026年11月 |
+| N128 | 新規 | 越境EC | トレンド | google favorites / 優先ソース / google discover フォロー | Googleの「Favorites」とは｜優先ソースとDiscoverのフォローが統合、ブログ・オウンドメディアへの影響（2026年12月） | 自社ブログで海外から集客したい事業者が、Googleが2026年12月に発表したFavoritesの仕組みと、読者に登録してもらうための準備をGoogleの公式情報で知れる記事。多言語ブログでLeapに触れる | /ja/ec-guide/ec-marketing/google-favorites-preferred-sources-discover-follow/ | 公開済み | トレンド（集客）。2026年12月初めの発表 |
+| N129 | 新規 | 越境EC | トレンド | 越境ec トレンド / 越境ec トレンド 2026 / 越境ec 2026 | 2026年の越境ECトレンド｜海外から買われた日本の商品・国・時期を最新データで解説（2026年12月） | 海外に売る商品と国を考えている中小企業が、ジグザグ（2026年12月18日）とBEENOS（12月14日）が発表した2026年の注文データから、何が・どこから・いつ買われたかと、2027年に向けた準備を知れる記事。数字は発表の原文のまま使い、集計の対象と期間の違いを必ず書く。N023（売れるもの）・N111（市場規模）とは分け、2026年の動きに絞る。国別のアクセス解析でLeapに触れる | /ja/ec-guide/cross-border/cross-border-ec-trends-2026/ | 確認待ち | トレンド（市場データ）。ジグザグ12/18・BEENOS 12/14の発表 |
+| N130 | 新規 | 越境EC | トレンド | importer of record / importer of record とは / importer of record アメリカ | 米国の輸入者（Importer of Record）の新ルールが2027年1月5日に開始｜日本から売る事業者への影響と準備（2026年12月） | 日本の会社が輸入者になって米国へ商品を送る事業者（Amazon FBAへの納品・DDP発送など）が、2026年11月6日に公布された米国税関の暫定最終規則の対象・開始日・必要な対応を、米国税関と連邦官報の公式情報で知れる記事。Importer of Recordの意味から説明する。N054（DDPとDAP）とは分け、今回の変更点に絞る。判断が必要な部分は通関業者への相談を勧める | /ja/ec-guide/cross-border/us-importer-of-record-rule-2027/ | 確認待ち | トレンド（規制）。施行は2027年1月5日 |
+| N131 | 新規 | 越境EC | トレンド | アメリカ 国際郵便 関税 / 郵便局 国際郵便 アメリカ 関税 / entry type 13 | 米国宛ての国際郵便は2027年1月20日から通関が変わる｜Entry Type 13の中身と日本から送る事業者の準備（2026年12月） | 日本郵便などの郵便で米国に商品を送る事業者が、米国税関のEntry Type 13（郵便の簡易通関）の義務化で何が変わるか、対象の商品、必要なデータを、米国税関と日本郵便の公式情報で知れる記事。日本郵便の対応は公式に書かれている範囲だけを書く。N057（301条関税の税率）・N119（国際郵便の値上げ）とは分け、通関の手続きに絞る | /ja/ec-guide/cross-border/us-international-mail-entry-type-13-2027/ | 確認待ち | トレンド（配送・規制）。義務化は2027年1月20日（2026年10月14日に延期を発表） |
+| N132 | 新規 | 越境EC | トレンド | shopify 自動翻訳 / translate & adapt / translate & adapt 使い方 | Shopifyの自動翻訳が8言語に拡大｜Translate & Adaptの自動同期の使い方と注意点（2026年12月） | Shopifyで海外に売る事業者が、Translate & Adaptの自動翻訳が2言語から8言語に増え、更新が自動で反映されるようになった変更の中身・設定・注意点を、Shopifyの公式チェンジログとヘルプで知れる記事。N002（Shopifyの多言語対応）とは分け、今回の変更点に絞る。翻訳とローカライズの違いでLeapに触れる | /ja/ec-guide/cross-border/shopify-translate-adapt-auto-sync-8-languages/ | 確認待ち | トレンド（競合・AI）。全世界への提供は2026年12月初め。日付は公式チェンジログで確かめる |
+| N133 | 新規 | 越境EC | トレンド | google コアアップデート 2026年12月 / google コアアップデート 2026 / コアアップデート 12月 | Googleの2026年12月コアアップデートが完了｜順位の確認方法と、多言語サイト・越境ECがすべきこと（2026年12月） | 海外向けサイト・ブログを運営する事業者が、2026年12月のコアアップデートの期間、続けて予告された2027年1月のコアアップデート、順位が変わったときの確認の手順をGoogleの公式情報で知れる記事。国・言語別の確認方法を独自の情報にし、多言語ブログ（SEO/AIO）でLeapに触れる。N123（Search ConsoleのAI表示）とは分ける | /ja/ec-guide/ec-marketing/google-december-2026-core-update-multilingual-ecommerce/ | 確認待ち | トレンド（集客）。Googleの検索ステータスダッシュボードで期間を確かめる |
+| N134 | 新規 | 越境EC | トレンド | merchant center / merchant center とは / google merchant center 画像 | Google Merchant Centerの商品画像が500×500ピクセル以上に｜2027年1月31日の適用と画像の自動改善への備え（2026年12月） | Google Merchant Centerに商品を載せて海外に売る事業者が、画像サイズの最低基準の引き上げと、2027年1月14日から一部のアカウントで有効になる画像の自動改善の中身・確認方法・準備をGoogleの公式ヘルプで知れる記事。Merchant Centerの意味から説明する。N126（UCP）とは分け、商品画像の基準に絞る | /ja/ec-guide/ec-marketing/google-merchant-center-product-image-500x500-2027/ | 確認待ち | トレンド（集客・AI）。適用は2027年1月31日、自動改善は1月14日 |
 | N135 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
 | N136 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
 | N137 | 新規 | 越境EC | トレンド | （書く週に決める） | トレンド枠 | （書く週に決める。rules.md 12-3） |  | 未着手 |  |
@@ -168,12 +168,12 @@
 | P011 | リライト（PDCA） | EC運用 | 既存 | 国際郵便 eu / 日本郵便 eu / ユニオンハンドリングフィー / japan post germany | EUの3ユーロ関税と日本郵便のEU宛て差出制限｜越境ECで確認したいこと（2026年11月） | - | /ja/ec-guide/cross-border/eu-parcel-duty-japan-post-2026/ | 公開済み | 新規記事の中で表示・クリックが最も多い（日本語7位前後、英語4位前後）。日本郵便の12/1以降の条件を公式で確かめて最新にし、「ユニオンハンドリングフィーとは」に答える見出しを足す（3言語） |
 | P012 | リライト（PDCA） | EC運用 | 既存 | ebay qoo10 違い / shopee ebay 比較 / 越境ec モール | 越境ECモール比較｜Amazon・eBay・Shopeeの違いとQoo10の注意点 | - | /ja/ec-guide/cross-border/cross-border-marketplace-comparison/ | 公開済み | eBayの通貨換算手数料（12/2改定）を公式で確かめて直す。「eBayとQoo10の違い」に答える見出しを足す |
 | P013 | リライト（PDCA） | EC運用 | 既存 | ebay 海外販売 / ebay 出品 日本 | eBayで海外販売する方法｜日本からの出品手順と手数料 | - | /ja/ec-guide/cross-border/ebay-selling-from-japan-guide/ | 公開済み | eBayの通貨換算手数料（12/2改定）を公式で確かめて直す |
-| P014 | リライト（PDCA） | 海外ビジネス | 既存 | hreflang / 多言語サイト seo / 多言語 seo | 多言語サイトSEOの落とし穴── hreflangだけでは勝てない5つの理由 | - | /ja/blog/marketing/multilingual-seo-pitfalls/ | 確認待ち | 「hreflang」が16位前後、「多言語サイト SEO」が27位前後で表示が多い。上位記事と比べて足りない内容（多言語SEOの基本の手順）を足す |
-| P015 | リライト（PDCA） | 海外ビジネス | 既存 | wovn / wovnとは / ウォーブン | WOVNの読み方はウォーブン！名前の由来・サービス概要をわかりやすく解説 | - | /ja/blog/marketing/how-to-read-wovn/ | 確認待ち | 「wovn」が7位前後で表示が多いがクリックが少ない。説明文を「WOVNとは」に答える形に直す（タイトルのメインの検索語は残す） |
-| P016 | リライト（PDCA） | 海外ビジネス | 既存 | shutto翻訳 / shutto 翻訳 / シュッと翻訳 | Shutto翻訳の使い方を徹底解説！アカウント登録から多言語公開までの全手順 | - | /ja/blog/marketing/shutto-translation-guide/ | 確認待ち | 「shutto翻訳」が11位前後。上位記事と比べて足りない内容を足し、1ページ目に入れる |
-| P017 | リライト（PDCA） | 海外ビジネス | 既存 | ec 多言語 / ecサイト 翻訳 ツール / ecサイト 多言語対応 | ECサイトの翻訳・多言語化ツール完全ガイド！越境EC対応の選び方と主要サービス比較 | - | /ja/blog/marketing/ec-translation-tools-guide/ | 未着手 | 越境EC・多言語の検索語で13〜19位。上位記事と比べて足りない内容を足す |
-| P018 | リライト（PDCA） | EC運用 | 既存 | base ショップ一覧 / base 人気ショップ / base 事例 | BASEで作られた人気ショップ一覧！デザイン事例と売れる共通点 | - | /ja/ec-guide/store-setup/base-popular-shops-design/ | 未着手 | 「BASE ショップ一覧」が10位前後で表示がとても多い。上位記事と比べて足りない内容を足す |
-| P019 | リライト（PDCA） | EC運用 | 既存 | ストアーズ 無料 / ストアーズ 費用 / ストアーズ とは | STORES（ストアーズ）とは？初期費用無料で始めるストア構築ガイド | - | /ja/ec-guide/store-setup/what-is-stores/ | 未着手 | 「ストアーズ 無料・費用・月額」が9〜12位。料金を公式で確かめて最新にし、費用の見出しを足す |
+| P014 | リライト（PDCA） | 海外ビジネス | 既存 | hreflang / 多言語サイト seo / 多言語 seo | 多言語サイトSEOの落とし穴── hreflangだけでは勝てない5つの理由 | - | /ja/blog/marketing/multilingual-seo-pitfalls/ | 公開済み | 「hreflang」が16位前後、「多言語サイト SEO」が27位前後で表示が多い。上位記事と比べて足りない内容（多言語SEOの基本の手順）を足す |
+| P015 | リライト（PDCA） | 海外ビジネス | 既存 | wovn / wovnとは / ウォーブン | WOVNの読み方はウォーブン！名前の由来・サービス概要をわかりやすく解説 | - | /ja/blog/marketing/how-to-read-wovn/ | 公開済み | 「wovn」が7位前後で表示が多いがクリックが少ない。説明文を「WOVNとは」に答える形に直す（タイトルのメインの検索語は残す） |
+| P016 | リライト（PDCA） | 海外ビジネス | 既存 | shutto翻訳 / shutto 翻訳 / シュッと翻訳 | Shutto翻訳の使い方を徹底解説！アカウント登録から多言語公開までの全手順 | - | /ja/blog/marketing/shutto-translation-guide/ | 公開済み | 「shutto翻訳」が11位前後。上位記事と比べて足りない内容を足し、1ページ目に入れる |
+| P017 | リライト（PDCA） | 海外ビジネス | 既存 | ec 多言語 / ecサイト 翻訳 ツール / ecサイト 多言語対応 | ECサイトの翻訳・多言語化ツール完全ガイド！越境EC対応の選び方と主要サービス比較 | - | /ja/blog/marketing/ec-translation-tools-guide/ | 確認待ち | 越境EC・多言語の検索語で13〜19位。上位記事と比べて足りない内容を足す |
+| P018 | リライト（PDCA） | EC運用 | 既存 | base ショップ一覧 / base 人気ショップ / base 事例 | BASEで作られた人気ショップ一覧！デザイン事例と売れる共通点 | - | /ja/ec-guide/store-setup/base-popular-shops-design/ | 確認待ち | 「BASE ショップ一覧」が10位前後で表示がとても多い。上位記事と比べて足りない内容を足す |
+| P019 | リライト（PDCA） | EC運用 | 既存 | ストアーズ 無料 / ストアーズ 費用 / ストアーズ とは | STORES（ストアーズ）とは？初期費用無料で始めるストア構築ガイド | - | /ja/ec-guide/store-setup/what-is-stores/ | 確認待ち | 「ストアーズ 無料・費用・月額」が9〜12位。料金を公式で確かめて最新にし、費用の見出しを足す |
 | P020 | リライト（PDCA） | EC運用 | 既存 | amboras / amboras ai / what is amboras | Amborasとは？次世代AIビジネスアシスタントの機能と使い方 | - | /en/ec-guide/store-setup/amboras-ai-ecommerce/ | 未着手 | 英語版が6位前後で表示がとても多いが、クリックがとても少ない。英語のタイトル・説明文を「What is Amboras」に答える形に直す |
 | R001 | リライト | EC運用 | 既存 | - | Amborasの実力を第三者レビューで検証！海外の評価から見える強みと注意点 | - | /ja/ec-guide/store-setup/amboras-ai-ecommerce-review/ | 公開済み | ルール1〜5 |
 | R002 | リライト | EC運用 | 既存 | - | EC向け配送業者を徹底比較｜ヤマト・佐川・日本郵便の料金・速度・補償を解説 | - | /ja/ec-guide/logistics/delivery-company-comparison/ | 公開済み | ルール1〜5 |
@@ -335,86 +335,86 @@
 | R158 | リライト | 海外ビジネス | 既存 | - | 【ベトナム会社設立】進出形態3つを徹底比較！費用・手続き・注意点をプロが解説 | - | /ja/blog/countries/vietnam/vietnam-entry-forms-comparison/ | 公開済み | ルール1・5のみ |
 | R159 | リライト | 海外ビジネス | 既存 | - | 【1分で解説！】シンガポール進出のための会社設立マニュアル：APAC統括拠点設立のポイント | - | /ja/blog/countries/singapore/singapore-incorporation-manual/ | 公開済み | ルール1・5のみ |
 | R160 | リライト | 海外ビジネス | 既存 | - | 多言語翻訳ソリューションとは？種類・選び方・おすすめツールを徹底解説 | - | /ja/blog/marketing/multilingual-translation-solutions/ | 公開済み | ルール1・5のみ |
-| R161 | リライト | 海外ビジネス | 既存 | - | WOVNとはどういう意味？名前の由来・サービスの意味・多言語化との関係をわかりやすく解説 | - | /ja/blog/marketing/wovn-meaning-origin/ | 確認待ち | ルール1・5のみ |
-| R162 | リライト | 海外ビジネス | 既存 | - | タイ人とのビジネスを円滑に進めるための文化理解と交渉術 | - | /ja/blog/countries/thailand/thai-business-culture-and-negotiation/ | 確認待ち | ルール1・5のみ |
-| R163 | リライト | 海外ビジネス | 既存 | - | 【ベトナム進出】失敗しないためのビジネスリスク完全ガイド | - | /ja/blog/countries/vietnam/vietnam-business-risk-guide/ | 確認待ち | ルール1・5のみ |
-| R164 | リライト | 海外ビジネス | 既存 | - | ドイツBtoB攻略── 「技術力」だけでは勝てない信頼構築の7要素 | - | /ja/blog/marketing/germany-btob-marketing-strategy/ | 確認待ち | ルール1・5のみ |
-| R165 | リライト | 海外ビジネス | 既存 | - | 海外展開の指針：中小企業が4P戦略とローカライズで成功を掴むための実践ガイド | - | /ja/blog/expansion/4p-strategy-and-localization-for-global-expansion/ | 確認待ち | ルール1・5のみ |
-| R166 | リライト | 海外ビジネス | 既存 | - | Webサイト自動翻訳ツール完全ガイド！仕組み・メリット・おすすめサービスを比較 | - | /ja/blog/marketing/website-auto-translation-guide/ | 確認待ち | ルール1・5のみ |
-| R167 | リライト | 海外ビジネス | 既存 | - | 【成功の秘訣】ベトナム進出の成功事例3選！中小企業が急成長した戦略とは？ | - | /ja/blog/countries/vietnam/vietnam-expansion-success-stories/ | 確認待ち | ルール1・5のみ |
-| R168 | リライト | 海外ビジネス | 既存 | - | 【秘訣】ベトナム人従業員のモチベーションを爆上げするマネジメント術 | - | /ja/blog/countries/vietnam/vietnam-team-management/ | 確認待ち | ルール1・5のみ |
-| R169 | リライト | 海外ビジネス | 既存 | - | 【海外事業のKPI】売上だけでは危険信号！成功企業が実践する多角的KPI設定とPDCA活用法 | - | /ja/blog/expansion/overseas-business-kpis/ | 確認待ち | ルール1・5のみ |
-| R170 | リライト | 海外ビジネス | 既存 | - | 【駐在員派遣】海外進出の成否を分ける！駐在員派遣の準備と成功ポイント完全ガイド！ | - | /ja/blog/expansion/guide-to-expatriate-assignment/ | 確認待ち | ルール1・5のみ |
-| R171 | リライト | 海外ビジネス | 既存 | - | 【JETRO徹底活用】ベトナム進出の相談窓口はここ！ハノイ・ホーチミン事務所の支援内容を完全ガイド | - | /ja/blog/countries/vietnam/jetro-vietnam-guide/ | 確認待ち | ルール1・5のみ |
-| R172 | リライト | 海外ビジネス | 既存 | - | 【海外取引】代金未回収リスク対策の完全ガイド！決済方法・与信管理・回収テクニックまで徹底解説 | - | /ja/blog/sales/complete-guide-to-payment-recovery-risk/ | 確認待ち | ルール1・5のみ |
-| R173 | リライト | 海外ビジネス | 既存 | - | 海外で「ホワイトペーパー」が嫌われる国・好まれる国── BtoB資料戦略の地域別設計 | - | /ja/blog/marketing/global-b2b-whitepaper-strategy/ | 確認待ち | ルール1・5のみ |
-| R174 | リライト | 海外ビジネス | 既存 | - | 【ベトナムニッチ市場】成功事例に学ぶ！中小企業が勝ち抜くための海外展開戦略 | - | /ja/blog/countries/vietnam/vietnam-niche-market-strategy/ | 確認待ち | ルール1・5のみ |
-| R175 | リライト | 海外ビジネス | 既存 | - | フランスBtoB市場── 「英語で十分」が通用しない言語プライドへの対応 | - | /ja/blog/marketing/france-b2b-market-language-strategy/ | 確認待ち | ルール1・5のみ |
-| R176 | リライト | 海外ビジネス | 既存 | - | 海外で勝つ！SWOT分析で自社の「強み」発見と海外進出ポテンシャル診断 | - | /ja/blog/expansion/swot-analysis-global-expansion/ | 確認待ち | ルール1・5のみ |
-| R177 | リライト | 海外ビジネス | 既存 | - | 2025年版 シンガポール経済レポート：アジアのハブ機能と中小企業の商機 | - | /ja/blog/countries/singapore/singapore-economic-report-2025/ | 確認待ち | ルール1・5のみ |
-| R178 | リライト | 海外ビジネス | 既存 | - | 【知財戦略】海外展開の指針：中小企業のためのブランド・技術保護完全ガイド | - | /ja/blog/expansion/strategic-ip-protection-for-global-expansion/ | 確認待ち | ルール1・5のみ |
-| R179 | リライト | 海外ビジネス | 既存 | - | WOVN.ioの翻訳機能を完全解説！機械翻訳・人力・DeepL連携から品質管理まで | - | /ja/blog/marketing/wovn-io-translation-features-guide/ | 確認待ち | ルール1・5のみ |
-| R180 | リライト | 海外ビジネス | 既存 | - | 総合商社マンが明かす海外事業立ち上げの全貌──ベトナムで製粉工場を7年かけて軌道に乗せた男の「失敗と突破口」 | - | /ja/blog/expansion/overseas-expansion-vietnam/ | 確認待ち | ルール1・5のみ |
-| R181 | リライト | 海外ビジネス | 既存 | - | 駐在妻が見た世界3カ国のリアル──アメリカ・シンガポール・ロシアで気づいた、海外ビジネスの「現地感覚」 | - | /ja/blog/expansion/expat-wife-global-business-insights/ | 確認待ち | ルール1・5のみ |
-| R182 | リライト | 海外ビジネス | 既存 | - | 【海外進出の指針】失敗しないコンサルタント選びと最強チーム戦略 | - | /ja/blog/expansion/how-to-choose-overseas-consultants/ | 確認待ち | ルール1・5のみ |
-| R183 | リライト | 海外ビジネス | 既存 | - | 【デスクリサーチ完全ガイド】海外市場調査は無料で8割完結できる！手法と情報源を徹底解説 | - | /ja/blog/expansion/mastering-overseas-desk-research/ | 確認待ち | ルール1・5のみ |
-| R184 | リライト | 海外ビジネス | 既存 | - | サイレントアンブレラが世界から注目される理由――1966年創業・丸安洋傘の「思いやりの傘」が変える雨の日 | - | /ja/blog/marketing/silent-umbrella-global-marketing/ | 確認待ち | ルール1・5のみ |
-| R185 | リライト | 海外ビジネス | 既存 | - | 海外向け動画マーケティング── YouTubeを「集客装置」にする戦略設計 | - | /ja/blog/marketing/overseas-video-marketing-youtube/ | 確認待ち | ルール1・5のみ |
-| R186 | リライト | 海外ビジネス | 既存 | - | 海外顧客満足度を高めるアフターサービス構築でグローバル市場を制覇 | - | /ja/blog/sales/global-after-sales-strategy/ | 確認待ち | ルール1・5のみ |
-| R187 | リライト | 海外ビジネス | 既存 | - | 多言語SNS運用の現実── 「現地スタッフ任せ」がうまくいかない構造的理由 | - | /ja/blog/marketing/global-sns-management/ | 確認待ち | ルール1・5のみ |
-| R188 | リライト | 海外ビジネス | 既存 | - | 【販売チャネル】代理店・直販・越境ECを徹底比較！海外展開の最適解を見つける方法 | - | /ja/blog/partner/sales-channels-comparison-global-expansion/ | 確認待ち | ルール1・5のみ |
-| R189 | リライト | 海外ビジネス | 既存 | - | 東アジア進出における許認可・法的手続き完全ガイド：中国・韓国・台湾での事業成功に向けたステップ | - | /ja/blog/expansion/east-asia-expansion-legal-guide/ | 確認待ち | ルール1・5のみ |
-| R190 | リライト | 海外ビジネス | 既存 | - | 【事例研究】シンガポールを拠点にアジア展開！オーケーエム社の成功戦略と楽天社の失敗から学ぶ教訓 | - | /ja/blog/countries/singapore/singapore-expansion-success-failure/ | 確認待ち | ルール1・5のみ |
-| R191 | リライト | 海外ビジネス | 既存 | - | 海外SEOツールの使い分け── Ahrefs・Semrush・現地ツールの最適な組み合わせ | - | /ja/blog/marketing/overseas-seo-tools-comparison/ | 確認待ち | ルール1・5のみ |
-| R192 | リライト | 海外ビジネス | 既存 | - | 【信頼構築】東南アジア ビジネスマナー完全ガイド | - | /ja/blog/sales/southeast-asia-business-manners/ | 確認待ち | ルール1・5のみ |
-| R193 | リライト | 海外ビジネス | 既存 | - | WOVN.ioでマニュアル・製品ドキュメントを多言語化！活用方法と導入事例を解説 | - | /ja/blog/marketing/wovn-manual-multilingualization/ | 確認待ち | ルール1・5のみ |
-| R194 | リライト | 海外ビジネス | 既存 | - | WOVNのサポート体制を徹底解説！導入前・翻訳時・運用後の3段階サポートとは | - | /ja/blog/marketing/wovn-support-system/ | 確認待ち | ルール1・5のみ |
-| R195 | リライト | 海外ビジネス | 既存 | - | カントリーリスクとは？海外進出で失敗しないための評価ポイントと情報収集術 | - | /ja/blog/expansion/country-risk-management-guide/ | 確認待ち | ルール1・5のみ |
-| R196 | リライト | 海外ビジネス | 既存 | - | Shutto翻訳が2026年3月に値上げ！料金改定の内容・背景と乗り換えを検討すべきケース | - | /ja/blog/marketing/shutto-translation-price-increase-2026/ | 確認待ち | ルール1・5のみ |
-| R197 | リライト | 海外ビジネス | 既存 | - | Myサイト翻訳（高電社）の価格・料金プランを徹底解説！プラン別の特徴と選び方 | - | /ja/blog/marketing/mysite-translation-pricing/ | 確認待ち | ルール1・5のみ |
-| R198 | リライト | 海外ビジネス | 既存 | - | SaaSスタートアップが挑む海外展開のリアル──SpecteeCOO・根来諭氏が語る、フィリピン・ベトナムで災害情報サービスを売る方法 | - | /ja/blog/expansion/saas-startup-overseas-expansion/ | 確認待ち | ルール1・5のみ |
-| R199 | リライト | 海外ビジネス | 既存 | - | 【交渉力UP】海外代理店契約を有利に進める！プロが教える5つの戦略 | - | /ja/blog/partner/distributor-negotiation-strategies/ | 確認待ち | ルール1・5のみ |
-| R200 | リライト | 海外ビジネス | 既存 | - | 多言語対応MAツール選定── HubSpot・Marketo・Pardotの現実的な比較 | - | /ja/blog/marketing/multilingual-ma-tools-comparison/ | 確認待ち | ルール1・5のみ |
-| R201 | リライト | 海外ビジネス | 既存 | - | 創業90年・売上700億円の医療機器商社が挑む次の一手──再生医療・AI・海外展開、老舗が描くデジタル変革の全貌 | - | /ja/blog/marketing/takeyama-medical-device-distributor-digital-transformation/ | 未着手 | ルール1・5のみ |
-| R202 | リライト | 海外ビジネス | 既存 | - | 【保存版】ベトナムで最適な販売代理店を見つける5つのステップ | - | /ja/blog/countries/vietnam/vietnam-distributor-guide/ | 未着手 | ルール1・5のみ |
-| R203 | リライト | 海外ビジネス | 既存 | - | 【KPI設定】海外代理店の成果を最大化！測定・評価の全技術 | - | /ja/blog/partner/overseas-distributor-kpi-guide/ | 未着手 | ルール1・5のみ |
-| R204 | リライト | 海外ビジネス | 既存 | - | AI時代の海外進出と営業組織── グローバル人材のプロが明かす、東南アジア攻略と即戦力人材の見極め方 | - | /ja/blog/expansion/ai-global-expansion-and-sales-organization/ | 未着手 | ルール1・5のみ |
-| R205 | リライト | 海外ビジネス | 既存 | - | マレーシアBtoB市場── 多民族・多言語社会で機能する統合マーケティング戦略 | - | /ja/blog/marketing/malaysia-b2b-marketing-strategy/ | 未着手 | ルール1・5のみ |
-| R206 | リライト | 海外ビジネス | 既存 | - | AIとローカライズで中小企業の海外進出を変える── LP・HP制作×YouTubeマーケティングのプロが語る、売れるWeb戦略の作り方 | - | /ja/blog/marketing/ai-localized-web-strategy/ | 未着手 | ルール1・5のみ |
-| R207 | リライト | 海外ビジネス | 既存 | - | 【ローカライズ】海外で売れる製品開発の秘訣とは？7つの重要ポイントを徹底解説 | - | /ja/blog/sales/product-localization-strategies/ | 未着手 | ルール1・5のみ |
-| R208 | リライト | 海外ビジネス | 既存 | - | シンガポールで効果的なB2B販路開拓戦略 | - | /ja/blog/countries/singapore/singapore-b2b-sales-channel-strategy/ | 未着手 | ルール1・5のみ |
-| R209 | リライト | 海外ビジネス | 既存 | - | 最初からグローバルを目指す——19歳の韓国人創業者が、AIプロダクトを世界市場へ届けるまで | - | /ja/blog/marketing/global-expansion-chowon-lee/ | 未着手 | ルール1・5のみ |
-| R210 | リライト | 海外ビジネス | 既存 | - | 【2025年最新版】ベトナムのビジネスチャンスを徹底解説！中小企業が今すぐ知るべき成長戦略 | - | /ja/blog/countries/vietnam/vietnam-business-opportunities-2025/ | 未着手 | ルール1・5のみ |
-| R211 | リライト | 海外ビジネス | 既存 | - | ベトナム市場調査のプロが教える「現地消費者のリアル」──インテージベトナム・青葉大助氏が語る、進出前に知っておくべきこと | - | /ja/blog/expansion/vietnam-consumer-insights-research/ | 未着手 | ルール1・5のみ |
-| R212 | リライト | 海外ビジネス | 既存 | - | 越境ECのSEO── 商品ページ最適化だけでは売上が伸びない構造的理由 | - | /ja/blog/marketing/cross-border-ec-seo-strategy/ | 未着手 | ルール1・5のみ |
-| R213 | リライト | 海外ビジネス | 既存 | - | 「日本語の価値を、世界から届ける」── 海外拠点から日本市場へ挑む起業家が語る、AI時代のグローバル発信戦略 | - | /ja/blog/marketing/global-marketing-ai-japanese/ | 未着手 | ルール1・5のみ |
-| R214 | リライト | 海外ビジネス | 既存 | - | 【海外SEO】ターゲット国でNo.1表示！中小企業向け基礎講座 | - | /ja/blog/sales/overseas-seo-guide-for-smes/ | 未着手 | ルール1・5のみ |
-| R215 | リライト | 海外ビジネス | 既存 | - | 日本の「こだわり」を世界へ。水産卸売業が挑む輸出・輸入の最前線──株式会社グローバルフィッシュ ヤロザ・オレクシー氏が語る海外ビジネスの現実 | - | /ja/blog/expansion/global-fish-yaroza-export-strategy/ | 未着手 | ルール1・5のみ |
-| R216 | リライト | 海外ビジネス | 既存 | - | フィリピンBtoB市場── 「英語が通じる」からこそ見落とす文化的コンテクスト | - | /ja/blog/marketing/philippines-btob-marketing-context/ | 未着手 | ルール1・5のみ |
-| R217 | リライト | 海外ビジネス | 既存 | - | 【インセンティブ】海外代理店が本気になる！成果を最大化する報酬制度の戦略的設計ガイド | - | /ja/blog/partner/distributor-incentive-strategy/ | 未着手 | ルール1・5のみ |
-| R218 | リライト | 海外ビジネス | 既存 | - | 【海外契約】知財・秘密保持・解除条項の攻略法！中小企業が見落とせない契約の罠と対策 | - | /ja/blog/partner/overseas-contract-key-clauses/ | 未着手 | ルール1・5のみ |
-| R219 | リライト | 海外ビジネス | 既存 | - | 「Webだけ」「展示会だけ」では勝てない── 海外マーケの統合戦略フレームワーク | - | /ja/blog/marketing/integrated-marketing-omo-strategy/ | 未着手 | ルール1・5のみ |
-| R220 | リライト | 海外ビジネス | 既存 | - | インドBtoB市場の分断── 「14億人市場」に騙されない参入戦略 | - | /ja/blog/marketing/india-btob-marketing-strategy/ | 未着手 | ルール1・5のみ |
-| R221 | リライト | 海外ビジネス | 既存 | - | 日本の商品は、まだまだ中国・アジアで戦える──CrossLinkAsia Founder & CEO Emma Wangが語る、中国SNS・越境ECでチャンスをつかむための実践論 | - | /ja/blog/countries/China/china-cross-border-ec-strategy/ | 未着手 | ルール1・5のみ |
-| R222 | リライト | 海外ビジネス | 既存 | - | シンガポールでの国際特許・商標登録とブランド保護戦略 | - | /ja/blog/countries/singapore/singapore-ip-brand-protection/ | 未着手 | ルール1・5のみ |
-| R223 | リライト | 海外ビジネス | 既存 | - | 文化で変わるCVR── 海外サイトのコンバージョン最適化7つの鉄則 | - | /ja/blog/marketing/cultural-cvr-optimization/ | 未着手 | ルール1・5のみ |
-| R224 | リライト | 海外ビジネス | 既存 | - | 2025年版 タイ経済レポート：東部経済回廊(EEC)と中小企業の商機 | - | /ja/blog/countries/thailand/thailand-economic-report-2025/ | 未着手 | ルール1・5のみ |
-| R225 | リライト | 海外ビジネス | 既存 | - | 米国SNSで日本企業が嫌われる投稿パターン── エンゲージメント獲得の文化理解 | - | /ja/blog/marketing/us-sns-marketing-mistakes/ | 未着手 | ルール1・5のみ |
-| R226 | リライト | 海外ビジネス | 既存 | - | 海外で勝つ資料作成術：会社案内・製品カタログを武器にする秘訣 | - | /ja/blog/sales/winning-global-materials-strategy/ | 未着手 | ルール1・5のみ |
-| R227 | リライト | 海外ビジネス | 既存 | - | 米国進出で日本企業が「過剰品質」で失敗する理由── 価値訴求の再定義 | - | /ja/blog/marketing/us-market-redefining-value/ | 未着手 | ルール1・5のみ |
-| R228 | リライト | 海外ビジネス | 既存 | - | 【海外展示会】費用対効果を最大化！中小企業向け出展準備からフォローアップ完全ガイド | - | /ja/blog/sales/overseas-trade-show-guide/ | 未着手 | ルール1・5のみ |
-| R229 | リライト | 海外ビジネス | 既存 | - | タイでの商標・特許出願と模倣品対策最前線 | - | /ja/blog/countries/thailand/thailand-ip-protection/ | 未着手 | ルール1・5のみ |
-| R230 | リライト | 海外ビジネス | 既存 | - | タイBtoB市場のWebマーケ── 「関係性重視」文化でもWeb起点が機能する理由 | - | /ja/blog/marketing/thailand-b2b-web-marketing-strategy/ | 未着手 | ルール1・5のみ |
-| R231 | リライト | 海外ビジネス | 既存 | - | LinkedIn海外BtoB活用の正解── 「つながり依頼」では売上が立たない理由 | - | /ja/blog/marketing/linkedin-btob-strategy/ | 未着手 | ルール1・5のみ |
-| R232 | リライト | 海外ビジネス | 既存 | - | 海外Webマーケで成果が出ない企業の共通点── 「日本型SEO」からの脱却 | - | /ja/blog/marketing/japan-vs-global-seo/ | 未着手 | ルール1・5のみ |
-| R233 | リライト | 海外ビジネス | 既存 | - | インドネシア進出で「イスラム対応」だけでは売れない── 多様性市場の攻略法 | - | /ja/blog/marketing/indonesia-b2b-marketing-localization/ | 未着手 | ルール1・5のみ |
-| R234 | リライト | 海外ビジネス | 既存 | - | 多言語MAツールの選定で失敗しない── 「翻訳対応」と「ローカライズ対応」の決定的差 | - | /ja/blog/marketing/translation-vs-localization-ma-tools/ | 未着手 | ルール1・5のみ |
-| R235 | リライト | 海外ビジネス | 既存 | - | シンガポールでのデジタルマーケティングと展示会活用法 | - | /ja/blog/countries/singapore/singapore-digital-marketing-exhibition-strategy/ | 未着手 | ルール1・5のみ |
-| R236 | リライト | 海外ビジネス | 既存 | - | 海外リスティング広告のCPAが高い理由と最適な予算戦略 | - | /ja/blog/marketing/overseas-listing-ads-cpa-budget-strategy/ | 未着手 | ルール1・5のみ |
-| R237 | リライト | 海外ビジネス | 既存 | - | 【代理店トレーニング】海外代理店の売上を最大化する戦略的プログラム設計術 | - | /ja/blog/partner/overseas-distributor-training-strategy/ | 未着手 | ルール1・5のみ |
-| R238 | リライト | 海外ビジネス | 既存 | - | 【海外販路開拓】自社に最適なチャネルは？種類と比較、選び方まで徹底解説 | - | /ja/blog/sales/overseas-sales-channels-comparison/ | 未着手 | ルール1・5のみ |
-| R239 | リライト | 海外ビジネス | 既存 | - | 【海外展開の成功法則】代理店との連携で成果を最大化するマーケティング戦略ガイド | - | /ja/blog/partner/distributor-collaboration-marketing-guide/ | 未着手 | ルール1・5のみ |
-| R240 | リライト | 海外ビジネス | 既存 | - | 【海外展開を加速】複数代理店体制のメリット・デメリットと成功の秘訣 | - | /ja/blog/partner/multi-distributor-strategy-benefits/ | 未着手 | ルール1・5のみ |
+| R161 | リライト | 海外ビジネス | 既存 | - | WOVNとはどういう意味？名前の由来・サービスの意味・多言語化との関係をわかりやすく解説 | - | /ja/blog/marketing/wovn-meaning-origin/ | 公開済み | ルール1・5のみ |
+| R162 | リライト | 海外ビジネス | 既存 | - | タイ人とのビジネスを円滑に進めるための文化理解と交渉術 | - | /ja/blog/countries/thailand/thai-business-culture-and-negotiation/ | 公開済み | ルール1・5のみ |
+| R163 | リライト | 海外ビジネス | 既存 | - | 【ベトナム進出】失敗しないためのビジネスリスク完全ガイド | - | /ja/blog/countries/vietnam/vietnam-business-risk-guide/ | 公開済み | ルール1・5のみ |
+| R164 | リライト | 海外ビジネス | 既存 | - | ドイツBtoB攻略── 「技術力」だけでは勝てない信頼構築の7要素 | - | /ja/blog/marketing/germany-btob-marketing-strategy/ | 公開済み | ルール1・5のみ |
+| R165 | リライト | 海外ビジネス | 既存 | - | 海外展開の指針：中小企業が4P戦略とローカライズで成功を掴むための実践ガイド | - | /ja/blog/expansion/4p-strategy-and-localization-for-global-expansion/ | 公開済み | ルール1・5のみ |
+| R166 | リライト | 海外ビジネス | 既存 | - | Webサイト自動翻訳ツール完全ガイド！仕組み・メリット・おすすめサービスを比較 | - | /ja/blog/marketing/website-auto-translation-guide/ | 公開済み | ルール1・5のみ |
+| R167 | リライト | 海外ビジネス | 既存 | - | 【成功の秘訣】ベトナム進出の成功事例3選！中小企業が急成長した戦略とは？ | - | /ja/blog/countries/vietnam/vietnam-expansion-success-stories/ | 公開済み | ルール1・5のみ |
+| R168 | リライト | 海外ビジネス | 既存 | - | 【秘訣】ベトナム人従業員のモチベーションを爆上げするマネジメント術 | - | /ja/blog/countries/vietnam/vietnam-team-management/ | 公開済み | ルール1・5のみ |
+| R169 | リライト | 海外ビジネス | 既存 | - | 【海外事業のKPI】売上だけでは危険信号！成功企業が実践する多角的KPI設定とPDCA活用法 | - | /ja/blog/expansion/overseas-business-kpis/ | 公開済み | ルール1・5のみ |
+| R170 | リライト | 海外ビジネス | 既存 | - | 【駐在員派遣】海外進出の成否を分ける！駐在員派遣の準備と成功ポイント完全ガイド！ | - | /ja/blog/expansion/guide-to-expatriate-assignment/ | 公開済み | ルール1・5のみ |
+| R171 | リライト | 海外ビジネス | 既存 | - | 【JETRO徹底活用】ベトナム進出の相談窓口はここ！ハノイ・ホーチミン事務所の支援内容を完全ガイド | - | /ja/blog/countries/vietnam/jetro-vietnam-guide/ | 公開済み | ルール1・5のみ |
+| R172 | リライト | 海外ビジネス | 既存 | - | 【海外取引】代金未回収リスク対策の完全ガイド！決済方法・与信管理・回収テクニックまで徹底解説 | - | /ja/blog/sales/complete-guide-to-payment-recovery-risk/ | 公開済み | ルール1・5のみ |
+| R173 | リライト | 海外ビジネス | 既存 | - | 海外で「ホワイトペーパー」が嫌われる国・好まれる国── BtoB資料戦略の地域別設計 | - | /ja/blog/marketing/global-b2b-whitepaper-strategy/ | 公開済み | ルール1・5のみ |
+| R174 | リライト | 海外ビジネス | 既存 | - | 【ベトナムニッチ市場】成功事例に学ぶ！中小企業が勝ち抜くための海外展開戦略 | - | /ja/blog/countries/vietnam/vietnam-niche-market-strategy/ | 公開済み | ルール1・5のみ |
+| R175 | リライト | 海外ビジネス | 既存 | - | フランスBtoB市場── 「英語で十分」が通用しない言語プライドへの対応 | - | /ja/blog/marketing/france-b2b-market-language-strategy/ | 公開済み | ルール1・5のみ |
+| R176 | リライト | 海外ビジネス | 既存 | - | 海外で勝つ！SWOT分析で自社の「強み」発見と海外進出ポテンシャル診断 | - | /ja/blog/expansion/swot-analysis-global-expansion/ | 公開済み | ルール1・5のみ |
+| R177 | リライト | 海外ビジネス | 既存 | - | 2025年版 シンガポール経済レポート：アジアのハブ機能と中小企業の商機 | - | /ja/blog/countries/singapore/singapore-economic-report-2025/ | 公開済み | ルール1・5のみ |
+| R178 | リライト | 海外ビジネス | 既存 | - | 【知財戦略】海外展開の指針：中小企業のためのブランド・技術保護完全ガイド | - | /ja/blog/expansion/strategic-ip-protection-for-global-expansion/ | 公開済み | ルール1・5のみ |
+| R179 | リライト | 海外ビジネス | 既存 | - | WOVN.ioの翻訳機能を完全解説！機械翻訳・人力・DeepL連携から品質管理まで | - | /ja/blog/marketing/wovn-io-translation-features-guide/ | 公開済み | ルール1・5のみ |
+| R180 | リライト | 海外ビジネス | 既存 | - | 総合商社マンが明かす海外事業立ち上げの全貌──ベトナムで製粉工場を7年かけて軌道に乗せた男の「失敗と突破口」 | - | /ja/blog/expansion/overseas-expansion-vietnam/ | 公開済み | ルール1・5のみ |
+| R181 | リライト | 海外ビジネス | 既存 | - | 駐在妻が見た世界3カ国のリアル──アメリカ・シンガポール・ロシアで気づいた、海外ビジネスの「現地感覚」 | - | /ja/blog/expansion/expat-wife-global-business-insights/ | 公開済み | ルール1・5のみ |
+| R182 | リライト | 海外ビジネス | 既存 | - | 【海外進出の指針】失敗しないコンサルタント選びと最強チーム戦略 | - | /ja/blog/expansion/how-to-choose-overseas-consultants/ | 公開済み | ルール1・5のみ |
+| R183 | リライト | 海外ビジネス | 既存 | - | 【デスクリサーチ完全ガイド】海外市場調査は無料で8割完結できる！手法と情報源を徹底解説 | - | /ja/blog/expansion/mastering-overseas-desk-research/ | 公開済み | ルール1・5のみ |
+| R184 | リライト | 海外ビジネス | 既存 | - | サイレントアンブレラが世界から注目される理由――1966年創業・丸安洋傘の「思いやりの傘」が変える雨の日 | - | /ja/blog/marketing/silent-umbrella-global-marketing/ | 公開済み | ルール1・5のみ |
+| R185 | リライト | 海外ビジネス | 既存 | - | 海外向け動画マーケティング── YouTubeを「集客装置」にする戦略設計 | - | /ja/blog/marketing/overseas-video-marketing-youtube/ | 公開済み | ルール1・5のみ |
+| R186 | リライト | 海外ビジネス | 既存 | - | 海外顧客満足度を高めるアフターサービス構築でグローバル市場を制覇 | - | /ja/blog/sales/global-after-sales-strategy/ | 公開済み | ルール1・5のみ |
+| R187 | リライト | 海外ビジネス | 既存 | - | 多言語SNS運用の現実── 「現地スタッフ任せ」がうまくいかない構造的理由 | - | /ja/blog/marketing/global-sns-management/ | 公開済み | ルール1・5のみ |
+| R188 | リライト | 海外ビジネス | 既存 | - | 【販売チャネル】代理店・直販・越境ECを徹底比較！海外展開の最適解を見つける方法 | - | /ja/blog/partner/sales-channels-comparison-global-expansion/ | 公開済み | ルール1・5のみ |
+| R189 | リライト | 海外ビジネス | 既存 | - | 東アジア進出における許認可・法的手続き完全ガイド：中国・韓国・台湾での事業成功に向けたステップ | - | /ja/blog/expansion/east-asia-expansion-legal-guide/ | 公開済み | ルール1・5のみ |
+| R190 | リライト | 海外ビジネス | 既存 | - | 【事例研究】シンガポールを拠点にアジア展開！オーケーエム社の成功戦略と楽天社の失敗から学ぶ教訓 | - | /ja/blog/countries/singapore/singapore-expansion-success-failure/ | 公開済み | ルール1・5のみ |
+| R191 | リライト | 海外ビジネス | 既存 | - | 海外SEOツールの使い分け── Ahrefs・Semrush・現地ツールの最適な組み合わせ | - | /ja/blog/marketing/overseas-seo-tools-comparison/ | 公開済み | ルール1・5のみ |
+| R192 | リライト | 海外ビジネス | 既存 | - | 【信頼構築】東南アジア ビジネスマナー完全ガイド | - | /ja/blog/sales/southeast-asia-business-manners/ | 公開済み | ルール1・5のみ |
+| R193 | リライト | 海外ビジネス | 既存 | - | WOVN.ioでマニュアル・製品ドキュメントを多言語化！活用方法と導入事例を解説 | - | /ja/blog/marketing/wovn-manual-multilingualization/ | 公開済み | ルール1・5のみ |
+| R194 | リライト | 海外ビジネス | 既存 | - | WOVNのサポート体制を徹底解説！導入前・翻訳時・運用後の3段階サポートとは | - | /ja/blog/marketing/wovn-support-system/ | 公開済み | ルール1・5のみ |
+| R195 | リライト | 海外ビジネス | 既存 | - | カントリーリスクとは？海外進出で失敗しないための評価ポイントと情報収集術 | - | /ja/blog/expansion/country-risk-management-guide/ | 公開済み | ルール1・5のみ |
+| R196 | リライト | 海外ビジネス | 既存 | - | Shutto翻訳が2026年3月に値上げ！料金改定の内容・背景と乗り換えを検討すべきケース | - | /ja/blog/marketing/shutto-translation-price-increase-2026/ | 公開済み | ルール1・5のみ |
+| R197 | リライト | 海外ビジネス | 既存 | - | Myサイト翻訳（高電社）の価格・料金プランを徹底解説！プラン別の特徴と選び方 | - | /ja/blog/marketing/mysite-translation-pricing/ | 公開済み | ルール1・5のみ |
+| R198 | リライト | 海外ビジネス | 既存 | - | SaaSスタートアップが挑む海外展開のリアル──SpecteeCOO・根来諭氏が語る、フィリピン・ベトナムで災害情報サービスを売る方法 | - | /ja/blog/expansion/saas-startup-overseas-expansion/ | 公開済み | ルール1・5のみ |
+| R199 | リライト | 海外ビジネス | 既存 | - | 【交渉力UP】海外代理店契約を有利に進める！プロが教える5つの戦略 | - | /ja/blog/partner/distributor-negotiation-strategies/ | 公開済み | ルール1・5のみ |
+| R200 | リライト | 海外ビジネス | 既存 | - | 多言語対応MAツール選定── HubSpot・Marketo・Pardotの現実的な比較 | - | /ja/blog/marketing/multilingual-ma-tools-comparison/ | 公開済み | ルール1・5のみ |
+| R201 | リライト | 海外ビジネス | 既存 | - | 創業90年・売上700億円の医療機器商社が挑む次の一手──再生医療・AI・海外展開、老舗が描くデジタル変革の全貌 | - | /ja/blog/marketing/takeyama-medical-device-distributor-digital-transformation/ | 確認待ち | ルール1・5のみ |
+| R202 | リライト | 海外ビジネス | 既存 | - | 【保存版】ベトナムで最適な販売代理店を見つける5つのステップ | - | /ja/blog/countries/vietnam/vietnam-distributor-guide/ | 確認待ち | ルール1・5のみ |
+| R203 | リライト | 海外ビジネス | 既存 | - | 【KPI設定】海外代理店の成果を最大化！測定・評価の全技術 | - | /ja/blog/partner/overseas-distributor-kpi-guide/ | 確認待ち | ルール1・5のみ |
+| R204 | リライト | 海外ビジネス | 既存 | - | AI時代の海外進出と営業組織── グローバル人材のプロが明かす、東南アジア攻略と即戦力人材の見極め方 | - | /ja/blog/expansion/ai-global-expansion-and-sales-organization/ | 確認待ち | ルール1・5のみ |
+| R205 | リライト | 海外ビジネス | 既存 | - | マレーシアBtoB市場── 多民族・多言語社会で機能する統合マーケティング戦略 | - | /ja/blog/marketing/malaysia-b2b-marketing-strategy/ | 確認待ち | ルール1・5のみ |
+| R206 | リライト | 海外ビジネス | 既存 | - | AIとローカライズで中小企業の海外進出を変える── LP・HP制作×YouTubeマーケティングのプロが語る、売れるWeb戦略の作り方 | - | /ja/blog/marketing/ai-localized-web-strategy/ | 確認待ち | ルール1・5のみ |
+| R207 | リライト | 海外ビジネス | 既存 | - | 【ローカライズ】海外で売れる製品開発の秘訣とは？7つの重要ポイントを徹底解説 | - | /ja/blog/sales/product-localization-strategies/ | 確認待ち | ルール1・5のみ |
+| R208 | リライト | 海外ビジネス | 既存 | - | シンガポールで効果的なB2B販路開拓戦略 | - | /ja/blog/countries/singapore/singapore-b2b-sales-channel-strategy/ | 確認待ち | ルール1・5のみ |
+| R209 | リライト | 海外ビジネス | 既存 | - | 最初からグローバルを目指す——19歳の韓国人創業者が、AIプロダクトを世界市場へ届けるまで | - | /ja/blog/marketing/global-expansion-chowon-lee/ | 確認待ち | ルール1・5のみ |
+| R210 | リライト | 海外ビジネス | 既存 | - | 【2025年最新版】ベトナムのビジネスチャンスを徹底解説！中小企業が今すぐ知るべき成長戦略 | - | /ja/blog/countries/vietnam/vietnam-business-opportunities-2025/ | 確認待ち | ルール1・5のみ |
+| R211 | リライト | 海外ビジネス | 既存 | - | ベトナム市場調査のプロが教える「現地消費者のリアル」──インテージベトナム・青葉大助氏が語る、進出前に知っておくべきこと | - | /ja/blog/expansion/vietnam-consumer-insights-research/ | 確認待ち | ルール1・5のみ |
+| R212 | リライト | 海外ビジネス | 既存 | - | 越境ECのSEO── 商品ページ最適化だけでは売上が伸びない構造的理由 | - | /ja/blog/marketing/cross-border-ec-seo-strategy/ | 確認待ち | ルール1・5のみ |
+| R213 | リライト | 海外ビジネス | 既存 | - | 「日本語の価値を、世界から届ける」── 海外拠点から日本市場へ挑む起業家が語る、AI時代のグローバル発信戦略 | - | /ja/blog/marketing/global-marketing-ai-japanese/ | 確認待ち | ルール1・5のみ |
+| R214 | リライト | 海外ビジネス | 既存 | - | 【海外SEO】ターゲット国でNo.1表示！中小企業向け基礎講座 | - | /ja/blog/sales/overseas-seo-guide-for-smes/ | 確認待ち | ルール1・5のみ |
+| R215 | リライト | 海外ビジネス | 既存 | - | 日本の「こだわり」を世界へ。水産卸売業が挑む輸出・輸入の最前線──株式会社グローバルフィッシュ ヤロザ・オレクシー氏が語る海外ビジネスの現実 | - | /ja/blog/expansion/global-fish-yaroza-export-strategy/ | 確認待ち | ルール1・5のみ |
+| R216 | リライト | 海外ビジネス | 既存 | - | フィリピンBtoB市場── 「英語が通じる」からこそ見落とす文化的コンテクスト | - | /ja/blog/marketing/philippines-btob-marketing-context/ | 確認待ち | ルール1・5のみ |
+| R217 | リライト | 海外ビジネス | 既存 | - | 【インセンティブ】海外代理店が本気になる！成果を最大化する報酬制度の戦略的設計ガイド | - | /ja/blog/partner/distributor-incentive-strategy/ | 確認待ち | ルール1・5のみ |
+| R218 | リライト | 海外ビジネス | 既存 | - | 【海外契約】知財・秘密保持・解除条項の攻略法！中小企業が見落とせない契約の罠と対策 | - | /ja/blog/partner/overseas-contract-key-clauses/ | 確認待ち | ルール1・5のみ |
+| R219 | リライト | 海外ビジネス | 既存 | - | 「Webだけ」「展示会だけ」では勝てない── 海外マーケの統合戦略フレームワーク | - | /ja/blog/marketing/integrated-marketing-omo-strategy/ | 確認待ち | ルール1・5のみ |
+| R220 | リライト | 海外ビジネス | 既存 | - | インドBtoB市場の分断── 「14億人市場」に騙されない参入戦略 | - | /ja/blog/marketing/india-btob-marketing-strategy/ | 確認待ち | ルール1・5のみ |
+| R221 | リライト | 海外ビジネス | 既存 | - | 日本の商品は、まだまだ中国・アジアで戦える──CrossLinkAsia Founder & CEO Emma Wangが語る、中国SNS・越境ECでチャンスをつかむための実践論 | - | /ja/blog/countries/China/china-cross-border-ec-strategy/ | 確認待ち | ルール1・5のみ |
+| R222 | リライト | 海外ビジネス | 既存 | - | シンガポールでの国際特許・商標登録とブランド保護戦略 | - | /ja/blog/countries/singapore/singapore-ip-brand-protection/ | 確認待ち | ルール1・5のみ |
+| R223 | リライト | 海外ビジネス | 既存 | - | 文化で変わるCVR── 海外サイトのコンバージョン最適化7つの鉄則 | - | /ja/blog/marketing/cultural-cvr-optimization/ | 確認待ち | ルール1・5のみ |
+| R224 | リライト | 海外ビジネス | 既存 | - | 2025年版 タイ経済レポート：東部経済回廊(EEC)と中小企業の商機 | - | /ja/blog/countries/thailand/thailand-economic-report-2025/ | 確認待ち | ルール1・5のみ |
+| R225 | リライト | 海外ビジネス | 既存 | - | 米国SNSで日本企業が嫌われる投稿パターン── エンゲージメント獲得の文化理解 | - | /ja/blog/marketing/us-sns-marketing-mistakes/ | 確認待ち | ルール1・5のみ |
+| R226 | リライト | 海外ビジネス | 既存 | - | 海外で勝つ資料作成術：会社案内・製品カタログを武器にする秘訣 | - | /ja/blog/sales/winning-global-materials-strategy/ | 確認待ち | ルール1・5のみ |
+| R227 | リライト | 海外ビジネス | 既存 | - | 米国進出で日本企業が「過剰品質」で失敗する理由── 価値訴求の再定義 | - | /ja/blog/marketing/us-market-redefining-value/ | 確認待ち | ルール1・5のみ |
+| R228 | リライト | 海外ビジネス | 既存 | - | 【海外展示会】費用対効果を最大化！中小企業向け出展準備からフォローアップ完全ガイド | - | /ja/blog/sales/overseas-trade-show-guide/ | 確認待ち | ルール1・5のみ |
+| R229 | リライト | 海外ビジネス | 既存 | - | タイでの商標・特許出願と模倣品対策最前線 | - | /ja/blog/countries/thailand/thailand-ip-protection/ | 確認待ち | ルール1・5のみ |
+| R230 | リライト | 海外ビジネス | 既存 | - | タイBtoB市場のWebマーケ── 「関係性重視」文化でもWeb起点が機能する理由 | - | /ja/blog/marketing/thailand-b2b-web-marketing-strategy/ | 確認待ち | ルール1・5のみ |
+| R231 | リライト | 海外ビジネス | 既存 | - | LinkedIn海外BtoB活用の正解── 「つながり依頼」では売上が立たない理由 | - | /ja/blog/marketing/linkedin-btob-strategy/ | 確認待ち | ルール1・5のみ |
+| R232 | リライト | 海外ビジネス | 既存 | - | 海外Webマーケで成果が出ない企業の共通点── 「日本型SEO」からの脱却 | - | /ja/blog/marketing/japan-vs-global-seo/ | 確認待ち | ルール1・5のみ |
+| R233 | リライト | 海外ビジネス | 既存 | - | インドネシア進出で「イスラム対応」だけでは売れない── 多様性市場の攻略法 | - | /ja/blog/marketing/indonesia-b2b-marketing-localization/ | 確認待ち | ルール1・5のみ |
+| R234 | リライト | 海外ビジネス | 既存 | - | 多言語MAツールの選定で失敗しない── 「翻訳対応」と「ローカライズ対応」の決定的差 | - | /ja/blog/marketing/translation-vs-localization-ma-tools/ | 確認待ち | ルール1・5のみ |
+| R235 | リライト | 海外ビジネス | 既存 | - | シンガポールでのデジタルマーケティングと展示会活用法 | - | /ja/blog/countries/singapore/singapore-digital-marketing-exhibition-strategy/ | 確認待ち | ルール1・5のみ |
+| R236 | リライト | 海外ビジネス | 既存 | - | 海外リスティング広告のCPAが高い理由と最適な予算戦略 | - | /ja/blog/marketing/overseas-listing-ads-cpa-budget-strategy/ | 確認待ち | ルール1・5のみ |
+| R237 | リライト | 海外ビジネス | 既存 | - | 【代理店トレーニング】海外代理店の売上を最大化する戦略的プログラム設計術 | - | /ja/blog/partner/overseas-distributor-training-strategy/ | 確認待ち | ルール1・5のみ |
+| R238 | リライト | 海外ビジネス | 既存 | - | 【海外販路開拓】自社に最適なチャネルは？種類と比較、選び方まで徹底解説 | - | /ja/blog/sales/overseas-sales-channels-comparison/ | 確認待ち | ルール1・5のみ |
+| R239 | リライト | 海外ビジネス | 既存 | - | 【海外展開の成功法則】代理店との連携で成果を最大化するマーケティング戦略ガイド | - | /ja/blog/partner/distributor-collaboration-marketing-guide/ | 確認待ち | ルール1・5のみ |
+| R240 | リライト | 海外ビジネス | 既存 | - | 【海外展開を加速】複数代理店体制のメリット・デメリットと成功の秘訣 | - | /ja/blog/partner/multi-distributor-strategy-benefits/ | 確認待ち | ルール1・5のみ |
 | R241 | リライト | 海外ビジネス | 既存 | - | GA4だけでは足りない── 海外マーケに必要なアクセス解析ツールスタック | - | /ja/blog/marketing/global-marketing-analytics-tools/ | 未着手 | ルール1・5のみ |
 | R242 | リライト | 海外ビジネス | 既存 | - | 海外マーケツール選定の失敗パターン── 「多言語対応」だけで選ぶと失敗する理由 | - | /ja/blog/marketing/overseas-martech-selection-pitfalls/ | 未着手 | ルール1・5のみ |
 | R243 | リライト | 海外ビジネス | 既存 | - | 2025年版 マレーシア経済レポート：製造業高度化とデジタル経済の成長 | - | /ja/blog/countries/malaysia/malaysia-economic-overview-2025/ | 未着手 | ルール1・5のみ |
