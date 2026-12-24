@@ -263,3 +263,4 @@ Leapは、集客までAIに任せられる越境ECツールです。チャット
 ### あわせて読みたい
 
 - [株式会社ボトルシップ「越境EC入門 – 海外販売の始め方・関税・物流・成功事例まとめ」](https://bottleship-consulting.com/blogs/ecoperation/cross-border-ec-guide)：越境ECの始め方を網羅的に知りたい方へ
+- [ECサイトの費用相場｜Shopify・BASEの総所有コストを比較（株式会社cantik）](https://cantik.co.jp/?p=1131)：翻訳ツールを選んだあとに、ECサイトの制作費を調べたい方へ
