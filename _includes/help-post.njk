@@ -38,6 +38,20 @@ layout: base.njk
     {% set t_default_bio = '店铺运营支持团队' %}
     {% set date_format = "yyyy年MM月dd日" %}
     {% set t_related = '相关文章' %}
+{% elif i18n[locale] %}
+    {# 仏・独・西・韓・繁体字は _data/i18n/<言語>.json の helpPost #}
+    {% set hp = i18n[locale].helpPost %}
+    {% set t_home = hp.home %}
+    {% set t_help = hp.help %}
+    {% set t_contents = hp.contents %}
+    {% set t_share = hp.share %}
+    {% set t_read_time = hp.read_time %}
+    {% set t_minutes = hp.minutes %}
+    {% set t_toast = hp.toast %}
+    {% set t_default_author = hp.default_author %}
+    {% set t_default_bio = hp.default_bio %}
+    {% set date_format = i18n[locale].dateFormat %}
+    {% set t_related = hp.related %}
 {% endif %}
 
 {% set topic_name = help_topic_translation[topic][locale] %}
@@ -176,7 +190,7 @@ layout: base.njk
         line-height: 1.9;
         color: #334155;
     }
-    {% if locale == 'en' %}
+    {% if locale in ['en', 'fr', 'de', 'es'] %}
     .blog-content {
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         line-height: 1.7;

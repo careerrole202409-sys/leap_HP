@@ -2,31 +2,61 @@
   "seo-content": {
     "ja": "SEO・コンテンツ戦略",
     "en": "SEO & Content Strategy",
-    "zh-hans": "SEO与内容策略"
+    "zh-hans": "SEO与内容策略",
+    "fr": "SEO et stratégie de contenu",
+    "de": "SEO und Content-Strategie",
+    "es": "SEO y estrategia de contenidos",
+    "ko": "SEO·콘텐츠 전략",
+    "zh-hant": "SEO 與內容策略"
   },
   "multilingual": {
     "ja": "多言語対応",
     "en": "Multilingual",
-    "zh-hans": "多语言对应"
+    "zh-hans": "多语言对应",
+    "fr": "Site multilingue",
+    "de": "Mehrsprachigkeit",
+    "es": "Sitios multilingües",
+    "ko": "다국어화",
+    "zh-hant": "多語言化"
   },
   "site-setup": {
     "ja": "サイト設計・構築",
     "en": "Site Setup",
-    "zh-hans": "网站搭建"
+    "zh-hans": "网站搭建",
+    "fr": "Conception et création du site",
+    "de": "Website-Konzeption und -Aufbau",
+    "es": "Diseño y construcción del sitio",
+    "ko": "사이트 설계·구축",
+    "zh-hant": "網站規劃與建置"
   },
   "design-ux": {
     "ja": "デザイン・UX",
     "en": "Design & UX",
-    "zh-hans": "设计与用户体验"
+    "zh-hans": "设计与用户体验",
+    "fr": "Design et UX",
+    "de": "Design und UI/UX",
+    "es": "Diseño y UX",
+    "ko": "디자인·UI/UX",
+    "zh-hant": "設計與 UI/UX"
   },
   "security-maintenance": {
     "ja": "セキュリティ・保守",
     "en": "Security & Maintenance",
-    "zh-hans": "安全与维护"
+    "zh-hans": "安全与维护",
+    "fr": "Sécurité et maintenance",
+    "de": "Sicherheit und Wartung",
+    "es": "Seguridad y mantenimiento",
+    "ko": "보안·유지보수",
+    "zh-hant": "資安與維運"
   },
   "analytics": {
     "ja": "アクセス解析",
     "en": "Analytics",
-    "zh-hans": "访问分析"
+    "zh-hans": "访问分析",
+    "fr": "Analyse d'audience",
+    "de": "Webanalyse und Optimierung",
+    "es": "Análisis web",
+    "ko": "접속 분석·개선",
+    "zh-hant": "流量分析與改善"
   }
 }

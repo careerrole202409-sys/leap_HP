@@ -1,0 +1,385 @@
+---
+layout: base.njk
+title: "多語言化、在地化 | Leap"
+description: "光靠翻譯是無法觸及的。Leap 會依各語言，從設計、CTA 到 SEO 全面在地化。有別於 Wovn 或 Autolingual，Leap 會依語言自動生成符合當地規格的網站。"
+---
+
+<!-- セクション1：Hero -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    多語言化、在地化
+                </p>
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">不只是翻譯。</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">打造依各語言「最佳化」的網站。</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    與 Wovn、Autolingual 這類翻譯工具不同，Leap 會依各語言，從設計、CTA 到 SEO 全面在地化。分析當地的競爭對手，自動生成「打動人心」的網站。
+                </p>
+            </div>
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/f_auto,q_auto,w_900/v1780199379/f2e65838-a2f4-4a3c-8bc4-0666632aad0b.png" alt="Leap 多語言化、在地化畫面" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">預約示範 &rarr;</a>
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">免費試用看看 &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">※無須登錄信用卡，即可試用免費方案</p>
+        </div>
+    </div>
+</section>
+
+<!-- セクション2：翻譯工具與 Leap 的差異 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-sm">翻譯工具與 Leap 的差異</h2>
+        <p class="text-center text-secondary mb-2xl" style="font-size: 0.95rem; max-width: 560px; margin-left: auto; margin-right: auto;">
+            現有的多語言化工具只是替換文字。Leap 則實現了「語言不同，網站也跟著不同」。
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 860px; margin: 0 auto;" class="grid-1-mobile">
+            <!-- 翻訳ツール -->
+            <div class="card" style="border: 2px solid var(--color-border); background: #fafafa;">
+                <div class="mb-lg text-center">
+                    <span style="font-size: 0.8rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.1em; text-transform: uppercase;">翻譯工具（Wovn、Autolingual 等）</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">文字翻譯</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依各語言變更設計</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依各語言自訂 CTA</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">當地語言 SEO 對策（多語言部落格）</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">參考當地競爭對手的在地化</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Leap -->
+            <div class="card" style="border: 2px solid var(--color-primary-start); background: #fff5f5;">
+                <div class="mb-lg text-center">
+                    <span style="font-size: 0.8rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase;">Leap</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">文字翻譯</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依各語言變更設計</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依各語言自訂 CTA</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">當地語言 SEO 對策（多語言部落格）</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">參考當地競爭對手的在地化</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション3：特徴① 言語ごとにデザインを変えられる -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">特色 01</p>
+                <h2 class="mb-md">依各語言，<br>將設計本身最佳化</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    翻譯工具只是替換文字。Leap 會自動蒐集並分析當地的競爭對手網站，依各語言將色彩、版面配置與字型最佳化。<br>
+                    例如針對東南亞採用鮮豔的配色，針對歐美則採用極簡設計——自動生成符合當地潮流、「打動人心」的視覺設計。
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">自動蒐集並分析當地的標竿網站</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依語言設定色彩、版面配置與字型</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">可透過 AI 對話即時微調</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">預約設計在地化的示範 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/f_auto,q_auto,w_900/v1780199379/f2e65838-a2f4-4a3c-8bc4-0666632aad0b.png" alt="依各語言的設計最佳化" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション4：特徴② CTAも現地仕様に変えられる -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <!-- CTA例のビジュアル -->
+                <div style="display: flex; flex-direction: column; gap: 16px; max-width: 420px; margin: 0 auto;">
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid #07C160;">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇨🇳 針對中國</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">立即透過 WeChat 洽詢</p>
+                        <div style="display: inline-block; background: #07C160; color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            透過 WeChat 洽詢 →
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid #1877F2;">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇺🇸 針對英語圈</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">Book a free consultation</p>
+                        <div style="display: inline-block; background: #1877F2; color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            Book a Call →
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid var(--color-primary-start);">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇯🇵 針對日本</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">歡迎隨時與我們聯絡</p>
+                        <div style="display: inline-block; background: linear-gradient(90deg, var(--color-primary-start), var(--color-primary-end)); color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            聯絡我們 →
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="order-2-mobile">
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">特色 02</p>
+                <h2 class="mb-md">CTA 也依各語言調整，<br>將轉換率最大化</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    您是否把同一個 CTA 套用在所有語言上？針對中國引導至 WeChat、針對歐美引導至日曆預約、針對日本引導至表單——只要改成符合各國溝通習慣的 CTA，洽詢數就會大幅改變。
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">依語言設定導向 WeChat、LINE、WhatsApp 等管道</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">按鈕文字、顏色與位置也可依各語言變更</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">自動在各語言執行 A/B 測試</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">預約 CTA 最佳化的示範 →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション5：特徴③ 現地語SEO（多言語ブログ） -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">特色 03</p>
+                <h2 class="mb-md">連當地語言的 SEO 對策，<br>也透過多語言部落格自動化</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    僅僅將網站多語言化，並不會增加來自搜尋引擎的流量。Leap 會以當地語言的關鍵字自動生成部落格文章，並自動針對 Google、Baidu、Naver 等各國主要搜尋引擎進行最佳化（支援 hreflang）。
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">以當地語言關鍵字自動生成多語言部落格文章</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">自動設定 hreflang 標籤，依各語言顯示正確的頁面</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">支援 Google、Baidu、Naver 等各國搜尋引擎</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/services/multilingual-blog" class="link-arrow font-bold" style="color: var(--color-primary-start);">查看多語言部落格功能的詳情 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <!-- SEOイメージのビジュアル -->
+                <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); border-radius: var(--radius-lg); padding: 2rem; border: 1px solid var(--color-border);">
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇺🇸</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/en/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">Best suppliers in Japan 2025</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇨🇳</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/zh/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">日本高品質零組件供應商</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇰🇷</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/ko/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">일본 부품 제조업체 추천</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇪🇸</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/es/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">Proveedor japonés de piezas</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション6：公開方法の選択 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-sm">公開方式可從2種中選擇</h2>
+        <p class="text-center text-secondary mb-2xl" style="font-size: 0.95rem; max-width: 520px; margin-left: auto; margin-right: auto;">
+            可依 SEO 策略與品牌方針，選擇子目錄或子網域。
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; margin: 0 auto;" class="grid-1-mobile">
+            <!-- サブディレクトリ -->
+            <div class="card" style="border: 2px solid var(--color-border);">
+                <div class="mb-md">
+                    <p style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem;">子目錄</p>
+                    <div style="background: #f3f4f6; border-radius: 6px; padding: 0.6rem 1rem; font-family: monospace; font-size: 0.9rem; color: #374151;">
+                        example.com<strong style="color: var(--color-primary-start);">/en/</strong>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">能集中網域權重，對 SEO 有利</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">管理與營運簡單</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">許多企業在全球布局時採用</span>
+                    </div>
+                </div>
+            </div>
+            <!-- サブドメイン -->
+            <div class="card" style="border: 2px solid var(--color-border);">
+                <div class="mb-md">
+                    <p style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem;">子網域</p>
+                    <div style="background: #f3f4f6; border-radius: 6px; padding: 0.6rem 1rem; font-family: monospace; font-size: 0.9rem; color: #374151;">
+                        <strong style="color: var(--color-primary-start);">en.</strong>example.com
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">可依各語言作為獨立的網站營運</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">容易明確設定目標國家</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">將對正式網站的影響降到最低後再上線</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション7：HP作成ガイドへの動線 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="card" style="background: linear-gradient(135deg, #fff5f5 0%, #fff0e8 100%); border: 1px solid #fecdd3; max-width: 860px; margin: 0 auto;">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+                <div>
+                    <p class="font-bold mb-sm" style="color: var(--color-primary-start); font-size: 0.85rem;">多語言官網建置手冊</p>
+                    <h3 class="mb-sm" style="font-size: 1.4rem;">各語言官網建置指南免費公開中</h3>
+                    <p class="text-secondary" style="font-size: 0.9rem; line-height: 1.7; margin: 0;">
+                        我們免費公開彙整了英文、中文、西班牙文、阿拉伯文等16種語言之官網建置重點與當地規格訣竅的指南。歡迎作為在地化的參考。
+                    </p>
+                </div>
+                <div style="flex-shrink: 0;">
+                    <a href="/{{ locale }}/hp-guide/" target="_blank" rel="noopener noreferrer" class="btn font-bold" style="white-space: nowrap; padding: 0.9rem 2rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; font-size: 0.95rem;">
+                        查看指南 &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション8：提供内容一覧 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-2xl">多語言化、在地化的<br>完整服務內容</h2>
+        <div class="grid-3" style="gap: 30px; max-width: 900px; margin: 0 auto;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">生成10種以上語言的網站</h3><p class="text-sm text-secondary">英文、中文、西班牙文、阿拉伯文等主要語言皆可立即支援。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">依語言的設計最佳化</h3><p class="text-sm text-secondary">參考當地競爭對手，自動調整色彩、版面配置與字型。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">依語言的 CTA 設定</h3><p class="text-sm text-secondary">針對 WeChat、LINE、表單等，依各語言設定最合適的動線。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">自動生成多語言部落格</h3><p class="text-sm text-secondary">以當地語言關鍵字自動撰寫文章，持續獲得搜尋流量。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">支援 hreflang、技術 SEO</h3><p class="text-sm text-secondary">正確設定各語言的 URL 結構，讓搜尋引擎能夠辨識。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">支援子目錄、子網域</h3><p class="text-sm text-secondary">可依 SEO 策略彈性選擇公開方式。</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}

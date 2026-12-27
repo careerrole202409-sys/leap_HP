@@ -1,0 +1,385 @@
+---
+layout: base.njk
+title: "다국어화·현지화 | Leap"
+description: "번역만으로는 닿지 않습니다. Leap은 언어별로 디자인·CTA·SEO까지 통째로 현지화합니다. Wovn이나 Autolingual과 달리 현지 사양의 사이트를 언어별로 자동 생성합니다."
+---
+
+<!-- 섹션1: Hero -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    다국어화·현지화
+                </p>
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">번역으로 끝나지 않습니다.</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">언어별로 '최적화'된 사이트로.</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    Wovn이나 Autolingual 같은 번역 도구와 달리 Leap은 언어별로 디자인·CTA·SEO까지 통째로 현지화합니다. 현지 경쟁사를 분석해 '마음에 와닿는' 사이트를 자동으로 생성합니다.
+                </p>
+            </div>
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/f_auto,q_auto,w_900/v1780199379/f2e65838-a2f4-4a3c-8bc4-0666632aad0b.png" alt="Leap 다국어화·현지화 화면" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">데모 신청 &rarr;</a>
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">무료로 체험하기 &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">※신용카드 등록 없이 프리 플랜을 체험하실 수 있습니다</p>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션2: 번역 도구와 Leap의 차이 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-sm">번역 도구와 Leap의 차이</h2>
+        <p class="text-center text-secondary mb-2xl" style="font-size: 0.95rem; max-width: 560px; margin-left: auto; margin-right: auto;">
+            기존 다국어화 도구는 텍스트를 바꿔 넣는 데 그칩니다. Leap은 '언어가 바뀌면 사이트도 바뀌는' 환경을 실현합니다.
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 860px; margin: 0 auto;" class="grid-1-mobile">
+            <!-- 번역 도구 -->
+            <div class="card" style="border: 2px solid var(--color-border); background: #fafafa;">
+                <div class="mb-lg text-center">
+                    <span style="font-size: 0.8rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.1em; text-transform: uppercase;">번역 도구(Wovn·Autolingual 등)</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">텍스트 번역</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">언어별 디자인 변경</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">언어별 CTA 맞춤 설정</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지어 SEO 대책(다국어 블로그)</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #ef4444; font-weight: 700; flex-shrink: 0;">✗</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지 경쟁사를 참고한 현지화</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Leap -->
+            <div class="card" style="border: 2px solid var(--color-primary-start); background: #fff5f5;">
+                <div class="mb-lg text-center">
+                    <span style="font-size: 0.8rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase;">Leap</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">텍스트 번역</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">언어별 디자인 변경</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">언어별 CTA 맞춤 설정</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지어 SEO 대책(다국어 블로그)</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.6rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지 경쟁사를 참고한 현지화</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션3: 특징① 언어별로 디자인을 바꿀 수 있음 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">특징 01</p>
+                <h2 class="mb-md">언어별로<br>디자인 자체를 최적화</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    번역 도구는 텍스트를 바꿔 넣을 뿐입니다. Leap은 현지 경쟁사 사이트를 자동으로 수집·분석하여 언어별로 컬러·레이아웃·폰트를 최적화합니다.<br>
+                    예를 들어 동남아시아 대상에는 선명한 배색, 구미 대상에는 미니멀한 디자인으로——현지 트렌드에 맞춘 '마음에 와닿는' 비주얼을 자동으로 생성합니다.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지 벤치마크 사이트를 자동으로 수집·분석</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">컬러·레이아웃·폰트를 언어별로 설정</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">AI 채팅으로 실시간 미세 조정 가능</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">디자인 현지화 데모 신청 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/f_auto,q_auto,w_900/v1780199379/f2e65838-a2f4-4a3c-8bc4-0666632aad0b.png" alt="언어별 디자인 최적화" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션4: 특징② CTA도 현지 사양으로 바꿀 수 있음 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <!-- CTA 예시 비주얼 -->
+                <div style="display: flex; flex-direction: column; gap: 16px; max-width: 420px; margin: 0 auto;">
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid #07C160;">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇨🇳 중국 대상</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">WeChat으로 지금 바로 상담하기</p>
+                        <div style="display: inline-block; background: #07C160; color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            WeChat으로 상담 →
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid #1877F2;">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇺🇸 영어권 대상</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">Book a free consultation</p>
+                        <div style="display: inline-block; background: #1877F2; color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            Book a Call →
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 1.25rem 1.5rem; border-left: 4px solid var(--color-primary-start);">
+                        <p style="font-size: 0.75rem; font-weight: 700; color: #9ca3af; margin-bottom: 0.4rem;">🇯🇵 일본 대상</p>
+                        <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 0.75rem;">부담 없이 문의해 주세요</p>
+                        <div style="display: inline-block; background: linear-gradient(90deg, var(--color-primary-start), var(--color-primary-end)); color: white; padding: 0.5rem 1.25rem; border-radius: 6px; font-size: 0.85rem; font-weight: 700;">
+                            문의하기 →
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="order-2-mobile">
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">특징 02</p>
+                <h2 class="mb-md">CTA도 언어별로 바꿔서<br>전환율을 극대화</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    같은 CTA를 모든 언어에 그대로 쓰고 있지는 않으신가요? 중국 대상에는 WeChat 유도, 구미 대상에는 캘린더 예약, 일본 대상에는 폼으로——각 나라의 커뮤니케이션 습관에 맞춘 CTA로 바꾸기만 해도 문의 건수가 크게 달라집니다.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">WeChat·LINE·WhatsApp 등으로의 유도를 언어별로 설정</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">버튼 텍스트·색상·배치도 언어별로 변경 가능</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">각 언어별 A/B 테스트를 자동으로 실시</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">CTA 최적화 데모 신청 →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션5: 특징③ 현지어 SEO(다국어 블로그) -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">특징 03</p>
+                <h2 class="mb-md">현지어 SEO 대책까지<br>다국어 블로그로 자동화</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    사이트를 다국어화하는 것만으로는 검색 엔진을 통한 유입이 늘지 않습니다. Leap은 현지어 키워드로 블로그 글을 자동으로 생성하고, Google·Baidu·Naver 등 각국의 주요 검색 엔진에 대한 최적화(hreflang 대응)도 자동으로 수행합니다.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">현지어 키워드로 다국어 블로그 글을 자동 생성</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">hreflang 태그를 자동 설정하여 언어별로 올바른 페이지를 표시</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: var(--color-primary-start); font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.9rem;">Google·Baidu·Naver 등 각국의 검색 엔진에 대응</span>
+                    </div>
+                </div>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/services/multilingual-blog" class="link-arrow font-bold" style="color: var(--color-primary-start);">다국어 블로그 기능 자세히 보기 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <!-- SEO 이미지 비주얼 -->
+                <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); border-radius: var(--radius-lg); padding: 2rem; border: 1px solid var(--color-border);">
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇺🇸</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/en/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">Best suppliers in Japan 2025</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇨🇳</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/zh/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">日本高品质零部件供应商</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇰🇷</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/ko/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">일본 부품 제조업체 추천</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                            <span style="font-size: 1.2rem;">🇪🇸</span>
+                            <div style="flex: 1;">
+                                <p style="font-size: 0.75rem; color: #9ca3af; margin-bottom: 2px;">example.com/es/blog/</p>
+                                <p style="font-size: 0.85rem; font-weight: 600; color: #1a1a2e; margin: 0;">Proveedor japonés de piezas</p>
+                            </div>
+                            <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; background: #d1fae5; padding: 2px 8px; border-radius: 20px;">SEO ✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션6: 공개 방식 선택 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-sm">공개 방식은 2가지 중에서 선택할 수 있습니다</h2>
+        <p class="text-center text-secondary mb-2xl" style="font-size: 0.95rem; max-width: 520px; margin-left: auto; margin-right: auto;">
+            SEO 전략이나 브랜드 방침에 맞춰 서브디렉터리와 서브도메인 중에서 선택하실 수 있습니다.
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; margin: 0 auto;" class="grid-1-mobile">
+            <!-- 서브디렉터리 -->
+            <div class="card" style="border: 2px solid var(--color-border);">
+                <div class="mb-md">
+                    <p style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem;">서브디렉터리</p>
+                    <div style="background: #f3f4f6; border-radius: 6px; padding: 0.6rem 1rem; font-family: monospace; font-size: 0.9rem; color: #374151;">
+                        example.com<strong style="color: var(--color-primary-start);">/en/</strong>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">도메인 파워를 한곳에 모을 수 있어 SEO에 유리</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">관리·운영이 간단</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">많은 기업이 글로벌 전개에 채택</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 서브도메인 -->
+            <div class="card" style="border: 2px solid var(--color-border);">
+                <div class="mb-md">
+                    <p style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary-start); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem;">서브도메인</p>
+                    <div style="background: #f3f4f6; border-radius: 6px; padding: 0.6rem 1rem; font-family: monospace; font-size: 0.9rem; color: #374151;">
+                        <strong style="color: var(--color-primary-start);">en.</strong>example.com
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">언어별로 독립된 사이트로 운영 가능</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">국가 타기팅을 명확하게 설정하기 쉬움</span>
+                    </div>
+                    <div class="flex items-start" style="gap: 0.5rem;">
+                        <span style="color: #10b981; font-weight: 700; flex-shrink: 0;">✓</span>
+                        <span class="text-secondary" style="font-size: 0.85rem;">운영 중인 사이트에 미치는 영향을 최소화하며 전개</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션7: 홈페이지 제작 가이드로 연결 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="card" style="background: linear-gradient(135deg, #fff5f5 0%, #fff0e8 100%); border: 1px solid #fecdd3; max-width: 860px; margin: 0 auto;">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+                <div>
+                    <p class="font-bold mb-sm" style="color: var(--color-primary-start); font-size: 0.85rem;">다국어 홈페이지 제작 매뉴얼</p>
+                    <h3 class="mb-sm" style="font-size: 1.4rem;">언어별 홈페이지 제작 가이드를 무료로 공개 중</h3>
+                    <p class="text-secondary" style="font-size: 0.9rem; line-height: 1.7; margin: 0;">
+                        영어·중국어·스페인어·아랍어 등 16개 언어의 홈페이지 제작 포인트와 현지 사양 노하우를 정리한 가이드를 무료로 공개하고 있습니다. 현지화에 참고해 보세요.
+                    </p>
+                </div>
+                <div style="flex-shrink: 0;">
+                    <a href="/{{ locale }}/hp-guide/" target="_blank" rel="noopener noreferrer" class="btn font-bold" style="white-space: nowrap; padding: 0.9rem 2rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; font-size: 0.95rem;">
+                        가이드 보기 &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 섹션8: 제공 내용 목록 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-2xl">다국어화·현지화의<br>풍부한 제공 내용</h2>
+        <div class="grid-3" style="gap: 30px; max-width: 900px; margin: 0 auto;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">10개 이상 언어의 사이트 생성</h3><p class="text-sm text-secondary">영어·중국어·스페인어·아랍어 등 주요 언어에 즉시 대응.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">언어별 디자인 최적화</h3><p class="text-sm text-secondary">컬러·레이아웃·폰트를 현지 경쟁사를 참고하여 자동 조정.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">언어별 CTA 설정</h3><p class="text-sm text-secondary">WeChat·LINE·폼 등 언어별로 최적의 동선을 설정.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">다국어 블로그 자동 생성</h3><p class="text-sm text-secondary">현지어 키워드로 글을 자동 작성하여 검색 유입을 지속적으로 확보.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">hreflang·기술 SEO 대응</h3><p class="text-sm text-secondary">언어별 URL 구조를 올바르게 설정하여 검색 엔진이 인식하도록 함.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">서브디렉터리·서브도메인 대응</h3><p class="text-sm text-secondary">SEO 전략에 맞춰 공개 방식을 유연하게 선택 가능.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}

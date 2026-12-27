@@ -4,7 +4,7 @@ pagination:
   data: locales
   size: 1
   alias: locale
-locales: ["ja", "en", "zh-hans"]
+locales: ["ja", "en", "zh-hans", "zh-hant", "fr", "de", "es", "ko"]
 permalink: "/{{ locale }}/templates/index.html"
 
 meta_titles:
@@ -17,8 +17,8 @@ meta_descriptions:
   zh-hans: "浏览可通过Leap AI代理立即使用的网站模板。"
 
 eleventyComputed:
-  title: "{{ meta_titles[locale] }}"
-  description: "{{ meta_descriptions[locale] }}"
+  title: "{{ meta_titles[locale] or i18n[locale].templateList.meta_title }}"
+  description: "{{ meta_descriptions[locale] or i18n[locale].templateList.meta_description }}"
 ---
 
 {% set ui = {
@@ -27,6 +27,8 @@ eleventyComputed:
     "zh-hans": { heading: "网站模板一览", tab_all: "全部", tab_hp: "HP", tab_lp: "LP", tab_ec: "电商网站", no_results: "未找到符合条件的模板。", lang_label: "语言", lang_all: "全部", tag_label: "标签", tag_all_btn: "全部标签", tag_dialog_title: "选择标签", close: "关闭" }
 } %}
 {% set t = ui[locale] if ui[locale] else ui.ja %}
+{# 仏・独・西・韓・繁体字は _data/i18n/<言語>.json #}
+{% if i18n[locale] %}{% set t = i18n[locale].templateList.ui %}{% endif %}
 
 {% set type_labels_all = {
     ja: { ec: "ECサイト", hp: "HP", lp: "LP" },
@@ -34,6 +36,7 @@ eleventyComputed:
     "zh-hans": { ec: "电商网站", hp: "HP", lp: "LP" }
 } %}
 {% set type_labels = type_labels_all[locale] if type_labels_all[locale] else type_labels_all.ja %}
+{% if i18n[locale] %}{% set type_labels = i18n[locale].templateDetail.type_labels %}{% endif %}
 {% set lang_labels = templateLanguages[locale] if templateLanguages[locale] else templateLanguages.ja %}
 
 <!-- ▼ ヒーローセクション -->
@@ -97,6 +100,8 @@ eleventyComputed:
                     {% set t_name = post.data.name_en %}
                 {% elif locale == 'zh-hans' and post.data.name_zh %}
                     {% set t_name = post.data.name_zh %}
+                {% elif post.data.name_i18n and post.data.name_i18n[locale] %}
+                    {% set t_name = post.data.name_i18n[locale] %}
                 {% endif %}
 
                 {% if t_name %}

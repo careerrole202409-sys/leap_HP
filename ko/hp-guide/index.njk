@@ -1,0 +1,239 @@
+---
+layout: base.njk
+title: "홈페이지 제작 매뉴얼 | Leap"
+description: "사이트 설계·구축부터 디자인·SEO·다국어화·보안·접속 분석까지, 성과로 이어지는 홈페이지 제작 노하우를 체계적으로 배울 수 있습니다."
+---
+
+<!-- ▼ ヒーローセクション -->
+<section class="section py-3xl" style="background: var(--color-primary-gradient); color: var(--color-white);">
+    <div class="container text-center">
+        <span class="text-white font-bold mb-sm d-block" style="opacity: 0.9; letter-spacing: 0.05em;">Leap Knowledge Base</span>
+        <h1 class="text-white mb-md">홈페이지 제작 매뉴얼</h1>
+        <p class="text-white mb-xl" style="font-size: var(--font-size-lg); max-width: 800px; margin-left: auto; margin-right: auto;">
+            사이트 설계·구축부터 디자인·UI/UX, SEO·콘텐츠 전략, 다국어화,<br>
+            보안·유지보수 운영, 접속 분석·개선까지. 홈페이지 담당자가 현장에서 쓸 수 있는 실전 노하우를 체계적으로 배울 수 있습니다.
+        </p>
+    </div>
+</section>
+
+<!-- ▼ カテゴリ一覧 -->
+<section class="section bg-white" style="position: relative; margin-top: -60px; padding-top: var(--space-lg); padding-bottom: var(--space-3xl);">
+    <div class="container">
+
+        <div class="flex justify-end mb-md" style="position: relative; z-index: 10;">
+            <a href="/{{ locale }}/hp-guide/list/" class="view-all-link">
+                전체 글 목록 보기 &rarr;
+            </a>
+        </div>
+
+        <!-- 6つのカテゴリカード -->
+        <div class="grid-3" style="gap: 20px;">
+
+            <!-- 1. サイト設計・構築 -->
+            <a href="/{{ locale }}/hp-guide/site-setup/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0H3" /></svg>
+                </div>
+                <h2 class="manual-title">사이트 설계·구축</h2>
+                <p class="manual-desc">플랫폼 선정·정보 설계·페이지 구성까지, 성과로 이어지는 홈페이지를 만들기 위한 완벽 가이드.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+            <!-- 2. デザイン・UI/UX -->
+            <a href="/{{ locale }}/hp-guide/design-ux/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42" /></svg>
+                </div>
+                <h2 class="manual-title">디자인·UI/UX</h2>
+                <p class="manual-desc">브랜드 이미지를 높이고 방문자에게 선택받는 디자인과 UI/UX를 구현하기 위한 노하우.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+            <!-- 3. SEO・コンテンツ戦略 -->
+            <a href="/{{ locale }}/hp-guide/seo-content/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" /></svg>
+                </div>
+                <h2 class="manual-title">SEO·콘텐츠 전략</h2>
+                <p class="manual-desc">검색에서 발견되는 홈페이지를 만들기 위한 SEO 설계·키워드 전략·콘텐츠 제작 실전 가이드.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+            <!-- 4. 多言語化 -->
+            <a href="/{{ locale }}/hp-guide/multilingual/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" /></svg>
+                </div>
+                <h2 class="manual-title">다국어화</h2>
+                <p class="manual-desc">영어·중국어·한국어 등 각 언어별 홈페이지 제작에 필요한 유의점·SEO·문화 대응 포인트.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+            <!-- 5. セキュリティ・保守運用 -->
+            <a href="/{{ locale }}/hp-guide/security-maintenance/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" /></svg>
+                </div>
+                <h2 class="manual-title">보안·유지보수</h2>
+                <p class="manual-desc">홈페이지의 안전성을 확보하고 지속적으로 안정 운영하기 위한 보안 대책과 유지보수 가이드.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+            <!-- 6. アクセス解析・改善 -->
+            <a href="/{{ locale }}/hp-guide/analytics/" class="manual-card">
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:32px; height:32px; color: var(--color-primary-start);"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                </div>
+                <h2 class="manual-title">접속 분석·개선</h2>
+                <p class="manual-desc">접속 데이터를 활용해 홈페이지의 성과를 측정·개선하기 위한 분석 및 개선 기법.</p>
+                <span class="manual-link">목록 보기 &rarr;</span>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ▼ 新着記事セクション -->
+<section class="section py-xl bg-beige">
+    <div class="container">
+        <h2 class="text-xl font-bold mb-lg" style="border-left: 5px solid var(--color-primary-start); padding-left: 15px;">새 글</h2>
+
+        <div class="grid-3" id="posts-container">
+            {% set displayed_count = 0 %}
+
+            {% for post in collections.all | reverse %}
+                {% if ('/hp-guide/' in post.url)
+                    and (post.data.locale == locale)
+                    and (post.url != '/' + locale + '/hp-guide/')
+                    and (post.url != '/' + locale + '/hp-guide/site-setup/')
+                    and (post.url != '/' + locale + '/hp-guide/design-ux/')
+                    and (post.url != '/' + locale + '/hp-guide/seo-content/')
+                    and (post.url != '/' + locale + '/hp-guide/multilingual/')
+                    and (post.url != '/' + locale + '/hp-guide/security-maintenance/')
+                    and (post.url != '/' + locale + '/hp-guide/analytics/')
+                    and ('list' not in post.url)
+                    and (displayed_count < 6) %}
+
+                    <article class="card p-0 blog-item"
+                             style="padding: 0; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--color-border); box-shadow: none; background: white; border-radius: 8px; transition: transform 0.2s;">
+
+                        {% if post.data.target_lang %}
+                        <a href="{{ post.url }}" style="display: flex; aspect-ratio: 16/9; background: #f0f2f5; align-items: center; justify-content: center; overflow: hidden; text-decoration: none;">
+                            <img src="{{ post.data.thumbnail | default('https://placehold.co/600x400/f1f5f9/94a3b8?text=No+Image') }}"
+                                 alt="{{ post.data.title }}"
+                                 style="max-width: 65%; max-height: 65%; object-fit: contain; border-radius: 3px; box-shadow: 0 2px 12px rgba(0,0,0,0.18); transition: transform 0.3s;">
+                        </a>
+                        {% else %}
+                        <a href="{{ post.url }}" style="display: block; aspect-ratio: 16/9; overflow: hidden;">
+                            <img src="{{ post.data.thumbnail | default('https://placehold.co/600x400/f1f5f9/94a3b8?text=No+Image') }}"
+                                 alt="{{ post.data.title }}"
+                                 style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+                        </a>
+                        {% endif %}
+
+                        <div class="px-lg py-lg flex-col" style="flex: 1; display: flex;">
+                            {% if post.data.target_lang %}
+                            <div class="mb-sm">
+                                <span class="text-primary font-bold" style="font-size: 12px; background: rgba(193, 0, 51, 0.1); padding: 4px 8px; border-radius: 4px;">
+                                    {{ post.data.target_lang }}
+                                </span>
+                            </div>
+                            {% endif %}
+
+                            <h3 style="font-size: 1.1rem; margin-bottom: var(--space-sm); line-height: 1.4; font-weight: bold;">
+                                <a href="{{ post.url }}" style="color: inherit; text-decoration: none;">
+                                    {{ post.data.title }}
+                                </a>
+                            </h3>
+
+                            <p class="text-secondary mb-lg" style="flex: 1; font-size: 0.9rem; line-height: 1.6; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;">
+                                {{ post.data.description }}
+                            </p>
+
+                            <div class="pt-sm" style="border-top: 1px solid #eee;">
+                                <a href="{{ post.url }}" class="text-primary font-bold" style="font-size: 0.9rem; text-decoration: none;">
+                                    자세히 보기 &rarr;
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    {% set displayed_count = displayed_count + 1 %}
+                {% endif %}
+            {% endfor %}
+
+            {% if displayed_count == 0 %}
+                <div class="text-center w-full py-3xl" style="grid-column: 1/-1;">
+                    <p class="text-secondary">현재 게시된 글이 없습니다.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+{% include "cta1.njk" %}
+
+<style>
+    .view-all-link {
+        color: var(--color-primary-start);
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: transform 0.2s, opacity 0.2s;
+        display: inline-block;
+    }
+    .view-all-link:hover {
+        transform: translateX(5px);
+        opacity: 0.8;
+        text-decoration: underline;
+    }
+    .manual-card {
+        display: block;
+        background: white;
+        padding: 30px 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.3s, box-shadow 0.3s;
+        border: 1px solid rgba(0,0,0,0.05);
+        text-align: center;
+        height: 100%;
+    }
+    .manual-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        border-color: var(--color-primary-start);
+    }
+    .icon-box {
+        background: #fff5f7;
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+    }
+    .manual-title {
+        font-size: 1.25rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: var(--color-text-primary);
+    }
+    .manual-desc {
+        font-size: 0.9rem;
+        color: var(--color-text-secondary);
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+    .manual-link {
+        font-size: 0.9rem;
+        font-weight: bold;
+        color: var(--color-primary-start);
+    }
+    .blog-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+    }
+    .blog-item:hover h3 a { color: var(--color-primary-start) !important; }
+</style>

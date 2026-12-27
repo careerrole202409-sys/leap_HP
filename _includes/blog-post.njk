@@ -3,7 +3,7 @@ layout: base.njk
 ---
 
 {% set t_home = 'ホーム' %}
-{% set t_blog = 'ブログ' %}
+{% set t_blog = '海外ビジネスマニュアル' %}
 {% set t_contents = '目次' %}
 {% set t_share = 'この記事をシェアする' %}
 {% set t_read_time = '読了時間: 約' %}
@@ -15,7 +15,7 @@ layout: base.njk
 
 {% if locale == 'en' %}
     {% set t_home = 'Home' %}
-    {% set t_blog = 'Blog' %}
+    {% set t_blog = 'Global Business Manual' %}
     {% set t_contents = 'Table of Contents' %}
     {% set t_share = 'Share this post' %}
     {% set t_read_time = 'Read time: approx.' %}
@@ -27,7 +27,7 @@ layout: base.njk
     {% set date_format = "MMM dd, yyyy" %}
 {% elif locale == 'zh-hans' %}
     {% set t_home = '首页' %}
-    {% set t_blog = '博客' %}
+    {% set t_blog = '海外商务手册' %}
     {% set t_contents = '目录' %}
     {% set t_share = '分享此文章' %}
     {% set t_read_time = '阅读时间：约' %}
@@ -37,6 +37,19 @@ layout: base.njk
     {% set t_default_bio = '海外业务专家团队' %}
     {% set t_related = '相关文章' %}
     {% set date_format = "yyyy年MM月dd日" %}
+{% elif i18n[locale] and i18n[locale].manualPost %}
+    {% set mp = i18n[locale].manualPost %}
+    {% set t_home = mp.home %}
+    {% set t_blog = mp.blog %}
+    {% set t_contents = mp.contents %}
+    {% set t_share = mp.share %}
+    {% set t_read_time = mp.read_time %}
+    {% set t_minutes = mp.minutes %}
+    {% set t_toast = mp.toast %}
+    {% set t_default_author = mp.default_author %}
+    {% set t_default_bio = mp.blog_bio %}
+    {% set t_related = mp.related %}
+    {% set date_format = i18n[locale].dateFormat %}
 {% else %}
     {% set t_related = '関連記事' %}
 {% endif %}
@@ -178,7 +191,7 @@ layout: base.njk
         line-height: 1.9;
         color: #334155;
     }
-    {% if locale == 'en' %}
+    {% if locale in ['en','fr','de','es'] %}
     .blog-content {
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         line-height: 1.7;

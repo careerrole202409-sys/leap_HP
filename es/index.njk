@@ -1,0 +1,960 @@
+---
+layout: base.njk
+title: "Leap | La herramienta de comercio electrónico transfronterizo que deja en manos de la IA hasta la captación de clientes"
+description: "Leap es una herramienta de comercio electrónico transfronterizo que deja en manos de la IA todo, desde el lanzamiento de su tienda online hasta la captación de clientes. Basta con hablar por chat: es muy sencilla de usar y también admite tiendas online exclusivas para B2B."
+---
+
+<style>
+/* ===== Hero ===== */
+.hero-new {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 40%, #fff0e8 100%);
+    padding: 1.5rem 1rem;
+}
+.hero-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    gap: 1.5rem;
+    align-items: center;
+}
+@media (max-width: 768px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-left  { order: 1; }
+    .hero-btns  { order: 2; }
+    .hero-stack { order: 3; padding-top: 4rem; max-width: 360px; margin: 0 auto; }
+    .stack-img  { width: 75%; }
+    .btn-hero-primary,
+    .btn-hero-secondary {
+        font-size: 1rem;
+        padding: 0.85rem 2rem;
+    }
+    .hero-new h1 { font-size: 1.9rem; }
+}
+.hero-left { text-align: left; }
+.hero-left .hero-sub {
+    font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+    color: #555;
+    line-height: 1.8;
+    max-width: none;
+    margin: 0; /* 見出しと左端を揃える */
+}
+.hero-btns {
+    text-align: center;
+    margin-top: 1.5rem;
+    grid-column: 1 / -1;
+}
+
+/* ===== Stacked cards ===== */
+.hero-stack {
+    position: relative;
+    padding-top: 7rem;
+}
+.stack-img {
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.07);
+    display: block;
+    width: 88%;
+}
+.stack-front {
+    position: relative;
+    z-index: 3;
+    margin-left: 0;
+    transform: rotate(-1deg);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.15);
+}
+.stack-mid {
+    position: absolute;
+    top: 3.5rem;
+    left: 6%;
+    z-index: 2;
+    transform: rotate(1deg);
+    opacity: 0.85;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.stack-back {
+    position: absolute;
+    top: 0;
+    left: 12%;
+    z-index: 1;
+    transform: rotate(3deg);
+    opacity: 0.7;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+.hero-new h1 {
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 800;
+    color: #1a1a2e;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+.hero-new .hero-sub {
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    color: #555;
+    max-width: 540px;
+    margin: 0 auto 2rem;
+    line-height: 1.8;
+}
+.btn-hero-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #C10033, #8B0024);
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 1.15rem 3.5rem;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    margin: 0.4rem;
+}
+.btn-hero-primary:hover { opacity: 0.85; }
+.btn-hero-secondary {
+    display: inline-block;
+    background: #fff;
+    color: #1a1a2e;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 1.15rem 3.5rem;
+    border-radius: 100px;
+    text-decoration: none;
+    border: 2px solid #e5e7eb;
+    transition: border-color 0.2s;
+    margin: 0.4rem;
+}
+.btn-hero-secondary:hover { border-color: #C10033; }
+
+/* ===== Section common ===== */
+.section-new {
+    padding: 4rem 1.5rem;
+}
+.section-new .container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.section-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #C10033;
+    margin-bottom: 0.6rem;
+    display: block;
+}
+.section-new h2 {
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    font-weight: 800;
+    color: #1a1a2e;
+    line-height: 1.25;
+    margin-bottom: 0.85rem;
+    letter-spacing: -0.02em;
+}
+.section-new .section-desc {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+/* ===== bg variants ===== */
+.bg-soft { background: #fafafa; }
+.bg-gray { background: #f1f3f6; }
+.bg-pink { background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 60%, #fff0e8 100%); }
+
+/* ===== 3 Pillars ===== */
+.pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+@media (max-width: 768px) { .pillars { grid-template-columns: 1fr; } }
+.pillar-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+.pillar-card:hover {
+    box-shadow: 0 8px 24px rgba(193,0,51,0.1);
+    border-color: #C10033;
+}
+/* リンクではないカードは、クリックできるように見せない */
+div.pillar-card:hover { box-shadow: none; border-color: #e5e7eb; }
+.pillar-icon {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #C10033, #8B0024);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+}
+.pillar-card h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 0.4rem;
+}
+.pillar-card p {
+    font-size: 0.875rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0.6rem;
+}
+.pillar-link {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #C10033;
+}
+
+/* ===== Feature sections ===== */
+.feature-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+.feature-row.reverse { direction: rtl; }
+.feature-row.reverse > * { direction: ltr; }
+@media (max-width: 768px) {
+    .feature-row, .feature-row.reverse { grid-template-columns: 1fr; direction: ltr; gap: 1.5rem; }
+}
+.feature-img {
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.07);
+}
+
+/* ===== Accordion ===== */
+.accordion { margin-top: 1.25rem; }
+.accordion-item {
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 0;
+}
+.accordion-item:last-child { border-bottom: 1px solid #e5e7eb; }
+.accordion-trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    list-style: none;
+    user-select: none;
+}
+.accordion-trigger::-webkit-details-marker { display: none; }
+details[open] .accordion-trigger .acc-icon { transform: rotate(45deg); }
+.acc-icon {
+    font-size: 1.3rem;
+    color: #9ca3af;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.accordion-body {
+    padding-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.7;
+}
+
+/* ===== テンプレート ===== */
+.top-tpl-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+@media (max-width: 900px) { .top-tpl-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) {
+    .top-tpl-grid { gap: 0.75rem; }
+    .top-tpl-body { flex-direction: column; align-items: flex-start; gap: 0.35rem; padding: 0.6rem 0.75rem 0.75rem; }
+    .top-tpl-name { font-size: 0.85rem; }
+}
+.top-tpl-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.top-tpl-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(0,0,0,0.1); }
+.top-tpl-img { aspect-ratio: 16 / 10; overflow: hidden; background: #f4f5f8; }
+.top-tpl-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.top-tpl-body { padding: 0.85rem 1.1rem 1rem; display: flex; align-items: center; gap: 0.6rem; }
+.top-tpl-type {
+    flex-shrink: 0;
+    background: #fef2f2;
+    color: #C10033;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 20px;
+    border: 1px solid #fecdd3;
+}
+.top-tpl-name { font-size: 0.95rem; font-weight: 700; color: #1a1a2e; }
+.top-tpl-card:hover .top-tpl-name { color: #C10033; }
+.top-more { text-align: center; margin-top: 2rem; }
+.top-more a {
+    display: inline-block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #C10033;
+    border: 1.5px solid #C10033;
+    border-radius: 100px;
+    padding: 0.6rem 1.5rem;
+    text-decoration: none;
+    background: #fff;
+    transition: background 0.15s, color 0.15s;
+}
+.top-more a:hover { background: #C10033; color: #fff; }
+
+/* ===== 導入事例 ===== */
+.top-case-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+@media (max-width: 900px) { .top-case-grid { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; } }
+.top-case-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.top-case-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(0,0,0,0.08); }
+.top-case-logo {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-bottom: 3px solid #C10033;
+}
+.top-case-logo img { max-width: 70%; max-height: 80px; object-fit: contain; }
+.top-case-body { padding: 1.1rem 1.25rem 1.3rem; }
+.top-case-company { font-size: 0.85rem; color: #64748b; margin-bottom: 0.35rem; }
+.top-case-title { font-size: 1rem; font-weight: 700; line-height: 1.55; color: #1a1a2e; margin: 0; }
+.top-case-card:hover .top-case-title { color: #C10033; }
+
+/* ===== よくある質問 ===== */
+.top-faq { max-width: 820px; margin: 2rem auto 0; display: flex; flex-direction: column; gap: 0.75rem; }
+.top-faq details {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.1rem 1.4rem;
+}
+.top-faq summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+.top-faq summary::-webkit-details-marker { display: none; }
+.top-faq summary::before { content: "Q"; flex-shrink: 0; font-weight: 800; color: #C10033; font-size: 1.1rem; }
+.top-faq summary .acc-icon { margin-left: auto; }
+.top-faq details[open] summary .acc-icon { transform: rotate(45deg); }
+.top-faq-answer { padding: 0.85rem 0 0 1.85rem; font-size: 0.95rem; color: #475569; line-height: 1.8; }
+.top-faq-answer dl { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 1rem; margin: 0.6rem 0 0; }
+.top-faq-answer dt { font-weight: 700; color: #1a1a2e; white-space: nowrap; }
+.top-faq-answer dd { margin: 0; }
+@media (max-width: 560px) {
+    .top-faq-answer { padding-left: 0; }
+    .top-faq-answer dl { grid-template-columns: 1fr; gap: 0 0; }
+    .top-faq-answer dd { margin-bottom: 0.5rem; }
+}
+
+/* ===== お悩み（課題提起） ===== */
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+@media (max-width: 900px) { .pain-grid { grid-template-columns: repeat(2, 1fr); } }
+.pain-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+}
+.pain-icon {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 0.85rem;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pain-card p {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    line-height: 1.6;
+    margin: 0;
+}
+@media (max-width: 600px) {
+    .pain-card { padding: 1.25rem 0.75rem; }
+    .pain-card p { font-size: 0.85rem; }
+    .pain-card p br { display: none; }
+}
+/* ===== 機能の全体像（制作 → 集客 → 管理 → BtoBで拡大する成長曲線） ===== */
+.section-growth { padding: 2.75rem 1.5rem 3rem; }
+.section-growth h2 { margin-bottom: 0; }
+/* Leapの枠：図全体を包み、左上の線にロゴを載せる */
+.growth-frame {
+    position: relative;
+    margin-top: 1.75rem;
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+    background: #fff;
+    border: 1.5px solid #e9a8b8;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(193, 0, 51, 0.08);
+}
+.growth-badge {
+    position: absolute;
+    top: 0;
+    left: 24px;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 14px 5px 8px;
+    background: #fff;
+    border: 1.5px solid #e9a8b8;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #C10033;
+    letter-spacing: 0.02em;
+    line-height: 1;
+}
+.growth-badge img { width: 22px; height: 22px; object-fit: contain; }
+.growth {
+    position: relative;
+    aspect-ratio: 1000 / 380;
+    max-height: 380px;
+    min-height: 340px;
+    background-image:
+        linear-gradient(#eceff4 1px, transparent 1px),
+        linear-gradient(90deg, #eceff4 1px, transparent 1px);
+    background-size: 100% 25%, 12.5% 100%;
+    border-left: 2px solid #475569;
+    border-bottom: 2px solid #475569;
+}
+/* 軸の矢印 */
+.growth::before,
+.growth::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    border: 6px solid transparent;
+}
+.growth::before { left: -7px; top: -10px; border-bottom: 9px solid #475569; border-top: 0; }
+.growth::after  { right: -10px; bottom: -7px; border-left: 9px solid #475569; border-right: 0; }
+.growth-axis {
+    position: absolute;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #334155;
+    white-space: nowrap;
+}
+.growth-axis.is-y { left: 12px; top: -6px; }
+.growth-axis.is-x { right: 6px; bottom: 6px; }
+.growth-line { position: absolute; inset: 0; width: 100%; height: 100%; }
+.growth-node { position: absolute; width: 0; height: 0; }
+.growth-node.is-create { left: 10%; top: 86%; --len: 96px; }
+.growth-node.is-grow   { left: 36%; top: 76%; --len: 56px; }
+.growth-node.is-manage { left: 62%; top: 58%; --len: 20px; }
+.growth-node.is-btob   { left: 88%; top: 36%; --len: 30px; }
+.growth-dot {
+    position: absolute;
+    left: -7px;
+    top: -7px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #C10033;
+    box-shadow: 0 0 0 4px #fff, 0 2px 8px rgba(193, 0, 51, 0.35);
+    z-index: 2;
+}
+/* 点から引き出す線 */
+.growth-node::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    height: var(--len);
+    border-left: 2px dashed #b6bfcc;
+    transform: translateX(-1px);
+}
+.growth-node.is-up::before   { bottom: 0; }
+.growth-node.is-down::before { top: 0; }
+.growth-callout {
+    position: absolute;
+    left: -14px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.6rem 0.75rem 0.7rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    white-space: nowrap;
+}
+.growth-node.is-up .growth-callout   { bottom: var(--len); }
+.growth-node.is-down .growth-callout { top: var(--len); }
+/* 右端は左向きに開く */
+.growth-node.is-left .growth-callout { left: auto; right: -14px; }
+.growth-callout.is-inline { display: flex; align-items: center; gap: 6px; }
+.growth-callout.is-inline .growth-callout-title { margin-bottom: 0; }
+.growth-callout-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #C10033;
+    margin: 0 0 0.45rem 2px;
+}
+.growth-chips { display: flex; flex-direction: column; align-items: stretch; gap: 5px; }
+/* 機能ページへのリンク（押せるチップ） */
+.growth-chip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 3px 10px 3px 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #f8fafc;
+    border: 1px solid #dfe4eb;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+a.growth-chip::after { content: "\203A"; font-size: 1.05rem; line-height: 1; color: #94a3b8; transition: color 0.15s; }
+a.growth-chip:hover { color: #C10033; border-color: #C10033; background: #fff; }
+a.growth-chip:hover::after { color: #C10033; }
+/* ページがない項目はチップにしない */
+span.growth-chip { background: none; border-color: transparent; color: #64748b; font-weight: 500; padding-left: 2px; }
+/* タブレット・スマホ：曲線と軸を外し、縦の流れに */
+@media (max-width: 1023px) {
+    .growth-frame { padding: 1.8rem 1.1rem 1.1rem; }
+    .growth {
+        aspect-ratio: auto;
+        max-height: none;
+        background: none;
+        border-bottom: 0;
+        border-left: 2px solid #C10033;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        padding-left: 20px;
+        margin-left: 7px;
+    }
+    .growth::before, .growth::after, .growth-axis, .growth-line { display: none; }
+    .growth-node { position: relative; left: auto !important; top: auto !important; width: auto; height: auto; }
+    .growth-node::before { display: none; }
+    .growth-dot { left: -28px; top: 15px; }
+    .growth-callout,
+    .growth-node.is-left .growth-callout { position: static; white-space: normal; }
+    .growth-chips { display: flex; flex-direction: row; flex-wrap: wrap; }
+}
+</style>
+
+<!-- ==============================
+     1. HERO
+============================== -->
+<section class="hero-new">
+    <div class="hero-grid">
+        <!-- 左：テキスト -->
+        <div class="hero-left">
+            <span class="section-label">Comercio electrónico transfronterizo con la captación de clientes en manos de la IA</span>
+            <h1>Cree y promocione su tienda online internacional,<br>solo con un chat.</h1>
+            <p class="hero-sub">
+                La IA se encarga de crear el sitio, la localización, el SEO/AIO y el newsletter.<br>Muy sencilla de usar y compatible con tiendas online exclusivas para B2B.
+            </p>
+        </div>
+
+        <!-- 右：スタックカード（お客様サイト事例） -->
+        <div class="hero-stack">
+            <img class="stack-img stack-back"  src="https://app.leap.site/images/website_images/005.png" alt="Ejemplo de sitio de cliente 3">
+            <img class="stack-img stack-mid"   src="https://app.leap.site/images/website_images/002.png" alt="Ejemplo de sitio de cliente 2">
+            <img class="stack-img stack-front" src="https://app.leap.site/images/website_images/001.png" alt="Ejemplo de sitio de cliente 1">
+        </div>
+
+        <!-- ボタン：2カラム下、中央揃え -->
+        <div class="hero-btns">
+            <a href="{{ appLinks.signup }}" class="btn-hero-primary" target="_blank" rel="noopener">Empezar gratis</a>
+            <a href="/{{ locale }}/templates" class="btn-hero-secondary">Ver las plantillas</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     2. 信頼ロゴ帯
+============================== -->
+{% include "client-logos.njk" %}
+
+<!-- ==============================
+     2.5 お悩み（課題提起）
+============================== -->
+<section class="section-new bg-gray">
+    <div class="container">
+        <span class="section-label text-center">Retos del comercio electrónico transfronterizo</span>
+        <h2 class="text-center">¿Se enfrenta a estos problemas con el comercio electrónico transfronterizo?</h2>
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+                <p>Quiere empezar a vender en el extranjero, pero no sabe por dónde empezar</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+                <p>No hay nadie en su empresa a quien encomendar las tareas internacionales</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg></div>
+                <p>Ha creado su sitio, pero no sabe cómo atraer clientes del extranjero</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+                <p>Externalizar la creación, la traducción y la captación de clientes sale muy caro</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     3. Leapの特徴（選ばれる3つの理由）
+============================== -->
+<section class="section-new">
+    <div class="container">
+        <span class="section-label text-center">Características de Leap</span>
+        <h2 class="text-center">3 razones por las que las empresas eligen Leap</h2>
+        <div class="pillars">
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                </div>
+                <h3>La IA se encarga<br>hasta de la captación de clientes</h3>
+                <p>Crear el sitio es solo el principio. Tras la publicación, la IA también se ocupa de la captación de clientes, con blogs multilingües optimizados para SEO/AIO, newsletters y localización.</p>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <h3>Tan sencilla<br>que cualquiera puede usarla</h3>
+                <p>Basta con hablar por chat. Sin conocimientos técnicos, podrá hacerlo todo, desde la creación hasta la captación de clientes y la gestión, con una sola herramienta.</p>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="9" y1="22" x2="9" y2="18"/><line x1="15" y1="22" x2="15" y2="18"/><line x1="8" y1="6" x2="8.01" y2="6"/><line x1="12" y1="6" x2="12.01" y2="6"/><line x1="16" y1="6" x2="16.01" y2="6"/><line x1="8" y1="10" x2="8.01" y2="10"/><line x1="12" y1="10" x2="12.01" y2="10"/><line x1="16" y1="10" x2="16.01" y2="10"/><line x1="8" y1="14" x2="8.01" y2="14"/><line x1="12" y1="14" x2="12.01" y2="14"/><line x1="16" y1="14" x2="16.01" y2="14"/></svg>
+                </div>
+                <h3>Compatible también con<br>tiendas online exclusivas para B2B</h3>
+                <p>Precios por empresa, descuentos por volumen, solicitudes de presupuesto, pago con factura y todo lo necesario para operar con compradores del extranjero.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     3.5 機能（全体像の図）
+============================== -->
+<section class="section-new section-growth bg-pink">
+    <div class="container">
+        <span class="section-label text-center">Funciones de Leap</span>
+        <h2 class="text-center">Desde la creación de su tienda online internacional hasta la captación de clientes y la gestión</h2>
+        <div class="growth-frame">
+            <div class="growth-badge"><img src="/assets/favicon.png" alt="">Leap</div>
+            <div class="growth">
+                <span class="growth-axis is-y">Ventas en el extranjero</span>
+                <span class="growth-axis is-x">Tiempo</span>
+                <svg class="growth-line" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M30 356 Q65 347 100 344 C180 338 290 322 360 304 S540 254 620 232 S800 172 880 144 L950 116" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                </svg>
+                <div class="growth-node is-create is-up">
+                    <span class="growth-dot"></span>
+                    <div class="growth-callout">
+                        <div class="growth-callout-title">Creación</div>
+                        <div class="growth-chips">
+                            <a class="growth-chip" href="/{{ locale }}/services/multilingual-website/">Creación de sitios web globales</a>
+                            <a class="growth-chip" href="/{{ locale }}/services/multilingual-ec/">Creación de tiendas online para ventas internacionales</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-node is-grow is-up">
+                    <span class="growth-dot"></span>
+                    <div class="growth-callout">
+                        <div class="growth-callout-title">Captación de clientes</div>
+                        <div class="growth-chips">
+                            <a class="growth-chip" href="/{{ locale }}/services/localization/">Localización</a>
+                            <a class="growth-chip" href="/{{ locale }}/services/multilingual-blog/">Blog multilingüe</a>
+                            <a class="growth-chip" href="/{{ locale }}/services/multilingual-newsletter/">Newsletter y CRM</a>
+                            <a class="growth-chip" href="/{{ locale }}/services/access-analytics/">Analítica web por país</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-node is-manage is-down">
+                    <span class="growth-dot"></span>
+                    <div class="growth-callout">
+                        <div class="growth-callout-title">Gestión</div>
+                        <div class="growth-chips">
+                            <a class="growth-chip" href="/{{ locale }}/services/ai-localize/">Edición del diseño</a>
+                            <a class="growth-chip" href="/{{ locale }}/services/product-order-management/">Gestión de productos y pedidos</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-node is-btob is-up is-left">
+                    <span class="growth-dot"></span>
+                    <div class="growth-callout is-inline">
+                        <div class="growth-callout-title">Tienda online exclusiva B2B</div>
+                        <a class="growth-chip" href="/{{ locale }}/services/btob-ec/">Carrito exclusivo B2B</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     主な機能：制作
+============================== -->
+<section class="section-new" id="feature-create">
+    <div class="container">
+        <div class="feature-row">
+            <div>
+                <span class="section-label">Creación</span>
+                <h2>Hable con la IA y<br>su sitio y su tienda online estarán listos</h2>
+                <p class="section-desc">Solo tiene que indicar su sector y los productos que quiere vender, y la IA crea a la vez su sitio web y su tienda online internacional.</p>
+                <div class="accordion">
+                    <details>
+                        <summary class="accordion-trigger">Creación de sitios web globales<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Basta con indicar por chat su sector y su objetivo para que la IA cree un sitio web global multilingüe. No necesita programar ni usar herramientas de diseño.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Creación de tiendas online para ventas internacionales<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Desde el registro de productos hasta la configuración de los pagos, crear su tienda online internacional es tan fácil como hablar por chat. Admite varios idiomas y monedas.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Empiece rápido eligiendo una plantilla<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Elija una plantilla de diseño adecuada a su sector y a su objetivo y empiece a crear su sitio de inmediato.</p>
+                    </details>
+                </div>
+            </div>
+            <img class="feature-img" loading="lazy" src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="Pantalla de creación del sitio">
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     主な機能：集客
+============================== -->
+<section class="section-new" id="feature-acquire">
+    <div class="container">
+        <div class="feature-row reverse">
+            <div>
+                <span class="section-label">Captación de clientes</span>
+                <h2>Después de publicar,<br>la IA también capta clientes</h2>
+                <p class="section-desc">Desde la localización hasta el blog y el newsletter, la IA lleva a cabo las acciones para atraer clientes del extranjero.</p>
+                <div class="accordion">
+                    <details>
+                        <summary class="accordion-trigger">Localización, no solo traducción<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Con solo elegir el idioma y el país de destino, la IA propone mejoras de localización basadas en el análisis de la competencia local y las aplica automáticamente.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Blog multilingüe optimizado para SEO/AIO<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Crea automáticamente artículos pensados para posicionarse con palabras clave en el idioma local y, tras la publicación, sigue mejorándolos a partir de los datos de tráfico.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Newsletter multilingüe y CRM<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Gestione toda la información de sus clientes en un solo lugar, con importación de CSV. Enviar newsletters multilingües es tan sencillo como dar la orden por chat.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Analítica web por país<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Visualice el tráfico de su sitio y de su blog por país. También sirve para estudios de mercado y pruebas de marketing.</p>
+                    </details>
+                </div>
+            </div>
+            <img class="feature-img" loading="lazy" src="https://res.cloudinary.com/duh6rnjba/image/upload/v1780396709/424a013d-81c9-412d-86ea-5dd63bb63738.png" alt="Pantalla de analítica web">
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     主な機能：管理
+============================== -->
+<section class="section-new" id="feature-manage">
+    <div class="container">
+        <div class="feature-row">
+            <div>
+                <span class="section-label">Gestión</span>
+                <h2>También la gestión tras la publicación,<br>solo con indicarla por chat</h2>
+                <p class="section-desc">Desde los cambios de diseño hasta la gestión de productos y pedidos, el día a día resulta sencillo.</p>
+                <div class="accordion">
+                    <details>
+                        <summary class="accordion-trigger">Edición del diseño por chat con IA<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Haga clic en el elemento que quiera cambiar e indíquelo por chat para editar libremente el diseño de su sitio ya publicado.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Gestión de productos<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Añadir y editar productos y controlar el inventario es muy fácil con solo el chat y los formularios. Admite precios por país y varias monedas.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Gestión de pedidos<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Consulte el estado de los pedidos y gestione los envíos y las cancelaciones con la ayuda del chat.</p>
+                    </details>
+                </div>
+            </div>
+            <img class="feature-img" loading="lazy" src="/assets/images/top-product-management.jpg" alt="Pantalla de gestión de productos">
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     主な機能：BtoB専用EC
+============================== -->
+<section class="section-new" id="feature-btob">
+    <div class="container">
+        <div class="feature-row reverse">
+            <div>
+                <span class="section-label">Tienda online exclusiva B2B</span>
+                <h2>Con el carrito exclusivo B2B,<br>también pedidos al por mayor y presupuestos</h2>
+                <p class="section-desc">Para sus socios comerciales del extranjero, incluye todo lo necesario para la venta al por mayor, como precios por empresa y solicitudes de presupuesto.</p>
+                <div class="accordion">
+                    <details>
+                        <summary class="accordion-trigger">Precios por cliente<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Además de fijar un precio distinto para cada empresa, puede configurar automáticamente descuentos según la cantidad.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">De la solicitud de presupuesto al pedido<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">También puede recibir primero las solicitudes como petición de presupuesto. Los datos de los pedidos se pueden exportar en CSV.</p>
+                    </details>
+                    <details>
+                        <summary class="accordion-trigger">Transferencia bancaria y pago con factura<span class="acc-icon">+</span></summary>
+                        <p class="accordion-body">Admite el pago por transferencia bancaria y con factura, habituales en las operaciones B2B.</p>
+                    </details>
+                </div>
+            </div>
+            <img class="feature-img" loading="lazy" src="/assets/images/top-btob-price.jpg" alt="Pantalla de gestión de precios B2B">
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     テンプレート
+============================== -->
+{% set top_tpl_slugs = ["ec_template_1", "ec_template_2", "ec_template_3", "ec_template_4", "hp_template_1", "lp_template_1"] %}
+{% set top_tpl_types = { ec: "Tienda online", hp: "HP", lp: "LP" } %}
+<section class="section-new bg-gray">
+    <div class="container">
+        <span class="section-label text-center">Plantillas</span>
+        <h2 class="text-center">Empiece enseguida con una plantilla</h2>
+        <div class="top-tpl-grid">
+            {% for slug in top_tpl_slugs %}
+            {% for post in collections.templates %}{% if post.fileSlug == slug %}
+            <a href="/{{ locale }}/templates/{{ post.fileSlug }}/" class="top-tpl-card">
+                <div class="top-tpl-img"><img src="{{ post.data.image }}" alt="{{ post.data.name_i18n[locale] }}" loading="lazy" decoding="async"></div>
+                <div class="top-tpl-body">
+                    <span class="top-tpl-type">{{ top_tpl_types[post.data.type] }}</span>
+                    <span class="top-tpl-name">{{ post.data.name_i18n[locale] }}</span>
+                </div>
+            </a>
+            {% endif %}{% endfor %}
+            {% endfor %}
+        </div>
+        <div class="top-more"><a href="/{{ locale }}/templates/">Ver todas las plantillas &rarr;</a></div>
+    </div>
+</section>
+
+<!-- ==============================
+     導入事例
+============================== -->
+{% set top_case_slugs = ["jircas", "okura-industrial", "vertebra"] %}
+<section class="section-new">
+    <div class="container">
+        <span class="section-label text-center">Casos de éxito</span>
+        <h2 class="text-center">Casos de éxito de Leap</h2>
+        <div class="top-case-grid">
+            {% for slug in top_case_slugs %}
+            {% for post in collections.cases %}{% if post.fileSlug == slug %}
+            <a href="/{{ locale }}/case-studies/{{ post.fileSlug }}/" class="top-case-card">
+                <div class="top-case-logo"><img src="{{ post.data.logo | replace('/upload/', '/upload/f_auto,q_auto,w_300/') }}" alt="{{ post.data.company_name_i18n[locale] }}" loading="lazy" decoding="async"></div>
+                <div class="top-case-body">
+                    <div class="top-case-company">{{ post.data.company_name_i18n[locale] }}</div>
+                    <h3 class="top-case-title">{{ post.data.case_title_i18n[locale] }}</h3>
+                </div>
+            </a>
+            {% endif %}{% endfor %}
+            {% endfor %}
+        </div>
+        <div class="top-more"><a href="/{{ locale }}/case-studies/">Ver todos los casos de éxito &rarr;</a></div>
+    </div>
+</section>
+
+<!-- ==============================
+     よくある質問（越境EC）
+============================== -->
+<section class="section-new bg-gray">
+    <div class="container">
+        <span class="section-label text-center">Preguntas frecuentes</span>
+        <h2 class="text-center">5 preguntas habituales sobre el comercio electrónico transfronterizo</h2>
+        <div class="top-faq">
+            <details>
+                <summary>¿Qué métodos de pago admite?<span class="acc-icon">+</span></summary>
+                <div class="top-faq-answer">Tarjetas de crédito (Visa y Mastercard). En la tienda online exclusiva B2B también se admiten la transferencia bancaria y el pago con factura.</div>
+            </details>
+            <details>
+                <summary>¿A qué países puedo vender?<span class="acc-icon">+</span></summary>
+                <div class="top-faq-answer">Leap admite 22 países y regiones principales.
+                    <dl>
+                        <dt>América (4)</dt><dd>Estados Unidos, Canadá, México, Brasil</dd>
+                        <dt>Europa (6)</dt><dd>Reino Unido, Alemania, Francia, Italia, España, Países Bajos</dd>
+                        <dt>Asia-Pacífico (12)</dt><dd>Japón, Australia, Singapur, China continental, Taiwán, Hong Kong, Corea del Sur, Vietnam, Filipinas, Malasia, Indonesia, India</dd>
+                    </dl>
+                </div>
+            </details>
+            <details>
+                <summary>¿Qué monedas admite?<span class="acc-icon">+</span></summary>
+                <div class="top-faq-answer">Dólares estadounidenses, euros y yenes japoneses.</div>
+            </details>
+            <details>
+                <summary>¿Puedo vender productos distintos en cada país?<span class="acc-icon">+</span></summary>
+                <div class="top-faq-answer">Sí. Puede elegir los países de venta de cada producto, y en los demás países el producto no se muestra.</div>
+            </details>
+            <details>
+                <summary>¿Cómo se aplican los tipos de cambio?<span class="acc-icon">+</span></summary>
+                <div class="top-faq-answer">Elija una moneda base para cada producto: los precios se convierten automáticamente con el tipo de cambio del día anterior y se muestran en las demás monedas, con actualización diaria.</div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     11. CTA
+============================== -->
+{% include "cta1.njk" %}

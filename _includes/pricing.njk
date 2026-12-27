@@ -685,10 +685,14 @@
             payment_cycle: "结算周期：<strong>月末结算，次月末付款</strong>"
         }
     };
+    // 仏・独・西・韓・繁体字の文言（base.njk が window.LEAP_I18N に入れる。元は _data/i18n/<言語>.json）
+    Object.keys(window.LEAP_I18N || {}).forEach(function(code) {
+        if (window.LEAP_I18N[code].pricing) translations[code] = window.LEAP_I18N[code].pricing;
+    });
 
     function getPricingLanguage() {
         const path = window.location.pathname;
-        const match = path.match(/^\/(ja|jp|en|zh-hans)(\/|$)/);
+        const match = path.match(/^\/(ja|jp|en|zh-hans|zh-hant|fr|de|es|ko)(\/|$)/);
         if (!match) return 'ja';
         return match[1] === 'jp' ? 'ja' : match[1];
     }

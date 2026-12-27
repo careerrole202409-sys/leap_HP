@@ -1,7 +1,7 @@
 ---
 layout: hp-guide-post.njk
-title: Complete Guide to Building an Effective Korean Website
-description: Naver SEO strategies, KakaoTalk Channel integration, PIPA compliance, and Korean web design conventions for reaching South Korea's highly connected and digitally sophisticated consumers.
+title: "Korean Website Guide: SEO, Privacy Law, Design and Contact Tips"
+description: A guide to what it takes to succeed in the Korean market, including Korea's search environment (NAVER and KakaoTalk), compliance with the Personal Information Protection Act (PIPA), and design trends.
 thumbnail: https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/kr.svg
 date: 2026-06-09
 topic: multilingual
@@ -15,214 +15,181 @@ author_bio: Expert team for global business
 
 ## 0. Introduction
 
-### Why a Simply Translated Site Fails in Korean-Speaking Markets
+### The Barriers Unique to the Korean Market, Unlike China
 
-<p>
-  South Korea has one of the world's highest internet penetration rates, the fastest average internet speeds globally, and a population of highly engaged digital consumers with distinct platform preferences, cultural expectations, and legal requirements — many of which differ significantly from those in Western markets or other Asian countries.<br>
-  The most important single fact about Korean digital marketing: <strong>Google is not the primary search engine</strong>. Naver (네이버) is — and optimizing for Naver requires a different technical and content strategy than Google SEO.<br>
-  This guide covers what makes Korean-language websites succeed: from Naver SEO and KakaoTalk integration to Korean typography, PIPA compliance, and the design conventions that earn Korean consumers' trust.
-</p>
+It is not unusual for a company to build a Korean-language website and find that it does not resonate with local users at all.
 
-## 1. Understanding the Local Internet Environment and Rules
+Unlike in China, services such as Google, YouTube, and social media are freely available in Korea. That is exactly why it is easy to assume that a site built the same way as in Japan will work fine. In reality, there are barriers that are hard to see from Japan: **"the search engine landscape is fundamentally different," "the norms for contact tools are different," and "a personal information protection law applies to you."**
 
-### 1-1. Writing Standards: Adapting Korean for Your Target Region
+This guide covers the key points on SEO, law, design, and communication that you need to succeed in the Korean market.
 
-<p>
-  Korean (한국어) is spoken by approximately 80 million people — primarily in South Korea and North Korea, with diaspora communities in China, the US, Japan, and across Southeast Asia. South Korea is the primary commercial target for Korean-language websites.
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Standard Korean (표준어):</strong> The Seoul dialect-based standard used in all formal communications, business, media, and web content. This is what you should use for any professional Korean-language website.</li>
-  <li><strong>Formality levels (존댓말 / 반말):</strong> Korean has grammatically distinct formal (존댓말, jondaemal) and informal (반말, banmal) speech registers. All business and professional web content uses 합쇼체 (hapsyo-che — formal formal) or 해요체 (haeyo-che — polite casual). Using informal speech (반말) in a business context would be highly inappropriate unless the brand explicitly targets youth culture.</li>
-  <li><strong>Hanja influence:</strong> Korean uses Hangul (한글) script — a phonetic alphabet invented in the 15th century. While Hanja (Chinese-derived characters) were previously used for vocabulary, modern Korean digital content is written in Hangul exclusively, with occasional English loanwords (called 외래어) for technical and brand terms.</li>
-</ul>
-<p>
-  Set <code>&lt;html lang="ko"&gt;</code>. Korean uses Hangul — a phonetic script that requires dedicated Korean-supporting fonts. Ensure UTF-8 encoding throughout your stack for correct Korean character handling.
-</p>
+---
 
-### 1-2. Speed and Access Barriers: Handling Regulations and Third-Party Tools
+## 1. Understand the Internet Environment and Local Rules
 
-<p>
-  South Korea has the world's fastest and most widely deployed internet infrastructure — fiber-to-the-home (FTTH) is the norm, and 5G is near-universal in cities. However, there are platform-specific considerations unique to the Korean market:
-</p>
-<div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Korean-market websites</p>
-  <ul style="list-style:none; padding:0; margin:0;">
-    <li style="margin-bottom:8px;">· Optimizing only for Google — Naver requires a completely different SEO approach and accounts for ~50%+ of Korean searches</li>
-    <li style="margin-bottom:8px;">· Missing KakaoTalk Channel — Korea's dominant messaging app is essential for B2C customer communication</li>
-    <li>· Non-compliance with PIPA (Personal Information Protection Act) — Korea's strict data privacy law has significant mandatory disclosures</li>
-  </ul>
-</div>
-<p>
-  Internet Explorer was used widely in Korea far longer than in other markets due to legacy government and banking website requirements (ActiveX). While this has largely resolved, older Korean users may still use IE-based or Edge-legacy browsers — test for IE11 compatibility if targeting an older demographic.
-</p>
+### 1-1. Choosing How to Write: Correct Hangul and Honorifics
 
-### 1-3. Laws and Licensing: Local Requirements to Check Before Going Live
+Korean is written only in Hangul. Unlike Chinese, with its Simplified and Traditional characters, there are no regional variants, so **you do not need to choose between writing systems**. Still, keep the following in mind.
 
-<p>
-  South Korea has some of the world's strongest data protection laws:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>PIPA (개인정보 보호법 — Personal Information Protection Act):</strong> Korea's comprehensive personal data protection law, first enacted in 2011 and significantly amended in 2023. PIPA applies to any business collecting personal data of Korean residents — including foreign businesses. Key requirements: consent for collection, purpose limitation, mandatory breach notification (within 72 hours), data retention limits, and a mandatory internal privacy officer (CPO) for certain organizations. The Personal Information Protection Commission (PIPC) is the enforcement authority.</li>
-  <li><strong>Mandatory disclosure requirements:</strong> Korean websites that collect personal data must prominently display a "개인정보처리방침" (privacy policy) with specific required contents. PIPA requirements go further than GDPR in some areas — including specific requirements for consent collection forms and mandatory fields in the privacy policy.</li>
-  <li><strong>Location data:</strong> Collecting and using location data in Korea requires additional consent under the Location Information Act (위치정보의 보호 및 이용 등에 관한 법률).</li>
-</ul>
+- **Spacing rules (띄어쓰기):** Korean marks word boundaries with spaces. Unnatural spacing feels off to native readers and lowers trust. Raw machine translation often gets the spacing wrong, so check it carefully.
+- **Choosing the speech level:** As in Japanese, Korean distinguishes between polite and honorific speech. Business sites generally use either "합쇼체" (hapsyo-che, the formal style) or "해요체" (haeyo-che, the polite informal style). Pick one and use it consistently; do not mix them.
+- **Word choice:** Korean has its own expressions even for the same meaning (for example, "회사" (hoesa) means "company"). Text that is mechanically converted from Japanese can contain expressions nobody uses locally, so a native check is essential.
 
-## 2. Content and SEO Strategies That Perform Locally
+### 1-2. Display Speed and Access Barriers: Korea's Web Environment and Easily Overlooked Points
 
-### 2-1. Localized Content Creation: Trustworthy Information That Resonates
+Korea's internet is very open, and the same services as in Japan, such as Google, YouTube, and Instagram, are available without restriction. As a result, the "regulatory compliance" that Chinese sites require is generally unnecessary. That does not mean you can reuse a Japanese site as it is, however.
 
-<p>
-  Korean consumers are sophisticated, high-expectation digital users. Content quality and presentation directly affect conversion:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Thoroughness signals professionalism:</strong> Korean consumers expect detailed, comprehensive information before making decisions. Very sparse pages or minimal copy reads as insufficient and creates doubt about the business's credibility. Detailed specifications, clear pricing, and comprehensive FAQs are expected.</li>
-  <li><strong>Review culture (후기):</strong> Korean consumers place extraordinary weight on 후기 (user reviews and testimonials). Authentic Korean-language reviews from real users are one of the highest-impact conversion elements. Naver Blog reviews and Naver Café posts discussing your product/service carry more weight than paid ads for many Koreans.</li>
-  <li><strong>Certification and quality marks:</strong> Korean consumers trust visible certifications — 인증 (certification) marks, awards from Korean industry bodies, and Korean government quality seals (KC mark, etc.) are significant trust signals.</li>
-  <li><strong>Before/after and transformation content:</strong> Particularly effective for beauty, health, fitness, and food products — Korean digital culture has a strong appetite for dramatic visual demonstrations of product results.</li>
-</ul>
+Easily overlooked points
 
-### 2-2. SEO Optimization: Targeting Local Search Engines
+- Google Fonts can generally be used, but loading may be slow depending on the quality of the international connection. For web fonts, self-hosting a Korean-compatible font is more stable.
+- Korean users tend to be security-conscious. Always show an SSL certificate indicator and a link to your privacy policy on forms.
+- You can embed YouTube videos as they are, but younger Korean users also value vertical video on Instagram and TikTok. When planning video, choosing the platform matters too.
 
-<p>
-  <strong>Naver holds approximately 55–60% of Korean search market share; Google holds approximately 30–35%.</strong> Both engines require attention, but Naver demands a distinct strategy:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Naver SEO fundamentals:</strong> Naver strongly favors content within its own ecosystem — Naver Blog, Naver Café, and Naver Smart Store rank highly in Naver search results. For businesses without these accounts, a standalone website will struggle to appear in Naver's main "comprehensive search" (통합검색) results. Creating and maintaining a Naver Blog with Korean content is strongly recommended.</li>
-  <li><strong>Naver Webmaster Tools (네이버 서치어드바이저):</strong> Submit your site and sitemap at webmaster.naver.com — the equivalent of Google Search Console for Naver. This is required for effective Naver indexing.</li>
-  <li><strong>Google SEO (standard):</strong> Standard Google SEO practices apply for the 30–35% of Korean searches on Google — keyword research with Korean terms, Core Web Vitals, structured data, and mobile optimization.</li>
-  <li><strong>Kakao search:</strong> Daum (acquired by Kakao) powers Kakao's search function with approximately 5–10% market share. The SEO signals are similar to Google; it's worth including but secondary.</li>
-</ul>
+Google Maps embeds work without problems, but Korean users are used to **Naver Maps (네이버 지도)** and **Kakao Map (카카오맵)**, so adding links to them makes your site more convenient.
 
-### 2-3. Choosing a Domain and Server: How Infrastructure Affects Your Rankings
+### 1-3. Law and Licensing: Complying with PIPA (the Personal Information Protection Act)
 
-<p>
-  Server location within or near Korea is important for both performance and Naver SEO:
-</p>
-<p>
-  <strong>AWS Seoul (ap-northeast-2)</strong> is the standard choice for Korea-focused deployments. Google Cloud and Azure also have Seoul regions. Naver's ranking algorithm favors sites that load quickly for Korean users — a Seoul-region server delivers sub-5ms latency to Korean users.
-</p>
-<p>
-  Domain choice: <code>.kr</code> signals Korean presence and is preferred for Korea-focused businesses (requires Korean domestic registration). <code>.co.kr</code> is commonly used by Korean companies. <code>.com</code> is widely accepted — many major foreign brands targeting Korea use <code>.com</code>. For Naver SEO purposes, hosting on a fast Korean server matters more than the TLD choice.
-</p>
+Korea has a comprehensive law similar to the GDPR: the **Personal Information Protection Act (PIPA)**. A major amendment took effect in September 2023, and it may apply to foreign companies.
 
-## 3. Design and Font Best Practices for Korean Websites
+The key issue is **extraterritorial application**. If a website offering a service in Korean collects personal information from people living in Korea through an inquiry form or similar, even a Japanese company may be subject to PIPA. In April 2024, the Personal Information Protection Commission (PIPC) published guidelines for foreign businesses, which clarified the scope of extraterritorial application.
 
-### 3-1. Color Psychology and Cultural Meaning: The Right Colors for Your Market
+Main requirements
 
-<p>
-  Korean color associations blend Confucian tradition, five-element philosophy (오행), and contemporary global design trends:
-</p>
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;"><strong>White and clean neutrals:</strong> Purity, cleanliness, and modern minimalism. Korean design — particularly in K-beauty, tech, and premium products — often uses clean white-based palettes that communicate precision and quality. White also has positive connotations in contemporary Korean culture (unlike some other East Asian contexts).</li>
-  <li style="margin-bottom: 12px;"><strong>Red:</strong> Passion, energy, and vitality. One of the Taegukgi flag colors. Used extensively in Korean consumer brands, sports, and sale/promotion indicators. Red is the default "action" color in Korean e-commerce.</li>
-  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust, stability, and professionalism. Common in Korean financial, tech, and government sectors. Samsung is blue.</li>
-  <li style="margin-bottom: 12px;"><strong>Yellow/gold:</strong> The KakaoTalk brand color — highly recognizable and associated with the dominant messaging platform. Premium, warmth, and approachability in broader contexts.</li>
-</ul>
+- **Obtain the user's consent** after stating the purpose of collecting and using personal information in advance
+- Publish a **privacy policy (개인정보 처리방침)** in Korean
+- Prepare for the **obligation to report and notify** if a data breach occurs (penalty surcharges of up to 3% of total revenue for violations, and from September 11, 2026, up to 10% in cases such as repeated or serious violations. As of November 2026)
 
-### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
+You do not need to obtain a license like China's ICP license, but a privacy policy and a mechanism for obtaining consent are essential. We recommend consulting a legal professional for details.
 
-<p>
-  Korean uses Hangul — a phonetic block script where each syllable is composed into a block from consonants and vowels. Korean fonts must support the full Hangul syllable block range (11,172 possible combinations).
-</p>
-<div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
-</div>
-<p>
-  "Noto Sans KR" is Google's comprehensive Korean font with excellent Hangul coverage and modern design — the go-to choice for web. It's available via Google Fonts. "Malgun Gothic" is the standard Windows Korean system font; "Apple SD Gothic Neo" is the macOS/iOS Korean system font. Using Noto Sans KR ensures consistent rendering across all devices. Korean font files are large (Hangul has 11,172 syllable blocks) — use <code>font-display: swap</code> and subset appropriately to avoid render-blocking.
-</p>
-<p>
-  Body text at <strong>14–16px</strong>, line-height <strong>1.7–1.9</strong>. Korean characters are visually complex — generous line spacing improves readability. Korean text density per line is higher than Latin text at equivalent font sizes.
-</p>
+---
 
-### 3-3. Layout and Information Density: Design Trends That Resonate
+## 2. Locally Valued Content and SEO
 
-<p>
-  Korean web design reflects a culture of high aesthetic standards and information richness:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Information density — balanced:</strong> Unlike some East Asian markets that favor extremely dense pages, contemporary Korean design balances information density with visual breathing room. Clean layouts with detailed content are preferred over either sparse minimalism or overwhelming density.</li>
-  <li><strong>K-beauty and lifestyle design influence:</strong> For consumer products (especially beauty, fashion, food), Korean design aesthetics are globally influential. Clean pastel palettes, careful product photography, and consistent brand voice are the standard.</li>
-  <li><strong>Tab and accordion navigation:</strong> Korean product pages frequently use tabbed layouts to organize specifications, reviews, and Q&A into separate sections — a pattern Korean users are highly familiar with from Naver Smart Store and major Korean e-commerce platforms.</li>
-  <li><strong>Mobile long-scroll pages:</strong> Korean mobile users are accustomed to scrolling through long product pages with many images. Long-form mobile pages with rich media perform well — provided they load quickly.</li>
-</ul>
+### 2-1. Creating Localized Content: Korean Users Who Value Word of Mouth
 
-## 4. Contact Options and Social Media Integration
+Korean users are very active in gathering information and comparing options. Before they buy or make an inquiry, it is common for them to check several review sites and communities. Your website therefore needs elements that show it is a trustworthy source of information.
 
-### 4-1. Building Conversion Paths: Contact Options and Social Media Channels
+- **Publish reviews and word of mouth:** Korean users place great weight on word of mouth when choosing products and services. Publishing real users' comments in Korean is effective.
+- **Show results with numbers:** Concrete figures such as "adopted by XX companies," "XX projects completed," or "established XX years ago" greatly improve trust.
+- **Build out the FAQ (자주 묻는 질문):** Users tend to resolve their doubts before acting, so a thorough FAQ section can lower the bounce rate.
+- **Be transparent about your company:** Clearly listing your address, phone number, and representative's details also supports basic trust.
 
-<p>
-  Korean communication channels are distinct from both Western and other Asian markets:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>KakaoTalk Channel (카카오채널):</strong> KakaoTalk is used by over 95% of Koreans — it's the dominant messaging and social platform. A KakaoTalk Channel (business account) is essential for consumer-facing businesses. It enables push notifications, customer service chat, and direct CRM — and the "카카오톡 채널 추가" (Add KakaoTalk Channel) button on your website is a primary conversion action for Korean consumers.</li>
-  <li><strong>Naver Talk Talk:</strong> Naver's messaging feature integrated into Naver Smart Store and business profiles. For businesses with a Naver presence, Naver Talk Talk enables direct customer inquiry.</li>
-  <li><strong>Phone contact:</strong> A Korean phone number (+82) is a significant trust signal. Korean consumers — particularly older demographics — often call to verify business legitimacy before purchasing.</li>
-  <li><strong>Instagram for B2C discovery:</strong> Instagram is heavily used by Koreans for product discovery, particularly in fashion, beauty, and food. A well-maintained Korean-language Instagram presence builds brand awareness that complements your website.</li>
-</ul>
+### 2-2. Search Engine (SEO) Optimization: A Two-Pronged Strategy for NAVER and Google
 
-### 4-2. Mobile Optimization: Adapting to a Mobile-First Society
+In the Korean search market, the most important engine is **NAVER (네이버)**. NAVER and Google have roughly comparable shares, so focusing on only one is not enough. You need a strategy that takes both into account.
 
-<p>
-  South Korea is one of the world's most mobile-advanced markets. <strong>Over 95% of Koreans own smartphones</strong> — Samsung and Apple dominate with very high-end device prevalence (unlike some other Asian markets where low-end Android is dominant). Korean mobile users expect fast, polished mobile experiences.
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>High-end device performance:</strong> While still important, performance optimization in Korea is less about supporting low-end hardware and more about delivering the premium experience Korean users expect from fast connections and flagship devices.</li>
-  <li><strong>KakaoTalk in-app browser:</strong> Many Korean web traffic arrives through KakaoTalk shares. The KakaoTalk in-app browser has some differences from Chrome or Safari — test your site in the KakaoTalk in-app browser specifically.</li>
-  <li><strong>Naver App browser:</strong> Similarly, many Korean users browse from within the Naver App's built-in browser. Ensure your site renders correctly in both.</li>
-  <li><strong>PIPA consent on mobile:</strong> Consent mechanisms required by PIPA must work correctly on mobile screens — this includes the personal information collection consent forms required before submitting contact forms.</li>
-</ul>
+- **Register with NAVER Search Advisor (네이버 서치어드바이저):** NAVER's automatic crawling is weaker than Google's, so submitting a sitemap manually is important. Actively request indexing through Search Advisor.
+- **Run a NAVER blog:** NAVER's search results tend to rank content inside NAVER (blogs, Cafe, and Knowledge iN) above external sites. Opening an official NAVER blog and running it continuously is a very effective SEO strategy.
+- **Do not neglect Google:** Tech-savvy younger users and higher-income users tend to use Google. Registering with Google Search Console and setting hreflang (language tags) correctly are also essential.
+- **Optimize with Hangul keywords:** Korean searches are made in Hangul, not in the Latin alphabet. Instead of translating keywords literally, research the Hangul phrases users actually search for, from a local perspective, and set your keywords from those.
+
+### 2-3. Choosing a Domain and Server: The Best Setup for Korean SEO
+
+Your choice of domain and server directly affects your SEO performance in Korea.
+
+For the domain, using a **".kr" domain** sends a strong signal to NAVER and other Korean search engines that the site is for the Korean market. However, registering a .kr domain requires going through a Korean registry (KRNIC), so if global expansion is your priority, you can also stay on **".com"** and specify language and region with hreflang tags.
+
+For the server, choose one in Korea or a nearby region (Japan or Singapore) to minimize the delay in display speed caused by physical distance. Korean users are very sensitive to display speed, and slow-loading sites are abandoned quickly. Introducing a CDN (content delivery network) is also an effective measure.
+
+---
+
+## 3. Design and Fonts for Korean Websites: What Works
+
+### 3-1. The Impression and Cultural Meaning of Color: Color Trends in Korea
+
+Korean web design favors expressive, visually driven styles. There are fewer firm color rules like China's "red = good fortune"; rather, sensitivity to trends strongly influences color choices.
+
+- **White, beige, and gray:** These clean colors are the most widely used in modern Korean web design. They carry little of the negative image they have in China, where they can recall funerals, and work as the base colors of sophisticated, minimalist design.
+- **Vivid accent colors:** Influenced by K-pop and Korean cosmetics, designs that use bright colors as accents are popular. It works well to set one memorable brand color and use it for items such as CTA buttons.
+- **Pastel and muted colors:** Pastel tones and muted colors are especially popular for services aimed at young people and women. If you target Gen Z, soft color schemes that follow current trends are also effective.
+- **A caution on red:** Red is generally used as a color of passion and energy, but handle it carefully in contexts that evoke Japan–Korea relations. Take particular care on pages with comparisons such as "Japan's XX is popular in Korea too."
+
+### 3-2. Recommended Fonts and Text Size: Readability Settings for Hangul
+
+Hangul is a block script that combines consonants and vowels, and its structure is fundamentally different from Latin fonts. If you leave a Japanese font (such as Meiryo or Hiragino) specified, Hangul characters are displayed in the OS default font. In CSS, always specify a Korean font explicitly.
+
+The standard fonts widely used in Korean web design today are as follows.
+
+```
+font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+```
+
+- **Pretendard:** Currently the most popular sans-serif font in Korean web design. It gives a simple, refined impression and is free for commercial use. It suits digital content in general.
+- **Noto Sans KR:** A versatile sans-serif font from Google. For performance, we recommend using a subset or self-hosting it.
+- **Nanum (나눔) fonts:** Free fonts provided by NAVER, available in several styles including sans-serif and serif. They cover everything from body text to headings.
+
+Keep text at least **14px to 16px**. Hangul tends to be less legible than Latin text, and text that is too small harms the user experience.
+
+### 3-3. Layout and Information Density: Characteristics of Korean Web Design
+
+Korean web design is characterized by **the coexistence of "refined minimalism" and "bold visuals."** While Japanese sites tend to pack in information, Korean sites use a simple composition that makes good use of white space, yet the visuals in the first view must be of high quality.
+
+- **High-quality visuals first:** The first impression of the top page is valued very highly. A first view with high-resolution photos or video and scroll animation is effective for catching users' interest.
+- **A mobile-first layout:** Smartphone usage is very high, so you need to design the smartphone version before the PC version.
+- **Consistency with social media:** Many users are used to vertical content on Instagram and TikTok, so a vertical, scroll-based layout works well.
+- **Rich interaction:** Motion that responds to user actions, such as hover effects and element animations, can raise user satisfaction.
+
+---
+
+## 4. Contact Options and Using Social Media
+
+### 4-1. A Channel That Leads to Conversions: Using KakaoTalk Channel
+
+In Korea, **KakaoTalk** is the national messaging app, equivalent to LINE in Japan. About 90% of Koreans use it, and a culture has taken root in which everyday life, business, and even administrative procedures are handled through KakaoTalk.
+
+- **카카오톡 채널 (KakaoTalk Channel):** Businesses create an official account, and users can make inquiries by chat. Placing a "카카오톡으로 문의하기" (inquire via KakaoTalk) button on your website greatly lowers the barrier to making an inquiry.
+- **Emphasize immediacy:** Korean users prefer chat tools that can respond instantly to email forms. State the hours your KakaoTalk Channel is staffed and, if possible, set up an automatic reply message.
+- **Social media links:** Besides the inquiry path, place links to Instagram, YouTube, and your NAVER blog in prominent places so users can gather information from several channels.
+
+**Note:** LINE, which is common in Japan, is almost never used in Korea. Adding a "contact us on LINE" path to a Korean site has no effect. Always replace it with KakaoTalk.
+
+### 4-2. Optimizing for Mobile Users: Responding to One of the World's Highest Smartphone Adoption Rates
+
+Korea is among the countries with the highest smartphone adoption in the world. Many users do almost all their online activity on a smartphone without owning a PC, so **mobile optimization (responsive design) is a must**.
+
+Korean mobile users are also very sensitive to display speed, and they leave immediately if a page loads slowly. Prioritize the following measures.
+
+- **Optimize images:** While still using high-resolution images, minimize file sizes by converting to WebP and using lazy loading.
+- **Improve Core Web Vitals:** Improving Google's LCP (Largest Contentful Paint), CLS (Cumulative Layout Shift), and INP (Interaction to Next Paint) scores also has an indirect effect on SEO in NAVER.
+- **A UI that is easy to tap:** Make buttons at least 44px so the layout is easy to use with a finger.
+
+Also design the UI so users can follow paths seamlessly on a smartphone, such as links to your KakaoTalk Channel and routes to Instagram, YouTube, and your NAVER blog.
+
+---
 
 ## How to Make a Korean Website Multilingual and Ready for Overseas Sales
 
 To make a Korean website work as a multilingual site for overseas sales, give each language its own URL, offer the payment methods Korean shoppers use, and collect the information customs requires at checkout (as of November 2026).
 
-1. **Give each language its own URL.** In hreflang, use "ko" for Korean, or "ko-KR" to target readers in Korea, and have the Korean, Japanese, and English versions reference one another. "kr" is a country code and can't be used on its own. Avoid redirecting visitors automatically based on a guess at their language; link to each version instead.
+1. **Give each language its own URL.** In hreflang (which specifies the page for each language), use "ko" for Korean, or "ko-KR" to target readers in Korea, and have the Korean version and the Japanese and English versions reference one another. "kr" is a country code and cannot be used on its own. Avoid redirecting visitors automatically based on a guess at their language; link to each language instead.
 2. **Check local payment methods.** Credit cards are common in Korea, and wallets are growing in popularity. With Stripe, for example, businesses in Japan can also accept Korean cards and wallets such as Naver Pay, but transactions are in Korean won.
-3. **Collect customs information.** To deliver an individual's online order by international courier under list clearance, which skips the import declaration, you need the recipient's Personal Customs Clearance Code. The recipient's name and phone number are checked against the registered details, and so is the postal code if the code was newly obtained or changed on or after November 21, 2025. Anyone who has newly obtained, changed, or renewed a code since August 28, 2026 must, as a rule, also enter a one-time verification code for each transaction.
-4. **Explain the duty-free conditions.** Goods for personal use worth US$150 or less are exempt from customs duty and other import charges, but food, alcohol, medicines, and some other goods can't go through list clearance. If taxable goods bought from the same overseas supplier on the same day are sent in separate shipments, they may be taxed on their combined value.
-5. **Check the language of documents.** With Japan Post's EMS to Korea, the address can be written in Hangul, but the customs declaration must be in English (recommended) or French, and online orders need one commercial invoice.
+3. **Collect customs information.** To deliver an individual's online order by international courier under list clearance (clearance that can skip the import declaration), you need the recipient's Personal Customs Clearance Code. The recipient's name and phone number are checked against the registered details, and so is the postal code if the code was newly issued or changed on or after November 21, 2025. Anyone who has newly obtained, changed, or renewed a code on or after August 28, 2026 must, as a rule, also enter a one-time verification number for each transaction.
+4. **Explain the duty-free conditions.** Goods for personal use worth US$150 or less are exempt from customs duty and other charges, but food, alcohol, medicines, and some other goods cannot go through list clearance. If taxable goods bought from the same overseas supplier on the same day are sent in separate shipments, they may be taxed on their combined value.
+5. **Check the language of documents.** With EMS to Korea, the address can be written in Hangul, but the customs declaration must be in English (recommended) or French, and online orders need one commercial invoice.
 
-Leap, a cross-border ecommerce tool that lets AI handle marketing too, supports sales to Korea, but its currencies are US dollars, euros, and Japanese yen. It doesn't support Korean won.
+Leap, a cross-border ecommerce tool that lets AI handle marketing too, supports sales to Korea, but its currencies are US dollars, euros, and Japanese yen. It does not support Korean won.
 
 ## FAQ
 
 **Q. If I sell to Korea from my own website in Japan, do I need to register with the Korea Customs Service?**
 
-A. Yes, if you want simplified clearance for ecommerce goods, meaning that steps such as import declarations and inspections are skipped or simplified. The amended Customs Act, in force since January 1, 2026, also covers ecommerce businesses with no address or office in Korea, and registration is valid for three years. Overseas businesses verify their email on the customs service's dedicated site and apply with proof of domain registration and a business registration certificate from the country where they operate. According to DHL's guidance for Taiwan, from January 1, 2027, B2C shipments sold through an unregistered platform will no longer qualify for simplified low-value clearance. Check with your carrier about the procedures it requires as well (as of November 2026).
+A. Yes, if you want simplified clearance for ecommerce goods, meaning that steps such as import declarations and inspections are omitted or simplified. The amended Customs Act, in force since January 1, 2026, also covers ecommerce businesses with no address or office in Korea, and registration is valid for three years. Overseas businesses verify their email on the customs service's dedicated site and apply with a domain registration confirmation and a business registration certificate from the country where they operate. According to DHL's guidance for Taiwan, from January 1, 2027, B2C shipments sold through an unregistered platform will no longer be able to use simplified declaration for low-value shipments. Check with the carrier you use about the procedures it requires as well (as of November 2026).
 
-## 5. Summary
+---
+
+## 5. Summary and Key Takeaway
 
 ### Checklist for Building a Successful Korean Website
 
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you registered your site with Naver Webmaster Tools and created a Naver Blog to support Naver SEO?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you set up a KakaoTalk Channel with a visible "Add Channel" button on your site?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Does your privacy policy meet PIPA's mandatory disclosure requirements, including a visible "개인정보처리방침" link?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Are you using Noto Sans KR with appropriate line-height (1.7–1.9) for Hangul readability?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Are you hosted in AWS Seoul (ap-northeast-2) for low-latency Korean user experience and Naver SEO benefit?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Does your site render correctly in KakaoTalk's in-app browser and the Naver App's built-in browser?</span>
-  </li>
-</ul>
-<p>
-  Naver's distinct SEO requirements, PIPA's strict compliance obligations, and KakaoTalk's central role in Korean digital life make Korean-language websites significantly more complex than simply translating content.
-</p>
+- Have you prepared native-checked content with consistent spacing and speech level?
+- Have you added Naver Maps and Kakao Map to your map links as well?
+- Have you published a Korean privacy policy (개인정보 처리방침) and complied with PIPA?
+- Have you registered the site with NAVER Search Advisor and submitted a sitemap?
+- Have you specified Pretendard or Noto Sans KR as your font?
+- Have you set up a KakaoTalk Channel as a contact option? (LINE is not needed in Korea)
+- Have you checked display speed, tap-friendly UI, and responsive design on smartphones?
+
+Handling all of this in-house requires cross-disciplinary knowledge of the Korean language, Korean culture, law, and SEO.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
@@ -239,4 +206,5 @@ Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just ch
 - [Pilot of the E-Commerce Customs Clearance Platform (Korean) - Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148970524)
 - [Official Launch of the E-Commerce Customs Clearance Platform (Korean) - Korea Customs Service press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786528)
 - [Launch of the E-Commerce Business Registration System (Korean) - Korea Customs Service press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156764130)
-- [2027 Korea E-Commerce Clearance System (ECCS) (Chinese) - DHL](https://www.dhl.com/discover/zh-tw/ship-with-dhl/export-with-dhl/korea-eccs-2027)
+- [2027 Korea Cross-Border E-Commerce Clearance System (ECCS) (Chinese) - DHL](https://www.dhl.com/discover/zh-tw/ship-with-dhl/export-with-dhl/korea-eccs-2027)
+- [Enforcement of the Amended Personal Information Protection Act (Korean) - Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148971656)

@@ -1,7 +1,7 @@
 ---
 layout: hp-guide-post.njk
-title: "What Is Above the Fold? Design Guidelines, SEO Impact, and a CVR Checklist"
-description: Above the fold is the part of a webpage visible before scrolling — and the most important real estate on your site. This guide defines it in one sentence, lays out above-the-fold design guidelines by device, explains the SEO connection through Core Web Vitals, and gives you a ready-to-use conversion checklist.
+title: "Above-the-Fold Design That Lifts Conversion Rate: Principles and an Improvement Checklist for Your Homepage"
+description: "Within seconds of opening your homepage, visitors decide whether to stay. This guide explains the five elements of above-the-fold design that drive conversion rate, with sizes by device, real examples, and an improvement checklist."
 thumbnail: https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80
 date: 2026-06-10
 topic: design-ux
@@ -12,215 +12,195 @@ author_image: https://placehold.co/100x100/e2e8f0/94a3b8?text=Leap
 author_bio: Expert team for global business
 ---
 
-## Above the Fold in Under a Minute: Why It Makes or Breaks Conversions
+## Quick Overview: Why the Above-the-Fold Area Drives Conversion Rate, and How to Improve It
 
-Above the fold is the part of a webpage that's visible on screen before any scrolling — and it's the single most influential area of your entire site. The moment a visitor lands on your homepage, they decide within a few seconds whether to stay or move on, based almost entirely on what's visible in this zone.
+Within just a few seconds of opening your homepage, a visitor decides whether to stay on the site. That first screen area is called the "above the fold" (also "first view" in Japanese web design), and it refers to everything displayed without scrolling.
 
-Studies suggest that more than 70% of landing page visitors bounce after seeing only the above-the-fold section. On corporate websites, that figure sits at 40–60%. Flip that around, and it means that optimizing this one area alone can dramatically lift your conversion rate.
+Reportedly, more than 70% of visitors to landing pages (LPs), and 40–60% of visitors to corporate sites, leave after seeing only the above-the-fold area. Put the other way around, improving the design of that area alone can raise your conversion rate (CVR) significantly.
 
-This guide covers the five core design elements that directly affect conversions, device-specific sizing guidelines, real-world examples of A/B tests and AI personalization, and a ready-to-use improvement checklist for your homepage.
+This article explains the principles of above-the-fold design that directly affect CVR through its five components, then covers optimal sizes by device, real examples of A/B testing and AI personalization, and a checklist you can use right away. If you are considering a redesign of your homepage, read through to the end.
 
-## What Is "Above the Fold" — and Why Does It Drive Results?
+## What Is Above the Fold, and Why Does It Decide Results?
 
-### The Battle Is Won Before the Scroll
+### The Contest Is Decided Before the Scroll
+The "above the fold" is the area displayed on screen right after a page opens, without scrolling. A typical visible range is about 1,280 px wide by 600–800 px tall on a PC, and 375–390 px wide by 667–844 px tall on a smartphone.
 
-"Above the fold" refers to the portion of a webpage visible immediately on load, before any scrolling. On desktop, that typically means roughly 1,280px wide by 600–800px tall. On smartphones, it's approximately 375–390px wide by 667–844px tall.
+Visitors are said to spend an average of only 5–10 seconds in this area, and within that time they unconsciously judge whether "the information I want is here" and whether "this site can be trusted." If the first impression is poor, even excellent content further down will never be seen.
 
-Visitors spend an average of just 5 to 10 seconds in this zone, during which they unconsciously evaluate whether the page has what they need and whether the site feels trustworthy. No matter how strong your content is below the fold, a poor first impression means it will never be seen.
+### What the Bounce Data Shows
+A bounce rate above 70% on LPs means, conversely, that only the users who found the above-the-fold area interesting go on to take the next action. Corporate sites are in a similar situation: 40–60% of first-time visitors are said to leave after seeing only the homepage.
 
-### What Bounce Rate Data Actually Tells You
+Given this, the most cost-effective approach to improving CVR is not to increase ad spend or add new content, but to work out how to keep the users who are already visiting. In other words, it is to optimize the above-the-fold area.
 
-A high bounce rate on landing pages means that only visitors who found the above-the-fold section compelling ever take the next step. On corporate sites, a significant share of first-time visitors leave after the homepage alone.
-
-Given this reality, the highest-ROI lever for improving conversions is not increasing ad spend or publishing more content — it's retaining the visitors who are already there. That means optimizing what they see first.
-
-### The SEO Connection
-
-Above-the-fold quality also affects your SEO rankings. Google treats time on page and bounce rate as signals of user experience, so pages that lose visitors quickly tend to score lower over time. Among the Core Web Vitals metrics, LCP (Largest Contentful Paint) measures how quickly the largest visible element in the viewport — typically something in your above-the-fold area — renders. Per Google's own web.dev documentation, a "good" LCP score is 2.5 seconds or less, measured at the 75th percentile of page loads. A slow-loading section hurts conversions directly, and hurts SEO as a consequence.
+### The Relationship with SEO
+The quality of the above-the-fold area also affects SEO. Google places weight on time on page and bounce rate as indicators of user experience, so a site with many exits at the above-the-fold area may be rated relatively lower. Among the Core Web Vitals (as of November 2026: LCP, INP and CLS), LCP (Largest Contentful Paint) measures how quickly the largest element within the viewport (the area shown on screen) is displayed. According to Google's web.dev, the threshold for a "good" LCP is within 2.5 seconds (as of 2026), and a slow-loading site will harm CVR for that reason alone.
 
 ## Above-the-Fold Design Guidelines at a Glance
 
-If you need a short answer to "what does above the fold mean" and "what are the guidelines," here it is: above the fold is whatever a visitor sees before scrolling, and every guideline for designing it comes down to making that one view answer "who is this for" and "what do I do next" — fast.
+To sum up "what is the above the fold, and what guidelines should design follow" in one sentence: the above the fold is the range users see without scrolling, and the essence of the design guidelines is to convey, on that single screen alone, "who this is for" and "what to do next" in an instant.
 
-A few guidelines condense what matters most:
+Here are the four most important guidelines.
 
-* **Size by device, not by guesswork.** Design to the visible area for each breakpoint — roughly 1,280px wide by 700–800px tall on desktop, 768–1,023px wide on tablet, and 375–430px wide on mobile — instead of assuming one fixed height works everywhere.
-* **Limit it to 4–5 elements.** Headline, supporting copy, hero visual, CTA, and optionally one trust signal. Anything more dilutes the single action you want a visitor to take.
-* **Lead with the visitor's problem, not your brand story.** A guideline that holds across industries: the headline should pass a one-second test for who it's for and what it solves.
-* **Treat load speed as a design requirement, not an afterthought.** An above-the-fold section that looks perfect but loads slowly works against the same goal it's trying to serve.
+* **Design for the display size of each device**: Assume about 1,280 px wide by 700–800 px tall on a PC, 768–1,023 px wide on a tablet, and about 375–430 px wide on a smartphone. Do not think in terms of a single size.
+* **Limit the number of elements to 4–5**: A catchphrase, supporting text, a main visual and a CTA, plus one trust element if needed. Adding more blurs the one action you want users to take.
+* **Put the user's problem into words before your own philosophy**: A guideline that works in any industry is to make the catchphrase something users can judge in one second: who it is for and what it solves.
+* **Treat display speed as part of the design**: An above-the-fold area that looks polished but loads slowly undermines the very experience the guidelines aim for.
 
-These guidelines connect directly to SEO rather than competing with it. Google's own Core Web Vitals documentation defines LCP as the render time of the largest visible element in the viewport, with 2.5 seconds or less counting as "good." In practice, an above-the-fold section built to these guidelines — simple, fast, and focused — tends to perform better in both conversion rate and search ranking at the same time.
+These guidelines do not conflict with SEO. In Google's official definition of Core Web Vitals, LCP refers to the display speed of the largest element within the viewport, and 2.5 seconds or less is judged "good" (web.dev, as of 2026). In other words, a simple, fast-loading above-the-fold area built to these guidelines tends to have a positive effect on both CVR and search ranking at the same time.
 
-## The 5 Elements of a High-Converting Above-the-Fold Section
+## The Five Components of an Above-the-Fold Area That Raises CVR
 
-### 1. Headline: A Hook That Works in Under a Second
+### 1. Catchphrase: Choose Words That Land in 0.1 Seconds
+The first thing the eye goes to in the above-the-fold area is the catchphrase. The minimum requirement is that a single read tells the visitor who the service is for and what it solves.
 
-Your headline is the first thing eyes move to above the fold. The minimum requirement: a single read should make clear *who this is for* and *what problem it solves*.
+A common failure is putting the corporate philosophy or abstract values up front. A line such as "Your dreams, into the future" tries to appeal to emotion, but to a user who came to the site looking for a concrete solution, it is close to zero information. By contrast, a line that states the target, the result and the period, such as "The tool used by small businesses that generated overseas sales within 3 months of starting cross-border ecommerce," is taken intuitively as relevant to the reader.
 
-A common failure is leading with company philosophy or abstract values. A line like "Turning Your Dreams Into Tomorrow" attempts emotional appeal, but for a visitor with a specific problem to solve, it communicates nothing. Compare that to something like "The tool that helped small businesses generate international sales in 3 months of cross-border e-commerce" — it names the target audience, the result, and the timeline, and visitors instantly recognize it as relevant to them.
+For a B2B service, splitting the three-part set of "problem + solution + concrete benefit" between the catchphrase and the supporting copy (subcopy) improves how efficiently the message is conveyed.
 
-For B2B services, splitting your message into a main headline and a supporting sub-headline — covering the problem, the solution, and a concrete benefit — makes the value proposition more scannable and easier to absorb.
+### 2. Main Visual: Choose Images That Convey Trust and Context
+The main visual decides the impression of the whole page. Generic business-scene stock photos give the impression of "a site like any other," so it is recommended to avoid them.
 
-### 2. Hero Image: Visuals That Signal Trust and Context
+The ideal is a real photo of your own products, services or workplace: high-quality photos of dishes for a restaurant, shots of the factory or products for a manufacturer, or a screenshot of the dashboard UI for a SaaS company. Visuals that show the reality of the service are the most effective. Setting appropriate alternative text (the alt attribute) for images is also essential for SEO.
 
-Your hero image sets the tone for the entire page. Stock photos of generic business scenes give the impression of a site that could belong to anyone — avoid them.
+The main visual also needs enough contrast and an adjusted text size so that it does not reduce the readability of the text.
 
-The ideal is a real photo of your product, service, or team in action. A restaurant benefits from high-quality food photography. A manufacturer gains from factory or product shots. A SaaS company is better served by a clean screenshot of the actual dashboard UI. Visuals that communicate what the service actually *is* consistently outperform everything else. Don't forget to add descriptive alt text to every image — it's a basic SEO requirement that's easy to miss.
+### 3. CTA Button: Design and Placement That Make People Want to Click
+The CTA (Call to Action) button is the goal of the above-the-fold area. It needs text that states the action you expect from users, such as "Contact us," "Request materials" or "Try for free," and a design that draws the eye.
 
-Also ensure your hero image doesn't hurt text readability: maintain sufficient contrast ratios and size your typography accordingly.
+There are three points in button design.
+* **Color**: Use a color with high contrast against the background. If the whole page is blue-toned, orange or yellow will stand out.
+* **Size**: Assuming smartphone use, a guideline for the minimum tappable size is 44 px or more in height.
+* **Position**: Always place one within the above-the-fold area. A design that puts it only where it can be seen after scrolling is a missed opportunity.
 
-### 3. CTA Button: Design and Placement That Invites Action
+Adding microcopy near the button, such as "First month free," "Sign up in 3 minutes" or "No credit card required," also lowers the psychological hurdle.
 
-The CTA (Call to Action) button is the goal of your above-the-fold section. The text should name the specific action you want visitors to take — "Get in touch," "Request a demo," "Try it free" — and the design should draw the eye naturally.
+### 4. Trust Elements: Give Reassurance at First Glance
+For a first-time visitor, whether the site can be trusted is a very important factor in the decision. Building trust elements into the above-the-fold area raises the click rate on the CTA.
 
-Three things matter most in CTA button design:
+Specifically, the following kinds of elements are effective.
+* Number of customers (for example, "Used by more than 500 companies in total")
+* Logos of media coverage (such as Nikkei, Forbes and NHK)
+* Customer ratings and star ratings (numbers from sources such as Google reviews)
+* Awards and certification marks
+* Security marks (such as SSL and the Privacy Mark)
 
-* **Color**: Use a color with high contrast against the background. If your page runs on blues, orange or yellow will stand out.
-* **Size**: With smartphone interaction in mind, the minimum tappable height should be 44px or more.
-* **Position**: Always place at least one CTA button within the above-the-fold area. Putting it only below the scroll is a missed opportunity.
+For a B2B service, if you have permission to show the logos of well-known companies, the standard approach is to place them right below the above-the-fold area.
 
-Adding microcopy near the button — "First month free," "Takes 3 minutes to sign up," "No credit card required" — lowers the psychological barrier and increases clicks.
+### 5. Mobile-First Design: Put the Smartphone Display First
+As of 2025, about 75% of web browsing in Japan is done on smartphones. That means three out of four users see your above-the-fold area on a smartphone.
 
-### 4. Trust Signals: Building Credibility at First Glance
+For above-the-fold design on smartphones, pay particular attention to the following.
+* Make the copy short and large to suit the tall screen
+* Place the CTA button from the middle of the screen downward so it is easy to press with a thumb
+* Optimize the image aspect ratio for smartphone display (such as 1:1 or a vertical ratio)
+* Bring page display speed close to the 2.5 seconds that web.dev defines as "good" (LCP measures, as of 2026)
 
-For a first-time visitor, the question of whether your site can be trusted is a critical decision factor. Embedding trust signals above the fold raises click-through rates on your CTA meaningfully.
+Even a design that looks perfect on a PC often has problems when checked on a smartphone: text that is too small, buttons that are hard to press, or images that are cut off. Checking repeatedly on real devices from the production stage is essential.
 
-Effective elements include:
+## Optimal Above-the-Fold Sizes by Device
 
-* Total clients served ("Trusted by 500+ companies")
-* Media logos (major publications, broadcasters, industry press)
-* Customer ratings and review scores (e.g., Google Reviews)
-* Awards and certifications
-* Security badges (SSL, privacy marks)
+### Basic Design for PC Sizes
+Desktop monitor resolutions vary, but the content width commonly used in web design is 1,280–1,440 px. For the vertical display area, it is realistic to assume about 700–800 px of actual visible space excluding the browser UI.
 
-For B2B services, if you have permission to display client logos, placing them directly below the fold line — the first thing visible after a small scroll — is a proven tactic.
+In responsive implementations, it is common to use CSS media queries to define 1,280 px and above as the "PC display" and apply a three-column or two-column grid layout. For a corporate site, a "text left, visual right" layout, with the catchphrase and CTA on the left and the main visual on the right, is considered effective for CVR.
 
-### 5. Mobile-First Design: Build for the Phone First
+### Designing for Tablet Sizes
+Tablets often have a screen width of about 768–1,023 px, and need a layout midway between smartphone and PC. In a typical breakpoint design, the layout switches from the PC layout to the tablet layout at 768 px.
 
-In Japan as of 2025, roughly 75% of web browsing happens on smartphones, meaning three out of four visitors are seeing your above-the-fold section on a mobile screen. Even in markets where the split is closer to 60/40, designing for mobile first is now standard practice.
+A two-column content layout is still effective on tablets, but if the columns become too narrow, the text becomes hard to read. It is recommended to keep the font size of the catchphrase at 24–28 px as a lower limit.
 
-Key considerations for mobile above-the-fold design:
+### Designing for Smartphone Sizes
+Smartphone screen widths are mainly 375–430 px (393 px for the iPhone 15 Pro). The vertical display area becomes much narrower once the browser UI is included, so you need to be selective about "what to show on one screen."
 
-* Keep copy short and large to suit a vertical screen
-* Place the CTA button in the lower-center of the screen, reachable with a thumb
-* Optimize image aspect ratios for mobile (square or portrait work better than wide landscape)
-* Keep load time close to web.dev's "good" LCP threshold of 2.5 seconds or less (as of 2026)
+The design principle for smartphone above-the-fold areas comes down to three points: one column, large text, and a CTA within thumb reach. Secure a font size of 36–40 px for the equivalent of an H1 and 16 px or more for body and supporting copy, and make the CTA button full width (width: 100%) or at least 300 px wide to make tapping easier.
 
-Even a desktop design that looks perfect will frequently break on mobile — text too small, buttons hard to tap, images cropped. Testing on real devices throughout the build process is non-negotiable.
+If you build your site with WordPress or a no-code tool, even when the theme or template advertises responsive support, the display often breaks during customization. In particular, if image widths are fixed values (specified in px), images tend to overflow the screen width on smartphones, so the basic approach is to set them flexibly with width: 100% or max-width.
 
-## Device-Specific Above-the-Fold Size Guidelines
+## Examples of A/B Testing and AI Personalization That Raised CVR
 
-### Desktop
+### Booking.com's CTA Test
+Booking.com, one of the world's largest accommodation booking services, is known for using continuous A/B testing to optimize the above-the-fold area. In a test that changed the CTA button text from "Search" to "Check availability," the latter is reported to have produced a significantly higher booking completion rate. It is a good example of how text that lets users picture concretely what happens next encourages more clicks.
 
-The standard content width for desktop web design is 1,280–1,440px. After accounting for browser UI chrome, aim for roughly 700–800px of usable vertical space above the fold.
+### HubSpot's Hero Image Test
+HubSpot, a B2B marketing tool, ran an A/B test on the above-the-fold main visual with three patterns: "with photos of people," "dashboard UI image only" and "abstract illustration." The pattern that used an actual dashboard image had the highest sign-up rate, showing that "visuals that let you imagine using the product" are especially effective in B2B.
 
-In responsive CSS implementations, 1,280px or wider is typically defined as the desktop breakpoint, where 3-column or 2-column grid layouts are applied. For corporate sites, the "text left, visual right" layout — headline and CTA on the left, hero image on the right — is consistently effective for conversions.
+### Uniqlo's Global Site Example
+Uniqlo changes the above-the-fold visuals and copy by country and region. For Japan it uses a seasonal key visual plus product-category CTAs, and for overseas it uses photos reflecting the lifestyle of the target market and copy in the local language. This thorough localized design supports the international expansion of its ecommerce sales. Uniqlo's example shows that when you run cross-border ecommerce or a multilingual site, an above-the-fold design tailored to each market greatly affects results.
 
-### Tablet
-
-Tablets typically range from 768–1,023px in width, requiring a layout that bridges desktop and mobile. A common breakpoint strategy switches from desktop to tablet layout at 768px.
-
-Two-column content grids work on tablets too, but watch for columns getting too narrow to read comfortably. A minimum font size of around 24–28px for the main headline is a good floor to maintain.
-
-### Smartphone
-
-The dominant smartphone screen width is 375–430px (the iPhone 15 Pro sits at 393px). With browser UI taking up significant vertical space, you need to be selective about what earns a spot in the visible area.
-
-The smartphone above-the-fold design principle is: single column, large text, thumb-reachable CTA. Target an H1 font size of 36–40px, keep body and supporting text at 16px or larger, and set CTA buttons to full width (`width: 100%`) or at least 300px wide.
-
-Even when WordPress themes or no-code tools advertise responsive support, customizations frequently break mobile layouts. The most common culprit is fixed pixel-width images — using `width: 100%` or `max-width` settings prevents this.
-
-## A/B Testing and AI Personalization: Real-World Conversion Wins
-
-### Booking.com: CTA Copy Testing
-
-Booking.com is well known for its relentless A/B testing of the above-the-fold experience. In one documented test, changing the CTA button text from "Search" to "Check availability" produced a statistically significant improvement in booking completion. When users can clearly picture what will happen next, they're more likely to click — a principle that applies across industries.
-
-### HubSpot: Hero Image Testing
-
-B2B marketing platform HubSpot ran a three-way A/B test on their hero image: a photo with a person, a screenshot of the actual dashboard UI, and an abstract illustration. The dashboard screenshot won on sign-up rate. For B2B products in particular, showing users what they'll actually see when they sign up consistently outperforms aspirational or abstract visuals.
-
-### Uniqlo: Global Localization of Above-the-Fold
-
-Uniqlo varies its above-the-fold visuals and copy by market — seasonal campaign imagery with product category CTAs for Japan, lifestyle photography and local-language copy for international markets. This systematic localization approach underpins their e-commerce international expansion. For businesses running multilingual or cross-border sites, tailoring the above-the-fold design to each target market is one of the highest-impact investments you can make.
-
-### AI Personalization: The Latest Developments
-
-An emerging practice is using AI to dynamically serve different above-the-fold content based on visitor attributes and behavior. Tools like Optimizely and similar platforms can now optimize headlines and CTA text in real time based on traffic source (Google Search, social ads, email), device type, and browsing history. Showing first-time visitors a "Start your free trial" message while returning visitors see "Pick up where you left off" is a tactic actively deployed by e-commerce and SaaS companies today.
+### The Latest Trends in AI Personalization
+In recent years, the use of "AI personalization," which dynamically changes the content of the above-the-fold area according to a visitor's attributes and behavior history, has been spreading. For example, Optimizely and overseas A/B testing tools offer features that optimize the catchphrase and CTA text in real time based on the user's traffic source (Google Search, social media ads, email), device and past browsing history. Ecommerce and SaaS companies actually use it in ways such as switching to a "free trial" appeal for first-time visitors and a "pick up where you left off" appeal for users with a browsing history.
 
 ## How to Make Your Above-the-Fold Section Work Overseas and in Multiple Languages
 
-To adapt your above-the-fold section for overseas visitors, decide which country and customers you're targeting, then rework the headline, spacing, images and formats, language switcher and purchase information (details as of November 2026).
+To make your above-the-fold area work overseas and in multiple languages, decide the target country and customers, then review the copy, spacing, images and notation, language switching, and the information on purchase conditions (as of November 2026 in what follows).
 
-1. **Say what you do in one sentence.** Nielsen Norman Group, a UX training, consulting and research firm, recommends starting the page with a one-sentence tagline that sums up what the company does, especially if you're not well known.
-2. **Leave room for text to grow.** IBM guidelines cited by the W3C, the web standards body, put the average length of English text translated into European languages at 200–300% for up to 10 characters and 130% for more than 70. Avoid small fixed-width containers for CTAs and similar elements, and check in every language that everything still fits on the first screen.
-3. **Adapt images and formats to the market.** The W3C recommends putting any text in graphics on a separate layer and asking people in the target country whether your images suit them. Wherever you can, set the headline as real text, and have local people check the translation too. Date order varies by country, so use formats such as a spelled-out month, and show prices in the local currency.
-4. **Make the language switcher easy to find.** The W3C recommends linking to the other language versions on every page and naming each in its own language, such as "English" or "Français". Google advises against automatic redirects based on a guess at the visitor's language.
-5. **Answer worries about buying.** In Baymard Institute's US research, leaving aside shoppers who were just browsing, the reasons for abandoning a cart included extra costs such as shipping and tax (40%), slow delivery (20%) and an unsatisfactory returns policy (13%). If you sell online, point to shipping costs, delivery times and return terms on the first screen.
+1. **Say what the company does in one sentence**: The Nielsen Norman Group, which provides UX training and research, recommends that, especially for lesser-known companies, you put a single sentence summarizing the business at the start of the page.
+2. **Leave room for text to grow**: According to the IBM guideline introduced by the W3C (the web standards body), when English is translated into European languages the length increases by an average of 200–300% for text of 10 characters or fewer, and by 130% for text over 70 characters. Avoid small fixed widths for CTAs and the like, and check for each language whether it still fits on the first screen.
+3. **Adapt images and notation to the locale**: The W3C recommends putting text in images on a separate layer and checking with local people whether the images suit the market. Use text for the copy wherever possible, and ask local people to check the translation as well. Because the order of dates differs by country, write the month as a name, for example, and show prices in the local currency.
+4. **Make the language switch easy to find**: The W3C recommends putting links to the other language versions on every page and writing them with the name in the language of the link destination ("English," "Français," and so on). Google advises avoiding automatic redirects based on a guess of the user's language.
+5. **Answer worries about purchase conditions**: In a U.S. survey by the Baymard Institute, among the reasons for cart abandonment (stopping a purchase) other than "just browsing," high extra costs such as shipping and taxes account for 40%, slow delivery for 20%, and dissatisfaction with return conditions for 13%. For ecommerce, put information on shipping costs, delivery days and return conditions on the first screen.
 
-After launch, compare bounce rate (the share of sessions without engagement) by country in GA4. If you'd rather hand over everything from site building to marketing, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option.
+After launch, compare the bounce rate by country in GA4 (the share of sessions that had no engagement). If you want to leave everything from building the site to attracting customers to someone else, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is also an option.
 
 ## FAQ
 
-**Q. How long should the headline be?**
+**Q. About how many characters should a catchphrase be?**
 
-A. Keep your H1 to around 6–10 words, especially on mobile. Anything beyond that is better placed in a sub-headline or supporting copy. Focus on directly naming the visitor's problem and the outcome they want — brevity and specificity beat length every time.
+A. Taking line breaks on a smartphone screen into account, the main copy (H1) of the above-the-fold area should be about 20–30 characters or fewer in Japanese. Splitting further information into subcopy (supporting text) makes it easier to read and gives a natural flow to the eye. Keep in mind "the most information in a short sentence," and put the problem the user has or the result they want directly into words.
 
-**Q. What tools can I use to check my smartphone display?**
+**Q. Are there tools I can use to check the display on a smartphone?**
 
-A. Google Chrome's built-in DevTools (F12) include a device simulator where you can preview your page at common smartphone screen sizes and even simulate connection speeds. Free online tools like Responsivize and Website Planet's Responsive Checker let you enter a URL and instantly view it across multiple device sizes side by side. That said, always do a final check on a real device before launch.
+A. As a main tool, the "device simulator" in the developer tools of Google Chrome (the F12 key) is easy to use. You can choose the screen sizes of major smartphone models to check the display, and you can also simulate connection speeds. With free online tools such as "Responsivize" and "Website Planet Responsive Checker," you can also view the display on multiple devices side by side just by entering a URL. In any case, always do a final check on a real device.
 
-**Q. Is it possible to include too many elements above the fold?**
+**Q. Is it counterproductive to cram a catchphrase, a visual and a CTA all into the above-the-fold area?**
 
-A. Yes. Crowding too many elements above the fold scatters the visitor's attention and creates confusion about where to look. The guiding principle is: commit to one action you want visitors to take, then build everything above the fold — headline, sub-headline, visual, CTA — in service of that single goal. Generous use of whitespace and strict limitation to four or five elements consistently produces the highest conversion results.
+A. Yes. If you pack in too much information, attention is scattered and users end up not knowing where to look. The principle of the above-the-fold area is to narrow what you convey on one screen down to one thing. Narrowing it to just four elements (catchphrase, subcopy, visual and CTA) aimed at the final action you want users to take (clicking the CTA), and using white space actively, tends to give the highest CVR.
 
-**Q. Can I use flag icons for language switching above the fold?**
+**Q. For an overseas above-the-fold area, can I use national flag icons to switch languages?**
 
-A. It's safer not to when the links lead to pages that are simply translations. The W3C explains that flags represent countries, and that because numerous countries share a language or have more than one official language, flags don't map well onto languages. Show each language's own name in text, such as "English" or "中文". Flags can suit a switcher between sites divided by country or region (as of November 2026).
+A. For switching to a page that has simply been translated, it is safer not to use flags. The W3C explains that a flag represents a country, and many countries share a language or have several official languages, so flags do not map well to languages. Show the name in the language of the link destination as text, such as "English" or "中文." For switching between sites divided by country or region, a flag may be suitable (as of November 2026).
 
-## Summary: Optimizing Above the Fold Changes Everything Below It
+## Summary and Key Takeaway
 
-The above-the-fold section is your website's "first five seconds." Getting the five elements right — headline, hero image, CTA button, trust signals, and mobile-first design — is the fastest path to meaningful conversion improvement.
+The above-the-fold area is the "first five seconds" of a homepage. Getting its five elements in order (the catchphrase, main visual, CTA button, trust elements and mobile-first design) is the shortest path to better CVR.
 
 ### A Ready-to-Use Above-the-Fold Improvement Checklist
+Check the following items against your own site.
 
-Run through these items against your current homepage:
+* The catchphrase states who it is for and what it can solve
+* The subcopy gives concrete numbers or grounds
+* The main visual uses an image that conveys the reality of your company and service
+* The CTA button is placed within the above-the-fold area
+* The color of the CTA button has high contrast against the background
+* On a smartphone, the CTA button is in a position and size that is easy to press with a thumb
+* Trust elements (number of customers, media coverage, awards and so on) are visible
+* The display on a smartphone is not broken (checked on a real device or a simulator)
+* LCP is within 2.5 seconds, the "good" threshold on web.dev (as of 2026, checked with Google PageSpeed Insights)
+* The above-the-fold area is narrowed to 4–5 elements or fewer, with a simple structure
 
-* The headline states clearly who the page is for and what problem it solves
-* Sub-headline or supporting text backs the claim with specific numbers or evidence
-* The hero image shows your actual product, service, or team — not generic stock
-* A CTA button is visible within the above-the-fold area
-* The CTA button color has strong contrast against the background
-* On smartphone, the CTA button is reachable by thumb and large enough to tap comfortably
-* Trust signals (client count, media logos, awards, etc.) are visible
-* The layout displays correctly on smartphone (tested on real device or simulator)
-* LCP loads within 2.5 seconds or less — web.dev's "good" threshold as of 2026 — verified with Google PageSpeed Insights
-* The above-the-fold section is limited to 4–5 elements with clear visual hierarchy
-
-Above-the-fold optimization is not a one-time fix. Running A/B tests and updating based on data — monthly or quarterly — is what produces compounding results over time.
+Designing the above-the-fold area is not finished once you improve it. Continuing to improve it through A/B testing is what leads to results. It is important to review the data monthly or quarterly and keep updating it in response to user reactions.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
----
+## References
 
-### References
-
-* [How to Create Responsive Design](https://withcode.tech/media/how_to_create_responsive_design/)
-* [Responsive Website Design for Homepages](https://webries.co.jp/hp/responsive)
-* [Responsive Checker (Website Planet)](https://www.websiteplanet.com/webtools/responsive-checker/)
-* [Fixing Broken Smartphone Layouts in WordPress](https://kamarudo.co.jp/column/wordpress-sumaho-kuzureru/)
-* [Responsivize: A Tool for Checking Responsive Layouts](https://coliss.com/articles/build-websites/operation/work/responsivize-for-develop-responsive-websites.html)
+* [How to Create Responsive Design (in Japanese) - WithCode](https://withcode.tech/media/how_to_create_responsive_design/)
+* [Responsive Support for Homepages (in Japanese) - Webries](https://webries.co.jp/hp/responsive)
+* [Responsive Checker (Website Planet)](https://www.websiteplanet.com/ja/webtools/responsive-checker/)
+* [Causes and Fixes for Broken Smartphone Display in WordPress (in Japanese) - Kamarudo](https://kamarudo.co.jp/column/wordpress-sumaho-kuzureru/)
+* [Responsivize, a Handy Tool for Checking Responsive Layouts (in Japanese) - coliss](https://coliss.com/articles/build-websites/operation/work/responsivize-for-develop-responsive-websites.html)
 * [Largest Contentful Paint (LCP) - web.dev](https://web.dev/articles/lcp)
 * [Text size in translation - W3C](https://www.w3.org/International/articles/article-text-size)
 * [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
 * [Guiding users to translated pages - W3C](https://www.w3.org/International/questions/qa-site-conneg)
 * [Internationalization Quick Tips for the Web - W3C](https://www.w3.org/International/quicktips/)
-* [Understanding Success Criterion 1.4.5: Images of Text - W3C](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)
+* [Understanding Success Criterion 1.4.5: Images of Text (Japanese translation) - WAIC](https://waic.jp/translations/WCAG22/Understanding/images-of-text.html)
 * [Top 10 Guidelines for Homepage Usability - Nielsen Norman Group](https://www.nngroup.com/articles/top-ten-guidelines-for-homepage-usability/)
 * [Cart Abandonment Rate Statistics - Baymard Institute](https://baymard.com/lists/cart-abandonment-rate)
 * [Modify Your Design for Global Audiences: Crosscultural UX Design - Nielsen Norman Group](https://www.nngroup.com/articles/crosscultural-design/)
 * [Date formats - W3C](https://www.w3.org/International/questions/qa-date-format)
-* [Supported languages and currencies - Google Merchant Center Help](https://support.google.com/merchants/answer/160637?hl=en)
-* [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
-* [Engagement rate and bounce rate - Analytics Help](https://support.google.com/analytics/answer/12195621?hl=en)
-* [Demographic details report - Analytics Help](https://support.google.com/analytics/answer/12948931?hl=en)
+* [Supported languages and currencies (Japanese) - Google Merchant Center Help](https://support.google.com/merchants/answer/160637?hl=ja)
+* [Managing multi-regional and multilingual sites (Japanese) - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
+* [Engagement rate and bounce rate (Japanese) - Analytics Help](https://support.google.com/analytics/answer/12195621?hl=ja)
+* [User demographics detail reports (Japanese) - Analytics Help](https://support.google.com/analytics/answer/12948931?hl=ja)
+* [Understanding Core Web Vitals and Google Search results (Japanese) - Google Search Central](https://developers.google.com/search/docs/appearance/core-web-vitals?hl=ja)

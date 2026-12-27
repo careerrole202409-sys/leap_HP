@@ -56,8 +56,10 @@
             Trusted by businesses of all sizes, including companies listed on the TSE Prime Market.
         {% elif locale == 'zh-hans' %}
             包括东京证券交易所Prime市场上市企业在内，众多企业都在使用 Leap。
-        {% elif locale == 'zh-hant' %}
+        {% elif locale == 'zh-hant' and '/lp/' in page.inputPath %}
             眾多企業正在使用 Leap 建立網站與電商。
+        {% elif i18n[locale] %}
+            {{ i18n[locale].clientLogosTitle }}
         {% else %}
             東証プライム上場企業をはじめ、多くの企業にご利用いただいています。
         {% endif %}

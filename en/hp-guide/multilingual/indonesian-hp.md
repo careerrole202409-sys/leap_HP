@@ -1,7 +1,7 @@
 ---
 layout: hp-guide-post.njk
-title: Complete Guide to Building an Effective Indonesian Website
-description: UU PDP data protection compliance, QRIS payment integration, halal-friendly content considerations, and SEO strategies for Indonesia's 270+ million people and one of Southeast Asia's fastest-growing digital economies.
+title: "Complete Guide to Building an Indonesian Website: Key Points to Watch"
+description: A complete guide to the points that decide success in Indonesia, including religious considerations, mobile optimization, WhatsApp, and PSE registration.
 thumbnail: https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/id.svg
 date: 2026-06-09
 topic: multilingual
@@ -15,220 +15,156 @@ author_bio: Expert team for global business
 
 ## 0. Introduction
 
-### Why a Simply Translated Site Fails in Indonesian-Speaking Markets
+### An Indonesian Market Shaped by Islamic Culture and a Mobile-First Internet
 
-<p>
-  Indonesia is the world's fourth most populous country and one of Southeast Asia's most exciting digital markets. With over 275 million people, a fast-growing middle class, and a young population that's highly engaged on social media, Indonesia represents a massive opportunity for businesses expanding in the region.<br>
-  Indonesian (Bahasa Indonesia) uses the Latin alphabet — so the visual rendering challenges of Arabic script or Devanagari don't apply here. However, the cultural, religious, regulatory, and platform-specific differences are substantial, and a site that simply translates English content without adaptation will fail to build trust with Indonesian audiences.<br>
-  This guide covers what you need to know to build an Indonesian-language website that connects authentically with this dynamic and growing market.
-</p>
+"We just translated our English website, and it got no response at all in Indonesia." This happens very often.
+
+Indonesia is the world's fourth most populous country, with about 87% of its people Muslim and a distinct cultural and religious background. It is also one of the world's leading mobile markets, with a deep culture of social media and chat.
+
+This guide covers the key points that decide success in Indonesia: religious considerations, mobile optimization, communication culture, and more.
+
+---
 
 ## 1. Understanding the Local Internet Environment and Rules
 
-### 1-1. Writing Standards: Adapting Indonesian for Your Target Region
+### 1-1. Formal Indonesian vs. Everyday Language
 
-<p>
-  Bahasa Indonesia is the unifying national language of Indonesia — it was formally adopted as the national language at independence in 1945 specifically to unite the archipelago's hundreds of distinct regional languages and dialects. This gives it a distinctive character:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Standard Indonesian (Bahasa Indonesia):</strong> The formal written standard used in government, education, journalism, and most professional web content. Linguistically derived from Malay, with extensive borrowings from Dutch (colonial period), English, and local languages. Uses Latin script with no special characters beyond the standard A–Z.</li>
-  <li><strong>Colloquial Jakarta Indonesian:</strong> Urban Jakarta dialect mixes standard Indonesian with Betawi slang, English loanwords, and abbreviations ("gue" instead of "saya" for "I"). Widely used in social media, influencer content, and youth-oriented marketing. Using colloquial Jakarta Indonesian in formal B2B content would feel inappropriate — reserve for social media and youth brands.</li>
-  <li><strong>Regional languages:</strong> Javanese (spoken by ~80 million), Sundanese (~40 million), Batak, Minang, and many others are widely spoken. Web content is virtually always in Bahasa Indonesia — regional languages are rarely used for business web content.</li>
-</ul>
-<p>
-  Set <code>&lt;html lang="id"&gt;</code>. Indonesian uses standard Latin encoding with no special characters, so character rendering and encoding issues are rarely a concern.
-</p>
+The official language of Indonesia is **Indonesian (Bahasa Indonesia)**. It uses the Latin alphabet, so the technical hurdle is low, but translation needs care.
 
-### 1-2. Speed and Access Barriers: Handling Regulations and Third-Party Tools
+- **Distinct expressions and abbreviations:** Everyday conversation and social media are full of abbreviations and slang. A company website, however, should use formal, accurate standard Indonesian to build trust.
+- **English vs. Indonesian:** English works with business audiences and younger people, but if you are aiming at the general public or the whole country, publishing in Indonesian is an "absolute requirement."
 
-<p>
-  Indonesia operates an open internet environment, but the government has been increasingly active in digital regulation:
-</p>
-<div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Common issues for Indonesian websites</p>
-  <ul style="list-style:none; padding:0; margin:0;">
-    <li style="margin-bottom:8px;">· Heavy pages that perform poorly on mid-range Android smartphones on 4G mobile networks</li>
-    <li style="margin-bottom:8px;">· Non-registration with KOMINFO (Indonesia's Ministry of Communication and Information Technology) — required for certain digital service providers since 2022</li>
-    <li>· Missing QRIS or local payment options — sites with only credit card or PayPal payments miss the majority of Indonesian consumers</li>
-  </ul>
-</div>
-<p>
-  The Indonesian government passed the Peraturan Menteri Kominfo No. 5/2020 (Government Regulation No. 71/2019 on Electronic Systems and Transactions) requiring electronic system providers operating in Indonesia to register with KOMINFO. This applies to businesses collecting and processing Indonesian user data — including foreign businesses with Indonesian users.
-</p>
+**Note:** Indonesian is very close to Malay as spoken in Malaysia, but some words have completely different meanings (false friends). Always have a native Indonesian speaker translate and check your text.
 
-### 1-3. Laws and Licensing: Local Requirements to Check Before Going Live
+### 1-2. A Lightly Regulated Environment, but Islamic Values Must Be Respected
 
-<p>
-  Indonesia passed a comprehensive data protection law in 2022:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>UU PDP (Undang-Undang Perlindungan Data Pribadi / Personal Data Protection Law) 2022:</strong> Indonesia's landmark data protection law, passed in October 2022 with a 2-year implementation period (enforcement from October 2024). Modeled partly on GDPR, it requires: lawful basis for processing, explicit consent for sensitive data, data subject rights (access, erasure, correction), and cross-border transfer restrictions. Significant penalties apply for violations.</li>
-  <li><strong>KOMINFO registration:</strong> As noted above, foreign electronic service providers with significant Indonesian user bases are required to register. In 2022, KOMINFO temporarily blocked access to PayPal, Steam, Yahoo, and others for failing to register — demonstrating that enforcement is real.</li>
-  <li><strong>Content restrictions:</strong> Indonesian law prohibits online content deemed to violate morality, spread hoaxes, or blaspheme religion (particularly under the ITE Law). Content involving gambling, alcohol, and pornography faces strict restrictions in the world's largest Muslim-majority country.</li>
-</ul>
+Unlike China, Indonesia lets people **use Google, YouTube, Instagram, TikTok, Facebook, and similar services freely**. You can adopt the major web tools just as you would in Japan.
 
-## 2. Content and SEO Strategies That Perform Locally
+**Content restrictions to watch for:**
 
-### 2-1. Localized Content Creation: Trustworthy Information That Resonates
+- Pornography, gambling, and extreme content are strictly censored by the government (Kominfo) and are blocked immediately (sites such as Reddit have also been restricted).
+- Blasphemy, and promotions related to alcohol, pork, and the like, risk serious legal and social trouble.
 
-<p>
-  Indonesian consumers have specific expectations that reflect the country's culture and social dynamics:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Warmth and relationship-focus:</strong> Indonesian business culture is relationship-oriented (reflecting Javanese and broader Indonesian cultural values). Web copy that feels overly transactional or cold underperforms. Language that acknowledges community ("kami dan Anda" / "us and you") and mutual benefit resonates more than pure efficiency messaging.</li>
-  <li><strong>Halal sensitivity:</strong> Indonesia is the world's largest Muslim-majority country (approximately 87% Muslim). Content that references food, cosmetics, pharmaceuticals, or financial products should be sensitive to halal requirements. For relevant products, a "Halal certified" badge is a significant trust signal.</li>
-  <li><strong>Social proof through numbers:</strong> Indonesian consumers trust crowd behavior — "50,000+ customers," "4.8/5 from 3,200 reviews," and user count metrics are high-impact credibility signals.</li>
-  <li><strong>Instagram and TikTok as discovery platforms:</strong> Indonesian users are among the world's most active on both Instagram and TikTok. User-generated content, influencer collaborations, and video reviews carry very high credibility with Indonesian audiences — more so than polished brand content.</li>
-</ul>
+An ordinary corporate site has no problem, but you should always check that your content does not conflict with Islamic values or local law.
 
-### 2-2. SEO Optimization: Targeting Local Search Engines
+### 1-3. PSE Registration Is Mandatory: Check Before Launching a Web Service
 
-<p>
-  <strong>Google holds approximately 96–97% of search market share in Indonesia</strong>. Standard Google SEO practices apply, with Indonesian-specific considerations:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Indonesian keyword research:</strong> Indonesian searches use Bahasa Indonesia — but search behavior is strongly influenced by platform-specific discovery (Google, TikTok, Instagram). Use Google Keyword Planner filtered to Indonesia for accurate search volume data in Indonesian.</li>
-  <li><strong>Long-tail Indonesian queries:</strong> Indonesians frequently search with question-format queries ("cara [do X]" = "how to [do X]", "harga [product]" = "price of [product]"). FAQ content and how-to guides perform exceptionally well for Indonesian SEO.</li>
-  <li><strong>Google My Business for local:</strong> For businesses with Indonesian presence, a complete Indonesian-language Google My Business listing with photos and reviews is essential for local SEO.</li>
-  <li><strong>Video SEO:</strong> YouTube is one of the most-used platforms in Indonesia. Indonesian-language video content on YouTube ranks in Google search results and builds brand awareness at scale.</li>
-</ul>
+Companies that meet certain conditions must complete **PSE (Penyelenggara Sistem Elektronik, or electronic system operator) registration** when running a web service in Indonesia.
 
-### 2-3. Choosing a Domain and Server: How Infrastructure Affects Your Rankings
+E-commerce sites, paid services, and platforms that collect and manage users' personal information are covered, and unregistered services can be blocked by the government.
 
-<p>
-  Server location for Indonesian-language websites:
-</p>
-<p>
-  <strong>AWS Singapore (ap-southeast-1)</strong> is the standard choice for Indonesia-facing deployments — approximately 15–30ms to Jakarta, the lowest latency available through AWS without an Indonesia data center. Google Cloud also has Singapore as its Southeast Asia hub. Both Cloudflare and AWS CloudFront have Point of Presence in Jakarta, enabling faster CDN delivery to Indonesian users.
-</p>
-<p>
-  Domain choice: <code>.id</code> signals Indonesian presence and is recommended for Indonesia-focused businesses (requires Indonesian company registration or a local contact). <code>.co.id</code> is commonly used by Indonesian businesses. <code>.com</code> is universally accepted.
-</p>
+**Solution:** A site that only presents company information (a corporate site) is often outside the scope. If you plan a full-scale business or a site with user registration, it is essential to ask a local legal expert whether PSE registration is required.
 
-## 3. Design and Font Best Practices for Indonesian Websites
+---
 
-### 3-1. Color Psychology and Cultural Meaning: The Right Colors for Your Market
+## 2. Content That Earns Trust Locally, and SEO
 
-<p>
-  Indonesian color symbolism reflects the country's diverse cultural heritage — Javanese, Islamic, and contemporary digital influences:
-</p>
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;"><strong>Red:</strong> One of the national flag colors (red and white). Energy, courage, and action. Widely used for CTA buttons and sale indicators. A universally safe choice for emphasis.</li>
-  <li style="margin-bottom: 12px;"><strong>White:</strong> The second national flag color. Purity, cleanliness, and simplicity. A natural background color and default clean base for Indonesian web design.</li>
-  <li style="margin-bottom: 12px;"><strong>Green:</strong> Islamic tradition and nature. Highly positive — green is the color of Islam (the predominant religion) and associated with growth and prosperity.</li>
-  <li style="margin-bottom: 12px;"><strong>Gold/yellow:</strong> The traditional color of Javanese royalty and prestige. Used in premium, luxury, and heritage-focused branding.</li>
-</ul>
+### 2-1. Proof of Trustworthiness Drives Conversions
 
-### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
+People in Indonesia are wary of online fraud, so a company site is strongly expected to prove that it is genuine.
 
-<p>
-  Indonesian uses standard Latin script with no special characters. Standard Latin web fonts apply fully:
-</p>
-<div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  font-family: "Inter", "Roboto", "Helvetica Neue", Arial, sans-serif;
-</div>
-<p>
-  "Inter" is the modern go-to for clean, readable web interfaces. "Roboto" is Android's native font — familiar and trusted by Indonesian users who primarily access the web on Android devices. Both are available via Google Fonts.
-</p>
-<p>
-  Body text at 16px, line-height 1.6–1.8. Indonesian text is generally similar in length to English equivalents — no significant expansion or contraction to account for. Mobile-first sizing is essential: ensure text remains readable at 14px on small screens.
-</p>
+- **Link your official social accounts:** Indonesians tend to confirm that a company exists through its official Instagram or TikTok accounts. Place links to your social accounts prominently at the top of the site.
+- **Transparent company information:** Photos of the office exterior, photos of staff, and an accurate location registered on Google Maps build reassurance.
+- **User reviews:** Testimonials carry great weight in this culture, so publishing real users' voices and ratings is effective.
 
-### 3-3. Layout and Information Density: Design Trends That Resonate
+### 2-2. SEO Dominated by Google: Mobile-First and Speed Come First
 
-<p>
-  Indonesian digital design trends reflect a young, mobile-first, visually engaged population:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Vibrant, visual-first design:</strong> Indonesian audiences respond to bold colors, engaging imagery, and video content. Clean minimalism works, but entirely text-heavy pages underperform.</li>
-  <li><strong>Social proof prominently displayed:</strong> Review counts, star ratings, customer photo testimonials, and user-generated content are highly effective conversion elements — place them high on product and service pages.</li>
-  <li><strong>Local e-commerce patterns:</strong> Indonesia's dominant e-commerce platforms (Tokopedia, Shopee, Lazada) have established strong design patterns that Indonesian users expect: visible promo badges, "flash sale" urgency indicators, and prominent "follow the store" options.</li>
-  <li><strong>Promo culture:</strong> Indonesian digital consumers are highly responsive to promotions, discounts, and limited-time offers. Promo language ("diskon," "gratis ongkir" = free shipping, "cashback") is expected and effective.</li>
-</ul>
+Google holds an overwhelming share of about 98% of search in Indonesia, so standard global Google SEO works as it is.
 
-## 4. Contact Options and Social Media Integration
+- **Be thorough on mobile-friendliness:** Most searches come from smartphones, so supporting Google's mobile-first indexing is essential.
+- **Localized keywords:** Do not translate word for word. Research the keywords people actually search for locally (modifiers such as "cheap and good quality" are common) and build them into your content.
+- **Page speed:** Connection quality varies, so optimizing load speed (Core Web Vitals) directly affects your SEO ranking.
 
-### 4-1. Building Conversion Paths: Contact Options and Social Media Channels
+### 2-3. Choosing a Domain and a Server
 
-<p>
-  Indonesia's social media and messaging ecosystem is highly active:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>WhatsApp Business:</strong> WhatsApp is the dominant messaging platform in Indonesia — used by virtually all smartphone users for personal and business communication. A WhatsApp Business chat button is essential for any consumer-facing Indonesian website. Many inquiries and even orders happen entirely through WhatsApp.</li>
-  <li><strong>QRIS payment:</strong> QRIS (Quick Response Code Indonesian Standard) is the standardized QR code payment system launched by Bank Indonesia. It enables payments via all Indonesian mobile banking and e-wallet apps (GoPay, OVO, Dana, ShopeePay, bank apps). For any Indonesian e-commerce, QRIS integration is essential — it covers the majority of Indonesian digital payment users.</li>
-  <li><strong>Instagram and TikTok for discovery:</strong> Instagram is used heavily for product discovery and brand following; TikTok Shop is growing rapidly for direct social commerce. Link your Instagram and TikTok profiles prominently from your website.</li>
-  <li><strong>Phone contact:</strong> An Indonesian phone number (+62) adds local credibility. Customer service via WhatsApp is often more effective than traditional phone in Indonesia.</li>
-</ul>
+Choosing a server and a domain also matters.
 
-### 4-2. Mobile Optimization: Adapting to a Mobile-First Society
+**Domain:** The most trusted domain locally is `.co.id`, but obtaining one requires an Indonesian business registration (such as SIUP). For Japanese companies in the early stage of expansion, the global `.com` or the `.id` domain, which has relatively loose requirements, is recommended.
 
-<p>
-  Indonesia is one of the world's most mobile-first internet markets. <strong>Over 95% of Indonesian internet users access the web via smartphone</strong>, and many use mobile as their only internet device. The dominant platform is mid-range to affordable Android.
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Android optimization:</strong> Test on representative Android mid-range devices (e.g., Samsung Galaxy A-series). Performance issues that don't appear on iPhone will be experienced by the majority of Indonesian users.</li>
-  <li><strong>Page weight:</strong> Under 1.5MB target for mobile pages. While Indonesian 4G penetration is high in Java, Sumatra, and Bali, connectivity quality drops significantly in outer islands and smaller cities.</li>
-  <li><strong>WhatsApp floating button:</strong> A fixed WhatsApp chat button visible throughout the page is a standard and effective Indonesian web design pattern — it makes the most-used contact channel always accessible.</li>
-  <li><strong>App-like PWA:</strong> Progressive Web Apps are well-suited to the Indonesian market — they deliver app-like experience without requiring App Store distribution, and can be "installed" on Android home screens.</li>
-</ul>
+**Server:** The usual choice is a **"Jakarta region"** such as AWS offers, or a fast nearby **Singapore server**. Either one keeps access fast from within Indonesia.
+
+---
+
+## 3. The Right Design and Fonts for an Indonesian Site
+
+### 3-1. Visual Design That Respects Islamic Culture
+
+Most Indonesians are Muslim. Web design also calls for religious and cultural care (a halal-minded approach) in the choice of colors and photo materials.
+
+- **Green:** In Islam, green is a sacred and favored color. It suggests reassurance and growth.
+- **Expressions to avoid:** The left hand is considered unclean, so photos that show a business card or an object being handed over with the left hand are not acceptable. Also avoid clothing that exposes too much skin, and material that suggests pigs, dogs, or alcohol.
+- **A localization touch:** Naturally including photos of women wearing a hijab (headscarf) gives local users a sense that the service is meant for them.
+
+### 3-2. It Uses the Alphabet, but Watch Text Length: Spacing Design Matters
+
+Indonesian uses the Latin alphabet, so no special font support (such as measures against garbled characters) is needed. Common Latin fonts such as Roboto, Open Sans, and Montserrat from Google Fonts work as they are.
+
+**Note:** Translating from Japanese or English into Indonesian tends to make the text **1.5 to 2 times longer**. Button text can overflow and headings can break in awkward places, so design from the start with generous spacing (a fluid layout) that assumes longer text.
+
+### 3-3. Colorful, Social-Media-Style Interfaces Are Preferred
+
+Indonesian users tend to prefer **visually lively, colorful designs** over very plain ones.
+
+They also spend very long hours on Instagram and TikTok, so social-style interfaces (swipeable galleries, embedded short videos, large eye-catching images) feel intuitive to them. Conveying information visually with icons, video, and infographics, rather than long passages of text, raises conversion rates.
+
+---
+
+## 4. Contact Options and Social Media
+
+### 4-1. WhatsApp Is the King of Inquiries: A Floating Button Is a Must
+
+In Indonesian business, an email form is considered a very high hurdle for inquiries. The undisputed king of contact channels is **WhatsApp**.
+
+- **WhatsApp button (Click to Chat):** A WhatsApp chat button that follows the screen, for example at the bottom right, is a matter of course. Without it, inquiries drop sharply.
+- **Casual communication:** Users ask questions casually, as if chatting. Being able to reply right away (or setting up an automatic reply bot) is the key to not missing business opportunities.
+
+### 4-2. A Mobile-Only Society: Lightweight Pages That Appear Instantly Even on Slow Connections
+
+Indonesia is a true mobile-first (mobile-only) society where smartphones spread by skipping the PC. Most visits to websites come from smartphones.
+
+Big cities such as Jakarta have well-developed networks, but many users in rural areas and on islands still have unstable connections. Compress images thoroughly (for example with WebP), use lazy loading, and cut unneeded scripts. **How instantly a page can appear even on a slow connection** is the biggest key to preventing visitors from leaving.
+
+---
 
 ## How to Take an Indonesian Website International and Multilingual
 
-To take an Indonesian website international, give each language its own URL, build separate pages for Malay readers, and shape your product pages around Indonesia's online selling rules and import duties (as of November 2026).
+To take an Indonesian website international and multilingual, separate the URL for each language, prepare separate pages for Malay-speaking regions, and build product pages to match Indonesia's sales rules and customs duties (as of November 2026).
 
-1. **Build a separate Malay version:** The languages are close, but the wording differs. March, for example, is "Maret" in Indonesian and "Mac" in Malay. The language codes used in hreflang, which tells Google about your language versions, differ too: `id` for Indonesian and `ms` for Malay.
-2. **Match price formats and payment methods:** Indonesian uses a period for thousands and a comma for decimals, while Malay does the reverse. Review your payment methods too, since e-wallets (such as GoPay and DANA) and bank transfers are widely used in Indonesian ecommerce.
-3. **Check the listing requirements:** Under Minister of Trade Regulation No. 19 of 2026, in force since June 8, 2026, foreign merchants listing on Indonesian platforms must write product descriptions in easy-to-understand Indonesian and show the country of shipment. They must also submit items such as a legalized business license from their home country and proof of any mandatory national standard (SNI) or halal certification. Note that search and recommendations give priority to domestic products.
-4. **Check product permits and import duties:** Importing cosmetics, or processed food sold directly to consumers, requires a distribution permit from BPOM, the national food and drug agency. Small shipments sent by international post or courier are duty-free up to a customs value of USD 3. Above USD 3 and up to USD 1,500, the rate is generally 7.5%, with product-specific rates such as 25% for bags, clothing, and footwear.
+1. **Create a separate Malay version:** The languages are similar, but spellings differ. For example, March is "Maret" in Indonesian and "Mac" in Malay. The language codes used for hreflang (a setting that tells Google about language-specific pages) also differ: `id` for Indonesian and `ms` for Malay.
+2. **Match number formats and payments:** Indonesian uses a period as the digit separator and a comma as the decimal point, and Malay is the reverse. E-commerce in Indonesia relies heavily on e-wallets (such as GoPay and DANA) and bank transfers, so review your payment methods as well.
+3. **Check the conditions for listing products:** Under Minister of Trade Regulation No. 19 of 2026, in force since June 8, 2026, overseas sellers listing on local platforms must provide a clear product description in Indonesian and show the country of shipment. They are also asked for proof such as a certified business license from their home country, the mandatory national standard (SNI), and halal certification. Search and recommendations also give priority to domestic products.
+4. **Check product permits and customs duties:** Importing cosmetics, and processed foods sold directly to consumers, requires a distribution permit from the National Agency of Drug and Food Control (BPOM). For small shipments by international mail and courier, goods with a customs value up to US$3 are duty-free, and goods above US$3 up to US$1,500 are in principle taxed at 7.5%. Rates by product category also apply, such as 25% for bags, clothing, and footwear.
 
-If you want to go from site building to overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. Leap's store features support Indonesia, but the supported currencies are US dollars, euros, and Japanese yen, not rupiah, and standard checkout is by card.
+For site creation and overseas marketing, you can also use Leap, a cross-border ecommerce tool that lets AI handle marketing too. Leap's ecommerce supports Indonesia, but its currencies are US dollars, euros, and Japanese yen, which does not include the rupiah, and the standard payment method is credit card.
+
+---
 
 ## FAQ
 
-**Q. Can I sell products under USD 100 online to consumers in Indonesia from overseas?**
+**Q. Can I sell products under US$100 online from overseas to consumers in Indonesia?**
 
-A. Generally not through cross-border ecommerce platforms, except for goods approved by the minister. Minister of Trade Regulation No. 19 of 2026 sets a minimum price of USD 100 FOB (free on board) per unit for finished foreign goods sold directly into Indonesia (as of November 2026). The regulation also covers "Retail Online," meaning merchants that sell through their own websites, so if you sell from your own site, ask a local specialist whether the rule applies to you.
+A. On cross-border e-commerce platforms, in principle you cannot, except for products the minister has approved. Minister of Trade Regulation No. 19 of 2026 sets the minimum price for directly selling overseas finished goods at US$100 per item on an FOB (free on board at the port of export) basis (as of November 2026). The regulation's scope also includes "Retail Online" sales on your own site, so if you sell on your own site, ask a local expert whether it applies.
 
-## 5. Summary
+---
 
-### Checklist for Building a Successful Indonesian Website
+## 5. Summary and Key Takeaway
 
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you reviewed UU PDP 2022 compliance requirements and implemented appropriate data processing consent mechanisms?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you integrated QRIS and WhatsApp Business as primary payment and contact channels?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Is content sensitive to halal considerations where relevant (food, cosmetics, finance)?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Does the site load quickly on a mid-range Android device on a 4G mobile connection?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Are you hosted in AWS Singapore (ap-southeast-1) or a comparable Southeast Asia region?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you registered with KOMINFO if your service collects and processes Indonesian user data at scale?</span>
-  </li>
-</ul>
-<p>
-  Indonesia's UU PDP compliance requirements, QRIS payment ecosystem, and KOMINFO registration obligations make launching correctly in Indonesia more complex than it first appears.
-</p>
+### A Checklist for Building a Successful Indonesian Website
+
+- Have you placed a "WhatsApp" chat button as your inquiry path?
+- Are you using photo materials that respect Islamic culture (no left hand, avoiding excessive exposure, and so on)?
+- Is your button and UI design built to hold up when text gets longer?
+- Are you thorough about mobile-first and lightweight enough to display quickly even on slow connections?
+- Have you checked in advance whether your business falls under PSE registration?
+
+Researching and handling all of this on your own from scratch takes time and effort.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
-- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
-- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ja)
+- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=ja)
 - [ind - ISO 639-3](https://iso639-3.sil.org/code/ind)
 - [msa - ISO 639-3](https://iso639-3.sil.org/code/msa)
 - [cldr-dates-full: id/ca-gregorian.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-dates-full/main/id/ca-gregorian.json)
@@ -237,7 +173,7 @@ Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just ch
 - [cldr-numbers-full: ms/numbers.json - Unicode CLDR](https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-numbers-full/main/ms/numbers.json)
 - [Perkuat Legalitas dan Daya Saing di Perniagaan Elektronik - Kementerian Perdagangan](https://www.kemendag.go.id/berita/siaran-pers/perkuat-legalitas-dan-daya-saing-di-perniagaan-elektronik-mendag-busan-ajak-pelaku-usaha-segera-miliki-nib)
 - [Peraturan Menteri Perdagangan Nomor 19 Tahun 2026 - DDTC](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-menteri-perdagangan-19-tahun-2026)
-- [インドネシア 関税制度「その他」詳細（PDF） - ジェトロ](https://www.jetro.go.jp/ext_images/jfile/country/idn/trade_03/pdfs/idn3K010_kanzeisonota.pdf)
-- [化粧品の現地輸入規則および留意点：インドネシア向け輸出 - ジェトロ](https://www.jetro.go.jp/world/qa/04A-030106.html)
-- [インドネシア医薬品食品監督庁（BPOM）、加工食品の輸入規制を解説 - ジェトロ](https://www.jetro.go.jp/biznews/2025/01/46059bd3eed82e4c.html)
+- [Indonesia Customs Tariff System: Other Details (PDF) - JETRO](https://www.jetro.go.jp/ext_images/jfile/country/idn/trade_03/pdfs/idn3K010_kanzeisonota.pdf)
+- [Local Import Rules and Points to Note for Cosmetics: Exporting to Indonesia - JETRO](https://www.jetro.go.jp/world/qa/04A-030106.html)
+- [Indonesia's Food and Drug Authority (BPOM) Explains Import Rules for Processed Foods - JETRO](https://www.jetro.go.jp/biznews/2025/01/46059bd3eed82e4c.html)
 - [Payment methods in Indonesia - Antom](https://www.antom.com/markets/indonesia)

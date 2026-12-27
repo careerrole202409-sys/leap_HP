@@ -21,6 +21,11 @@ Claude Codeは「今週分やって」と言われたら、このファイルと
 - 記事の途中でLeapに触れるときは「集客までAIに任せられる越境ECツールのLeap」と書く
   - 英語：「Leap, a cross-border ecommerce tool that lets AI handle marketing too」
   - 中国語（簡体字）：「连获客都能交给AI的跨境电商工具Leap」
+  - 中国語（繁体字）：「連招攬客戶都能交給 AI 的跨境電商工具 Leap」
+  - 韓国語：「고객 유치까지 AI에 맡기는 크로스보더 이커머스 도구 Leap」
+  - ドイツ語：「Leap, das Tool für grenzüberschreitenden E-Commerce, bei dem die KI auch die Kundengewinnung übernimmt」
+  - スペイン語：「Leap, la herramienta de comercio electrónico transfronterizo que deja en manos de la IA hasta la captación de clientes」
+  - フランス語：「Leap, l'outil de e-commerce transfrontalier qui confie l'acquisition de clients à l'IA」
 - 「AI E-Commerce Agent」「ECサイト制作会社」「EC構築ツール」など、古い呼び方・別の呼び方は使わない
 - Leapについて書いてよいのは、`materials.md` に載っている実装済みの機能・仕様だけ。対応予定の機能は書かない
 
@@ -31,6 +36,16 @@ Claude Codeは「今週分やって」と言われたら、このファイルと
   > Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 - 中国語（簡体字）：
   > Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
+- 中国語（繁体字）：
+  > Leap 是一款連招攬客戶都能交給 AI 的跨境電商工具。只要透過對話，就能完成多語言、多幣別跨境電商網站的建置，以及 SEO、電子報等海外招攬客戶的工作。
+- 韓国語：
+  > Leap은 고객 유치까지 AI에 맡기는 크로스보더 이커머스 도구입니다. 채팅으로 말을 걸기만 하면 다국어·다통화 크로스보더 이커머스 사이트 제작부터 SEO, 뉴스레터 등 해외 고객 유치까지 진행할 수 있습니다.
+- ドイツ語：
+  > Leap ist das Tool für grenzüberschreitenden E-Commerce, bei dem die KI auch die Kundengewinnung übernimmt. Ein einfacher Chat genügt, um einen mehrsprachigen Onlineshop mit mehreren Währungen zu erstellen und die internationale Kundengewinnung voranzutreiben – von SEO bis zum E-Mail-Newsletter.
+- スペイン語：
+  > Leap es la herramienta de comercio electrónico transfronterizo que deja en manos de la IA hasta la captación de clientes. Con solo chatear, puede crear una tienda online multilingüe y multidivisa y gestionar la captación de clientes en el extranjero, desde el SEO hasta los boletines por correo electrónico.
+- フランス語：
+  > Leap est l'outil de e-commerce transfrontalier qui confie l'acquisition de clients à l'IA. Il suffit de discuter avec lui pour créer une boutique en ligne multilingue et multidevise, puis piloter votre acquisition de clients à l'international, du SEO aux newsletters.
 
 - 紹介文の後にリンクは置かない（記事ページには共通のCTAセクションと右下の資料ダウンロードが自動で入るため）
 - Leapへの言及は、記事全体の5%以内に収める。ただし、比較表のLeapの列（4-8で必須）と最後の固定の紹介文は数に入れない
@@ -57,7 +72,7 @@ Claude Codeは「今週分やって」と言われたら、このファイルと
 ### 2-2. マニュアル名を変えるタイミング
 - EC運用マニュアルの全記事のリライト（7章）が終わったら、名前を「越境ECマニュアル」に変える
 - HP作成マニュアルの全記事のリライトが終わったら、名前を「多言語ウェブサイトマニュアル」に変える
-- 変えるもの：ヘッダー・フッターのメニュー名（3言語）、一覧ページのタイトルと説明文、記事ページのパンくず・一覧へ戻るの表記、必要ならカテゴリ名
+- 変えるもの：ヘッダー・フッターのメニュー名（全言語）、一覧ページのタイトルと説明文、記事ページのパンくず・一覧へ戻るの表記、必要ならカテゴリ名
 - 変えないもの：URL
 
 ---
@@ -85,7 +100,7 @@ Claude Codeは「今週分やって」と言われたら、このファイルと
 9. PRがマージされたら、次の実行のときに状態を「公開済み」にする
 
 ### 3-3. サブエージェントに任せるとき（厳守）
-- 1つのサブエージェントに任せるのは1本だけ。書いた担当が、調べるところから3言語・自動チェックまで最後までやる
+- 1つのサブエージェントに任せるのは1本だけ。書いた担当が、調べるところから全言語（9-7）・自動チェックまで最後までやる
 - 担当のモデルは **Sonnet**（Agentツールで `model: sonnet` を指定する）。任せる側（進行・確認）は今のモデルのまま。理由：Fableで書かせると1本あたり約26ドル、Sonnetでは約3.7ドルで、質は全文読みの測定で担保できるため（2026年12月に実測）
 - 指示は「rules.mdとmaterials.mdを全部読み、そのとおりに〇〇を1本仕上げる」だけにする。ルールの要約・省略・回数制限・例外を書かない。**ルールにない要求も足さない**（足したいことがあれば、先に人に相談してルールに書く）。指示とルールが食い違ったら、ルールに従う
 - 上位の記事は、新規は10本、リライトの海外の章（7-2の2）は5本を、**1本ずつ最初から最後まで全文読む**。冒頭だけ・単語検索で出た行だけ・行を途中で切った表示（head・cut・grepなど）は、読んだことにしない。長いページは分割して全部表示する
@@ -95,7 +110,7 @@ Claude Codeは「今週分やって」と言われたら、このファイルと
 - 読めないページがあれば、次の順位の記事を読み、決まった本数をそろえる。アクセス制限を避ける取得はしない
 - 任せた側は、全文読みを自分で確かめる。足りなければやり直させ、そろうまで完了にしない
   - **全文読みは、担当の報告や記録の文面ではなく、操作記録で測る**：`python3 prompts/blog/tools/reading_coverage.py <担当の操作記録.jsonl> <保存した本文.txt ...>` で、本文が担当の画面に表示された割合を出す。1本ごとに90%以上で合格。届かないものは `-v` で見て、欠けがメニューや関連記事だけなら合格、本文が欠けていれば読み直させる
-  - 事実ごとの根拠の記録は作らせない（数字・料金・制度は6章のとおり書くときに公式で確かめ、出典は記事の「参考資料・出典一覧」に載せる）。任せた側は、10章の自動チェックと、日・英・中で見出し・表・FAQがそろっているかを見て、数字を数か所だけ出典と見比べる
+  - 事実ごとの根拠の記録は作らせない（数字・料金・制度は6章のとおり書くときに公式で確かめ、出典は記事の「参考資料・出典一覧」に載せる）。任せた側は、10章の自動チェックと、全言語で見出し・表・FAQがそろっているかを見て、数字を数か所だけ出典と見比べる
 - 進め方：
   - 同時に動かす担当は6人まで
   - 確認は1本ごとに止めず、担当の作業が出そろってからまとめて行う。足りない記事だけを差し戻す
@@ -303,22 +318,49 @@ A. 回答文
 - `curl -s -o /dev/null -w "%{http_code}" "<URL>"` で200が返るか確かめる
 - 記事内容と厳密に一致しなくてよい。色彩豊かで目を引く画像を選ぶ
 
-### 9-7. 言語（日本語・英語・中国語簡体字）
-- 中国語は**簡体字**（`zh-hans`）で書く。繁体字は使わない
-- EC運用マニュアル・HP作成マニュアルは、記事ごとに日本語・英語・中国語（簡体字）の3言語版を、同じ `<slug>` で作る（`ja/`・`en/`・`zh-hans/`）。海外ビジネスマニュアルは、英語・中国語版がある記事だけ同じように扱う
-- **今のやり方：日本語で全工程を行い、英語・中国語は訳す**
+### 9-7. 言語（8言語）
+- 記事を作る言語は次の8つ。フォルダ名と中身を取り違えない
+  | 言語 | フォルダ |
+  |---|---|
+  | 日本語 | `ja/` |
+  | 英語 | `en/` |
+  | 中国語（簡体字） | `zh-hans/` |
+  | 中国語（繁体字・台湾の言い回し） | `zh-hant/` |
+  | 韓国語 | `ko/` |
+  | ドイツ語 | `de/` |
+  | スペイン語 | `es/` |
+  | フランス語 | `fr/` |
+- `zh-hans/` は**簡体字**、`zh-hant/` は**繁体字**で書く。混ぜない。繁体字は台湾の言い回しにし、日本語の「・」は使わない
+- すべてのマニュアルで、記事ごとに8言語版を、同じ `<category>/<slug>` で作る（例：`ja/ec-guide/store-setup/<slug>.md` と `fr/ec-guide/store-setup/<slug>.md`）
+- **今のやり方：日本語で全工程を行い、ほかの7言語は日本語版から訳す**
   - 事実・構成は日本語版と同じにする（ファクトチェックは日本語版の1回で済ませる）
   - 逐語訳ではなく、**その言語のネイティブが読んで自然な表記・言い回し**にする（翻訳調にしない）
   - タイトル・説明文・見出しだけは、その言語で実際に検索される言葉に合わせる（例：越境EC → cross-border ecommerce / sell internationally）
-  - リライトも3言語すべてに同じ内容を足す
+  - 訳は、日本語版を最初から最後まで読んで書く。文字列を置き換えるスクリプトで作らない
+- **リライトも、8言語すべてに同じ内容を足す・直す**
 - 見出しの言語別の表記
-  - 1分で解説：ja `【1分で解説！】〇〇`／en `Quick Overview: 〇〇`／zh `【一分钟速览】〇〇`
-  - よくある質問：ja `よくある質問`／en `FAQ`／zh `常见问题（FAQ）`
-  - まとめ：ja `まとめと気づき`／en `Summary and Key Takeaway`／zh `总结与思考`
-  - 参考資料：ja `参考資料・出典一覧`／en `References`／zh `参考资料`
-- Front Matter：`date`・`thumbnail`・`topic` は3言語で同じ。`author` は en `Leap Editorial Team`／zh `Leap编辑部`、`author_bio` と `tags` は各言語に訳す（`ec-guide` などの先頭のタグは共通）
-- 人が確認するのは日本語版だけ。英語・中国語版は10章の自動チェックだけ行う
-- **将来の方針（忘れないこと）**：海外のお客様を獲得することはLeapの目標であり、多言語・ローカライズはLeapのプロダクトの売りでもある。いずれは、英語・中国語でも上位10本の収集から全工程を行い、その国の読者向けにローカライズした記事にする。今は工数を優先して翻訳で運用している
+  | 言語 | 1分で解説 | よくある質問 | まとめ | 参考資料 |
+  |---|---|---|---|---|
+  | ja | `【1分で解説！】〇〇` | `よくある質問` | `まとめと気づき` | `参考資料・出典一覧` |
+  | en | `Quick Overview: 〇〇` | `FAQ` | `Summary and Key Takeaway` | `References` |
+  | zh-hans | `【一分钟速览】〇〇` | `常见问题（FAQ）` | `总结与思考` | `参考资料` |
+  | zh-hant | `【一分鐘速覽】〇〇` | `常見問題（FAQ）` | `總結與思考` | `參考資料` |
+  | ko | `【1분 요약】〇〇` | `자주 묻는 질문` | `정리와 시사점` | `참고 자료·출처` |
+  | de | `Kurz erklärt: 〇〇` | `FAQ` | `Fazit und Erkenntnisse` | `Quellen` |
+  | es | `Resumen rápido: 〇〇` | `Preguntas frecuentes` | `Resumen y conclusiones` | `Referencias` |
+  | fr | `En bref : 〇〇` | `FAQ` | `Synthèse et enseignements` | `Sources et références` |
+- Front Matter：`date`・`thumbnail`・`topic` は全言語で同じ。`locale` はフォルダ名と同じにする。`author` は下の表のとおり。`author_bio` と `tags` は各言語に訳す（`ec-guide` などの先頭のタグは共通）
+  | 言語 | author |
+  |---|---|
+  | en | `Leap Editorial Team` |
+  | zh-hans | `Leap编辑部` |
+  | zh-hant | `Leap 編輯部` |
+  | ko | `Leap 편집부` |
+  | de | `Leap-Redaktion` |
+  | es | `Equipo editorial de Leap` |
+  | fr | `Rédaction Leap` |
+- 人が確認するのは日本語版だけ。ほかの言語版は10章の自動チェックだけ行う
+- **将来の方針（忘れないこと）**：海外のお客様を獲得することはLeapの目標であり、多言語・ローカライズはLeapのプロダクトの売りでもある。いずれは、日本語以外でも上位10本の収集から全工程を行い、その国の読者向けにローカライズした記事にする。今は工数を優先して翻訳で運用している
 
 ### 9-8. 注意点
 - `_includes/*-post.njk` は全記事共通のレイアウト。変えると全記事に影響する
@@ -334,13 +376,13 @@ A. 回答文
 - **画像切れ**：サムネイル・本文の画像が表示できる
 - **構成**：1分で解説 → 本文 → よくある質問 → まとめと気づき → 参考資料・出典一覧 の順になっている
 - **書式**：見出しが `##`／`###`、FAQが9-4の書式、参考資料がMarkdownのリンク
-  - FAQ見出しが「## よくある質問」（en: `## FAQ`／zh: `## 常见问题（FAQ）`）そのものになっているか（`grep -nE "^#{2,3}.*(FAQ|質問).*"` で検索し、「よくある質問」以外の文言や`###`になっていないか確認）
+  - FAQ見出しが「## よくある質問」（ほかの言語は9-7の表記）そのものになっているか（`grep -nE "^#{2,3}.*(FAQ|質問).*"` で検索し、「よくある質問」以外の文言や`###`になっていないか確認）
   - 質問が見出し（`##`/`###`）や「Q1.」「【質問】」などになっていないか（`grep -nE "^#{2,3} Q|質問[0-9]|【質問】"` で検索し、ヒットしたら9-4の「**Q.** 」書式に直す）
 - **ルール違反**：絵文字・丸数字・禁止ワード・本文中の引用表記がない。Leapの呼び方が1-1どおり
 - **文体**：本文の文末が「だ・である」調になっていない（`grep -nE "(である|だった|であった|だろう|であろう)。"` などで検索し、見出し・FAQの質問文・比較表・箇条書きの体言止め以外にヒットしないか確認する）。4-4のとおり「です・ます」調で統一されているか
 - **Front Matter**：9-2の項目がそろっている
 - **ファクトチェック**：6章の最後の対応づけができている
-- **3言語**：日本語・英語・中国語（簡体字）の3ファイルが同じ `<slug>` でそろっていて、英語・中国語版も上の項目を満たしている。中国語に繁体字が混ざっていない
+- **全言語**：9-7の8言語のファイルが同じ `<category>/<slug>` でそろっていて、ほかの言語版も上の項目を満たしている。`zh-hans` に繁体字、`zh-hant` に簡体字が混ざっていない。日本語版以外に日本語（ひらがな・カタカナ）が残っていない
 - 問題があれば自分で直す。直せないものは、確認用URLを渡すときに伝える
 
 ---

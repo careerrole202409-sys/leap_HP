@@ -1,0 +1,66 @@
+---
+layout: base.njk
+title: "해외 대상 광고 운영 | Leap"
+description: "해외 대상 광고 운영 기능은 현재 일부 고객님을 대상으로 선행 공개 중입니다. 2026년 말 일반 공개를 예정하고 있습니다."
+---
+
+<style>
+.notice-section {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 4rem;
+    text-align: center;
+}
+.notice-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #C10033 0%, #8B0024 100%);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.03em;
+}
+.notice-section h1 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 1.25rem;
+}
+.notice-section p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 2rem;
+}
+.notice-cta {
+    display: inline-block;
+    background: linear-gradient(135deg, #C10033, #8B0024);
+    color: #fff;
+    font-weight: 700;
+    padding: 0.9rem 2.25rem;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+}
+.notice-cta:hover { color: #fff; opacity: 0.9; }
+.notice-back {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    text-decoration: none;
+}
+.notice-back:hover { color: #C10033; }
+</style>
+
+<section class="notice-section">
+    <span class="notice-badge">선행 공개 중(일반 공개: 2026년 말 예정)</span>
+    <h1>해외 대상 광고 운영</h1>
+    <p>현재 일부 고객님께 먼저 제공하고 있는 실험적인 기능입니다.<br>2026년 말 일반 공개를 목표로 개발을 진행하고 있습니다.<br>선행 이용에 관심이 있으신 분은 부담 없이 문의해 주세요.</p>
+    <a href="/{{ locale }}/about/#contact" class="notice-cta">문의하기 →</a>
+    <a href="/{{ locale }}/services/" class="notice-back">← 사업 내용 목록으로 돌아가기</a>
+</section>
+
+{% include "pricing.njk" %}
+{% include "cta1.njk" %}

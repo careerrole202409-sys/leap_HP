@@ -2,31 +2,61 @@
   "account-setup": {
     "ja": "ショップ開設・アカウント管理",
     "en": "Store Setup & Account",
-    "zh-hans": "店铺开设与账户管理"
+    "zh-hans": "店铺开设与账户管理",
+    "fr": "Ouverture de boutique et gestion du compte",
+    "zh-hant": "開設商店、帳號管理",
+    "ko": "쇼핑몰 개설·계정 관리",
+    "es": "Apertura de la tienda y gestión de la cuenta",
+    "de": "Shop-Eröffnung und Kontoverwaltung"
   },
   "products": {
     "ja": "商品登録・在庫管理",
     "en": "Products & Inventory",
-    "zh-hans": "商品登记与库存管理"
+    "zh-hans": "商品登记与库存管理",
+    "fr": "Enregistrement des produits et gestion des stocks",
+    "zh-hant": "商品上架、庫存管理",
+    "ko": "상품 등록·재고 관리",
+    "es": "Registro de productos y gestión de inventario",
+    "de": "Produktregistrierung und Bestandsverwaltung"
   },
   "payments": {
     "ja": "決済・振込",
     "en": "Payments & Payouts",
-    "zh-hans": "支付与提现"
+    "zh-hans": "支付与提现",
+    "fr": "Paiements et virements",
+    "zh-hant": "付款、撥款",
+    "ko": "결제·입금",
+    "es": "Pagos y transferencias",
+    "de": "Zahlungen und Auszahlungen"
   },
   "orders": {
     "ja": "注文・発送・キャンセル対応",
     "en": "Orders, Shipping & Cancellations",
-    "zh-hans": "订单、发货与取消处理"
+    "zh-hans": "订单、发货与取消处理",
+    "fr": "Commandes, expéditions et annulations",
+    "zh-hant": "訂單、出貨、取消處理",
+    "ko": "주문·배송·취소 대응",
+    "es": "Pedidos, envíos y cancelaciones",
+    "de": "Bestellungen, Versand und Stornierungen"
   },
   "design-marketing": {
     "ja": "デザイン・集客・販促",
     "en": "Design, Marketing & Promotion",
-    "zh-hans": "设计、引流与促销"
+    "zh-hans": "设计、引流与促销",
+    "fr": "Design, acquisition et promotion",
+    "zh-hant": "設計、招攬客戶、促銷",
+    "ko": "디자인·고객 유치·판촉",
+    "es": "Diseño, captación de clientes y promoción",
+    "de": "Design, Kundengewinnung und Werbung"
   },
   "security": {
     "ja": "セキュリティ・トラブル対応",
     "en": "Security & Trouble Response",
-    "zh-hans": "安全与纠纷处理"
+    "zh-hans": "安全与纠纷处理",
+    "fr": "Sécurité et résolution de problèmes",
+    "zh-hant": "資訊安全、問題處理",
+    "ko": "보안·문제 대응",
+    "es": "Seguridad y resolución de problemas",
+    "de": "Sicherheit und Fehlerbehebung"
   }
 }

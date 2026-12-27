@@ -1,14 +1,47 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <link rel="icon" href="/assets/favicon.png">
-    <meta http-equiv="refresh" content="0; url=/ja/">
+    <title>Leap</title>
+    <!-- 言語ごとのトップページ（検索エンジン向け）。このページはブラウザの言語で振り分ける入口なので x-default にする -->
+    <link rel="alternate" hreflang="ja" href="https://www.leap.site/ja/">
+    <link rel="alternate" hreflang="en" href="https://www.leap.site/en/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://www.leap.site/zh-hans/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://www.leap.site/zh-hant/">
+    <link rel="alternate" hreflang="fr" href="https://www.leap.site/fr/">
+    <link rel="alternate" hreflang="de" href="https://www.leap.site/de/">
+    <link rel="alternate" hreflang="es" href="https://www.leap.site/es/">
+    <link rel="alternate" hreflang="ko" href="https://www.leap.site/ko/">
+    <link rel="alternate" hreflang="x-default" href="https://www.leap.site/">
     <script>
-        window.location.replace("/ja/");
+        // 行き先の決め方：1. 言語メニューで前に選んだ言語 → 2. ブラウザの言語 → 3. どれでもなければ英語
+        (function () {
+            var SUPPORTED = ['ja', 'en', 'zh-hans', 'zh-hant', 'fr', 'de', 'es', 'ko'];
+            function fromBrowser(tag) {
+                var t = String(tag || '').toLowerCase();
+                if (t.indexOf('zh') === 0) {
+                    // 台湾・香港・マカオ、または繁体字の指定は繁体字。それ以外の中国語は簡体字
+                    return /^zh-(tw|hk|mo)\b|^zh-hant\b/.test(t) ? 'zh-hant' : 'zh-hans';
+                }
+                var base = t.split('-')[0];
+                return SUPPORTED.indexOf(base) !== -1 ? base : null;
+            }
+            var lang = null;
+            try {
+                var saved = localStorage.getItem('leap_lang');
+                if (SUPPORTED.indexOf(saved) !== -1) lang = saved;
+            } catch (e) {}
+            if (!lang) {
+                var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+                for (var i = 0; i < list.length && !lang; i++) lang = fromBrowser(list[i]);
+            }
+            window.location.replace('/' + (lang || 'en') + '/');
+        })();
     </script>
-    <title>Redirecting...</title>
+    <noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
 </head>
 <body>
+    <noscript><a href="/en/">English</a> · <a href="/ja/">日本語</a></noscript>
 </body>
 </html>

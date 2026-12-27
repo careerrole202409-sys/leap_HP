@@ -1,0 +1,168 @@
+---
+layout: base.njk
+title: "Mehrsprachige Website erstellen und KI-Lokalisierung | Leap"
+description: "Geben Sie einfach die URL Ihrer bestehenden Website ein: Die KI analysiert lokale Wettbewerber und erstellt automatisch eine mehrsprachige Website, die in Design, Aufbau und CTAs auf die lokalen Gegebenheiten optimiert ist und „ankommt“."
+---
+
+<!-- セクション1：Hero Section（【修正】確実に2行に収まるようにレイアウトと改行を調整） -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <!-- 【修正】カラム比率を 1.2 : 0.8 に変更してテキストエリアを拡張 -->
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <!-- 左側（テキスト） -->
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    Service zur Erstellung mehrsprachiger Websites
+                </p>
+                <!-- 【修正】文字サイズを微調整し、特定の単語がバラけないように制御した上で2行に固定 -->
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">Mit KI: eine mehrsprachige Website, die „verkauft“,</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">sofort automatisch erstellt.</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    Übersetzung allein reicht nicht. Geben Sie einfach Ihre bestehende URL ein, und die KI analysiert die lokalen Wettbewerber gründlich. Sie erhalten eine Website, die in Design und Aufbau auf die lokalen Gegebenheiten optimiert (lokalisiert) ist und „ankommt“.
+                </p>
+            </div>
+            
+            <!-- 右側（サービスUI画像） -->
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Leap Multilingual HP Builder" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+
+        <!-- 下段：中央 特大CTA -->
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">Demo anfragen &rarr;</a>
+                <!-- 【修正】ボタン名を「無料で多言語HP作成」に変更 -->
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">Mehrsprachige Website kostenlos erstellen &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">※Den Free-Plan können Sie ohne Kreditkartenregistrierung testen</p>
+        </div>
+    </div>
+</section>
+
+<!-- セクション2：STEP 1 日本語HPの多言語化 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 1</div>
+                <h2 class="mb-md">Allein durch Eingabe der URL<br>sofort eine mehrsprachige Website aufbauen</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Mühsames Programmieren oder Aufträge an Übersetzungsbüros sind nicht nötig. Geben Sie die URL Ihrer bestehenden Website ein und wählen Sie die gewünschten Sprachen.<br>
+                    Die KI analysiert die Struktur der Website und erstellt in wenigen Minuten eine mehrsprachige Website in muttersprachlicher Qualität.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demo des Schnellaufbaus anfragen →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Schnellaufbau durch Eingabe der URL" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション3：STEP 2 AIローカライズ・チャット編集 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="Analyse lokaler Wettbewerber durch KI und Bearbeitung per Chat" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+            <div class="order-2-mobile">
+                <div class="text-primary font-bold mb-sm">STEP 2</div>
+                <h2 class="mb-md">Auf Basis lokaler Vergleichsunternehmen<br>optimiert die KI zu einem „gewinnenden Design“</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Bloße Übersetzung erreicht die Verbraucher nicht. Die KI von Leap sammelt und analysiert automatisch die Websites lokaler Wettbewerber.
+                    Passend zu lokaler Kultur und Vorlieben optimiert (lokalisiert) sie automatisch bis hin zu Farben, Website-Aufbau und der Position des CTAs (Kontakt-Button) nach den lokalen Gegebenheiten.
+                    Zudem passt die KI per Chat – etwa mit „Ändere das hier“ – Design und Texte in Echtzeit an. Ohne Fachwissen gelangen Sie so zur idealen Website.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demo von KI-Lokalisierung und Chat-Bearbeitung anfragen →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション4：STEP 3 & 4 レポートとAI継続改善 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 3 & 4</div>
+                <h2 class="mb-md">Ergebnisse im Bericht auf einen Blick,<br>die KI verbessert automatisch weiter</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Auch nach der Veröffentlichung steht Leap nicht still. Mit der speziellen Optimierungsberichts-Funktion sehen Sie Website-Zugriffe, Seitenaufrufe je Seite und Zugriffe nach Ländern auf einen Blick. Auf Basis dieser Daten führt die KI A/B-Tests automatisch fort und aktualisiert Ihre Website laufend auf den „aktuell erfolgreichsten Stand“.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demo von Bericht und fortlaufender Verbesserung anfragen →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1780396709/424a013d-81c9-412d-86ea-5dd63bb63738.png" alt="Optimierungsbericht" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション5：提供内容一覧 -->
+<section class="section bg-white">
+    <div class="container">
+        <h2 class="text-center mb-2xl">Das umfassende Leistungsangebot<br>für mehrsprachige Websites und Lokalisierung</h2>
+        <div class="grid-3" style="gap: 30px;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Mehrsprachige Website erstellen und veröffentlichen</h3><p class="text-sm text-secondary">Schneller Start in nur wenigen Minuten.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">KI-Ermittlung lokaler Benchmarks</h3><p class="text-sm text-secondary">Lokale Wettbewerber werden automatisch recherchiert.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Lokalisierung nach dem Vorbild von Wettbewerbern</h3><p class="text-sm text-secondary">Optimierung bis hin zu Design und Aufbau nach lokalen Gegebenheiten.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Anbindung an Analysetools</h3><p class="text-sm text-secondary">Ergebnisse mit GA und Heatmaps sichtbar machen.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Durchführung von A/B-Tests</h3><p class="text-sm text-secondary">Die KI prüft automatisch das beste Muster.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Monatlicher Bericht</h3><p class="text-sm text-secondary">Regelmäßige Berichte zu Ergebnissen und Verbesserungsvorschlägen.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション6：導入企業の声 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-xl">Stimmen von Kunden</h2>
+        <div class="card p-0 overflow-hidden" style="border: 1px solid var(--color-border); box-shadow: none; background-color: white; border-radius: var(--radius-lg);">
+            <div class="grid-2" style="gap: 0;">
+                <div style="min-height: 300px; display: flex; align-items: center; justify-content: center; background-color: #ffffff; padding: 3rem;">
+                    <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767492043/2026-01-04_11.00%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B7%E3%82%99_wpugxv.jpg" alt="Logo von Komatsu Spring Industrial Co., Ltd." style="max-width: 100%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="py-xl px-lg flex flex-col justify-center bg-white" style="padding: 3rem;">
+                    <div class="mb-lg"><div style="font-weight: bold; font-size: 1.5rem; color: var(--color-dark-gray);">Komatsu Spring Industrial Co., Ltd.</div></div>
+                    <p class="quote-text mb-lg" style="font-size: 1.1rem; line-height: 1.8;">
+                        „Unser Geschäftsführer kümmerte sich persönlich um Auslandsprojekte, und es fehlte an Kapazität. Seit wir mit Leap eine mehrsprachige Website auf Englisch und Chinesisch erstellt haben, ist unser Web-Marketing automatisiert. Die Genauigkeit der KI-Lokalisierung ist hoch und hilft uns sehr.“
+                    </p>
+                    <div><p class="font-bold mb-0">Herr Komatsu, Geschäftsführer</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション7：料金表 -->
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}

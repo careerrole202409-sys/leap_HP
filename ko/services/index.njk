@@ -1,0 +1,254 @@
+---
+layout: base.njk
+title: "Leap으로 할 수 있는 일 | 고객 유치까지 AI에 맡기는 크로스보더 이커머스 도구 Leap"
+description: "크로스보더 이커머스 제작부터 고객 유치·관리까지, Leap으로 할 수 있는 일을 소개합니다. 채팅으로 말을 걸기만 하면 되는 간편한 사용성으로 B2B 전용 이커머스도 지원합니다."
+---
+
+<style>
+/* ===== ページ見出し ===== */
+.svc-page-head {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 0.5rem;
+}
+.svc-page-head h1 {
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 0.5rem;
+}
+.svc-page-head p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ===== 共通セクション ===== */
+.svc-section {
+    padding: 2.5rem 1.5rem 4.5rem;
+}
+.svc-section.bg-soft { background: #f8f9fc; }
+.svc-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.svc-section-label {
+    display: block;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #C10033;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+.svc-section-title {
+    text-align: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 0.6rem;
+    line-height: 1.4;
+}
+.svc-section-sub {
+    text-align: center;
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 3rem;
+}
+
+/* ===== 機能カード ===== */
+.svc-card {
+    display: block;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 1.75rem 1.5rem;
+    text-decoration: none;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.svc-card:hover {
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+    transform: translateY(-4px);
+}
+.svc-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #C10033 0%, #8B0024 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+.svc-card-icon svg { color: #fff; }
+.svc-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 0.5rem;
+}
+.svc-card p {
+    font-size: 0.88rem;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0.9rem;
+}
+.svc-card-link {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #C10033;
+}
+
+/* ===== 分類ごとのまとまり ===== */
+.svc-group {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2rem;
+    padding: 2.25rem 0;
+    border-top: 1px solid #e5e7eb;
+}
+.svc-group:first-child { border-top: 0; padding-top: 0; }
+.svc-group:last-child { padding-bottom: 0; }
+.svc-group-head h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #C10033;
+    margin-bottom: 0.4rem;
+}
+.svc-group-head p { font-size: 0.9rem; color: #666; line-height: 1.7; }
+.svc-group-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+@media (max-width: 900px) {
+    .svc-group { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 600px) {
+    .svc-group-cards { grid-template-columns: 1fr; }
+}
+</style>
+
+<!-- ①ページ見出し -->
+<div class="svc-page-head">
+    <h1>Leap으로 할 수 있는 일</h1>
+    <p>크로스보더 이커머스 제작부터 고객 유치·관리까지. 채팅으로 말을 걸기만 하면 되는 Leap의 기능을 소개합니다.</p>
+</div>
+
+<!-- ②機能一覧（制作・集客・管理・BtoB専用EC・オプション） -->
+<section class="svc-section">
+    <div class="svc-inner">
+        <div class="svc-group">
+            <div class="svc-group-head">
+                <h2>제작</h2>
+                <p>말을 걸기만 하면 사이트도 크로스보더 이커머스도 완성됩니다.</p>
+            </div>
+            <div class="svc-group-cards">
+                <a href="/{{ locale }}/services/multilingual-website/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                    <h3>글로벌 사이트 제작</h3>
+                    <p>업종과 목적을 채팅으로 전달하기만 하면 AI가 다국어를 지원하는 사이트와 LP를 제작합니다. 디자인부터 카피까지 한 번에 완성됩니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/multilingual-ec/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+                    <h3>크로스보더 이커머스 제작</h3>
+                    <p>상품 등록부터 결제 설정까지, 크로스보더 이커머스 구축도 채팅으로 말을 걸기만 하면 됩니다. 다국어·다통화도 지원합니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+            </div>
+        </div>
+        <div class="svc-group">
+            <div class="svc-group-head">
+                <h2>고객 유치</h2>
+                <p>공개한 뒤의 고객 유치도 AI가 실행합니다.</p>
+            </div>
+            <div class="svc-group-cards">
+                <a href="/{{ locale }}/services/localization/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+                    <h3>다국어화·현지화</h3>
+                    <p>단순한 번역이 아닙니다. 현지 경쟁사 분석을 바탕으로 AI가 현지화를 제안하고, 그대로 자동으로 수정합니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/multilingual-blog/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+                    <h3>블로그 제작</h3>
+                    <p>현지어 키워드로 상위 노출을 노린 글을 AI가 자동으로 작성합니다. SEO/AIO에 강한 블로그로 지속적인 고객 유치를 뒷받침합니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/multilingual-newsletter/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+                    <h3>다국어 뉴스레터</h3>
+                    <p>고객 목록 관리부터 다국어 뉴스레터 발송까지, AI 채팅으로 지시하기만 하면 실행할 수 있습니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/access-analytics/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+                    <h3>접속 분석</h3>
+                    <p>사이트 접속 현황을 국가별로 시각화합니다. 목표로 한 국가에 도달하고 있는지 언제든지 확인할 수 있습니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+            </div>
+        </div>
+        <div class="svc-group">
+            <div class="svc-group-head">
+                <h2>관리</h2>
+                <p>공개 후 운영도 채팅으로 전달하기만 하면 됩니다.</p>
+            </div>
+            <div class="svc-group-cards">
+                <a href="/{{ locale }}/services/ai-localize/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                    <h3>AI 채팅 편집</h3>
+                    <p>바꾸고 싶은 요소를 클릭해 채팅으로 전달하기만 하면 공개 중인 사이트 디자인을 자유롭게 편집할 수 있습니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/product-order-management/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+                    <h3>상품·주문 관리</h3>
+                    <p>상품 추가·재고 관리부터 주문 현황 확인, 배송·취소 대응까지 채팅과 양식으로 간편하게 관리할 수 있습니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+            </div>
+        </div>
+        <div class="svc-group">
+            <div class="svc-group-head">
+                <h2>B2B 전용 이커머스</h2>
+                <p>해외 거래처와의 거래도 지원합니다.</p>
+            </div>
+            <div class="svc-group-cards">
+                <a href="/{{ locale }}/services/btob-ec/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="9" y1="22" x2="9" y2="18"/><line x1="15" y1="22" x2="15" y2="18"/><line x1="8" y1="6" x2="8.01" y2="6"/><line x1="12" y1="6" x2="12.01" y2="6"/><line x1="16" y1="6" x2="16.01" y2="6"/><line x1="8" y1="10" x2="8.01" y2="10"/><line x1="12" y1="10" x2="12.01" y2="10"/><line x1="16" y1="10" x2="16.01" y2="10"/><line x1="8" y1="14" x2="8.01" y2="14"/><line x1="12" y1="14" x2="12.01" y2="14"/><line x1="16" y1="14" x2="16.01" y2="14"/></svg></div>
+                    <h3>B2B 전용 이커머스</h3>
+                    <p>기업별 가격 설정, 수량 할인, 견적 요청, 청구서 결제 등 도매에 필요한 기능을 갖춘 B2B 전용 장바구니입니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+            </div>
+        </div>
+        <div class="svc-group">
+            <div class="svc-group-head">
+                <h2>옵션</h2>
+                <p>전문 팀의 운영 지원입니다.</p>
+            </div>
+            <div class="svc-group-cards">
+                <a href="/{{ locale }}/services/ad-management/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                    <h3>해외 대상 광고 운영</h3>
+                    <p>예산 배분부터 시책 실행·분석까지, 해외 대상 광고 운영을 지원합니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+                <a href="/{{ locale }}/services/global-marketing/" class="svc-card">
+                    <div class="svc-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3>크로스보더 이커머스 몰·LinkedIn 운영</h3>
+                    <p>크로스보더 이커머스 몰 입점·운영부터 LinkedIn을 활용한 B2B 해외 고객 유치까지 전문 팀이 지원합니다.</p>
+                    <span class="svc-card-link">자세히 보기 →</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ④料金表 -->
+{% include "pricing.njk" %}
+
+<!-- ⑤CTA -->
+{% include "cta1.njk" %}

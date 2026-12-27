@@ -1,0 +1,168 @@
+---
+layout: base.njk
+title: "多語言網站建立、AI 在地化 | Leap"
+description: "只要輸入現有網站的網址，AI 就會分析當地競爭對手。自動建立從設計、架構到 CTA 都針對當地需求最佳化、「打動人心」的多語言官網。"
+---
+
+<!-- セクション1：Hero Section（【修正】確実に2行に収まるようにレイアウトと改行を調整） -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <!-- 【修正】カラム比率を 1.2 : 0.8 に変更してテキストエリアを拡張 -->
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <!-- 左側（テキスト） -->
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    多語言網站建立服務
+                </p>
+                <!-- 【修正】文字サイズを微調整し、特定の単語がバラけないように制御した上で2行に固定 -->
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">用 AI，立即自動建立</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">「賣得好」的多語言網站。</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    光靠翻譯無法觸及客戶。只要輸入現有網址，AI 就會徹底分析當地的競爭對手，產生從設計到架構都針對當地需求最佳化（在地化）、「打動人心」的官網。
+                </p>
+            </div>
+            
+            <!-- 右側（サービスUI画像） -->
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Leap Multilingual HP Builder" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+
+        <!-- 下段：中央 特大CTA -->
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">預約示範 &rarr;</a>
+                <!-- 【修正】ボタン名を「無料で多言語HP作成」に変更 -->
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">免費建立多語言官網 &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">※無須登錄信用卡，即可試用免費方案</p>
+        </div>
+    </div>
+</section>
+
+<!-- セクション2：STEP 1 日本語HPの多言語化 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 1</div>
+                <h2 class="mb-md">只要輸入網址，<br>立即建置多語言網站</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    不需要麻煩的程式撰寫，也不必委託翻譯公司。只要輸入現有官網的網址，並選擇想拓展的語言即可。<br>
+                    AI 會解析網站架構，最快數分鐘就能產生具備母語水準的多語言網站。
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">預約快速建置功能示範 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="輸入網址快速建置" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション3：STEP 2 AIローカライズ、チャット編集 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="AI 當地競爭對手分析與對話編輯" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+            <div class="order-2-mobile">
+                <div class="text-primary font-bold mb-sm">STEP 2</div>
+                <h2 class="mb-md">以當地標竿企業為基礎，<br>AI 最佳化為「致勝設計」</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    單純的翻譯無法抓住消費者的心。Leap 的 AI 會自動蒐集並分析當地的競爭對手網站。
+                    配合當地的文化與喜好，從色彩、網站架構到 CTA（洽詢按鈕）的位置，都會自動針對當地需求最佳化（在地化）。
+                    此外，只要以對話方式下達「請修改這裡」的指示，AI 就會即時微調設計與文字。不需要專業知識，也能打造出理想的網站。
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">預約 AI 在地化、對話編輯功能示範 →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション4：STEP 3 & 4 レポートとAI継続改善 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 3 & 4</div>
+                <h2 class="mb-md">透過報告一眼掌握成效，<br>AI 持續自動改善</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    上線後，Leap 也不會停下腳步。透過專用的最佳化報告功能，官網瀏覽數、各頁面瀏覽次數、各國瀏覽數一目了然。AI 會根據這些資料持續自動進行 A/B 測試，不斷更新為「當下最能帶來成效的狀態」。
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">預約報告、持續改善功能示範 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1780396709/424a013d-81c9-412d-86ea-5dd63bb63738.png" alt="最佳化報告功能" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション5：提供内容一覧 -->
+<section class="section bg-white">
+    <div class="container">
+        <h2 class="text-center mb-2xl">多語言官網建立、在地化的<br>完整服務內容</h2>
+        <div class="grid-3" style="gap: 30px;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">建立並公開多語言官網</h3><p class="text-sm text-secondary">最快數分鐘即可迅速上線。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">AI 擷取當地標竿企業</h3><p class="text-sm text-secondary">自動調查當地的競爭企業。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">參考競爭對手的在地化</h3><p class="text-sm text-secondary">從設計到架構都針對當地需求最佳化。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">串接分析工具</h3><p class="text-sm text-secondary">透過 GA 與熱點圖將成效視覺化。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">A/B 測試的營運</h3><p class="text-sm text-secondary">AI 自動驗證最佳版本。</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">提交月報</h3><p class="text-sm text-secondary">定期回報成效與改善方案。</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション6：導入企業の声 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-xl">導入企業的心聲</h2>
+        <div class="card p-0 overflow-hidden" style="border: 1px solid var(--color-border); box-shadow: none; background-color: white; border-radius: var(--radius-lg);">
+            <div class="grid-2" style="gap: 0;">
+                <div style="min-height: 300px; display: flex; align-items: center; justify-content: center; background-color: #ffffff; padding: 3rem;">
+                    <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767492043/2026-01-04_11.00%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B7%E3%82%99_wpugxv.jpg" alt="小松彈簧工業株式會社 標誌" style="max-width: 100%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="py-xl px-lg flex flex-col justify-center bg-white" style="padding: 3rem;">
+                    <div class="mb-lg"><div style="font-weight: bold; font-size: 1.5rem; color: var(--color-dark-gray);">小松彈簧工業株式會社</div></div>
+                    <p class="quote-text mb-lg" style="font-size: 1.1rem; line-height: 1.8;">
+                        「海外案件原本都由代表親自處理，人力不足，但用 Leap 製作英文、中文的多語言官網後，網路行銷便自動化了。AI 的在地化精準度很高，幫了很大的忙。」
+                    </p>
+                    <div><p class="font-bold mb-0">代表董事 小松先生</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション7：料金表 -->
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}

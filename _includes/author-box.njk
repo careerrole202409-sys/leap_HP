@@ -27,9 +27,10 @@
     }
 } %}
 {% set editorial = editorial_texts[locale] %}
+{% if not editorial and i18n[locale] and i18n[locale].manualPost %}{% set editorial = i18n[locale].manualPost.editorial %}{% endif %}
 {% set author_name = author | default(t_default_author) %}
 {# 著者名が編集部（日本語: 編集部 / 英語: Editorial / 中国語: 编辑部・编辑团队）なら編集部紹介を出す #}
-{% set is_editorial = ('編集部' in author_name) or ('Editorial' in author_name) or ('编辑' in author_name) %}
+{% set is_editorial = ('編集部' in author_name) or ('Editorial' in author_name) or ('编辑' in author_name) or (author_name == t_default_author) %}
 {% if editorial and is_editorial %}
 <style>
 .author-card {

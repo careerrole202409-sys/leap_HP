@@ -1,0 +1,168 @@
+---
+layout: base.njk
+title: "Création de site web multilingue et localisation par IA | Leap"
+description: "Saisissez simplement l'URL de votre site existant : l'IA analyse les concurrents locaux et crée automatiquement un site multilingue « qui fait mouche », optimisé aux standards locaux jusqu'au design, à la structure et aux CTA."
+---
+
+<!-- セクション1：Hero Section（【修正】確実に2行に収まるようにレイアウトと改行を調整） -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <!-- 【修正】カラム比率を 1.2 : 0.8 に変更してテキストエリアを拡張 -->
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <!-- 左側（テキスト） -->
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    Service de création de site web multilingue
+                </p>
+                <!-- 【修正】文字サイズを微調整し、特定の単語がバラけないように制御した上で2行に固定 -->
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">Avec l'IA, un site multilingue « qui vend »</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">créé automatiquement en un instant.</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    La traduction seule ne suffit pas. Saisissez simplement votre URL existante : l'IA analyse en profondeur les concurrents locaux et génère un site « qui fait mouche », optimisé (localisé) aux standards locaux jusqu'au design et à la structure.
+                </p>
+            </div>
+            
+            <!-- 右側（サービスUI画像） -->
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Leap Multilingual HP Builder" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+
+        <!-- 下段：中央 特大CTA -->
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">Demander une démo &rarr;</a>
+                <!-- 【修正】ボタン名を「無料で多言語HP作成」に変更 -->
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">Créer gratuitement un site multilingue &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">* Essayez la formule gratuite sans enregistrer de carte bancaire.</p>
+        </div>
+    </div>
+</section>
+
+<!-- セクション2：STEP 1 日本語HPの多言語化 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 1</div>
+                <h2 class="mb-md">Une simple URL suffit pour<br>construire aussitôt un site multilingue</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Inutile de coder ni de faire appel à une agence de traduction. Saisissez l'URL de votre site existant et choisissez les langues que vous souhaitez déployer.<br>
+                    L'IA analyse la structure du site et génère, en quelques minutes seulement, un site multilingue d'une qualité digne d'un natif.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demander une démo de la construction express →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Construction express par saisie d'URL" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション3：STEP 2 AIローカライズ・チャット編集 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="Analyse des concurrents locaux par l'IA et édition par chat" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+            <div class="order-2-mobile">
+                <div class="text-primary font-bold mb-sm">STEP 2</div>
+                <h2 class="mb-md">À partir d'entreprises de référence locales,<br>l'IA optimise un « design gagnant »</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Une simple traduction ne conquiert pas les consommateurs. L'IA de Leap collecte et analyse automatiquement les sites concurrents locaux.
+                    Elle optimise (localise) automatiquement aux standards locaux, selon la culture et les goûts du pays : couleurs, structure du site, jusqu'à l'emplacement des CTA (boutons de contact).
+                    Il suffit en outre d'envoyer par chat une instruction du type « modifie ceci » pour que l'IA ajuste en temps réel le design et les textes. Aucune connaissance technique n'est requise pour obtenir le site idéal.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demander une démo de la localisation par IA et de l'édition par chat →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション4：STEP 3 & 4 レポートとAI継続改善 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 3 & 4</div>
+                <h2 class="mb-md">Mesurez vos résultats d'un coup d'œil grâce aux rapports,<br>et laissez l'IA s'améliorer en continu</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    Après la mise en ligne, Leap continue de travailler. Grâce à la fonction dédiée de rapports d'optimisation, consultez d'un coup d'œil la fréquentation du site, le nombre de vues par page et les visites par pays. À partir de ces données, l'IA poursuit automatiquement les tests A/B et met sans cesse votre site à jour vers « l'état le plus performant du moment ».
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">Demander une démo des rapports et de l'amélioration continue →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1780396709/424a013d-81c9-412d-86ea-5dd63bb63738.png" alt="Fonction de rapports d'optimisation" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション5：提供内容一覧 -->
+<section class="section bg-white">
+    <div class="container">
+        <h2 class="text-center mb-2xl">Une offre complète pour la création de sites multilingues<br>et la localisation</h2>
+        <div class="grid-3" style="gap: 30px;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Création et publication de sites multilingues</h3><p class="text-sm text-secondary">Un lancement rapide, en quelques minutes seulement.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Identification par l'IA d'entreprises de référence locales</h3><p class="text-sm text-secondary">Recherche automatique des concurrents locaux.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Localisation inspirée des concurrents</h3><p class="text-sm text-secondary">Une optimisation aux standards locaux, jusqu'au design et à la structure.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Intégration avec des outils d'analyse</h3><p class="text-sm text-secondary">Visualisez vos résultats avec GA et les cartes de chaleur.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Gestion des tests A/B</h3><p class="text-sm text-secondary">L'IA teste automatiquement pour trouver la meilleure variante.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">Remise d'un rapport mensuel</h3><p class="text-sm text-secondary">Un compte rendu régulier des résultats et des pistes d'amélioration.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション6：導入企業の声 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-xl">Témoignages de nos clients</h2>
+        <div class="card p-0 overflow-hidden" style="border: 1px solid var(--color-border); box-shadow: none; background-color: white; border-radius: var(--radius-lg);">
+            <div class="grid-2" style="gap: 0;">
+                <div style="min-height: 300px; display: flex; align-items: center; justify-content: center; background-color: #ffffff; padding: 3rem;">
+                    <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767492043/2026-01-04_11.00%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B7%E3%82%99_wpugxv.jpg" alt="Logo de Komatsu Spring Industrial Co., Ltd." style="max-width: 100%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="py-xl px-lg flex flex-col justify-center bg-white" style="padding: 3rem;">
+                    <div class="mb-lg"><div style="font-weight: bold; font-size: 1.5rem; color: var(--color-dark-gray);">Komatsu Spring Industrial Co., Ltd.</div></div>
+                    <p class="quote-text mb-lg" style="font-size: 1.1rem; line-height: 1.8;">
+                        « Notre dirigeant traitait lui-même les dossiers internationaux, ce qui manquait de temps. Depuis que nous avons créé notre site multilingue en anglais et en chinois avec Leap, notre marketing web est automatisé. La précision de la localisation par l'IA est excellente et nous est très précieuse. »
+                    </p>
+                    <div><p class="font-bold mb-0">M. Komatsu, président-directeur général</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション7：料金表 -->
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}
