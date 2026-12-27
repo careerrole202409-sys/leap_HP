@@ -268,7 +268,7 @@
 | R091 | リライト | EC運用 | 既存 | - | STORESネットショップのメリット・デメリット｜無料でどこまで構築できる？ | - | /ja/ec-guide/store-setup/stores-free-standard-build-guide/ | 公開済み | ルール1〜5。上位10本の全文・根拠53件を照合済み（2026-11-30） |
 | R092 | リライト | EC運用 | 既存 | - | 【体験談】BASEで出店してみた！ストア構築のリアルな感想 | - | /ja/ec-guide/store-setup/base-store-opening-experience/ | 公開済み | ルール1〜5。上位5本の全文・根拠45件を照合済み（2026-11-30） |
 | R093 | リライト | EC運用 | 既存 | - | STORESでの購入方法まとめ｜顧客に案内できる支払い・会員登録ガイド | - | /ja/ec-guide/customer-support/stores-purchase-guide-payment-methods/ | 公開済み | ルール1〜5。上位10本の全文・根拠55件を照合済み（2026-11-30） |
-| R094 | リライト | EC運用 | 既存 | - | Shopifyで何を売る？売れるおすすめ商材と販売禁止のルール | - | /ja/ec-guide/store-setup/shopify-products-to-sell.mdshopify-products-to-sell.mdshopify-products-to-sell/ | 公開済み | ルール1〜5。上位10本の全文・根拠57件を照合済み（2026-11-30） |
+| R094 | リライト | EC運用 | 既存 | - | Shopifyで何を売る？売れるおすすめ商材と販売禁止のルール | - | /ja/ec-guide/store-setup/shopify-products-to-sell/ | 公開済み | ルール1〜5。上位10本の全文・根拠57件を照合済み（2026-11-30） |
 | R095 | リライト | EC運用 | 既存 | - | STORES決済端末の購入方法｜イベント出店や配達時のキャッシュレス決済 | - | /ja/ec-guide/logistics/stores-payment-terminal-purchase-guide/ | 公開済み | ルール1〜5。上位10本・根拠35件を照合済み（2026-11-30）。既存の本文にある20,000円分のキャンペーンは11/30まで（期間を明記した元の文のため残した） |
 | R096 | リライト | EC運用 | 既存 | - | STORES決済とは？インバウンド対応やキャッシュレス戦略のメリット | - | /ja/ec-guide/cross-border/stores-payment-inbound-cross-border/ | 公開済み | ルール1〜5。上位10本の全文・根拠38件を照合済み（2026-11-30） |
 | R097 | リライト | EC運用 | 既存 | - | STORESの検索対策とSEO｜商品が検索されない時に見直したいポイント | - | /ja/ec-guide/ec-marketing/stores-internal-search-seo-acquisition/ | 公開済み | ルール1〜5。上位10本の全文・根拠45件を照合済み（2026-11-30） |
@@ -470,7 +470,7 @@
 | R293 | リライト | 海外ビジネス | 既存 | - | 中国BtoBマーケティングの「公式サイト不要論」は本当か── WeChat・Weiboとサイトの役割分担 | - | /ja/blog/marketing/china-marketing-website-necessity/ | 未着手 | ルール1・5のみ |
 | R294 | リライト | 海外ビジネス | 既存 | - | 海外代理店に「丸投げ」して失敗する企業の共通点── 本社マーケ機能の最小要件 | - | /ja/blog/marketing/overseas-distributor-marketing-risks/ | 未着手 | ルール1・5のみ |
 | R295 | リライト | 海外ビジネス | 既存 | - | 多言語チャットボット導入の落とし穴── 「24時間対応」で満足度が下がる理由 | - | /ja/blog/marketing/multilingual-chatbot-pitfalls/ | 未着手 | ルール1・5のみ |
-| R296 | リライト | 海外ビジネス | 既存 | - | 【事例】マレーシアのスマート農業・再生可能エネルギー市場で躍進する日本企業 | - | /ja/blog/countries/malaysia/ malaysia-smart-agri-renewable-energy/ | 未着手 | ルール1・5のみ |
-| R297 | リライト | 海外ビジネス | 既存 | - | 【事例研究】タイの製造業で現地化に成功！ヤシマ工業の挑戦 | - | /ja/blog/countries/thailand/ thailand-manufacturing-case-study/ | 未着手 | ルール1・5のみ |
+| R296 | リライト | 海外ビジネス | 既存 | - | 【事例】マレーシアのスマート農業・再生可能エネルギー市場で躍進する日本企業 | - | /ja/blog/countries/malaysia/malaysia-smart-agri-renewable-energy/ | 未着手 | ルール1・5のみ |
+| R297 | リライト | 海外ビジネス | 既存 | - | 【事例研究】タイの製造業で現地化に成功！ヤシマ工業の挑戦 | - | /ja/blog/countries/thailand/thailand-manufacturing-case-study/ | 未着手 | ルール1・5のみ |
 | R298 | リライト | 海外ビジネス | 既存 | - | タイでのインフルエンサーマーケティングと展示会出展戦略 | - | /ja/blog/countries/thailand/thailand-marketing-strategy/ | 未着手 | ルール1・5のみ |
 | R299 | リライト | 海外ビジネス | 既存 | - | 【代理店選定】海外展開の成否を分ける！失敗しないパートナー選び20のチェックリスト | - | /ja/blog/partner/distributor-selection-checklist/ | 未着手 | ルール1・5のみ |

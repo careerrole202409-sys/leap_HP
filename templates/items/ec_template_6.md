@@ -15,4 +15,18 @@ description_en: "A simple, refined template for selling clothing and fashion acc
 
 name_zh: "EC：服装"
 description_zh: "简约而精致，最适合销售服装及时尚配饰。"
+
+name_i18n:
+  zh-hant: "電商：服飾"
+  fr: "E-commerce : Prêt-à-porter"
+  de: "EC: Bekleidung"
+  es: "Tienda online: Moda"
+  ko: "EC: 의류"
+
+description_i18n:
+  zh-hant: "最適合販售服裝與時尚雜貨，簡約而俐落的範本。"
+  fr: "Un modèle simple et raffiné, idéal pour la vente de vêtements et d'accessoires de mode."
+  de: "Eine schlichte, elegante Vorlage, ideal für den Verkauf von Kleidung und modischen Accessoires."
+  es: "Es una plantilla sencilla y refinada, ideal para vender ropa y complementos de moda."
+  ko: "의류와 패션 잡화 판매에 알맞은 심플하고 세련된 템플릿입니다."
 ---

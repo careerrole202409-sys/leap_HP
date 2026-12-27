@@ -1,7 +1,7 @@
 ---
 layout: hp-guide-post.njk
-title: Complete Guide to Building an Effective Chinese Website
-description: Great Firewall considerations, ICP licensing, Baidu SEO, WeChat Official Account setup, and infrastructure choices for Chinese-language websites targeting mainland China, Taiwan, and Hong Kong.
+title: "Chinese Website Guide: What to Know Before You Build"
+description: Understand China's unique internet environment (the Great Firewall, Baidu, WeChat) and learn the technical, SEO, and design points that matter for getting results with a Chinese-language website.
 thumbnail: https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/cn.svg
 date: 2026-06-09
 topic: multilingual
@@ -10,242 +10,165 @@ locale: en
 tags: ['hp-guide']
 author: Leap Editorial Team
 author_image: https://placehold.co/100x100/e2e8f0/94a3b8?text=Leap
-author_bio: Expert team for global business
+author_bio: Overseas business expert team
 ---
 
 ## 0. Introduction
 
-### Why a Simply Translated Site Fails in Chinese-Speaking Markets
+### What happens when you ignore China's unique internet environment
 
-<p>
-  Building a Chinese-language website is one of the highest-potential moves a business can make — China alone has over 1 billion internet users — but it's also one of the most technically and culturally demanding.<br>
-  Simply translating your existing site into Chinese will not get you found on Baidu, won't build trust with Chinese buyers, and may even be inaccessible inside mainland China due to the Great Firewall.<br>
-  This guide covers the infrastructure, SEO, design, and contact strategies that actually work in Chinese-speaking markets — whether you're targeting mainland China, Taiwan, Hong Kong, or overseas Chinese communities.
-</p>
+Plenty of companies build a Chinese-language website only to find that nobody in China is visiting it.
 
-## 1. Understanding the Local Internet Environment and Rules
+The main reason is China's distinctive internet environment. Google, YouTube, Facebook, and other services are restricted in China, so a site built the way you would build one in Japan can run into fatal problems: **it does not load at all, the design breaks, or it never shows up in search results**.
 
-### 1-1. Writing Standards: Adapting Chinese for Your Target Region
+This guide covers the technical, design, and cultural points you need to get results in the Chinese market.
 
-<p>
-  Chinese is not monolithic. The variant you use signals which audience you're speaking to, and using the wrong one immediately signals "outsider."
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Simplified Chinese (zh-CN):</strong> Used in mainland China and Singapore. Required for any mainland-facing website.</li>
-  <li><strong>Traditional Chinese (zh-TW):</strong> Used in Taiwan and Hong Kong. Traditional characters carry strong cultural identity — using Simplified Chinese for Taiwanese audiences feels dismissive.</li>
-  <li><strong>Tone and register:</strong> Mainland Chinese tends toward concise, direct language. Taiwanese Chinese is softer and more formal in many business contexts. Avoid mixing variants in the same document.</li>
-</ul>
-<p>
-  Set your <code>lang</code> attribute to match: <code>&lt;html lang="zh-CN"&gt;</code> for Simplified, <code>&lt;html lang="zh-TW"&gt;</code> for Traditional. Using machine translation directly from English frequently produces unnatural phrasing — native review is essential for Chinese-language content.
-</p>
+---
 
-### 1-2. Speed and Access Barriers: Handling Regulations and Third-Party Tools
+## 1. Understand the internet environment and local rules
 
-<p>
-  The <strong>Great Firewall of China</strong> is the single biggest technical barrier for foreign businesses. Many services that are standard elsewhere are blocked or severely throttled in mainland China:
-</p>
-<div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">Blocked or unreliable in mainland China</p>
-  <ul style="list-style:none; padding:0; margin:0;">
-    <li style="margin-bottom:8px;">· Google (Search, Analytics, Fonts, Maps, Tag Manager)</li>
-    <li style="margin-bottom:8px;">· Facebook, Instagram, Twitter/X, YouTube</li>
-    <li style="margin-bottom:8px;">· Many foreign CDNs and cloud services (AWS, Cloudflare in some regions)</li>
-    <li>· WhatsApp, Telegram, most foreign messaging apps</li>
-  </ul>
-</div>
-<p>
-  If your site loads Google Fonts or embeds a Google Map, it will load slowly or not at all for users in mainland China. Replace all foreign dependencies with Chinese-hosted alternatives, and test your site from within China before launch.
-</p>
+### 1-1. Choosing a script: Simplified vs. Traditional characters
 
-### 1-3. Laws and Licensing: Local Requirements to Check Before Going Live
+Chinese is written in two main scripts: **Simplified characters** and **Traditional characters**. You need to choose clearly based on the region you are targeting.
 
-<p>
-  Hosting a website accessible in mainland China involves significant legal requirements:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>ICP License (互联网内容提供者备案):</strong> Any website hosted on servers physically located in mainland China must obtain an ICP filing (备案) from the Ministry of Industry and Information Technology (MIIT). Without it, your hosting provider is required to block the site. This process typically takes 2–4 weeks and requires a registered Chinese legal entity.</li>
-  <li><strong>Personal Information Protection Law (PIPL):</strong> China's data privacy law, effective 2021, governs how personal data of Chinese citizens is collected, stored, and transferred. Similar in scope to GDPR, it requires explicit consent and restricts cross-border data transfers.</li>
-  <li><strong>Content restrictions:</strong> Certain political topics, historical events, and foreign news content are prohibited. Any user-generated content feature requires additional licensing.</li>
-</ul>
-<p>
-  For businesses without a Chinese legal entity, targeting mainland China via a Hong Kong-hosted site is a common workaround — though load speeds will be slower than a mainland-hosted site.
-</p>
+- **Simplified Chinese:** Used in mainland China, Singapore, and Malaysia. These are simplified characters with fewer strokes.
+- **Traditional Chinese:** Used in Taiwan, Hong Kong, and Macau. These are the traditional characters with more strokes, close to the older character forms (kyujitai) used in Japan.
 
-## 2. Content and SEO Strategies That Perform Locally
+**Note:** Text that has only been converted with a translation tool often contains wrong regional phrasing or proper nouns (for example, "taxi" is 出租车 in mainland China but 計程車 in Taiwan). Having a native speaker check the text is a must.
 
-### 2-1. Localized Content Creation: Trustworthy Information That Resonates
+### 1-2. Page speed and access barriers: dealing with the Great Firewall
 
-<p>
-  Chinese consumers have high expectations for content depth, credibility signals, and visual richness. Sparse, minimalist pages that work well in Western markets can feel unfinished and untrustworthy to Chinese audiences.
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Proof-heavy content:</strong> Chinese buyers rely heavily on certifications, awards, factory photos, partner logos, and customer testimonials before making contact. Include as many credibility signals as possible.</li>
-  <li><strong>Official account links:</strong> Displaying your official WeChat account QR code and Weibo handle signals that you're a legitimate, active business — not a foreign ghost site.</li>
-  <li><strong>Long-form detail pages:</strong> Chinese product pages typically include far more specification detail, use case descriptions, and comparison content than Western equivalents. Brevity is often interpreted as lack of substance.</li>
-  <li><strong>Baidu-optimized keywords:</strong> Search behavior on Baidu differs from Google. Use Baidu's keyword tool (百度指数) to research what Chinese users actually search for — direct translations of your English keywords are rarely optimal.</li>
-</ul>
+China has a powerful internet censorship system known as the **Golden Shield (the Great Firewall)**. It blocks access to all Google services (Search, Maps, Gmail, YouTube, and more) as well as Facebook, X (Twitter), and Instagram.
 
-### 2-2. SEO Optimization: Targeting Local Search Engines
+What not to do:
 
-<p>
-  In mainland China, <strong>Baidu holds approximately 60–70% of search market share</strong>. SEO for Baidu requires a different approach from Google:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Baidu prioritizes .cn domains and ICP-licensed sites.</strong> A foreign .com hosted outside China will rank significantly lower than a locally hosted equivalent.</li>
-  <li><strong>Baidu crawls static HTML more reliably than JavaScript-rendered content.</strong> Server-side rendering is strongly recommended for key content.</li>
-  <li><strong>Baidu Webmaster Tools (百度搜索资源平台):</strong> Submit your sitemap and verify your site here — the Chinese equivalent of Google Search Console.</li>
-  <li><strong>Baidu PPC (百度推广):</strong> Paid ads on Baidu require a Chinese business license. Organic SEO is the more accessible path for foreign businesses without a mainland entity.</li>
-</ul>
-<p>
-  For Taiwan and Hong Kong, Google is the dominant search engine — standard Google SEO practices apply, with Traditional Chinese content.
-</p>
+- Embed YouTube videos (the video area will appear blank)
+- Embed Google Maps (the map will not display)
+- Use Google Fonts (loading never finishes, and the whole page becomes extremely slow)
 
-### 2-3. Choosing a Domain and Server: How Infrastructure Affects Your Rankings
+For video, use a Chinese platform such as Bilibili or Youku, or upload the file directly to your own server. For maps, Baidu Map (百度地图) is the usual choice.
 
-<p>
-  Server location is critical for Chinese-language websites targeting mainland users. A server in Japan or the US will load slowly in China due to cross-border bandwidth throttling.
-</p>
-<p>
-  <strong>Recommended infrastructure for mainland China:</strong> Alibaba Cloud (阿里云) and Tencent Cloud (腾讯云) are the two dominant options with data centers across mainland China. Both offer ICP filing support and fast domestic CDN. AWS and Azure have China regions (operated by local partners), but require separate accounts and agreements.
-</p>
-<p>
-  For a lighter-weight approach, hosting in <strong>Hong Kong</strong> provides significantly faster load times to mainland users than Western servers, without the ICP requirement — though speeds are still noticeably slower than mainland-hosted sites. For domain choice, <code>.cn</code> conveys local presence for mainland audiences; <code>.com.tw</code> is standard for Taiwanese businesses.
-</p>
+### 1-3. Laws and licenses: the ICP license and servers in China
 
-## 3. Design and Font Best Practices for Chinese Websites
+If you publish a website on a server inside China, obtaining an **ICP filing (Internet Content Provider)** license is required by law.
 
-### 3-1. Color Psychology and Cultural Meaning: The Right Colors for Your Market
+Sites without an ICP license are forcibly shut down on servers in China. However, obtaining one comes with strict conditions, such as establishing a legal entity in China.
 
-<p>
-  Color symbolism in Chinese culture is distinct and carries strong connotations that should inform your design choices:
-</p>
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;"><strong>Red (红色):</strong> The most auspicious color in Chinese culture — associated with luck, celebration, prosperity, and happiness. Widely used for CTAs, promotional banners, and brand elements. The instinctive choice for "positive" actions.</li>
-  <li style="margin-bottom: 12px;"><strong>Gold / Yellow (金色):</strong> Represents wealth, status, and imperial prestige. Frequently paired with red for a premium, celebratory feel — especially in luxury and gifting contexts.</li>
-  <li style="margin-bottom: 12px;"><strong>White (白色):</strong> Associated with mourning and funerals in traditional Chinese culture. Use carefully — all-white packaging or dominant white branding can trigger negative associations in some demographics.</li>
-  <li style="margin-bottom: 12px;"><strong>Green (绿色):</strong> Mostly positive (nature, health, growth), but "wearing a green hat" (戴绿帽) is a colloquial phrase for infidelity — avoid green hats in imagery.</li>
-</ul>
+**Solution:** A Japanese company with no local entity generally uses a **Hong Kong server** or a **fast server in Japan** instead of one in mainland China. This removes the need for an ICP license, but to keep access speed acceptable from mainland China, it becomes important to compress images and use a CDN (content delivery network).
 
-### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
+---
 
-<p>
-  Chinese characters (both Simplified and Traditional) have specific font requirements for optimal on-screen rendering. Latin fonts do not apply here.
-</p>
-<div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  font-family: "PingFang SC", "Microsoft YaHei", "Heiti SC", sans-serif; /* Simplified */<br>
-  font-family: "PingFang TC", "Microsoft JhengHei", "Heiti TC", sans-serif; /* Traditional */
-</div>
-<p>
-  "PingFang" is Apple's native Chinese font (macOS/iOS). "Microsoft YaHei" and "JhengHei" are the Windows equivalents. Google Fonts offers "Noto Sans SC/TC" as a free web font, but note that loading it from Google's CDN will block rendering in mainland China — self-host or use a Chinese CDN mirror instead.
-</p>
-<p>
-  Chinese characters are visually complex, so body text should be set at 14–16px minimum, with generous line-height (1.8–2.0). Character spacing (<code>letter-spacing</code>) of 0.05–0.1em improves readability for dense Chinese text.
-</p>
+## 2. Content and SEO that perform well locally
 
-### 3-3. Layout and Information Density: Design Trends That Resonate
+### 2-1. Creating localized content: information that earns the trust of Chinese users
 
-<p>
-  Chinese web design tends toward <strong>higher information density</strong> than Western equivalents. What looks "cluttered" to Western eyes often communicates thoroughness and reliability to Chinese audiences.
-</p>
-<p>
-  Common design patterns include:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li>Grid-heavy product listings with detailed spec callouts</li>
-  <li>Large, full-width promotional banners (often animated) at the top of the page</li>
-  <li>Visible pricing, discounts, and urgency indicators throughout the page</li>
-  <li>Multiple contact options prominently displayed (WeChat QR, phone, form, online chat)</li>
-</ul>
-<p>
-  <strong>Mobile is dominant:</strong> Over 99% of Chinese internet users access the web via smartphone. Many users' primary internet experience is entirely through WeChat's in-app browser — ensure your site renders correctly in WeChat's webview, not just standard browsers.
-</p>
+Chinese users strongly expect a website to feel official and real. Because they are wary of scam sites, place reassuring information where it is easy to see.
 
-## 4. Contact Options and Social Media Integration
+- **Transparent company information:** Give details such as your address, phone number, year of establishment, and capital.
+- **Official proof and certifications:** If you hold any permits, licenses, or awards, display the logos prominently.
+- **Quantified track record:** Show your results in numbers, such as "number of client companies" or "number of years in business."
 
-### 4-1. Building Conversion Paths: Contact Options and Social Media Channels
+### 2-2. Search engine optimization (SEO): optimizing for Baidu
 
-<p>
-  The contact and communication ecosystem in China is entirely different from the rest of the world. <strong>WeChat (微信) is the primary platform</strong> — it's used for messaging, payments, customer service, mini programs, and business contact in a way no single Western app matches.
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>WeChat Official Account (公众号):</strong> A verified WeChat account is essential for B2B and B2C businesses in China. Display your QR code prominently on your website — scanning it to follow is a common first step for interested Chinese buyers.</li>
-  <li><strong>WeChat mini programs (小程序):</strong> Many Chinese businesses direct traffic to a mini program rather than a standalone website. Mini programs load faster within WeChat's ecosystem and have access to WeChat Pay natively.</li>
-  <li><strong>Phone contact:</strong> A Chinese phone number (+86) significantly boosts credibility. Virtual Chinese numbers are available through services like China Virtual Phone Number providers.</li>
-  <li><strong>Online forms:</strong> Keep forms short — Chinese users are particularly reluctant to fill out long forms. Name, company, and WeChat ID is a common minimal set.</li>
-</ul>
+Because Google is unavailable in China, optimizing for **Baidu**, the search engine with the largest share, is essential. Baidu SEO has characteristics that differ from Google's.
 
-### 4-2. Mobile Optimization: Adapting to a Mobile-First Society
+- **Emphasis on meta tags:** Baidu still evaluates the `meta keywords` tag, which Google no longer places much weight on.
+- **Top-page supremacy:** The top page is rated far more highly than lower-level pages, so it helps to concentrate important information there.
+- **Indexing speed:** Baidu crawls less often than Google, so you need to actively submit your sitemap through Baidu's webmaster tools (百度站长平台).
 
-<p>
-  China is one of the world's most advanced mobile-first markets. <strong>Over 99% of Chinese internet users use mobile</strong>, and many lower-tier city residents use smartphones as their sole internet device.
-</p>
-<p>
-  Beyond standard responsive design, the key consideration for China is <strong>WeChat's in-app browser</strong>. Most Chinese users will encounter your site via a WeChat share link, which opens in WeChat's built-in browser (not Chrome or Safari). Test your site in WeChat's browser specifically — some CSS and JavaScript behaviors differ.
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Page weight:</strong> Keep pages as light as possible. Mobile networks in lower-tier cities can be slower — aim for under 1MB total page weight.</li>
-  <li><strong>Avoid pop-ups:</strong> Aggressive pop-ups that work on desktop are a major friction point in WeChat's browser.</li>
-  <li><strong>Tap targets:</strong> Minimum 44×44px, same as global best practice.</li>
-</ul>
+### 2-3. Choosing a domain and server: the Hong Kong server as a realistic option
 
-## How to Take a Chinese Website International and Multilingual
+The physical location of your server directly affects search rankings and user experience. Mainland China is ideal, but it runs into the ICP license barrier described above.
 
-To take a Chinese website international, give Simplified and Traditional Chinese their own URLs, then split further only for countries or regions where wording, prices, or sales terms differ (as of November 2026).
+As a realistic option, a **Hong Kong server**, which is connected to mainland China by dedicated lines, is recommended. Even if you use a server in Japan, choosing a carrier with good connections from China also works in your favor for SEO. As for the domain, a `.cn` (Chinese) domain often requires registering a legal entity locally, so a global `.com` is fine.
 
-1. **Separate Simplified and Traditional URLs and declare them with hreflang:** In hreflang, the annotation that tells Google about language versions, you can use `zh-Hans` for Simplified Chinese and `zh-Hant` for Traditional Chinese. The versions must also reference each other.
-2. **Use region codes when you split by country or region:** For Taiwan, `zh-TW` is understood as Traditional Chinese. For Simplified Chinese readers in the United States, use `zh-Hans-US`. If several countries, such as Singapore and Malaysia, share the same Simplified pages, `zh-Hans` without a country code is enough.
-3. **Check wording differences between Taiwan and Hong Kong:** Both use Traditional Chinese, but in Node.js 24's region names, "Italy" is 義大利 for Taiwan and 意大利 for Hong Kong. Don't stop at converting Simplified characters. Have someone from your target region review the text.
-4. **Add currency codes to prices:** In Node.js 24's default formatting, Taiwan dollars in `zh-TW` appeared as "$1,280.00" and renminbi in `zh-CN` as "¥1,280.00", both easy to mistake for US dollars or Japanese yen. Writing "TWD 1,280.00" makes the currency clear.
-5. **Label switcher links 简体中文 and 繁體中文:** Write each link in the language it leads to. Flags represent countries rather than languages, so they don't suit links to translated pages.
+---
 
-One way to handle site building and overseas marketing together is Leap, a cross-border ecommerce tool that lets AI handle marketing too. Leap's store features support mainland China, Taiwan, Hong Kong, Singapore, and Malaysia, but its currencies are limited to US dollars, euros, and Japanese yen, so Taiwan dollars and renminbi are not supported.
+## 3. Design and fonts for Chinese websites: getting them right
+
+### 3-1. The impressions colors give and their cultural meanings: using color correctly in China
+
+Colors carry cultural messages. When designing for the Chinese market, understand the meanings of the following colors.
+
+- **Red:** The most favored color. It symbolizes happiness, prosperity, and celebration. It is often used for sales and important buttons (CTAs).
+- **Gold:** A symbol of wealth and nobility. Combined with red, it conveys luxury and good fortune.
+- **White:** There is no problem using it as a website background, but overusing it as a design element can recall funerals (mourning), so take care on pages about celebrations.
+
+### 3-2. Recommended fonts and character sizes: readability settings for Simplified characters
+
+Chinese characters have many strokes and are complex, so setting a **slightly larger text size (14px to 16px or more)** than you would for Latin fonts improves readability.
+
+Also, if Japanese fonts (Meiryo or Hiragino) remain specified, characters specific to Chinese (Simplified characters) may not display correctly and can be replaced by an unnatural "Chinese font" (the so-called HeiTi), a problem known as Han Unification. In CSS, always give priority to the standard Chinese fonts below.
+
+```
+font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+```
+
+### 3-3. Layout and information density: the design preferred in the Chinese market
+
+Chinese web design used to be dominated by "portal-style" pages that crammed a huge number of links onto one page. Today, influenced by smartphone apps, designs that use white space, such as **flat design** and **mobile-first** layouts, are preferred.
+
+Even so, a taste for flashiness and motion remains stronger than in Japan. Putting an autoplay video in the first view or using vivid banners to create visual impact can work well. Setting links to "open in a new tab (target="_blank")" is also a common web habit in China.
+
+---
+
+## 4. Contact channels and using social media
+
+### 4-1. Channels that lead to conversions: WeChat and online chat
+
+In Chinese business, email forms are not used much. Users want answers right away, so they prefer fast communication tools.
+
+- **WeChat (微信):** An essential tool. On your contact page, always show a **QR code** for your contact person or official account, not just an email form.
+- **Online chat:** Adding a chatbot that stays at the bottom right of the site, or a live-chat feature (such as Baidu Shangqiao), greatly raises the conversion rate.
+
+### 4-2. Optimizing for mobile users: one of the world's leading mobile-first societies
+
+China is one of the world's leading "mobile-first" societies. Many users do everything on a smartphone without owning a PC, so optimizing for smartphone display (responsive design) is an absolute requirement.
+
+Users also leave immediately if images take a long time to load. Connection speeds are unstable in some areas, so compress images thoroughly and tune the page so the first view appears instantly.
+
+---
+
+## How to make a Chinese website international and multilingual
+
+To make a Chinese website international and multilingual, give Simplified and Traditional Chinese separate URLs, and split further only for the countries or regions where terminology, prices, or sales terms differ (as of November 2026).
+
+1. **Separate the URLs for Simplified and Traditional Chinese, and tell Google with hreflang**: In hreflang (the attribute that tells Google about language versions of a page), you can use `zh-Hans` for Simplified and `zh-Hant` for Traditional. Each version must also reference the others.
+2. **When splitting by country or region, use a country code**: For Taiwan, `zh-TW` is interpreted as Traditional Chinese. For Simplified-script readers in the United States, use `zh-Hans-US`. If you show the same Simplified version to several countries, such as Singapore and Malaysia, plain `zh-Hans` without a country is enough.
+3. **Check the differences in terminology between Taiwan and Hong Kong**: Even with the same Traditional script, "Italy" came out as 義大利 for Taiwan and 意大利 for Hong Kong in Node.js 24's country-name data. Do not just convert characters from Simplified; ask people from the target region to proofread.
+4. **Add currency codes to prices**: In Node.js 24's standard formatting, Taiwan dollars for `zh-TW` appeared as "$1,280.00" and yuan for `zh-CN` as "¥1,280.00", which are easy to confuse with US dollars or Japanese yen. Writing "TWD 1,280.00" makes them distinguishable.
+5. **Write the switch links as "简体中文" and "繁體中文"**: Write link text in the language of the destination. Flags represent countries, not languages, so they are not suitable for links to translated pages.
+
+One way to handle site creation and overseas marketing together is Leap, a cross-border ecommerce tool that lets AI handle marketing too. Leap's ecommerce features support mainland China, Taiwan, Hong Kong, Singapore, and Malaysia, but its currencies are the US dollar, euro, and Japanese yen only. It does not support the Taiwan dollar or the yuan.
+
+---
 
 ## FAQ
 
-**Q. When selling internationally in Chinese, should I build Simplified or Traditional pages first?**
+**Q. When selling in Chinese, should I build the Simplified or Traditional Chinese pages first?**
 
-A. Let your first market decide: start with Simplified for mainland China, Singapore, and Malaysia, or Traditional for Taiwan and Hong Kong. How you plan to attract visitors matters as well. Google is permanently blocked in mainland China, so you can't expect much traffic from it there. By contrast, Statcounter's October 2026 figures put Google's share of the search engine market at 80.02% in Taiwan and 89.59% in Hong Kong. If you want to test the waters while attracting visitors through Google, starting with a Traditional Chinese version is an option.
+A. Decide by the country or region you will sell in first: start with Simplified for mainland China, Singapore, and Malaysia, and with Traditional for Taiwan and Hong Kong. How you plan to attract customers is another factor. Google is permanently blocked in mainland China, so attracting customers through Google is hard to expect there. On the other hand, in Statcounter's October 2026 data, Google's share of search engines was 80.02% in Taiwan and 89.59% in Hong Kong. If you want to test while attracting customers through Google, you can start with the Traditional Chinese version.
 
-## 5. Summary
+---
 
-### Checklist for Building a Successful Chinese Website
+## 5. Summary and Key Takeaway
 
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you chosen Simplified (mainland/Singapore) or Traditional (Taiwan/HK) Chinese, and set the correct <code>lang</code> attribute?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you removed all Google dependencies (Fonts, Analytics, Maps) for mainland China compatibility?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>If targeting mainland China, have you obtained an ICP filing and hosted on a mainland server?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you set up a WeChat Official Account and displayed your QR code on the site?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Does the site render correctly in WeChat's in-app browser?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you verified your site with Baidu Webmaster Tools and submitted a sitemap?</span>
-  </li>
-</ul>
-<p>
-  Chinese-market website setup is one of the most technically demanding localization projects.
-</p>
+### A checklist for a successful Chinese website
+
+- Have you chosen Simplified or Traditional Chinese to match your target?
+- Have you removed Google services (YouTube, Maps, Fonts) or switched to alternatives?
+- Have you chosen a server that does not require an ICP license (Hong Kong or Japan)?
+- Have you done SEO for Baidu (meta tags, sitemap)?
+- Have you placed a WeChat QR code as a way to get in touch?
+
+Handling all of this in-house requires specialized technology and knowledge.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
-- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
-- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions)
+- [Managing multi-regional and multilingual sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
 - [Requirements for Chinese Text Layout - W3C](https://www.w3.org/TR/clreq/)
 - [Indicating the language of a link destination - W3C](https://www.w3.org/International/questions/qa-link-lang)
 - [Using select to link to localized content - W3C](https://www.w3.org/International/questions/qa-navigation-select)

@@ -104,6 +104,11 @@ html {
                         <a href="#" class="language-option" data-lang="ja">日本語</a>
                         <a href="#" class="language-option" data-lang="en">English</a>
                         <a href="#" class="language-option" data-lang="zh-hans">简体中文</a>
+                        <a href="#" class="language-option" data-lang="zh-hant">繁體中文</a>
+                        <a href="#" class="language-option" data-lang="ko">한국어</a>
+                        <a href="#" class="language-option" data-lang="de">Deutsch</a>
+                        <a href="#" class="language-option" data-lang="es">Español</a>
+                        <a href="#" class="language-option" data-lang="fr">Français</a>
                     </div>
                 </div>
             </div>
@@ -456,12 +461,16 @@ html {
             mobileServicesText: "功能",
             mobileResourcesText: "资料",
             mobileStart: "免费开始"
-        }
+        },
+        {#- 仏・独・西・韓・繁体字は _data/i18n/<言語>.json の header #}
+        {%- for code, d in i18n %}
+        {{ code | dump | safe }}: {{ d.header | dump | safe }}{% if not loop.last %},{% endif %}
+        {%- endfor %}
     };
 
     function getHeaderLanguage() {
         const path = window.location.pathname;
-        const match = path.match(/^\/(ja|jp|en|zh-hans)(\/|$)/);
+        const match = path.match(/^\/(ja|jp|en|zh-hans|zh-hant|fr|de|es|ko)(\/|$)/);
         if (!match) return 'ja';
         return match[1] === 'jp' ? 'ja' : match[1];
     }
@@ -552,16 +561,19 @@ html {
 
 <script>
 // 言語切り替え
+// その言語版のページがあれば（hreflang の印）そこへ、なければその言語のトップへ移動する。
+// 選んだ言語は保存し、次にサイトのトップ（/）へ来たときに使う。
+var HREFLANG_TO_LOCALE = { 'ja': 'ja', 'en': 'en', 'zh-Hans': 'zh-hans', 'zh-Hant': 'zh-hant', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ko': 'ko' };
 function changeLanguage(newLang) {
-    const currentPath = window.location.pathname;
-    const langMatch = currentPath.match(/^\/(ja|jp|en|zh-hans)(\/|$)/);
-    let newPath;
-    if (langMatch) {
-        newPath = currentPath.replace('/' + langMatch[1], '/' + newLang);
-    } else {
-        newPath = '/' + newLang + currentPath;
-    }
-    window.location.href = newPath;
+    try { localStorage.setItem('leap_lang', newLang); } catch (e) {}
+    var newPath = '/' + newLang + '/';
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function(link) {
+        if (HREFLANG_TO_LOCALE[link.getAttribute('hreflang')] === newLang) {
+            var url = new URL(link.href);
+            newPath = url.pathname;
+        }
+    });
+    window.location.href = newPath + window.location.hash;
 }
 
 // モバイルドロップダウントグル

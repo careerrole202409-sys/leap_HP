@@ -1,5 +1,50 @@
 {
-  "ja": { "ja": "日本語", "en": "英語", "zh-CN": "中国語（簡体字）", "zh-TW": "中国語（繁体字）" },
-  "en": { "ja": "Japanese", "en": "English", "zh-CN": "Simplified Chinese", "zh-TW": "Traditional Chinese" },
-  "zh-hans": { "ja": "日语", "en": "英语", "zh-CN": "简体中文", "zh-TW": "繁体中文" }
+  "ja": {
+    "ja": "日本語",
+    "en": "英語",
+    "zh-CN": "中国語（簡体字）",
+    "zh-TW": "中国語（繁体字）"
+  },
+  "en": {
+    "ja": "Japanese",
+    "en": "English",
+    "zh-CN": "Simplified Chinese",
+    "zh-TW": "Traditional Chinese"
+  },
+  "zh-hans": {
+    "ja": "日语",
+    "en": "英语",
+    "zh-CN": "简体中文",
+    "zh-TW": "繁体中文"
+  },
+  "fr": {
+    "ja": "Japonais",
+    "en": "Anglais",
+    "zh-CN": "Chinois (simplifié)",
+    "zh-TW": "Chinois (traditionnel)"
+  },
+  "zh-hant": {
+    "ja": "日文",
+    "en": "英文",
+    "zh-CN": "中文（簡體字）",
+    "zh-TW": "中文（繁體字）"
+  },
+  "ko": {
+    "ja": "일본어",
+    "en": "영어",
+    "zh-CN": "중국어(간체)",
+    "zh-TW": "중국어(번체)"
+  },
+  "es": {
+    "ja": "Japonés",
+    "en": "Inglés",
+    "zh-CN": "Chino (simplificado)",
+    "zh-TW": "Chino (tradicional)"
+  },
+  "de": {
+    "ja": "Japanisch",
+    "en": "Englisch",
+    "zh-CN": "Chinesisch (vereinfacht)",
+    "zh-TW": "Chinesisch (traditionell)"
+  }
 }

@@ -1,11 +1,22 @@
 {
   "layout": "template-detail.njk",
-  "tags": ["templates"],
+  "tags": [
+    "templates"
+  ],
   "pagination": {
     "data": "locales",
     "size": 1,
     "alias": "locale"
   },
-  "locales": ["ja", "en", "zh-hans"],
+  "locales": [
+    "ja",
+    "en",
+    "zh-hans",
+    "zh-hant",
+    "fr",
+    "de",
+    "es",
+    "ko"
+  ],
   "permalink": "/{{ locale }}/templates/{{ page.fileSlug }}/index.html"
 }

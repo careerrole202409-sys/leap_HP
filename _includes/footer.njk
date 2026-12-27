@@ -245,12 +245,16 @@
             terms: "使用条款",
             commerce: "特定商业交易法",
             withdrawal: "退会规定"
-        }
+        },
+        {#- 仏・独・西・韓・繁体字は _data/i18n/<言語>.json の footer #}
+        {%- for code, d in i18n %}
+        {{ code | dump | safe }}: {{ d.footer | dump | safe }}{% if not loop.last %},{% endif %}
+        {%- endfor %}
     };
 
     function getFooterLanguage() {
         const path = window.location.pathname;
-        const match = path.match(/^\/(ja|jp|en|zh-hans)(\/|$)/);
+        const match = path.match(/^\/(ja|jp|en|zh-hans|zh-hant|fr|de|es|ko)(\/|$)/);
         if (!match) return 'ja';
         return match[1] === 'jp' ? 'ja' : match[1];
     }

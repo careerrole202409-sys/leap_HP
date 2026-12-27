@@ -110,5 +110,4 @@ Leapでは、日本語サイトをそのまま翻訳するのではなく、現�
 *   [JETRO「中国のECプラットフォームと越境EC最新動向」](https://www.jetro.go.jp/world/asia/cn/it/exce/)
 *   [中国工業情報化部 ICPライセンス案内](https://www.miit.gov.cn/)
 *   [Statista「WeChat monthly active users 2024」](https://www.statista.com/statistics/255778/number-of-active-wechat-messenger-accounts/)
-*   [Statista「Weibo monthly active users 2024」](https://www.statista.com/statistics/311652/number-of-active-weibo-messenger-accounts/)
 *   [参考記事：シンガポールでの国際特許・商標登録とブランド保護戦略（Leap）](https://leap.site/blog/singapore-patent-trademark-strategy)

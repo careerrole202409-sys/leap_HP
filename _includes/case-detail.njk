@@ -32,6 +32,8 @@ layout: base.njk
 {# 現在の言語に合わせて変数をセット（超シンプル・エラーなし） #}
 {% set current_lang = locale | default('ja') %}
 {% set t = ui[current_lang] %}
+{# 仏・独・西・韓・繁体字は _data/i18n/<言語>.json の caseDetail #}
+{% if i18n[current_lang] %}{% set t = i18n[current_lang].caseDetail.ui %}{% endif %}
 
 {% set current_title = case_title_ja %}
 {% set current_company = company_name_ja %}
@@ -41,9 +43,13 @@ layout: base.njk
 {% elif current_lang == 'zh-hans' %}
     {% set current_title = case_title_zh %}
     {% set current_company = company_name_zh %}
+{% elif i18n[current_lang] %}
+    {% set current_title = case_title_i18n[current_lang] %}
+    {% set current_company = company_name_i18n[current_lang] %}
 {% endif %}
 
 {% set ind_label = categories.industry[industry][current_lang] %}
+{% if i18n[current_lang] %}{% set ind_label = i18n[current_lang].caseDetail.categories.industry[industry] %}{% endif %}
 {% set st_keys = [].concat(site_type or []) %}
 
 <style>
@@ -85,7 +91,7 @@ layout: base.njk
         <!-- タイトル & ヘッダーCTA -->
         <div class="title-area">
             <div class="case-header-content">
-                {% if logo %}<img src="{{ logo }}" alt="{{ current_company }} ロゴ" class="case-company-logo">{% endif %}
+                {% if logo %}<img src="{{ logo }}" alt="{{ current_company }}{% if current_lang == 'ja' %} ロゴ{% else %} logo{% endif %}" class="case-company-logo">{% endif %}
                 <h1 class="post-title">{{ current_title }}</h1>
             </div>
             <div class="header-cta-group">
@@ -99,6 +105,7 @@ layout: base.njk
             {% if ind_label %}<span class="meta-tag">#{{ ind_label }}</span>{% endif %}
             {% for st_key in st_keys %}
                 {% set st_label = categories.site_type[st_key][current_lang] %}
+                {% if i18n[current_lang] %}{% set st_label = i18n[current_lang].caseDetail.categories.site_type[st_key] %}{% endif %}
                 {% if st_label %}<span class="meta-tag">#{{ st_label }}</span>{% endif %}
             {% endfor %}
         </div>

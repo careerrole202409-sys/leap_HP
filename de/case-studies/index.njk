@@ -1,0 +1,379 @@
+---
+layout: base.njk
+title: "Referenzen | Leap"
+description: "Hier stellen wir Unternehmen vor, die mit Leap erfolgreich mehrsprachig geworden sind und ins Ausland expandiert haben."
+---
+
+{% set ui = {
+    "de": {
+        hero_title: "Referenzen von Unternehmen, die Leap einsetzen",
+        hero_desc1: "Welche Unternehmen sind mehrsprachig geworden, warum, und was war ihr Ziel?",
+        hero_desc2: "Vor welchen Herausforderungen standen sie, wie haben sie diese gelöst, und welche Wirkung haben sie erzielt?",
+        hero_desc3: "Als Orientierungshilfe für Ihre Entscheidung veröffentlichen wir zahlreiche Referenzen.",
+        filter_title: "Nach Branche und Website-Typ filtern",
+        industry_label: "Branche",
+        site_type_label: "Website-Typ",
+        no_results: "Es wurden keine passenden Referenzen gefunden."
+    }
+} %}
+
+{% set categories = {
+    industry: {
+        "manufacturing": { "de": "Fertigungsindustrie" },
+        "finance": { "de": "Finanzwesen" },
+        "media": { "de": "Medien, Unterhaltung, Games" },
+        "retail": { "de": "Einzel- und Zwischenhandel" },
+        "tourism": { "de": "Tourismus, Gastronomie, Beherbergung" },
+        "it": { "de": "IT, SaaS, Webdienste" },
+        "education": { "de": "Schulen und Bildung" },
+        "realestate": { "de": "Bahn, Immobilien, Bauwesen" },
+        "public": { "de": "Kommunen und öffentliche Infrastruktur" }
+    },
+    site_type: {
+        "global": { "de": "Offizielle Website, globale Website" },
+        "brand": { "de": "Produkt- und Markenwebsite" },
+        "ec": { "de": "E-Commerce, Versandhandel" },
+        "blog": { "de": "Blog" },
+        "web_service": { "de": "Webdienst" }
+    }
+} %}
+
+<!-- ▼ ヒーローセクション -->
+<section class="section" style="background: var(--color-primary-gradient); color: var(--color-white); padding-top: 4rem; padding-bottom: 4rem;">
+    <div class="container text-center">
+        <h1 class="text-white mb-sm" style="font-size: 2rem; font-weight: bold;">{{ ui[locale].hero_title }}</h1>
+        <p class="text-white" style="font-size: 0.95rem; max-width: 700px; margin: 0 auto; line-height: 1.6; opacity: 0.9;">
+            {{ ui[locale].hero_desc1 }}<br>
+            {{ ui[locale].hero_desc2 }}<br>
+            {{ ui[locale].hero_desc3 }}
+        </p>
+    </div>
+</section>
+
+<!-- ▼ 絞り込みフィルターセクション -->
+<section class="section bg-beige" style="padding-top: 3rem; padding-bottom: 3rem;">
+    <div class="container">
+        <div class="filter-container">
+            <div class="filter-header" onclick="toggleFilterContent()">
+                <h2>{{ ui[locale].filter_title }}</h2>
+                <span class="filter-toggle-icon">▼</span>
+            </div>
+            
+            <div class="filter-content" id="filterContent" style="display: none;">
+                <!-- 業種フィルター -->
+                <div class="filter-row">
+                    <div class="filter-label">{{ ui[locale].industry_label }}</div>
+                    <div class="filter-options">
+                        {% for key, val in categories.industry %}
+                        <label class="filter-checkbox">
+                            <input type="checkbox" name="industry" value="{{ key }}">
+                            <span>{{ val[locale] }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
+                
+                <!-- サイト種類フィルター -->
+                <div class="filter-row">
+                    <div class="filter-label">{{ ui[locale].site_type_label }}</div>
+                    <div class="filter-options">
+                        {% for key, val in categories.site_type %}
+                        <label class="filter-checkbox">
+                            <input type="checkbox" name="site_type" value="{{ key }}">
+                            <span>{{ val[locale] }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ▼ 事例カード一覧セクション -->
+<section class="section bg-white" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <div class="container">
+        <div class="grid-3" id="casesContainer">
+            <!-- コレクションの 'cases' から記事を取得しループ -->
+            {% for post in collections.cases | reverse %}
+                
+                {# 言語に合わせて表示する変数をセット #}
+                {% set card_title = post.data.case_title_i18n[locale] %}
+                {% set card_company = post.data.company_name_i18n[locale] %}
+
+                {# タイトルが存在する場合のみ表示 #}
+                {% if card_title %}
+                    
+                    {% set ind_key = post.data.industry %}
+                    {% set st_keys = [].concat(post.data.site_type or []) %}
+                    
+                    <!-- 辞書からラベルを取得 -->
+                    {% set ind_label = categories.industry[ind_key][locale] %}
+
+                    <article class="case-card" data-industry="{{ ind_key }}" data-site-type="{{ st_keys | join(' ') }}">
+                        <a href="/{{ locale }}/case-studies/{{ post.fileSlug }}/">
+                            <!-- ロゴエリア -->
+                            <div class="case-logo-wrapper">
+                                <img
+                                    src="{{ post.data.logo | replace('/upload/', '/upload/f_auto,q_auto,w_300/') }}"
+                                    alt="{{ card_company }} logo"
+                                    loading="{{ 'eager' if loop.index <= 6 else 'lazy' }}"
+                                    decoding="async">
+                            </div>
+                            
+                            <!-- Leapメインカラーのアクセントライン -->
+                            <div class="case-accent-line"></div>
+                            
+                            <!-- コンテンツエリア -->
+                            <div class="case-content">
+                                <div class="case-company">{{ card_company }}</div>
+                                <div class="case-tags">
+                                    {% if ind_label %}<span>#{{ ind_label }}</span>{% endif %}
+                                    {% for st_key in st_keys %}
+                                        {% set st_label = categories.site_type[st_key][locale] %}
+                                        {% if st_label %}<span>#{{ st_label }}</span>{% endif %}
+                                    {% endfor %}
+                                </div>
+                                <h3 class="case-title">{{ card_title }}</h3>
+                            </div>
+                        </a>
+                    </article>
+                {% endif %}
+            {% endfor %}
+        </div>
+        
+        <!-- 該当なしメッセージ -->
+        <div id="no-results-msg" class="text-center w-full py-3xl text-secondary" style="display: none;">
+            {{ ui[locale].no_results }}
+        </div>
+    </div>
+</section>
+
+{% include "cta1.njk" %}
+
+<!-- ▼ CSS -->
+<style>
+/* Filterbereich */
+.filter-container {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    z-index: 10;
+}
+
+.filter-header {
+    padding: 15px 20px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-header h2 {
+    font-size: 1.05rem;
+    font-weight: bold;
+    margin: 0;
+    color: var(--color-text-primary);
+}
+
+.filter-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.filter-row {
+    display: flex;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.filter-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.filter-label {
+    width: 150px;
+    font-weight: bold;
+    color: var(--color-text-primary);
+    flex-shrink: 0;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filter-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+
+.filter-checkbox input {
+    cursor: pointer;
+}
+
+/* Kartendesign */
+.case-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+}
+
+.case-card a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.case-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.case-logo-wrapper {
+    height: 200px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 2rem;
+}
+
+.case-logo-wrapper img {
+    width: 65%;
+    height: 110px;
+    object-fit: contain;
+}
+
+.case-accent-line {
+    height: 4px;
+    width: 100%;
+    background: var(--color-primary-gradient);
+}
+
+.case-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.case-company {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 4px;
+}
+
+.case-tags {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-bottom: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.case-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    line-height: 1.5;
+    color: var(--color-text-primary);
+    margin: 0;
+}
+
+.case-card:hover .case-title {
+    color: var(--color-primary-start);
+}
+
+/* Mobilansicht */
+@media (max-width: 768px) {
+    .filter-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .filter-label {
+        width: 100%;
+    }
+}
+</style>
+
+<!-- ▼ JavaScript (フィルタリング処理) -->
+<script>
+function toggleFilterContent() {
+    const content = document.getElementById('filterContent');
+    const icon = document.querySelector('.filter-toggle-icon');
+    
+    if (content.style.display === 'none') {
+        content.style.display = 'flex';
+        icon.textContent = '▲';
+    } else {
+        content.style.display = 'none';
+        icon.textContent = '▼';
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+    const industryCheckboxes = document.querySelectorAll('input[name="industry"]');
+    const siteTypeCheckboxes = document.querySelectorAll('input[name="site_type"]');
+    const cards = document.querySelectorAll('.case-card');
+    const noResultsMsg = document.getElementById('no-results-msg');
+
+    function filterCases() {
+        // Werte der ausgewählten Kontrollkästchen als Array abrufen
+        const selectedIndustries = Array.from(industryCheckboxes).filter(cb => cb.checked).map(cb => cb.value);
+        const selectedSiteTypes = Array.from(siteTypeCheckboxes).filter(cb => cb.checked).map(cb => cb.value);
+
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+            // Attributwerte der Karte abrufen (bei null leerer String)
+            const ind = card.getAttribute('data-industry') || "";
+            const st = card.getAttribute('data-site-type') || "";
+
+            // Prüfen, ob einer der ausgewählten Werte im Attribut-String der Karte enthalten ist
+            const matchInd = selectedIndustries.length === 0 || selectedIndustries.some(val => ind.includes(val));
+            const matchST = selectedSiteTypes.length === 0 || selectedSiteTypes.some(val => st.includes(val));
+
+            // Anzeigen, wenn beide Bedingungen erfüllt sind
+            if (matchInd && matchST) {
+                card.style.display = 'flex';
+                visibleCount++;
+            } else {
+                card.style.display = 'none';
+            }
+        });
+
+        // Wenn nichts angezeigt wird, Meldung ausgeben
+        if (visibleCount === 0) {
+            noResultsMsg.style.display = 'block';
+        } else {
+            noResultsMsg.style.display = 'none';
+        }
+    }
+
+    [...industryCheckboxes, ...siteTypeCheckboxes].forEach(cb => {
+        cb.addEventListener('change', filterCases);
+    });
+});
+</script>

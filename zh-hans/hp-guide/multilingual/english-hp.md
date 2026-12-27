@@ -1,248 +1,199 @@
 ---
 layout: hp-guide-post.njk
 title: 英语网站建设完全指南
-description: 涵盖英美英语变体选择、GDPR/CCPA合规、Core Web Vitals优化及面向全球英语市场的网站建设最佳实践。
+description: "针对美国、英国、澳大利亚等英语市场，全面解说 SEO、法规、设计与文化层面的要点，帮助你的英语网站真正带来成果。"
 thumbnail: https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/gb.svg
 date: 2026-06-09
 topic: multilingual
-topic_label: 多语言
+topic_label: 多语言化
 locale: zh-hans
 tags: ['hp-guide']
-author: Leap 编辑团队
+author: Leap编辑部
 author_image: https://placehold.co/100x100/e2e8f0/94a3b8?text=Leap
-author_bio: HP业务专家团队
+author_bio: 海外业务专家团队
 ---
 
 ## 0. 前言
 
-### 仅靠翻译的网站为何在英语市场屡屡失败
+### 只是翻译过的网站，为什么在英语市场带不来成果
 
-<p>
-  "我们做了英文网站，但完全没有来自海外的询价。" 这是许多中国企业出海时最常遇到的困惑。<br>
-  问题的根源几乎都是一样的：把中文网站逐字翻译成英文，却没有针对<strong>当地用户的搜索习惯、信任体系和沟通方式</strong>进行本地化调整。<br>
-  即使同是英语市场，美国、英国、澳大利亚和新加坡在用词、表达和商业文化上也存在显著差异。本指南将系统梳理做好英文网站必须掌握的技术、SEO、设计与文化要素。
-</p>
+“英语网站都上线了，却完全没有海外咨询”，这是很常听到的抱怨。
 
-## 1. 了解当地网络环境与规则
+原因几乎都出在：只是把日语网站机械地翻译成英语，却没有适应**当地用户的搜索习惯、文化背景和建立信任的规则**。
 
-### 1-1. 书写规范：根据目标地区选择合适的英语表达
+同样是英语市场，美国、英国、澳大利亚、新加坡在拼写、用语和商业惯例上也各不相同。本指南将全面梳理要让英语网站真正带来成果，必须掌握的技术、SEO、设计和文化要点。
 
-<p>
-  "英语"并非铁板一块。根据目标市场的不同，你需要在<strong>拼写、表达、单位和货币格式</strong>上做出相应选择。
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>美式英语（en-US）：</strong>color / organize / September 5, 2025 / $ —— 北美市场的标准用法。</li>
-  <li><strong>英式英语（en-GB）：</strong>colour / organise / 5 September 2025 / £ —— 适用于欧洲、中东及英联邦国家。</li>
-  <li><strong>澳大利亚英语（en-AU）：</strong>拼写遵循英式，但口语表达受美式影响较大。</li>
-</ul>
-<p>
-  务必在 HTML 元素上设置正确的 <code>lang</code> 属性（如 <code>&lt;html lang="en-US"&gt;</code>）。缺少此属性，浏览器可能触发错误的自动翻译，破坏用户体验。此外，机器翻译的英文通常存在语法生硬的问题，建议发布前由母语人士审校。
-</p>
+---
 
-### 1-2. 速度与访问壁垒：应对法规限制与第三方工具
+## 1. 了解网络环境与当地规则
 
-<p>
-  英语市场高度依赖 Google、YouTube、Facebook 和 Instagram，这意味着这些平台的算法变化会直接影响你的网站表现。
-</p>
-<div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">常见技术盲区</p>
-  <ul style="list-style:none; padding:0; margin:0;">
-    <li style="margin-bottom:8px;">· 第三方脚本（聊天工具、统计代码）可能被英语市场普遍使用的广告拦截器屏蔽</li>
-    <li style="margin-bottom:8px;">· Core Web Vitals 不达标（LCP、CLS、INP）会直接拉低 Google 搜索排名</li>
-    <li>· 未启用 HTTPS 的网站在 Chrome 中显示"不安全"警告，导致用户即刻离开</li>
-  </ul>
-</div>
-<p>
-  定期用 Google PageSpeed Insights 检测得分，并确保网站速度和安全性始终保持良好状态 —— 这是英语市场自然搜索流量的基础。
-</p>
+### 1-1. 英语的选择：根据目标市场区分使用
 
-### 1-3. 法律与许可：上线前必须确认的当地规定
+“英语”并不只有一种。根据目标市场的不同，必须区分**拼写、用语、单位与货币写法**。
 
-<p>
-  如果你的目标市场包含欧盟、英国或加利福尼亚州，遵守隐私法规并非可选项，而是法律义务。
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>GDPR（欧盟《通用数据保护条例》）：</strong>收集或处理欧盟/英国用户个人数据时须遵守。强制要求设置 Cookie 同意横幅并提供清晰的隐私政策。违规可面临高额罚款。</li>
-  <li><strong>CCPA（加州《消费者隐私法》）：</strong>须向加州居民披露数据收集情况，并提供"不出售我的个人信息"的退出选项。</li>
-  <li><strong>ADA / WCAG 无障碍合规：</strong>在美国，《美国残障人士法案》已逐步延伸至网站领域，要求为图片添加替代文字、保证足够的色彩对比度，以及支持键盘导航。</li>
-</ul>
-<p>
-  无论服务器位于何处，只要面向上述地区的用户，相关合规义务均适用。建议在正式上线前咨询法律专业人士或使用合规工具。
-</p>
+- **美式英语（en-US）：** color / organize / September 5, 2025 / $ ── 主攻北美市场时的标准写法。
+- **英式英语（en-GB）：** colour / organise / 5 September 2025 / £ ── 面向欧洲、中东及前英联邦国家时使用。
+- **澳大利亚英语（en-AU）：** 基本采用英式拼写，但口语表达中也混有接近美式的说法。
 
-## 2. 在本地市场有效的内容策略与 SEO
+如果没有正确设置 HTML 的 `lang` 属性（例如 `<html lang="en-US">`），浏览器的自动翻译功能可能出错，影响用户体验。此外，从日语机器翻译过来的英语，往往残留语法不自然的表达，因此务必请母语人士校对。
 
-### 2-1. 本地化内容创作：赢得信任、引发共鸣的信息
+### 1-2. 加载速度与访问障碍：英语市场的网络环境与注意事项
 
-<p>
-  英语市场的用户期望网站能迅速、直接地传达价值。以下是最常被忽视的内容问题：
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>以利益为先，而非背景介绍：</strong>不要在首屏就讲公司历史和创立故事。直接回答"你能为我解决什么问题？"才是正确打开方式。</li>
-  <li><strong>主动展示社会证明：</strong>具名客户评价、案例研究和客户Logo至关重要。英语市场用户习惯交叉参考 Google Reviews、G2 或 Trustpilot 等第三方平台。</li>
-  <li><strong>使用明确的行动号召（CTA）：</strong>避免"联系我们"这类模糊措辞，改用"获取免费报价""预约演示""开始免费试用"等具体导向的文案。</li>
-  <li><strong>做好本地关键词研究：</strong>在一种语言中感觉自然的词语，很少能直接对应另一个市场的真实搜索习惯。建议先用 Google Keyword Planner 或 Ahrefs 验证目标关键词的搜索量，再做决策。</li>
-</ul>
+在英语市场，Google、YouTube、Facebook、Instagram 等服务都能正常使用，正因如此，**能否应对这些服务的政策与算法变动**，会直接影响网站的显示质量和流量。
 
-### 2-2. 搜索引擎优化：针对当地主流搜索引擎
+常见的陷阱
 
-<p>
-  Google 在英语市场占据约 90% 的搜索份额，因此以 Google 为核心的 SEO 策略是流量增长的基础。2024 年的主要排名信号包括：
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>E-E-A-T（经验、专业、权威、可信）：</strong>作者简介、引用来源、可见的发布日期，都有助于提升可信度。对 YMYL（财经、健康、法律类）内容尤为重要。</li>
-  <li><strong>Core Web Vitals：</strong>LCP 须低于 2.5 秒，CLS 低于 0.1，INP 低于 200 毫秒。通过 PageSpeed Insights 进行三项指标的全面检测。</li>
-  <li><strong>结构化数据（Schema Markup）：</strong>对 FAQ、评价、产品信息添加 JSON-LD 标记，可在搜索结果中展示富媒体摘要，显著提升点击率。</li>
-  <li><strong>移动优先索引：</strong>Google 优先抓取移动端版本。确保移动端与桌面端在内容深度和质量上保持一致。</li>
-</ul>
+- 原本在日语网站上使用的第三方脚本（聊天工具、分析工具），可能被英语市场用户的广告拦截器屏蔽
+- 未达到 Core Web Vitals（LCP、CLS、INP）标准，会直接影响 Google 搜索排名
+- 未配置 SSL 证书（HTTPS）的网站，在 Chrome 中会显示“不安全”，跳出率会急剧上升
 
-### 2-3. 域名与服务器选择：基础设施如何影响排名
+定期用 PageSpeed Insights（Google 官方工具）检查得分，随时保持最佳的加载速度与安全性，是在英语市场做网络获客的基础。
 
-<p>
-  <strong>服务器的物理位置</strong>直接影响英语受众的页面速度和 SEO 效果。
-</p>
-<p>
-  面向美国市场，推荐使用弗吉尼亚（美东）或俄勒冈（美西）的数据中心。面向欧洲，爱尔兰或法兰克福是常见选择。Google 将页面加载速度纳入排名因素，从日本或亚洲服务器向美国用户提供服务会引入可感知的延迟。
-</p>
-<p>
-  最实用的解决方案是部署<strong>CDN（内容分发网络）</strong>。Cloudflare 或 AWS CloudFront 等服务会将内容缓存到全球边缘节点，确保无论访客身处何地都能快速加载。域名方面，<code>.com</code> 仍是英语网站最受信任、全球认可度最高的后缀。
-</p>
+### 1-3. 法规与许可：应对 GDPR、CCPA 与 ADA
 
-## 3. 英语网站的设计与字体最佳实践
+运营面向英语市场的网站时，特别是以欧盟、英国、美国加利福尼亚州为目标时，**法律规定必须遵守隐私法规**。
 
-### 3-1. 色彩心理与文化含义：适合当地市场的配色方案
+- **GDPR（欧盟《通用数据保护条例》）：** 获取、处理欧盟及英国用户的个人数据时适用。必须设置 Cookie 同意横幅，并明确公示隐私政策。违反时可能被处以高额罚款。
+- **CCPA（《加州消费者隐私法》）：** 对居住在加州的用户，必须说明数据收集的目的，并提供“Do Not Sell My Personal Information”的退出方式。
+- **ADA / WCAG 合规：** 在美国，依据《美国残疾人法》（ADA），要求网站提供无障碍设计（替代文本、对比度、键盘操作等）的情况日益增多。
 
-<p>
-  英语市场的色彩规律存在一些通用认知，但因行业和地区而异：
-</p>
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;"><strong>蓝色：</strong>最受信赖的商业色彩，传递可靠、稳定和专业的感觉。科技、金融、医疗和 B2B 领域主导色（如 Facebook、Salesforce、Samsung）。</li>
-  <li style="margin-bottom: 12px;"><strong>绿色：</strong>代表自然、健康、成长和安全，广泛用于购买按钮和可持续品牌。</li>
-  <li style="margin-bottom: 12px;"><strong>红色：</strong>传达紧迫感、促销和活力，适合 CTA 按钮和限时活动，但过度使用会显得过于激进。</li>
-  <li style="margin-bottom: 12px;"><strong>黑色：</strong>传递奢华与精致，常见于高端品牌。白底黑字是标准配色，并非设计风格声明。</li>
-</ul>
+这些风险是否适用，并不取决于访问自家网站的用户来自哪个地区。正式进军英语市场之前，建议请法律专家，或借助相关工具进行确认。
 
-### 3-2. 推荐字体与字号：提升可读性的设置建议
+---
 
-<p>
-  英语使用拉丁字母，标准网页字体可直接应用。英文网站最稳健的字体栈：
-</p>
-<div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
-</div>
-<p>
-  Inter 被大量 Google 产品采用，在易读性与现代感之间取得了极佳平衡，可免费通过 Google Fonts 获取。
-</p>
-<p>
-  正文字号建议 16px 或以上，行高 1.6–1.8，确保舒适阅读。标题使用 font-weight 700（加粗）以建立清晰的视觉层级。文字与背景的对比度须满足 WCAG 2.1 标准（普通文字至少 4.5:1），这同时也有助于提升 SEO 无障碍评分。
-</p>
+## 2. 在当地受到认可的内容与 SEO 对策
 
-### 3-3. 布局与信息密度：受当地用户欢迎的设计趋势
+### 2-1. 本地化的内容制作：在英语市场赢得信任的方法
 
-<p>
-  英语网站的设计风格高度强调<strong>留白与极简布局</strong> —— 这与部分亚洲市场信息密度较高的风格形成对比，中国企业做英文网站时需要主动调整这一认知。
-</p>
-<p>
-  首屏的黄金公式是：<strong>主标题 + 副标题 + CTA 按钮</strong>。英语用户会在 3 秒内决定是否继续浏览 —— 你的主标题必须用不超过 10 个单词、以主动语态说清楚"你服务谁、如何帮助他们"。
-</p>
-<p>
-  B2B 网站中，<strong>长页面着陆页</strong>依然转化良好，标准结构为：痛点 → 解决方案 → 功能特性 → 案例证明 → FAQ → CTA。B2C 电商则以 Instagram 风格的视觉产品页为主流，产品摄影质量直接影响购买决策。
-</p>
+英语市场的用户非常看重网站的“透明度”和“能否立刻看出价值”。以下整理出日本企业特别容易忽视的要点。
 
-## 4. 联系方式与社交媒体整合
+- **以效益为先的文案结构：** 不要像许多日语网站那样从“公司历史、理念”开始，而是在首屏放上“我们如何解决你的问题”这类强调效益的诉求。
+- **善用 Social Proof（社会认同）：** 积极展示客户实名评价、案例研究和合作企业的标志。英语市场的用户也会核对网站内容与 Google 评价、G2、Trustpilot 等第三方评价网站是否一致。
+- **明确的 CTA（行动号召）：** 不要写“咨询请点这里”，而是使用“Get a Free Quote”“Book a Demo”这类能具体想象下一步行动的表达。
+- **选择本地 SEO 关键词：** 凭日语语感选出的英语关键词，往往在当地根本没人搜索。务必用 Google 关键词规划师或 Ahrefs 确认当地的搜索量。
 
-### 4-1. 构建转化路径：联系渠道与社交媒体
+### 2-2. 搜索引擎（SEO）优化：攻略 Google 一家独大的英语市场
 
-<p>
-  在英语市场，联系渠道的设计对转化率有显著影响。与邮件占主导的市场不同，许多英语用户更倾向于更快捷、直接的沟通方式。
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>在线聊天与聊天机器人：</strong>Intercom 或 HubSpot Chat 是英语 B2B 网站的标配工具。常见方案是：非工作时间由 AI 机器人接待，次个工作日由真人跟进。</li>
-  <li><strong>嵌入式日历预约：</strong>由 Calendly 或 HubSpot Meetings 驱动的"预约会议"按钮，是 B2B 线索获取的高效方式。它省去了邮件来回沟通的麻烦 —— 这对美国和欧洲的决策者尤为受用。</li>
-  <li><strong>LinkedIn 整合：</strong>在网站中链接你的 LinkedIn 公司主页，可为 B2B 服务增加一层可信度和社会证明。</li>
-  <li><strong>本地电话号码：</strong>展示本地号码（如美国 +1 号码）能显著建立信任。Google Voice 或 Twilio 可在无需实体办公室的情况下获取本地号码。</li>
-</ul>
+英语市场长期由 **Google 一家独大**（全球份额约 90%），针对 Google 的 SEO 是获取流量的根本。2024 年以后，Google 算法特别重视的要点如下。
 
-### 4-2. 移动端优化：适应移动优先的社会
+- **E-E-A-T（经验、专业性、权威性、可信度）：** 明确标示内容作者简介、参考文献和更新日期，较容易获得好评。尤其在 YMYL（金融、健康、法律等）领域，审查格外严格。
+- **Core Web Vitals：** LCP（最大内容绘制）的目标是 2.5 秒以内，CLS（布局偏移）0.1 以下，INP（交互响应）200 毫秒以内。这些都可以用 PageSpeed Insights 测量。
+- **结构化数据（Schema Markup）：** 以符合 Schema.org 的 JSON 格式描述 FAQ、评价、商品信息等，就能支持富媒体搜索结果（强化显示的搜索结果），点击率会大幅提升。
+- **移动优先索引：** Google 优先评估移动版的内容。请注意电脑版与移动版的内容量不要有差距。
 
-<p>
-  <strong>移动优先</strong>在英语市场是不可忽视的基本要求。全球超过 60% 的搜索来自移动设备，在美国智能手机已占搜索流量的多数 —— Google 的移动优先索引意味着移动端体验直接决定你的搜索排名。
-</p>
-<p>
-  除响应式设计（CSS 媒体查询）外，还需注意：
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>触控目标尺寸：</strong>按钮和链接至少 44×44px，防止误触。</li>
-  <li><strong>防止 iOS 字体自动放大：</strong>设置 <code>-webkit-text-size-adjust: 100%</code>，阻止 iOS 自动调大字体。</li>
-  <li><strong>图片优化：</strong>使用 WebP 格式，并为 img 标签添加 <code>loading="lazy"</code>，提升移动网络下的加载速度。</li>
-</ul>
+### 2-3. 域名与服务器的选择：确保向目标国家的传送速度
 
-## 如何把英语网站扩展到多个国家和多种语言
+面向英语市场（特别是美国、欧洲）时，**选择物理距离较近的服务器**会直接影响加载速度和 SEO。
 
-要用英语网站向多个国家销售，应以一个通用的英语页面为基础，只为价格、税费、运费等条件不同的国家增加专用页面（截至2026年11月）。
+以美国市场为主要目标时，建议选择在弗吉尼亚州（北美东海岸）或俄勒冈州（北美西海岸）设有数据中心的服务器。面向欧洲则以爱尔兰或法兰克福较为普遍。Google 将页面加载速度纳入排名因素，如果从日本的服务器向美国用户传送内容，就会产生物理上的延迟。
 
-1. **分开设置网址，并保留通用的 `en` 页面**：即使用不同的网址制作了 `en-US` 和 `en-GB` 页面，Google也建议为其他地区的英语读者准备 `en` 页面。对于不匹配任何语言的读者，使用hreflang的 `x-default`。
-2. **放置国家和语言的选择链接**：Google要求不要根据IP地址分析来改变内容。
-3. **写明货币名称和月份**：本文用Node.js 24显示2026年12月5日和49美元时，`en-US` 为“12/5/2026”和“$49.00”，`en-GB` 为“05/12/2026”和“US$49.00”。用英文单词写月份，并标明货币为“USD”，可以避免误解。
-4. **其他语言从主要页面开始增加**：从已确认有需求的国家开始，优先翻译商品、购买流程和常见问题页面。
-5. **在购买前说明税费和运费**：同样是英语市场，从自有网站直接向个人销售的低价商品，各国的处理方式也不同。
+解决办法是利用 **CDN（内容分发网络）**。使用 Cloudflare 或 AWS 的 CloudFront 等服务，就能把设在日本的源服务器内容缓存到全球各地的边缘服务器，让任何地区都能快速访问。域名方面，`.com` 的全球知名度最高，最适合用来建立英语市场的信任感。
 
-| 销售地 | 从日本寄送的低价商品的处理 |
+---
+
+## 3. 英语网站设计与字体的正解
+
+### 3-1. 色彩带来的印象与文化含义：英语市场的用色原则
+
+英语市场设计中的色彩含义，因文化背景而有许多与日本相通之处，但仍须了解各市场的差异。
+
+- **蓝色（Blue）：** 最受欢迎的商务色彩，象征“信赖”“稳定”“专业”。广泛用于 IT、金融、医疗与 B2B 服务（例如 Facebook、Salesforce、Samsung）。
+- **绿色（Green）：** 表达“自然”“健康”“成长”“安全”。常见于电商网站的购买按钮及可持续发展相关品牌。
+- **红色（Red）：** 代表“紧迫”“促销”“热情”。用来强调 CTA 按钮或限时优惠很有效，但用得太多会给人咄咄逼人的印象，需要留意。
+- **黑色（Black）：** 常用于打造“高级感”“精致感”的奢侈品牌。与日本不同，白底黑字在英语市场只是普通的标准配色，被广泛接受。
+
+### 3-2. 推荐的字体与字号：英语市场的易读性设置
+
+英语使用字母，如果沿用日语字体的设置，就得不到最佳的显示效果。英语市场网页设计中稳定使用的推荐字体与设置如下。
+
+```
+font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+```
+
+“Inter”是 Google 多款产品也在采用的 UI 字体，兼具易读性与现代感。可以从 Google Fonts 免费加载，英语市场的用户也不会觉得突兀。
+
+字号以正文 16px 以上为基准，行距（line-height）设在 1.6 到 1.8 左右被认为比较易读。标题的 Font Weight 设为 700（Bold），让视线走向更清晰，这一点很重要。此外，文字与背景的对比度只要符合 WCAG 2.1 的标准（普通文字需 4.5:1 以上），就能同时兼顾无障碍与搜索评价。
+
+### 3-3. 布局与信息密度：英语市场偏好的设计趋势
+
+英语市场的网页设计潮流以“留白多的极简设计”为主流，与在版面里塞满信息的日本设计文化不同。
+
+首屏放置**简洁的标语（Headline）、副标题和 CTA 按钮**三件套，是黄金法则。英语市场用户的平均停留时间很短，如果“3 秒内看不出是做什么的公司”就会离开。标题建议控制在 10 个单词以内，并用主动语态（Active Voice）撰写。
+
+此外，B2B 网站的**纵向滚动的长版落地页（Long-form LP）**仍然保持较高的转化率。基本结构是：提出问题 → 解决方案 → 功能介绍 → 业绩与案例 → FAQ → CTA。在 B2C 电商方面，与 Instagram 联动、以视觉为主的商品页已成为标准，商品照片的质量会直接左右购买决定。
+
+---
+
+## 4. 咨询渠道与社交媒体的运用
+
+### 4-1. 带来转化的咨询设计：英语市场的标准做法
+
+在英语市场，咨询渠道的设计对转化率影响很大。与日本不同，许多用户在商务联系上，比起电子邮件，更偏好直接且即时的方式。
+
+- **LiveChat、聊天机器人：** Intercom、HubSpot Chat 等在线聊天工具，是英语市场 B2B 网站的标准配置。常见的做法是非营业时间由 AI 聊天机器人先行响应，下一个工作日再由负责人接手。
+- **嵌入预约日历：** 设置使用 Calendly 或 HubSpot 会议功能的“立即预约洽谈”按钮，对获取 B2B 潜在客户非常有效。由于能省去来回发邮件的步骤，特别受到美国和欧洲企业对接人的欢迎。
+- **对接 LinkedIn：** 面向 B2B 的服务，只要附上 LinkedIn 个人主页或公司主页的链接，就能增强企业真实存在的证明和可信度。
+- **展示电话号码：** 在美国市场，展示当地电话号码（以 +1 开头的号码）可作为可信度的证明。可通过 Google Voice 或 Twilio 获取当地号码。
+
+### 4-2. 移动端用户的优化：适应全球标准
+
+在英语市场，**移动优先**同样是绝对条件。根据 Google 的统计，全球 60% 以上的网络搜索是从移动设备发出的。尤其在美国，来自智能手机的搜索远超电脑，移动端的显示优化会直接反映在搜索排名上。
+
+实现上，以响应式设计（CSS Media Queries）应对是基本做法，此外还需注意以下几点。
+
+- **点击目标的大小：** 按钮和链接至少要有 44×44px，避免误触。
+- **防止字体自动放大：** 设置 `-webkit-text-size-adjust: 100%`，避免 iOS 设备自动放大文字。
+- **图片优化：** 使用 WebP 格式，并在 `<img>` 标签中加上 `loading="lazy"` 属性，即使在移动网络下也能流畅显示。
+
+---
+
+## 如何让英语网站面向海外、支持多国
+
+要用英语网站向多个国家销售，做法是以通用的英语页面为基础，只针对价格、税费、运费等条件不同的国家，另外增设专属页面（截至 2026 年 11 月）。
+
+1. **分开 URL，并保留通用的 `en` 页面**：即使把 `en-US` 和 `en-GB` 的页面做在不同的 URL 上，Google 仍建议为其他地区的英语读者准备 `en` 页面。对于不符合任何语言的读者，则使用 hreflang 的 `x-default`。
+2. **设置国家与语言的选择链接**：Google 要求不要根据 IP 地址的分析来改变内容。
+3. **写明货币名称与月份**：本文在 Node.js 24 中显示 2026 年 12 月 5 日和 49 美元时，`en-US` 为“12/5/2026”“$49.00”，`en-GB` 为“05/12/2026”“US$49.00”。月份用英文单词、货币写成“USD”，就能避免误会。
+4. **其他语言从主要页面开始增加**：从已确认有需求的国家开始，优先翻译商品、购买流程和 FAQ 页面。
+5. **在购买前先标示税费与运费**：同样是英语市场，从自家网站直接卖给个人的小额商品，处理方式也不一样。
+
+| 销售地 | 从日本寄出的小额商品的处理方式 |
 |---|---|
-| 美国 | 800美元及以下的免税措施已暂停，原则上须办理进口申报 |
-| 英国（不含北爱尔兰） | 135英镑及以下的货件，原则上由卖家在销售时收取并申报VAT（增值税） |
-| 新加坡 | 空运或邮寄400新加坡元及以下、无须缴纳关税的商品时，若从已登记GST（消费税）的商家购买，购买时须缴纳GST |
+| 美国 | 800 美元以下的免税措施已暂停。原则上需要办理进口申报 |
+| 英国（北爱尔兰除外） | 135 英镑以下的包裹，原则上由卖家在销售时收取并申报 VAT（增值税） |
+| 新加坡 | 免关税、400 新加坡元以下的空运、邮寄物品，向已登记的企业购买时，会在购买时征收 GST（商品及服务税） |
 
-在连获客都能交给AI的跨境电商工具Leap中，可以为每件商品设置销售国家。不过，支持的货币是美元、欧元和日元，不包括英镑。
+在连获客都能交给AI的跨境电商工具Leap中，可以按商品设置销售国家。不过，支持的货币为美元、欧元和日元，不包含英镑。
 
 ## 常见问题（FAQ）
 
-**Q. 用英语网站向美国和英国销售时，应该分开制作页面吗？**
+**Q. 用英语网站向美国和英国销售时，应该把页面分开吗？**
 
-A. 如果价格、货币、税费、运费等销售条件不同，建议分开制作。分开时，用hreflang（告知搜索引擎各语言和地区版本页面的标注）指定 `en-US` 和 `en-GB`，并让这些页面互相引用，因为Google会忽略没有互相引用的标注。此外，正文几乎相同的页面可能被视为重复内容，因此除了价格，配送和退货的说明也要按国家分别撰写。如果只有拼写不同，可以先从一个通用的英语页面开始，并按主要销售地统一使用美式英语或英式英语。
+A. 如果价格、货币、税费、运费等销售条件不同，建议把页面分开。分开时，请用 hreflang（向搜索引擎说明各语言或地区版本页面的指定方式）标明 `en-US` 和 `en-GB`，并让两边的页面互相引用。因为 Google 会忽略没有互相引用的页面指定。另外，内容几乎相同的页面可能被视为重复内容，因此不只是价格，配送和退货的说明也要按国家分别撰写。如果差异只在拼写，可以先从一个通用的英语页面开始，根据主要销售地统一采用美式或英式英语。
 
-## 5. 总结
+---
 
-### 打造成功的英语网站检查清单
+## 5. 总结与思考
 
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>是否已确认目标市场（美式/英式英语）并在 HTML 中设置了正确的 <code>lang</code> 属性？</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>是否已部署符合 GDPR/CCPA 要求的 Cookie 同意横幅和隐私政策？</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Core Web Vitals 三项指标是否全部达到"良好"（绿色）标准？</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>服务器或 CDN 节点是否在地理位置上靠近目标受众？</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>首屏主标题是否能用 10 个单词以内说清楚你服务谁、如何帮助他们？</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>是否配置了高意向联系渠道 —— 在线聊天、日历预约或清晰的联系表单？</span>
-  </li>
-</ul>
-<p>
-  做好以上每一项需要同时具备市场认知和技术执行能力。
-</p>
+### 英语网站建设成功的检查清单
+
+- 是否根据目标市场统一使用美式或英式英语，并正确设置了 `lang` 属性？
+- 是否设置了符合 GDPR 和 CCPA 的 Cookie 横幅与隐私政策？
+- Core Web Vitals 的得分是否全部达到“良好（Green）”？
+- 是否使用离目标国家较近的服务器或 CDN，确保加载速度？
+- 首屏是否有能在 10 个单词内说明“为谁、能做什么”的标题？
+- 是否设置了在线聊天或日历预约等具有即时性的咨询渠道？
+
+仅靠自家要把这些全部做好，需要同时具备英语市场特有的知识和技术。
 
 Leap是一款连获客都能交给AI的跨境电商工具。只需通过对话，即可完成多语言、多币种跨境电商网站的搭建，以及SEO、邮件营销等海外获客工作。
 
 ## 参考资料
 
-- [网页的本地化版本 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
-- [管理多区域和多语言网站 - Google搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
-- [电子商务常见问题（英语）- 美国海关与边境保护局（CBP）](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs)
-- [直接销售给英国顾客的海外商品的VAT（英语）- GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk)
-- [进口低价值商品的GST（英语）- 新加坡国内税务局（IRAS）](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/consumers/gst-on-imported-low-value-goods)
-- [英语（en-GB）的货币数据（CLDR 47.0.0，英语）- Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/en-GB)
-- [英语（en-GB）的日期数据（CLDR 47.0.0，英语）- Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-dates-full/main/en-GB)
+- [页面的本地化版本 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-cn)
+- [管理多地区和多语言网站 - Google 搜索中心](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=zh-cn)
+- [E-Commerce Frequently Asked Questions - 美国海关与边境保护局（CBP）](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs)
+- [VAT and overseas goods sold directly to customers in the UK - GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk)
+- [GST on Imported Low-Value Goods - 新加坡国内税务局（IRAS）](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/consumers/gst-on-imported-low-value-goods)
+- [英语（en-GB）货币数据（CLDR 47.0.0） - Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-numbers-full/main/en-GB)
+- [英语（en-GB）日期数据（CLDR 47.0.0） - Unicode](https://github.com/unicode-org/cldr-json/tree/47.0.0/cldr-json/cldr-dates-full/main/en-GB)

@@ -1,0 +1,168 @@
+---
+layout: base.njk
+title: "다국어 웹사이트 제작·AI 현지화 | Leap"
+description: "기존 사이트의 URL을 입력하기만 하면 AI가 현지 경쟁사를 분석합니다. 디자인, 구성, CTA까지 현지 사양에 최적화한 \"와닿는\" 다국어 홈페이지를 자동으로 제작합니다."
+---
+
+<!-- セクション1：Hero Section（【修正】確実に2行に収まるようにレイアウトと改行を調整） -->
+<section class="section pt-xl pb-xl bg-white" style="overflow: hidden;">
+    <div class="container">
+        <!-- 【修正】カラム比率を 1.2 : 0.8 に変更してテキストエリアを拡張 -->
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;" class="grid-1-mobile mb-2xl">
+            <!-- 左側（テキスト） -->
+            <div>
+                <p class="font-bold mb-sm" style="color: var(--color-primary-start); letter-spacing: 0.1em; font-size: 0.9rem;">
+                    다국어 웹사이트 제작 서비스
+                </p>
+                <!-- 【修正】文字サイズを微調整し、特定の単語がバラけないように制御した上で2行に固定 -->
+                <h1 class="mb-lg" style="font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.3; letter-spacing: -0.02em;">
+                    <span style="display: inline-block; white-space: nowrap;">AI로 "팔리는" 다국어 사이트를</span><br>
+                    <span style="display: inline-block; white-space: nowrap;">순식간에 자동 제작합니다.</span>
+                </h1>
+                <p class="text-lg text-secondary mb-xl" style="line-height: 1.8;">
+                    번역만으로는 닿지 않습니다. 기존 URL을 입력하기만 하면 AI가 현지 경쟁사를 철저히 분석합니다. 디자인·구성까지 현지 사양에 최적화(현지화)된 "와닿는" 홈페이지를 생성합니다.
+                </p>
+            </div>
+            
+            <!-- 右側（サービスUI画像） -->
+            <div style="position: relative;">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="Leap Multilingual HP Builder" style="width: 100%; border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid var(--color-border);">
+            </div>
+        </div>
+
+        <!-- 下段：中央 特大CTA -->
+        <div class="text-center mt-xl pt-lg">
+            <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
+                <a href="/{{ locale }}/about/#contact" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background: linear-gradient(90deg, var(--color-primary-start, #C8102E), var(--color-primary-end, #8A0C20)); color: white; border: none; border-radius: 50px; box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);">데모 신청 &rarr;</a>
+                <!-- 【修正】ボタン名を「無料で多言語HP作成」に変更 -->
+                <a href="{{ appLinks.signup }}" class="btn font-bold" style="font-size: 1.2rem; padding: 1.2rem 4rem; background-color: white; color: var(--color-primary-start, #C8102E); border: 2px solid var(--color-primary-start, #C8102E); border-radius: 50px;">무료로 다국어 홈페이지 제작 &rarr;</a>
+            </div>
+            <p class="text-sm text-light mt-md">※신용카드 등록 없이 프리 플랜을 체험해 보실 수 있습니다</p>
+        </div>
+    </div>
+</section>
+
+<!-- セクション2：STEP 1 日本語HPの多言語化 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 1</div>
+                <h2 class="mb-md">URL 입력만으로<br>즉시 다국어 사이트를 구축</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    번거로운 코딩이나 번역 회사 의뢰는 필요 없습니다. 기존 홈페이지 URL을 입력하고 전개하고 싶은 언어를 선택하기만 하면 됩니다.<br>
+                    AI가 사이트 구조를 분석해 최단 몇 분 만에 원어민 품질의 다국어 사이트를 생성합니다.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">스피드 구축 기능 데모 신청 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771677333/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_21.35.25_ose8qa.png" alt="URL 입력을 통한 스피드 구축" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション3：STEP 2 AIローカライズ・チャット編集 -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div class="order-1-mobile mb-xl">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1771680639/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2026-02-21_22.30.16_q5g9qq.png" alt="AI 현지 경쟁사 분석과 채팅 편집" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+            <div class="order-2-mobile">
+                <div class="text-primary font-bold mb-sm">STEP 2</div>
+                <h2 class="mb-md">현지 벤치마크 기업을 바탕으로<br>AI가 "경쟁에서 이기는 디자인"으로 최적화</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    단순한 번역으로는 소비자의 마음을 사로잡을 수 없습니다. Leap의 AI는 현지 경쟁사 사이트를 자동으로 수집·분석합니다.
+                    현지의 문화와 취향에 맞춰 컬러, 사이트 구성, CTA(문의하기 버튼)의 위치까지 현지 사양에 자동으로 최적화(현지화)합니다.
+                    또한 채팅 형식으로 "여기를 수정해 줘"라고 지시를 보내기만 하면 AI가 실시간으로 디자인과 텍스트를 미세 조정합니다. 전문 지식 없이도 이상적인 사이트로 완성할 수 있습니다.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">AI 현지화·채팅 편집 데모 신청 →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション4：STEP 3 & 4 レポートとAI継続改善 -->
+<section class="section bg-beige">
+    <div class="container">
+        <div class="grid-2 items-center">
+            <div>
+                <div class="text-primary font-bold mb-sm">STEP 3 & 4</div>
+                <h2 class="mb-md">리포트로 성과를 한눈에 파악하고,<br>AI가 자동으로 계속 개선</h2>
+                <p class="mb-lg text-secondary" style="line-height: 1.8;">
+                    공개 후에도 Leap은 멈추지 않습니다. 전용 최적화 리포트 기능으로 홈페이지 접속 수·페이지별 조회 수·국가별 접속 수를 한눈에 확인할 수 있습니다. 그 데이터를 바탕으로 AI가 A/B 테스트를 자동으로 이어가며, 항상 "지금 가장 성과가 나는 상태"로 계속 업데이트합니다.
+                </p>
+                <div class="mb-xl">
+                    <a href="/{{ locale }}/about/#contact" class="link-arrow font-bold" style="color: var(--color-primary-start);">리포트·지속 개선 기능 데모 신청 →</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1780396709/424a013d-81c9-412d-86ea-5dd63bb63738.png" alt="최적화 리포트 기능" class="img-cover shadow-md rounded" style="border: 1px solid var(--color-border);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション5：提供内容一覧 -->
+<section class="section bg-white">
+    <div class="container">
+        <h2 class="text-center mb-2xl">다국어 홈페이지 제작·현지화의<br>풍부한 제공 내용</h2>
+        <div class="grid-3" style="gap: 30px;">
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">다국어 홈페이지 제작·공개</h3><p class="text-sm text-secondary">최단 몇 분 만의 신속한 오픈.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">AI 현지 벤치마크 추출</h3><p class="text-sm text-secondary">현지 경쟁 기업을 자동으로 리서치.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">경쟁사를 참고한 현지화</h3><p class="text-sm text-secondary">디자인과 구성까지 현지 사양에 최적화.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">분석 도구 연동</h3><p class="text-sm text-secondary">GA와 히트맵으로 성과를 시각화.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">A/B 테스트 운영</h3><p class="text-sm text-secondary">AI가 최적의 패턴을 자동 검증.</p></div>
+            </div>
+            <div class="flex items-start">
+                <div style="background: linear-gradient(135deg, var(--color-primary-start), var(--color-primary-end)); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div><h3 class="h6 mb-xs">월간 리포트 제출</h3><p class="text-sm text-secondary">성과와 개선안을 정기적으로 보고.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション6：導入企業の声 -->
+<section class="section bg-beige">
+    <div class="container">
+        <h2 class="text-center mb-xl">도입 기업의 목소리</h2>
+        <div class="card p-0 overflow-hidden" style="border: 1px solid var(--color-border); box-shadow: none; background-color: white; border-radius: var(--radius-lg);">
+            <div class="grid-2" style="gap: 0;">
+                <div style="min-height: 300px; display: flex; align-items: center; justify-content: center; background-color: #ffffff; padding: 3rem;">
+                    <img src="https://res.cloudinary.com/duh6rnjba/image/upload/v1767492043/2026-01-04_11.00%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B7%E3%82%99_wpugxv.jpg" alt="Komatsu Spring Industrial Co., Ltd. 로고" style="max-width: 100%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="py-xl px-lg flex flex-col justify-center bg-white" style="padding: 3rem;">
+                    <div class="mb-lg"><div style="font-weight: bold; font-size: 1.5rem; color: var(--color-dark-gray);">Komatsu Spring Industrial Co., Ltd.</div></div>
+                    <p class="quote-text mb-lg" style="font-size: 1.1rem; line-height: 1.8;">
+                        "해외 안건은 대표가 직접 대응하고 있어 공수가 부족했지만, Leap으로 영어·중국어 다국어 홈페이지를 제작한 덕분에 웹 마케팅이 자동화되었습니다. AI의 현지화 정밀도가 높아 큰 도움이 되고 있습니다."
+                    </p>
+                    <div><p class="font-bold mb-0">대표이사 고마쓰 님</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- セクション7：料金表 -->
+{% include "pricing.njk" %}
+
+{% include "cta1.njk" %}

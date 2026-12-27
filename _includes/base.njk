@@ -1,11 +1,27 @@
 <!DOCTYPE html>
-<html lang="{{ locale | default('ja') }}">
+<html lang="{{ {'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant'}[locale] or locale or 'ja' }}">
 <head>
 
 <link rel="icon" href="/assets/favicon.png">
 
 <title>{{ title or 'Leap | 集客までAIに任せられる、越境ECツール' }}</title>
   <meta name="description" content="{{ description or 'Leapは、越境ECの立ち上げから集客までAIに任せられる越境ECツールです。チャットで話しかけるだけのシンプルな使い勝手で、BtoB専用ECにも対応しています。' }}">
+
+  <!-- 正式なURLと言語版（検索エンジン向け） -->
+  <link rel="canonical" href="https://www.leap.site{{ page.url }}">
+  {%- set alternates = page.url | localeAlternates %}
+  {%- if alternates.length %}
+  {%- set x_default = '' %}
+  {%- for alt in alternates %}
+  <link rel="alternate" hreflang="{{ alt.hreflang }}" href="https://www.leap.site{{ alt.url }}">
+  {%- if alt.locale == 'en' %}{% set x_default = alt.url %}{% endif %}
+  {%- endfor %}
+  {#- 言語のトップページは、ブラウザの言語で振り分けるサイトのトップを x-default にする #}
+  {%- if page.url == '/' + locale + '/' %}{% set x_default = '/' %}{% endif %}
+  {%- if x_default %}
+  <link rel="alternate" hreflang="x-default" href="https://www.leap.site{{ x_default }}">
+  {%- endif %}
+  {%- endif %}
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
@@ -39,6 +55,10 @@
 </script>
     
     <meta charset="UTF-8">
+    {%- if i18n[locale] %}
+    <!-- 仏・独・西・韓・繁体字：料金表とCTAの文言（_includes/pricing.njk・cta1.njk が使う） -->
+    <script>window.LEAP_I18N = { {{ locale | dump | safe }}: { pricing: {{ i18n[locale].pricing | dump | safe }}, cta1: {{ i18n[locale].cta1 | dump | safe }} } };</script>
+    {%- endif %}
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- CSS -->
@@ -95,6 +115,9 @@
             thanks: '感谢您的提交', thanksText: '资料已在新标签页中打开。', open: '未能打开？请点击这里',
             close: '关闭'
         } %}
+    {% elif i18n[locale] %}
+        {# 仏・独・西・韓・繁体字の文言は _data/i18n/<言語>.json #}
+        {% set g = i18n[locale].fixedCta %}
     {% else %}
         {% set g = {
             heading: 'Leapの紹介資料（無料）',

@@ -1,7 +1,7 @@
 ---
 layout: hp-guide-post.njk
-title: Complete Guide to Building an Effective Arabic Website
-description: RTL layout implementation, MENA market trust signals, WhatsApp Business integration, and cultural sensitivity for building Arabic websites that reach over 400 million speakers across 22 countries.
+title: "Arabic Website Guide: RTL, Fonts, SEO and Cultural Tips"
+description: A complete guide to the technical, design and cultural points that matter when building a website that Arabic-speaking users in the Middle East and North Africa will trust.
 thumbnail: https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/sa.svg
 date: 2026-06-09
 topic: multilingual
@@ -17,226 +17,162 @@ author_bio: Expert team for global business
 
 ### Why a Simply Translated Site Fails in Arabic-Speaking Markets
 
-<p>
-  Arabic is spoken by over 400 million people across 22 countries — from Morocco and Egypt to Saudi Arabia, the UAE, and Iraq. It represents one of the most commercially significant language markets on the web, with rapidly growing e-commerce spending and internet penetration across the Middle East and North Africa (MENA) region.<br>
-  But building an Arabic website isn't simply a translation job. Arabic is written right-to-left, which requires fundamentally rethinking your layout, typography, and UI. Cultural expectations around design, trust signals, and communication also differ meaningfully from Western norms.<br>
-  This guide covers the technical, design, and cultural factors that make Arabic websites succeed — or fail.
-</p>
+Arabic is the language of a huge market of more than 300 million speakers worldwide, yet it is often called one of the hardest languages to build websites for.
 
-## 1. Understanding the Local Internet Environment and Rules
+The main reason is **RTL (Right-to-Left)**: Arabic is written from right to left. Simply translating the text can lead to **a broken layout, scrambled characters, and messages you never intended to send**, all of which can seriously damage your brand image.
 
-### 1-1. Writing Standards: Adapting Arabic for Your Target Region
+This guide explains the technical, design and cultural points that matter when you build a website that people in Arabic-speaking regions (the Middle East and North Africa) will trust.
 
-<p>
-  Arabic has significant variation across regions, and the form you use communicates immediately which audience you're addressing:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Modern Standard Arabic (MSA / الفصحى):</strong> The formal, written form used in news media, official documents, and formal publications. Understood across all Arabic-speaking countries. The safest choice for formal business communications and written web content that needs to reach a broad pan-Arab audience.</li>
-  <li><strong>Gulf Arabic (خليجي):</strong> Spoken in Saudi Arabia, UAE, Kuwait, Bahrain, Qatar, and Oman. Important for high-value B2B and luxury markets given the region's purchasing power. Some vocabulary and expressions differ from MSA.</li>
-  <li><strong>Egyptian Arabic (مصري):</strong> The most widely understood dialect due to Egypt's cultural influence through film and television. Often used for conversational content targeting a broad Arab audience.</li>
-  <li><strong>Levantine / Maghrebi:</strong> Used in Syria, Lebanon, Jordan (Levantine) and Morocco, Algeria, Tunisia (Maghrebi/Darija). Maghrebi Arabic in particular has significant differences from Gulf and Egyptian Arabic.</li>
-</ul>
-<p>
-  For most business websites, Modern Standard Arabic (MSA) is the correct choice. Set <code>&lt;html lang="ar" dir="rtl"&gt;</code> — the <code>dir="rtl"</code> attribute is critical and will be discussed in detail below.
-</p>
+---
 
-### 1-2. Speed and Access Barriers: Handling Regulations and Third-Party Tools
+## 1. Get the Basics of Arabic Display Right
 
-<p>
-  The single most significant technical requirement for Arabic websites is <strong>right-to-left (RTL) layout</strong>. Arabic reads from right to left, which means your entire layout — not just text direction — must be mirrored:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Text alignment:</strong> Body text aligns right. Headlines align right. This is handled automatically by <code>dir="rtl"</code> on the <code>&lt;html&gt;</code> element.</li>
-  <li><strong>Layout mirroring:</strong> Navigation menus flow right to left. Page structure (sidebars, breadcrumbs, icons) should be mirrored. A "Back" arrow that points left in English should point right in Arabic.</li>
-  <li><strong>CSS logical properties:</strong> Use <code>margin-inline-start</code> instead of <code>margin-left</code>, <code>padding-inline-end</code> instead of <code>padding-right</code>. This ensures spacing flips correctly between LTR and RTL without manual overrides.</li>
-  <li><strong>Icon direction:</strong> Directional icons (arrows, progress indicators, sliders, carousels) must be flipped for RTL. The CSS property <code>transform: scaleX(-1)</code> or the <code>dir</code> attribute handles this for many cases.</li>
-  <li><strong>Mixed content (Arabic + English/numbers):</strong> Arabic text that contains embedded English words or numerals uses the Unicode Bidirectional Algorithm. Test mixed-language strings thoroughly — they can produce unexpected display results.</li>
-</ul>
-<div style="background:#fff4f4; padding:16px; border-radius:8px; border:1px solid #f9a8a8; margin-bottom:24px;">
-  <p style="font-weight:bold; color:#c53030; margin-bottom:8px;">The most common RTL mistake</p>
-  <p style="margin:0;">Simply adding <code>direction: rtl</code> to CSS without using <code>dir="rtl"</code> on the HTML element, and without auditing layout components. This produces partially-mirrored pages where some elements are RTL but layout structure remains LTR — creating a broken visual experience.</p>
-</div>
+### 1-1. Choosing the Written Form: Match Arabic to Your Target Region
 
-### 1-3. Laws and Licensing: Local Requirements to Check Before Going Live
+Arabic has two broad forms: **Modern Standard Arabic (MSA)**, used in official settings and on websites, and the regional "dialects" (ammiyya) used in everyday conversation.
 
-<p>
-  Legal requirements for Arabic-language websites vary significantly by country:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>Saudi Arabia (PDPL):</strong> Saudi Arabia's Personal Data Protection Law (نظام حماية البيانات الشخصية), effective 2023, governs collection and processing of personal data. Consent is required for data collection, and cross-border data transfer has restrictions. The Saudi Data and Artificial Intelligence Authority (SDAIA) oversees enforcement.</li>
-  <li><strong>UAE (PDPL / DIFC / ADGM):</strong> The UAE's Federal Personal Data Protection Law (2021) applies broadly. Free zones (DIFC and ADGM) have their own data protection frameworks modeled on GDPR. E-commerce regulations require clear terms, return policies, and Arabic-language disclosures for consumer-facing sites.</li>
-  <li><strong>Egypt (PDPL):</strong> Egypt's Personal Data Protection Law (2020) requires consent for data collection and imposes breach notification obligations.</li>
-  <li><strong>Localization requirements:</strong> Several Gulf countries have policies encouraging or requiring Arabic-language content for businesses operating locally. For UAE-based businesses in particular, consumer-facing content is expected to be available in Arabic.</li>
-</ul>
+- **Modern Standard Arabic:** Used in news, business, websites and books. It is understood across the whole Arabic-speaking world, so MSA is the rule for a website.
+- **Regional dialects:** These differ greatly between Egypt, the Gulf states, the Maghreb and elsewhere. Avoid them on a website unless it is a very friendly B2C campaign site.
 
-## 2. Content and SEO Strategies That Perform Locally
+**Note:** Arabic letters join together to form words, so inserting spaces between letters or breaking a line in the middle of a word can make the text unreadable. Numerals also need attention: depending on the region, you must choose between Hindi (Eastern Arabic) numerals and Western Arabic numerals.
 
-### 2-1. Localized Content Creation: Trustworthy Information That Resonates
+### 1-2. Mirrored Layout: Flip the Whole Site Left to Right
 
-<p>
-  Content strategy for Arabic-language websites requires understanding how MENA audiences evaluate trust and credibility online:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Religious and cultural sensitivity:</strong> Ensure content doesn't inadvertently conflict with Islamic values, which are deeply embedded in daily life across most Arabic-speaking markets. Avoid imagery of alcohol, immodest dress, or contentious political topics. Halal certification is a powerful trust signal in food and pharmaceutical categories.</li>
-  <li><strong>Authority and credentials:</strong> Certifications, professional associations, government approvals, and media mentions are strong credibility signals. List them prominently — Arabic audiences respond well to formal institutional endorsement.</li>
-  <li><strong>WhatsApp as the primary contact channel:</strong> WhatsApp is by far the dominant business communication tool across the Arab world. A WhatsApp Business button is essential — more effective than email forms in most MENA B2C contexts.</li>
-  <li><strong>Arabic keyword research:</strong> Arabic search terms don't always map to direct translations of English equivalents. Saudi, Egyptian, and Levantine users may use different dialect-influenced terms. Use Google Keyword Planner filtered by specific countries, and consider separate keyword strategies per market.</li>
-</ul>
+The biggest technical requirement for an Arabic website is a **mirrored layout**. You need to flip the structure of the whole site, not just the text.
 
-### 2-2. SEO Optimization: Targeting Local Search Engines
+Elements to flip for RTL support:
 
-<p>
-  <strong>Google dominates search across most Arabic-speaking markets</strong> — with roughly 95%+ share in most MENA countries. Standard Google SEO practices apply, with some Arabic-specific nuances:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Arabic content is underrepresented on the web.</strong> Quality Arabic-language content faces less competition than English equivalents for many queries — a significant organic SEO opportunity for businesses willing to invest in well-written Arabic content.</li>
-  <li><strong>Diacritics (tashkeel) and search:</strong> Arabic can be written with or without diacritical marks (harakat). Google handles both, but your content should be consistent — typically diacritics are omitted in most web content (news, business sites) except in educational or Quran-related contexts.</li>
-  <li><strong>Hreflang for Arabic variants:</strong> If you serve both Gulf (<code>ar-SA</code>) and Egyptian (<code>ar-EG</code>) audiences, hreflang tags help Google serve the right version. For a single pan-Arabic page, <code>ar</code> without a country code is the broadest signal.</li>
-  <li><strong>Local SEO for Gulf markets:</strong> Google Business Profile listings in Arabic are important for local search visibility in UAE, Saudi Arabia, and Kuwait. Ensure your listing name and description are in Arabic.</li>
-</ul>
+- The logo position (usually moved to the top right)
+- The order of navigation menu items
+- The sidebar position (from left to right)
+- Directional icons such as "next" and "back" arrows
 
-### 2-3. Choosing a Domain and Server: How Infrastructure Affects Your Rankings
+Set `<html dir="rtl" lang="ar">` on the HTML tag, and in CSS write margins and positions with `start` and `end` instead of left and right, so that they flip automatically with the text direction (as of November 2026). If you skip this, users get the impression that the site was built by someone who cannot read or write Arabic.
 
-<p>
-  For Arabic-language websites targeting specific MENA markets, server location matters for both performance and regulatory compliance:
-</p>
-<ul style="list-style: disc; margin-left: 20px; margin-bottom: 24px;">
-  <li><strong>UAE / Gulf:</strong> AWS Bahrain (me-south-1) and Google Cloud Dubai are the closest major cloud regions for Gulf audiences. Both have sub-20ms latency to Saudi Arabia, UAE, and Kuwait.</li>
-  <li><strong>Egypt / North Africa:</strong> AWS and Google have no data centers in North Africa, so the nearest options are Europe (Ireland or Frankfurt) or Middle East (Bahrain). A CDN with MENA PoPs (Cloudflare has presence in Cairo and Johannesburg) helps significantly.</li>
-  <li><strong>Data residency requirements:</strong> Saudi Arabia's PDPL has data localization implications — certain categories of sensitive data must be stored within Saudi Arabia. If processing Saudi personal data, consult a legal advisor on whether localized storage is required for your use case.</li>
-</ul>
-<p>
-  Domain choice: <code>.com</code> is widely trusted across the Arab world. Country-specific TLDs like <code>.sa</code> (Saudi Arabia), <code>.ae</code> (UAE), or <code>.eg</code> (Egypt) can boost local credibility and SEO, but typically require a local business registration.
-</p>
+### 1-3. Fonts and Text Size: Handling Hard-to-Read Arabic Script
 
-## 3. Design and Font Best Practices for Arabic Websites
+Arabic letters have complex curves, so standard system fonts can be hard to read. You also need to **set the text size about 2 to 4 px larger** than for English, or the text becomes very hard to read.
 
-### 3-1. Color Psychology and Cultural Meaning: The Right Colors for Your Market
+**Solution:** Use a modern web font such as those on Google Fonts. Specifying fonts that are popular in the Arabic-speaking world is key to a professional impression.
 
-<p>
-  Color symbolism in Arab culture blends Islamic tradition, regional variation, and modern design trends:
-</p>
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px;"><strong>Green:</strong> The most significant color in Islamic culture — associated with paradise, the Prophet, and spiritual purity. Used in the flags of Saudi Arabia, Pakistan, Libya, and others. Strong positive connotations across the Arab world. Natural choice for trust, wellness, and financial services.</li>
-  <li style="margin-bottom: 12px;"><strong>Black and gold:</strong> A premium, luxury combination. Widely used for high-end brands targeting Gulf markets where luxury spending is significant. Conveys exclusivity and prestige.</li>
-  <li style="margin-bottom: 12px;"><strong>Blue:</strong> Trust, technology, and corporate credibility — similar to its role in Western markets. Used across Gulf government and financial sector branding.</li>
-  <li style="margin-bottom: 12px;"><strong>Red:</strong> Use sparingly in formal business contexts — while not negative, red has a more cautious connotation in some professional Arab settings compared to Chinese or Latin American markets. Effective for promotional emphasis.</li>
-</ul>
+```
+font-family: "Tajawal", "Cairo", "Noto Sans Arabic", sans-serif;
+```
 
-### 3-2. Recommended Fonts and Sizes: Settings for Optimal Readability
+Arabic also has no concept of italics. To emphasize text, use bold or a color change rather than forcing italics.
 
-<p>
-  Arabic typography requires dedicated Arabic-supporting fonts — standard Latin fonts do not render Arabic script. The recommended font stack:
-</p>
-<div style="background:#f1f5f9; padding:12px; border-radius:4px; font-family:monospace; margin-bottom:16px;">
-  font-family: "Noto Sans Arabic", "Cairo", "Tajawal", "Segoe UI", sans-serif;
-</div>
-<p>
-  "Cairo" and "Tajawal" are clean, modern Arabic sans-serif fonts available on Google Fonts and widely used for digital interfaces. "Noto Sans Arabic" is Google's comprehensive Arabic font covering all Unicode Arabic characters. Avoid classical calligraphic fonts for body text — they significantly impair readability on screen.
-</p>
-<p>
-  Arabic body text should be set at <strong>16–18px</strong> (slightly larger than Latin equivalents, as Arabic letters are visually more complex) with a line-height of <strong>1.8–2.0</strong>. Arabic script requires generous line spacing — tight line-height causes ascenders and descenders to collide, making text unreadable. Avoid justified text alignment for Arabic body copy, as it creates irregular spacing between words.
-</p>
+---
 
-### 3-3. Layout and Information Density: Design Trends That Resonate
+## 2. Content and SEO That Earn Trust Locally
 
-<p>
-  Arabic web design combines RTL structural requirements with aesthetic preferences that have been shaped by the region's modernization and luxury market:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>Mirror, don't just translate:</strong> The entire visual flow of the page should feel naturally right-to-left. A user's eye enters the page from the top-right, moves left, and scans content right-to-left. Navigation, hero layouts, and card components should all be designed with this in mind — not just text-flipped from an LTR template.</li>
-  <li><strong>Photography considerations:</strong> Images of people should reflect the cultural context of the target market. In Gulf markets, dress and presentation standards in imagery matter to local audiences. Use regionally representative imagery where possible.</li>
-  <li><strong>Premium visual quality:</strong> Gulf markets in particular have high expectations for visual quality. Low-resolution images or dated design templates read as low-trust to UAE and Saudi audiences used to global luxury brand standards.</li>
-  <li><strong>Geometric and arabesque design elements:</strong> Traditional geometric patterns (used in Islamic art and architecture) can resonate powerfully as design accents when used tastefully — they signal cultural fluency and intentional localization.</li>
-</ul>
+### 2-1. Localized Content: Information That Is Trusted and Resonates
 
-## 4. Contact Options and Social Media Integration
+Users in the Middle East and Arabic-speaking regions value a brand's dignity and sincerity. Deep consideration for religious and cultural background is also essential.
 
-### 4-1. Building Conversion Paths: Contact Options and Social Media Channels
+- **Choose images carefully:** Too much exposed skin (such as bare shoulders or knees) can be seen as very rude. References to alcohol and pork are strictly off limits.
+- **Express hospitality:** Arabic culture places great value on welcoming guests. A polite welcome message on your contact page helps build trust.
+- **Show your credibility:** It works well to highlight a global track record, professional certifications and partnerships with local companies.
 
-<p>
-  Contact and communication in Arabic-speaking markets is dominated by a few key platforms that differ from Western norms:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>WhatsApp Business:</strong> The dominant business communication tool across all Arabic-speaking markets. A floating WhatsApp button is the highest-converting CTA for MENA audiences — significantly outperforming contact forms in B2C contexts. WhatsApp Business allows you to set automated replies in Arabic.</li>
-  <li><strong>Phone contact:</strong> A local phone number (e.g. +971 for UAE, +966 for Saudi Arabia) is a major trust signal. Virtual local numbers are available through Twilio and similar providers without requiring physical office presence.</li>
-  <li><strong>Snapchat for Gulf youth marketing:</strong> Snapchat has unusually high penetration in Saudi Arabia, UAE, and Kuwait — particularly among 18–34 year olds. For consumer brands targeting Gulf youth, Snapchat is a more effective channel than Instagram.</li>
-  <li><strong>Contact forms:</strong> Keep them minimal and available in both Arabic and English. Name, phone/WhatsApp number, and message is a reasonable default — email-first forms have lower completion rates in MENA markets where phone contact is preferred.</li>
-</ul>
+### 2-2. Search Engine Optimization (SEO): Support the Major Local Tools
 
-### 4-2. Mobile Optimization: Adapting to a Mobile-First Society
+Google holds more than about 90% of the search engine share in Arabic-speaking regions, but Arabic has its own SEO characteristics.
 
-<p>
-  Mobile usage in Arabic-speaking markets is extremely high. Saudi Arabia, UAE, and Egypt all rank among the world's highest for smartphone usage time, with mobile accounting for <strong>over 70% of web traffic</strong> in most MENA markets.
-</p>
-<p>
-  RTL-specific mobile considerations beyond standard responsive design:
-</p>
-<ul style="list-style: disc; margin-left: 20px;">
-  <li><strong>RTL on mobile:</strong> Test your RTL layout specifically on mobile. CSS logical properties and the <code>dir</code> attribute should handle most cases, but mobile-specific components (hamburger menus, carousels, swipe direction) need explicit RTL testing.</li>
-  <li><strong>Swipe direction:</strong> In a carousel or image slider, the "next" swipe direction is left-to-right in RTL (opposite of LTR). Verify that slider components respect RTL direction rather than assuming LTR swipe behavior.</li>
-  <li><strong>Form input direction:</strong> Arabic text input fields should be right-aligned by default. Use <code>dir="auto"</code> on input fields that may accept either Arabic or Latin text — the browser will automatically detect and set the direction based on the first character typed.</li>
-  <li><strong>Tap targets:</strong> Standard minimum 44×44px. WhatsApp and phone call buttons should be prominently visible with a persistent floating position.</li>
-</ul>
+- **Word-form variation:** Arabic words change in complex ways depending on their root. Choose keywords with the several word forms users may search for in mind.
+- **Calendar display:** Showing the Islamic (Hijri) calendar next to the Gregorian one, or letting users choose, shows that you have localized with care.
+- **The importance of social media:** In the Gulf states (Saudi Arabia, the UAE and others) in particular, X (Twitter), Snapchat and Instagram are used very heavily, and connecting with them also helps SEO indirectly.
 
-## How to Take an Arabic Website International and Multilingual
+### 2-3. Choosing a Domain and Server: How the Physical Environment Affects Rankings
 
-To take an Arabic website international, give each language its own URL, build the layout so right-to-left and left-to-right languages can share one stylesheet, and decide on numerals country by country (as of November 2026).
+For a wide target area a `.com` domain is fine, but if you focus on a specific country (for example Saudi Arabia `.sa` or the UAE `.ae`), a country-code domain improves trust and SEO evaluation.
 
-1. **Give each language its own URL:** Google recommends using a different URL for each language version and connecting them with hreflang, the annotation that tells search engines which page serves which language or region. Avoid automatic redirects based on a guess at the visitor's language, and link to the other versions instead.
-2. **Share one stylesheet:** The W3C, the body that sets web standards, advises setting text direction with the HTML `dir` attribute rather than CSS, and using `start` and `end` instead of left and right for margins, padding, and alignment. When the direction changes, the CSS doesn't have to.
-3. **Wrap mixed text:** English brand names, part numbers, or URLs inside Arabic sentences can end up in the wrong order on screen. Wrap dynamically inserted text in `<bdi>` or in an element with `dir="auto"`.
-4. **Decide on numerals by country:** When we passed 1234 to `Intl.NumberFormat` in Node.js 24, `ar-SA` (Saudi Arabia) and `ar-EG` (Egypt) displayed "١٬٢٣٤", while `ar-AE` (UAE) displayed "1,234". Because the defaults differ by country, choose the style that suits your target market and use it consistently across the site.
-5. **Keep flags out of the language switcher:** Flags represent countries, not languages, and many countries share a language. Label the link with the language's own name, such as العربية.
+The server location also matters. Some Middle Eastern countries censor the internet strictly, but it is not a complete block like in China. Because of the physical distance, though, if you serve the site from a server in Japan, you must use a CDN (such as Cloudflare) to speed up responses locally.
 
-If you want site building and overseas marketing in one place, Leap, a cross-border ecommerce tool that lets AI handle marketing too, is one option. Note that no Arab country is among the 22 major countries supported by Leap's store features.
+---
+
+## 3. Getting Arabic Site Design and Fonts Right
+
+### 3-1. The Impression and Cultural Meaning of Colors: The Right Colors for Each Country
+
+Understand the cultural meaning of colors. The following colors in particular carry strong messages in the Arabic-speaking world.
+
+- **Green:** The most sacred and favored color. It symbolizes "paradise," "Islam" and "peace," and is often used for logos and main colors.
+- **Gold and silver:** Symbols of "wealth," "success" and "luxury." They work well for creating a premium feel.
+- **Blue:** Symbolizes "protection" and "spirituality" and tends to be well liked.
+- **Red:** Represents energy and movement, but in some contexts it strongly suggests "danger," so use it with care.
+
+### 3-2. Recommended Fonts and Text Size: Settings That Improve Legibility
+
+Arabic typography is not just text but also an art form. The font alone decides whether a site feels traditional and authoritative or modern and innovative.
+
+For a business site, a modern sans-serif font based on the **Kufi** style (such as Tajawal) gives a clean, professional impression. If you want to honor tradition, a font from the Naskh family is suitable.
+
+Arabic letters also carry dots and diacritical marks above and below, so set the line height (`line-height`) at about 1.5 times what you would use for English, or the marks will overlap and become unreadable.
+
+### 3-3. Choosing Photos: Avoid Rude Poses and Clothing
+
+Pay attention to the poses and expressions of people in your images. Pictures of "shaking hands with the left hand" or "showing the soles of the feet," for example, are seen as very rude in the Arabic-speaking world.
+
+Where possible, use photos with clothing familiar to the local culture and a majority way of life that makes local people feel at ease (or modest, abstract photos).
+
+---
+
+## 4. Contact Channels and Using Social Media
+
+### 4-1. Contact Channels and Social Media That Lead to Conversions: Building the Right Path
+
+In business communication in Arabic-speaking regions, some tools are preferred over email.
+
+- **WhatsApp:** It is effectively the business infrastructure across the Middle East and North Africa. Linking your contact button straight to WhatsApp (Click to Chat) can dramatically raise your conversion rate.
+- **Emphasis on phone support:** Arabic-speaking regions have a strong culture of conversation, so showing your phone number clearly and making clear that you can answer calls in Arabic is a strong advantage.
+
+### 4-2. Optimizing for Mobile Users: Serving a Phone-First Society
+
+The Middle East is a mix of countries with ultra-fast 5G, such as Saudi Arabia and the UAE, and places with unstable connection speeds, such as Egypt.
+
+To serve every user, make mobile optimization thorough, remove unnecessary heavy scripts and keep your pages light. In particular, handling RTL (right-to-left flipping) in JavaScript makes pages heavy, so flipping the structure with CSS (Flexbox or Grid) wherever possible is recommended.
+
+---
+
+## How to Make an Arabic Website International and Multilingual
+
+To make an Arabic website international and multilingual, give each language its own URL, build the site so that one set of CSS can display both right-to-left and left-to-right languages, and decide how numerals are written for each country (as of November 2026).
+
+1. **Give each language its own URL:** Google recommends using a different URL for each language version and indicating them with hreflang (a markup that tells search engines about the language versions of a page). Avoid automatic redirects based on a guessed language, and place links to the other language versions instead.
+2. **Share one CSS layout:** The W3C (the web standards body) recommends specifying text direction with the HTML `dir` attribute rather than in CSS, and writing margins and positions with `start` and `end` instead of left and right. This way you do not need to rewrite the CSS when the direction changes.
+3. **Wrap mixed-direction text:** When an English brand name, model number or URL appears inside Arabic text, the order can break. Wrap text that a program inserts in an element with `<bdi>` or `dir="auto"`.
+4. **Decide numeral style per country:** In a test for this article, passing 1234 to `Intl.NumberFormat` in Node.js 24 displayed "١٬٢٣٤" for `ar-SA` (Saudi Arabia) and `ar-EG` (Egypt), and "1,234" for `ar-AE` (UAE). Because the default style differs by country, keep it consistent across the site to match your target country.
+5. **Do not use flags to switch languages:** A flag stands for a country, not a language, and many countries share the same language. Show the language by its own name, such as "العربية."
+
+One way to handle site creation and overseas marketing together is Leap, a cross-border ecommerce tool that lets AI handle marketing too. Note, however, that the Arab countries are not among the 22 main countries supported by Leap's ecommerce features.
+
+---
 
 ## FAQ
 
-**Q. If I sell products in Arabic-speaking markets, should I create separate pages for each country?**
+**Q. When selling in Arabic-speaking markets, should I split pages by country?**
 
-A. Split the pages if prices, shipping, or sales terms differ by country; if they don't, starting with a single Arabic page that targets no specific country (hreflang `ar`) is the practical choice. For country versions, put the language before the country, as in `ar-SA` (Saudi Arabia) or `ar-AE` (UAE), and make sure the pages reference each other. Google also recommends keeping a general `ar` page for users whose region can't be determined. Before you start selling, confirm that your ecommerce tool supports sales to that country.
+A. Split them if prices, shipping or terms of sale differ by country. If they are the same, it is realistic to start with a single Arabic page that does not specify a country (hreflang `ar`). When you do split by country, specify language first and country second, as in `ar-SA` (Saudi Arabia) or `ar-AE` (UAE), and make the pages reference each other. Google recommends also providing a page for `ar` with no country, for people whose region cannot be identified. Before you start selling, also check whether the ecommerce tool you use supports selling to that country.
 
-## 5. Summary
+---
 
-### Checklist for Building a Successful Arabic Website
+## 5. Summary and Key Takeaway
 
-<ul style="list-style: none; padding: 0;">
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you set <code>dir="rtl"</code> on the <code>&lt;html&gt;</code> element and used CSS logical properties throughout the layout?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you audited all directional icons, sliders, and navigation components to confirm they're correctly mirrored for RTL?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Is an Arabic-optimized font (Cairo, Tajawal, or Noto Sans Arabic) applied with appropriate line-height (1.8–2.0)?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Is a WhatsApp Business button prominently displayed as the primary contact CTA?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you reviewed content for cultural and religious sensitivity appropriate to your target market?</span>
-  </li>
-  <li style="margin-bottom: 12px; display: flex; align-items: start;">
-    <span style="color:#C10033; margin-right: 8px;">•</span>
-    <span>Have you tested the full page — including forms and interactive elements — on mobile in RTL mode?</span>
-  </li>
-</ul>
-<p>
-  RTL layout is one of the most technically demanding localization tasks — it requires rethinking layout assumptions made throughout your entire codebase.
-</p>
+### A Checklist for a Successful Arabic Website
+
+- Have you set `dir="rtl"` on the html tag and flipped the whole layout left to right?
+- Is the Arabic correctly translated into MSA (Modern Standard Arabic)?
+- Are there any cultural or religious taboos (exposed skin, alcohol and so on) in your images and wording?
+- Have you used a web font suited to Arabic and made the text size large enough?
+- Have you provided a path to WhatsApp, the main contact tool locally?
+
+Making an existing site support Arabic RTL later takes an enormous amount of work.
 
 Leap is a cross-border ecommerce tool that lets AI handle marketing too. Just chat with it to build a multilingual, multi-currency online store and run overseas marketing such as SEO and email newsletters.
 
 ## References
 
-- [Localized Versions of your Pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=en)
-- [Managing Multi-Regional and Multilingual Sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=en)
+- [Localized versions of your pages - Google Search Central](https://developers.google.com/search/docs/specialty/international/localized-versions)
+- [Managing multi-regional and multilingual sites - Google Search Central](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
 - [Structural markup and right-to-left text in HTML - W3C](https://www.w3.org/International/questions/qa-html-dir)
 - [Inline markup and bidirectional text in HTML - W3C](https://www.w3.org/International/articles/inline-bidi-markup/)
 - [Arabic & Persian Layout Requirements - W3C](https://www.w3.org/TR/alreq/)

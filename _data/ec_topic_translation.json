@@ -2,31 +2,61 @@
   "store-setup": {
     "ja": "ストア構築",
     "en": "Store Setup",
-    "zh-hans": "店铺搭建"
+    "zh-hans": "店铺搭建",
+    "fr": "Création de boutique",
+    "de": "Shop-Aufbau",
+    "es": "Creación de la tienda",
+    "ko": "쇼핑몰 구축",
+    "zh-hant": "商店建置"
   },
   "inventory": {
     "ja": "商品・在庫管理",
     "en": "Product & Inventory",
-    "zh-hans": "商品与库存管理"
+    "zh-hans": "商品与库存管理",
+    "fr": "Produits et stocks",
+    "de": "Produkt- und Bestandsverwaltung",
+    "es": "Gestión de productos e inventario",
+    "ko": "상품·재고 관리",
+    "zh-hant": "商品與庫存管理"
   },
   "logistics": {
     "ja": "物流・配送",
     "en": "Logistics & Shipping",
-    "zh-hans": "物流与配送"
+    "zh-hans": "物流与配送",
+    "fr": "Logistique et livraison",
+    "de": "Logistik und Versand",
+    "es": "Logística y envíos",
+    "ko": "물류·배송",
+    "zh-hant": "物流與配送"
   },
   "marketing": {
     "ja": "集客・広告",
     "en": "Marketing & Advertising",
-    "zh-hans": "引流与广告"
+    "zh-hans": "引流与广告",
+    "fr": "Acquisition et publicité",
+    "de": "Kundengewinnung und Werbung",
+    "es": "Captación de clientes y publicidad",
+    "ko": "고객 유치·광고",
+    "zh-hant": "招客與廣告"
   },
   "customer-support": {
     "ja": "顧客対応",
     "en": "Customer Support",
-    "zh-hans": "客户服务"
+    "zh-hans": "客户服务",
+    "fr": "Service client",
+    "de": "Kundenservice",
+    "es": "Atención al cliente",
+    "ko": "고객 응대",
+    "zh-hant": "客戶服務"
   },
   "cross-border": {
     "ja": "越境EC",
     "en": "Cross-border EC",
-    "zh-hans": "跨境电商"
+    "zh-hans": "跨境电商",
+    "fr": "E-commerce transfrontalier",
+    "de": "Cross-Border-E-Commerce",
+    "es": "Comercio electrónico transfronterizo",
+    "ko": "크로스보더 이커머스",
+    "zh-hant": "跨境電商"
   }
 }
